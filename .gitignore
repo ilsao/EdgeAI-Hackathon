@@ -7,6 +7,7 @@ __pycache__/
 .venv/
 venv/
 .pytest_cache/
+.ruff_cache/
 
 # Local model downloads
 /models/
@@ -15,3 +16,12 @@ venv/
 # Slurm job output
 slurm-*.out
 slurm-*.err
+
+# Model weights, serialized KV caches and temporary calibration files
+*.safetensors
+*.pt
+*.pt.tmp
+
+# Competition submissions in the root and variant directories
+!assets.pt
+!compress.py

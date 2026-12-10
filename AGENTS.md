@@ -40,3 +40,33 @@
 - `decompress()` 禁止呼叫模型或任何子模組，也禁止使用模型權重運算，包括以輸入 token IDs 重跑 prefill。
 - 還原僅能使用序列化物件及初始化時建立的固定參數。將還原所需的逐題資訊全部放入壓縮物件。不可透過全域變數、檔案、GPU 或其他程序傳遞 KV 資訊。
 - `assets.pt` 僅可包含與測資無關的通用參數，例如以自有校準文字訓練的 codebook。禁止另行讀取測資、取得標準答案或寫死答案。
+
+### H200 作業範本
+
+本專案同時最多使用 16 張 H200。以 `sinfo -a` 查閱隱藏分區。請使用下列配置與計時格式，job name 一律為 `test`。
+
+```bash
+#!/bin/bash
+#SBATCH --job-name=test
+#SBATCH --account=ACD115198
+#SBATCH --partition=h200_256gpu
+#SBATCH --nodes=1
+#SBATCH --cpus-per-task=8
+#SBATCH --gpus-per-node=1
+#SBATCH --time=4:00:00
+
+source $HOME/.bashrc
+
+echo "========================================"
+echo "Start Time: $(date '+%Y-%m-%d %H:%M:%S')"
+echo "========================================"
+START_TIME=$(date +%s)
+
+# 在這裡執行作業
+
+END_TIME=$(date +%s)
+echo "========================================"
+echo "End Time: $(date '+%Y-%m-%d %H:%M:%S')  "
+echo "Total Cost: $((END_TIME - START_TIME)) s"
+echo "========================================"
+```

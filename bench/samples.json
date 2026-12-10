@@ -1,0 +1,502 @@
+[
+  {
+    "id": "29041bda02a95bd53805363c72505c873f34db1c93d32881",
+    "task": "qmsum",
+    "length": 13057
+  },
+  {
+    "id": "bc596d2ebcd25e79ca9cd689e50746e42e9a6fc579afc683",
+    "task": "2wikimqa",
+    "length": 8318
+  },
+  {
+    "id": "fa49b4583195592de8f5f004cd7454b0177d902941355aa9",
+    "task": "vcsum",
+    "length": 12498
+  },
+  {
+    "id": "610a8939f0468afb49281c0bfd81d3dbf0dd43a787207cd6",
+    "task": "gov_report",
+    "length": 14406
+  },
+  {
+    "id": "df9f245c11ea8e93377a4587fc28c07c08b6f43bb7cd5cd4",
+    "task": "musique",
+    "length": 7808
+  },
+  {
+    "id": "af8f267654c2ca703d2044593d63c658c8716e66306dd65a",
+    "task": "narrativeqa",
+    "length": 13523
+  },
+  {
+    "id": "3904ff19a3fb00b1dc090b36de6a31b5a1f609402e6d6fdd",
+    "task": "passage_retrieval_en",
+    "length": 12942
+  },
+  {
+    "id": "f0e71c2db6682e5a803cabdda40103b27a3789e639fff1a9",
+    "task": "samsum",
+    "length": 7464
+  },
+  {
+    "id": "6af93df62d5bae50515746291181a39e7d0e7bdbb3150c7b",
+    "task": "passage_count",
+    "length": 7728
+  },
+  {
+    "id": "c47ca982b6c4681c4741d4708801fa79a3e1cab17d0a2c4a",
+    "task": "qasper",
+    "length": 15892
+  },
+  {
+    "id": "24615fc68e67378d281f73f19abe2f5b56866e4fffa715f9",
+    "task": "dureader",
+    "length": 9060
+  },
+  {
+    "id": "d525ae0444011a8172368765960668016bc8d4e56019e4cd",
+    "task": "triviaqa",
+    "length": 14567
+  },
+  {
+    "id": "a67738fc3db1df1e8403e8ca5805ab387a334d886399ad11",
+    "task": "trec",
+    "length": 5688
+  },
+  {
+    "id": "a3e5e39a4d1abf20839a48e0cfb5452634ce8fc680ccf127",
+    "task": "lsht",
+    "length": 14074
+  },
+  {
+    "id": "8f6319aa0496a0190d9d6bfd10a00f54a030385caf4f11a7",
+    "task": "passage_retrieval_zh",
+    "length": 4101
+  },
+  {
+    "id": "0e9b060ad7fd6d6611c9af87af9e6e471a3b4553a1647d4d",
+    "task": "multifieldqa_zh",
+    "length": 7144
+  },
+  {
+    "id": "6c7741bd6cb0b2ea58e8095c9df3d6666b0637df534bbeba",
+    "task": "multi_news",
+    "length": 12935
+  },
+  {
+    "id": "394cb48c037481d97cdf1dbd7adef475061b9e77235842e2",
+    "task": "multifieldqa_en",
+    "length": 6528
+  },
+  {
+    "id": "7535856a01a07c6c689fb46424b279e43fe483d635ef3bbc",
+    "task": "lcc",
+    "length": 6189
+  },
+  {
+    "id": "15c75711b428a537d319fb3076be04cfad340b9d180ae9fa",
+    "task": "repobench-p",
+    "length": 9286
+  },
+  {
+    "id": "e7875d33cdf7138818681e7bb2a13310bba28ea94550d64f",
+    "task": "hotpotqa",
+    "length": 12184
+  },
+  {
+    "id": "44a8557b3849fca2740af3fc4e5b1d6f262034d38f0302c8",
+    "task": "qmsum",
+    "length": 5237
+  },
+  {
+    "id": "2d1951b62f317038d28f6ac6a2b21e9d2e7f921ea528948b",
+    "task": "2wikimqa",
+    "length": 12366
+  },
+  {
+    "id": "0300c0593dace6633eeaa0f706451263ee665e1574e6ea31",
+    "task": "vcsum",
+    "length": 10894
+  },
+  {
+    "id": "455ea6169f0dff9cff822c093b20ce36787c309b129adbf6",
+    "task": "gov_report",
+    "length": 7841
+  },
+  {
+    "id": "94e583be9e34ba8c8cec05546807a1516b652c80be180e9b",
+    "task": "musique",
+    "length": 11183
+  },
+  {
+    "id": "0f21dd0fa76866f8616c3241e94707bb5096f62eac7b22d7",
+    "task": "narrativeqa",
+    "length": 11323
+  },
+  {
+    "id": "c2111801350c8ee650693809f47925fb9d1ca6923bd732b4",
+    "task": "passage_retrieval_en",
+    "length": 11598
+  },
+  {
+    "id": "1b992f20e93e0d79de187fa27d695a4a1603ddb06bcaf0d8",
+    "task": "samsum",
+    "length": 9903
+  },
+  {
+    "id": "09e7e0e430377d6a1e96c36a62189fb2f6f80f397ebeee9b",
+    "task": "passage_count",
+    "length": 14889
+  },
+  {
+    "id": "eb64a6b64d9837a23cd1824be1986861b0b23d98ff1c52b1",
+    "task": "qasper",
+    "length": 5152
+  },
+  {
+    "id": "3becb07b07b8ce0d8dad6784c6acc25201f202a39f1c6e7f",
+    "task": "dureader",
+    "length": 6274
+  },
+  {
+    "id": "2ad896f5d818f0b4b4de7127fbbd66210484e842ce60aeba",
+    "task": "triviaqa",
+    "length": 5583
+  },
+  {
+    "id": "6935ef01f250692f0aefaddbee53881e2a78a1b33b5d38d8",
+    "task": "trec",
+    "length": 10621
+  },
+  {
+    "id": "2d597ad3b23d724134948e35caf9842c075ad727f5a6f7c3",
+    "task": "lsht",
+    "length": 7886
+  },
+  {
+    "id": "e597ad527a43b06f84cdce723c39f99b2974692515902d57",
+    "task": "passage_retrieval_zh",
+    "length": 4871
+  },
+  {
+    "id": "7c1f7faaa594745757654e934c028f3f4f4910ebef8b2be3",
+    "task": "multifieldqa_zh",
+    "length": 9426
+  },
+  {
+    "id": "4b5569781c8b5ee5eb269a2146d94d32c9546088c727a6dd",
+    "task": "multi_news",
+    "length": 11934
+  },
+  {
+    "id": "6ee1971ac8c7c0ee4a5add9ec201557d28d3c2f66b176fb4",
+    "task": "multifieldqa_en",
+    "length": 9537
+  },
+  {
+    "id": "c87c42b130a11ba81e64078e5be1ddb51be6aa08d42fa60d",
+    "task": "lcc",
+    "length": 11124
+  },
+  {
+    "id": "8dbc53a90e1ac7dbdd23a8ba4311b3560756041cdf78de8e",
+    "task": "repobench-p",
+    "length": 4236
+  },
+  {
+    "id": "4b1df711ec0557b9df23de534c1ce99b7f37528f643b8c29",
+    "task": "hotpotqa",
+    "length": 15348
+  },
+  {
+    "id": "a1a2237c1562561d950bc8e245f0a9612fbb452532c318a1",
+    "task": "qmsum",
+    "length": 11267
+  },
+  {
+    "id": "bf2899717e8d7d3d83d865ca5ff59e26d7f647e6025e2d52",
+    "task": "2wikimqa",
+    "length": 7292
+  },
+  {
+    "id": "56cbe163e8729daa9fc892dc4186195ff0f8427ed5785e16",
+    "task": "vcsum",
+    "length": 8007
+  },
+  {
+    "id": "b80f0f072c417b7475ceaee6fa5c2f708d36a7d31a2570a4",
+    "task": "gov_report",
+    "length": 10452
+  },
+  {
+    "id": "ccbb33282bd009f7844ad8305fadb84e7ede51932fc6a36d",
+    "task": "musique",
+    "length": 15836
+  },
+  {
+    "id": "cfc986e72c167c2a8f3bff0498f2f2234bfa038cc8ca9f7f",
+    "task": "narrativeqa",
+    "length": 13522
+  },
+  {
+    "id": "fc1f8e579b399c21aceb5aea8cb7cc6901273b07feca9872",
+    "task": "passage_retrieval_en",
+    "length": 12970
+  },
+  {
+    "id": "08218d6182ae58880542773ad86e88dda511567e2044167e",
+    "task": "samsum",
+    "length": 15345
+  },
+  {
+    "id": "5659bd2b2d7963989c5d3bb62ed0a09f897b6405dac5345d",
+    "task": "passage_count",
+    "length": 11687
+  },
+  {
+    "id": "160075b535e7b0c17c873ce4ffc5bfc9735ba43fcff32757",
+    "task": "qasper",
+    "length": 9870
+  },
+  {
+    "id": "7a6cd51eefe3e4ddd886c840916114d7437dcb33fe106193",
+    "task": "dureader",
+    "length": 12662
+  },
+  {
+    "id": "85e65b2154e8641ba882fde1e399ca0354ca5bdda827216c",
+    "task": "triviaqa",
+    "length": 10616
+  },
+  {
+    "id": "560d8e7494165e41e5ef1a47ba991d3a84d63e9c9c31d8c8",
+    "task": "trec",
+    "length": 7904
+  },
+  {
+    "id": "860eb2115a166ea14a7db7841050ccc213cac5d737d7c875",
+    "task": "lsht",
+    "length": 11544
+  },
+  {
+    "id": "dce90136c3253598c80c7050931f21ca46ee47191eaa5be9",
+    "task": "passage_retrieval_zh",
+    "length": 4311
+  },
+  {
+    "id": "16992b77b1e5f32adb6aa94b078ab81158a4c918bf28bd76",
+    "task": "multifieldqa_zh",
+    "length": 6939
+  },
+  {
+    "id": "348357789b1ce50b1ac8e572e21e6e5b421d11ac696bd0e1",
+    "task": "multi_news",
+    "length": 4430
+  },
+  {
+    "id": "bda4a6b251a601b7f7f956f298b59d8e99993845c1eaf7d6",
+    "task": "multifieldqa_en",
+    "length": 14124
+  },
+  {
+    "id": "57cd1d16d832804a0b41e45c65ffbdf55dee0d169df79a8e",
+    "task": "lcc",
+    "length": 14766
+  },
+  {
+    "id": "8d57a12e5b7274a2f75a5353655df03c21a7bd8307f407de",
+    "task": "repobench-p",
+    "length": 15062
+  },
+  {
+    "id": "670498f9d7fd2582c5791cad2fe212f580d316fa49a8a984",
+    "task": "hotpotqa",
+    "length": 5262
+  },
+  {
+    "id": "ca35a0192d4bf8e1aff90d38ff3a8fe25d1ac4a30e2117ea",
+    "task": "qmsum",
+    "length": 12543
+  },
+  {
+    "id": "76a7a3db55c966560ad3e8d34037602d4d12714980898b78",
+    "task": "2wikimqa",
+    "length": 9733
+  },
+  {
+    "id": "bc280f86c897e0e90d6fdc5fcc3506e60031282fa1331025",
+    "task": "vcsum",
+    "length": 12316
+  },
+  {
+    "id": "a6d311b6722cdf0fd1e95f07371162c59183a53db1fc5f62",
+    "task": "gov_report",
+    "length": 15847
+  },
+  {
+    "id": "05f1867336770bf201cf9a88de60e2b9bdd893efe98d9593",
+    "task": "musique",
+    "length": 6813
+  },
+  {
+    "id": "478201dd5ae2b46b44caacaa387140a11bf5437332820d41",
+    "task": "narrativeqa",
+    "length": 12060
+  },
+  {
+    "id": "b594a34edd4ae4b8228025fc362691f2d953da10010a543d",
+    "task": "passage_retrieval_en",
+    "length": 12221
+  },
+  {
+    "id": "878eb0930e9983706fb3aad21f71f087fe022f4ce57d5565",
+    "task": "samsum",
+    "length": 5275
+  },
+  {
+    "id": "bbc567446ef78f968330d7ad79b8242375fc6714736350c2",
+    "task": "passage_count",
+    "length": 7464
+  },
+  {
+    "id": "7e2663bb13493e18205f6aab469fee8b2a9df281a0ba0e2a",
+    "task": "qasper",
+    "length": 4469
+  },
+  {
+    "id": "5d107886d7cf249e9aac8742319a0e3a804fdb23dcb9cf49",
+    "task": "dureader",
+    "length": 8238
+  },
+  {
+    "id": "9db8d568e23c49da19f66f2522e1fd988c88cb485bd303fd",
+    "task": "triviaqa",
+    "length": 12363
+  },
+  {
+    "id": "ea29ea4fd2b35bd7dc2d53ac018bfe8385058042214ce5cf",
+    "task": "trec",
+    "length": 9591
+  },
+  {
+    "id": "b41bcedaa7d3e2ab6ce7e735cf45ca3a167920d4e2acfd2a",
+    "task": "lsht",
+    "length": 15985
+  },
+  {
+    "id": "063ad45c3943e61cdd1eab1f572ddcbd51517d47b3db3ed5",
+    "task": "passage_retrieval_zh",
+    "length": 4755
+  },
+  {
+    "id": "a2e2006cb814e7dc3d535e0524597c0de46e0ef9f07d7824",
+    "task": "multifieldqa_zh",
+    "length": 9450
+  },
+  {
+    "id": "9be57ba61a999b76bd50af15e31946bb634beb32d7e8d31e",
+    "task": "multi_news",
+    "length": 14323
+  },
+  {
+    "id": "c6eba7d0323b89bbdb0fbad233543848add08dcbfcbd875b",
+    "task": "multifieldqa_en",
+    "length": 4572
+  },
+  {
+    "id": "25409067cd0b9bd6ffc59d2ab30579edc2ec8b0a47154def",
+    "task": "lcc",
+    "length": 6271
+  },
+  {
+    "id": "5b87cd00de4bad75cfc232e4b38a4c44e9372480c6e99837",
+    "task": "repobench-p",
+    "length": 11791
+  },
+  {
+    "id": "019dbd177ddcff6752aaabc8c0e459f3ae4003f718bd672b",
+    "task": "hotpotqa",
+    "length": 11472
+  },
+  {
+    "id": "c0534dea030f2e295fce90c3249f37a019aa216a8716a032",
+    "task": "qmsum",
+    "length": 6628
+  },
+  {
+    "id": "70923ff731dcad518ecdcdc8b53e165e8515a96ecf8f23c7",
+    "task": "2wikimqa",
+    "length": 15971
+  },
+  {
+    "id": "02577493310fd4fbdbf5b9bcfa3a12d511a474d2000c78e7",
+    "task": "vcsum",
+    "length": 8255
+  },
+  {
+    "id": "3910aa375bb33e25d4f76cc763d7003fec38409a6512c7e7",
+    "task": "gov_report",
+    "length": 5851
+  },
+  {
+    "id": "517b237e011625d9c5ea0be465bdc9dcd38ef548cfd1a74e",
+    "task": "musique",
+    "length": 9458
+  },
+  {
+    "id": "28e5088749902173994fdcde40990b3f316d69bdbdaea0f8",
+    "task": "narrativeqa",
+    "length": 13520
+  },
+  {
+    "id": "2a470259b0a4c8ac30c31b56e9838a204c16e4548403b45d",
+    "task": "passage_retrieval_en",
+    "length": 12603
+  },
+  {
+    "id": "8403037677f39e611a0db5d16ce6e67f4bd272d8c88111d2",
+    "task": "samsum",
+    "length": 8284
+  },
+  {
+    "id": "49e92e78ecbbfd385a70690fdf82658d1d114dc9faa63cc8",
+    "task": "passage_count",
+    "length": 15020
+  },
+  {
+    "id": "8861331a4438449d0fd62132eff72f24413fab1daf990780",
+    "task": "qasper",
+    "length": 10389
+  },
+  {
+    "id": "a6359cf3c13ceeabadbf5a94301f6fb177a54fc7b9b28ee3",
+    "task": "dureader",
+    "length": 7267
+  },
+  {
+    "id": "6b5bd779bedaab220f7b2fb9d9a0548a845ff0246ee5d79b",
+    "task": "triviaqa",
+    "length": 4787
+  },
+  {
+    "id": "4263e5dc07137c9c109cbc1842bd10e79833bb673769757e",
+    "task": "trec",
+    "length": 4452
+  },
+  {
+    "id": "c011095df3cdd936c2fa105ee08db67df71fc60a28d2ed05",
+    "task": "lsht",
+    "length": 7284
+  },
+  {
+    "id": "227cd1cd3e0d339311089fff2caf891c1fc5c5675b1d6442",
+    "task": "passage_retrieval_zh",
+    "length": 4921
+  },
+  {
+    "id": "53579c829595bc116a5ec28cc670ebbad29cb829fc976fed",
+    "task": "multifieldqa_zh",
+    "length": 7160
+  }
+]
