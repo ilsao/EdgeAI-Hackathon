@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local model downloads
+/models/
+/.cache/huggingface/
+
+# Slurm job output
+slurm-*.out
+slurm-*.err
