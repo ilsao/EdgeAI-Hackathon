@@ -1,27 +1,2 @@
-# macOS
-.DS_Store
-
-# Python
 __pycache__/
 *.py[cod]
-.venv/
-venv/
-.pytest_cache/
-.ruff_cache/
-
-# Local model downloads
-/models/
-/.cache/huggingface/
-
-# Slurm job output
-slurm-*.out
-slurm-*.err
-
-# Model weights, serialized KV caches and temporary calibration files
-*.safetensors
-*.pt
-*.pt.tmp
-
-# Competition submissions in the root and variant directories
-!assets.pt
-!compress.py

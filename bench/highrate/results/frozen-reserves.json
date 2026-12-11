@@ -1,9 +1,0 @@
-{
-  "stage": "holdout",
-  "arms": [
-    "pq4_155",
-    "pluspq_165",
-    "rd18"
-  ],
-  "reference_job": "1013034"
-}

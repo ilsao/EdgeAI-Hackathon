@@ -1,8 +1,0 @@
-{
-  "stage": "dev",
-  "arms": [
-    "pluspq_124",
-    "pluspq_120",
-    "pluspq_115"
-  ]
-}
