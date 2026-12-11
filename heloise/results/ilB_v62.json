@@ -1,0 +1,1428 @@
+[
+ {
+  "id": "ee53f01eb9a44de54723ab03918b7361f2eb630a35ce7b81",
+  "task": "multifieldqa_en",
+  "n": 4947,
+  "score": 0.0,
+  "pred": "Answer: At least 2×2 meters of space.",
+  "answers": [
+   "It is recommended to have at least a 2x2 meter space for using the VR headset."
+  ],
+  "time": 5.455158472061157,
+  "ratio": 15.163127930566446
+ },
+ {
+  "id": "9f364b72d418b0b3e9c6dbb3de18ea7b07c749b2882f9033",
+  "task": "multi_news",
+  "n": 4707,
+  "score": 0.0,
+  "pred": "**Summary of News Passages**\n\nRecent archaeological discoveries in Kenya's Olorgesailie Basin have significantly reshaped our understanding of early human evolution and technological development. A series of studies published in *Science* reveal that dramatic climate shifts in East Africa around 320,000 years ago may have driven the emergence of advanced toolmaking, trading networks, and symbolic behavior among early Homo sapiens and their close relatives. These findings challenge the long-held belief that the \"human revolution\"—marked by symbolic thought, art, and complex social structures—began only 40,000 to 50,000 years ago.\n\nThe Olorgesailie Basin, a key site in the region, has yielded some of the oldest known Middle Stone Age tools, dating back to approximately 320,000 years ago. These tools, including smaller, more specialized implements like blades and points, represent a technological leap from the earlier Acheulean tools, which were large, bulky hand axes. The shift to these more refined tools is linked to environmental changes, including frequent droughts and shifts in climate, which forced early humans to adapt by expanding their foraging ranges, developing new hunting techniques, and engaging in long-distance trade.\n\nOne of the most striking discoveries is the use of obsidian, a volcanic glass, for toolmaking. Obsidian sourced from as far as 50 kilometers away suggests that early humans were not only capable of long-distance travel but also engaged in complex social interactions and resource sharing. Additionally, the presence of red ochre pigment, which may have been used for symbolic purposes, indicates the emergence of cultural practices such as body painting or marking territory.\n\nThese findings suggest that the development of complex behaviors, including social networking, symbolic expression, and technological innovation, began much earlier than previously thought. While the exact role of Homo sapiens in these developments remains unclear, the evidence points to a broader trend of cognitive and cultural evolution among hominins in Africa.\n\nThe research also highlights the importance of environmental pressures in shaping human behavior. As climate conditions fluctuated, early humans were pushed to develop new strategies for survival, including cooperative hunting, resource sharing, and the transmission of knowledge across generations. These adaptations laid the groundwork for the more advanced societies that would emerge in later periods.\n\nIn conclusion, the discoveries from the Olorgesailie Basin provide compelling evidence that the roots of modern human behavior and culture extend back much further than previously believed. They underscore the dynamic relationship between environmental change and human innovation,",
+  "answers": [
+   "For decades, the human story was one told through signs of modernity—art, tools, burials—found only after Homo sapiens left Africa. Recent discoveries pushing back the date of departure are helping to change that narrative, as are three new studies in Science. Together, they describe the earliest stone tools of their kind in East Africa as well as the earliest evidence for long-distance transport of raw materials in the region, per Science News. Researchers previously believed the Early Stone Age marked by large, primitive tools (hand axes and cleavers) made way for the Middle Stone Age and its smaller tools (spearpoints and blades) around 280,000 years ago. But stone tools found in Kenya's Olorgesailie Basin show hominin groups—it's not clear which species is responsible—had developed these more advanced tools approximately 320,000 years ago. \"We see a smaller technology, a more diverse series of stone tools … designed for specific purposes,\" researcher Rick Potts tells NPR. An expert not involved in the study says the tools are so \"prepared and retouched\" they suggest the Middle Stone Age likely started even earlier. What drove it? Microscopic and chemical analyses of the region's soil show the landscape was rapidly shifting between wet and dry conditions, meaning hominins might have been forced to adapt. But as the technology also coincides with the emergence of Homo sapiens in Africa, it's possible that the human mind deserves credit. The tools themselves suggest the development of trading networks, too. Some were made of rocks carried from 55 miles away, says Potts. Others were made of obsidian from as far as 30 miles away, per the Conversation. (These stone tools are also making waves.)"
+  ],
+  "time": 25.383270025253296,
+  "ratio": 15.601036974150158
+ },
+ {
+  "id": "5c3829f10f9daf565e9b5b52ca19f5c044550e916479da74",
+  "task": "2wikimqa",
+  "n": 10483,
+  "score": 1.0,
+  "pred": "Changeland",
+  "answers": [
+   "Changeland"
+  ],
+  "time": 6.782073736190796,
+  "ratio": 15.86932323332113
+ },
+ {
+  "id": "30da039b34de89757a048d6ada97c24def61dc30a7706b77",
+  "task": "qmsum",
+  "n": 12962,
+  "score": 0.0,
+  "pred": "The conclusion of the discussion about intuitive design when presenting on evaluation criteria was that the remote control is somewhat intuitive, but it is not as immediately intuitive as the standard layout for numbers, leading to a score of five out of seven.",
+  "answers": [
+   "The group agreed that the remote had a high score in terms of locatability, so they first thought it was also intuitive. Then, Industrial Designer mentioned that it might be a little more difficult for people to get used to in the beginning because the scroll was a new technology. Marketing thought it was obvious how to use it. Therefore, groupmates agreed to give an average score of five."
+  ],
+  "time": 10.376877307891846,
+  "ratio": 16.49595396057926
+ },
+ {
+  "id": "72bc6cb3180b0c795cc89de1708ae4a07b6351ce49a2cfda",
+  "task": "lsht",
+  "n": 12453,
+  "score": 1.0,
+  "pred": "根据新闻内容，该新闻的类别为 **体育**。",
+  "answers": [
+   "体育"
+  ],
+  "time": 30.398156881332397,
+  "ratio": 15.420001886909462
+ },
+ {
+  "id": "1f7987b7c7a14eba9fe978296c1704af5c27aff2a0bf0ff0",
+  "task": "passage_retrieval_en",
+  "n": 12582,
+  "score": 1.0,
+  "pred": "Paragraph 20",
+  "answers": [
+   "Paragraph 20"
+  ],
+  "time": 18.972224950790405,
+  "ratio": 16.056056068599876
+ },
+ {
+  "id": "f2c380901413d687f5153f54212145b6451a0e3277a08475",
+  "task": "repobench-p",
+  "n": 5331,
+  "score": 0.0,
+  "pred": "It looks like you're working on a Java project for a communication system, and you've provided a large portion of the codebase. You've also included a partial code snippet that ends with:\n\n```java\n            }\n            else if (message.getType() == MessageType.TYPING)\n            {\n```\n\nThis suggests that",
+  "answers": [
+   "                TypingMessage m = (TypingMessage)message;"
+  ],
+  "time": 55.23386311531067,
+  "ratio": 14.457604571181806
+ },
+ {
+  "id": "cab5465c3f7663e5d72c15a32bc04c8a917dac3c03828814",
+  "task": "2wikimqa",
+  "n": 4855,
+  "score": 0.0,
+  "pred": "Seville",
+  "answers": [
+   "Madrid"
+  ],
+  "time": 4.474703550338745,
+  "ratio": 15.668782389688065
+ },
+ {
+  "id": "0ae810e0fc9655f6aa6ba9669847026da3f89a610aa2b132",
+  "task": "passage_retrieval_zh",
+  "n": 5197,
+  "score": 1.0,
+  "pred": "段落18",
+  "answers": [
+   "段落18"
+  ],
+  "time": 8.536463260650635,
+  "ratio": 14.940364919939286
+ },
+ {
+  "id": "155b4463acdcae23bc511ceeab892e0fe590c47c8acb48fd",
+  "task": "repobench-p",
+  "n": 5842,
+  "score": 0.0,
+  "pred": "To complete the `fitGC` method in the `MeteorSingleStation` class, we need to:\n\n1. **Compute the great circle (GC) that best fits the meteor's trajectory.**\n2. **Determine the normal vector to the great circle (which represents the direction of the meteor's radiant).**\n",
+  "answers": [
+   "        self.beg_azim, self.beg_alt = raDec2AltAz(self.ra_array[0], self.dec_array[0], self.jd_array[0], \\"
+  ],
+  "time": 39.096216917037964,
+  "ratio": 14.658689927182328
+ },
+ {
+  "id": "8625a7e0b0cb0d069221e65122f0db0d02c2ea98099b8dfd",
+  "task": "gov_report",
+  "n": 6552,
+  "score": 0.0,
+  "pred": "**Summary of the Report on the Purple Heart and Military Awards**\n\nThe Purple Heart, originally established in 1782 as the Badge of Military Merit by General George Washington, has evolved over time to reflect changing military, political, and social conditions. Initially awarded for \"singularly meritorious action,\" the Purple Heart became focused on combat-related injuries and deaths after being redefined in 1932 by General Douglas MacArthur. Over the decades, the criteria for receiving the Purple Heart have expanded to include various scenarios, such as terrorist attacks, peacekeeping operations, and even non-combat injuries like traumatic brain injuries (TBI) and post-traumatic stress disorder (PTSD), which has sparked debate among veterans and military officials.\n\nThe wars in Iraq and Afghanistan significantly increased the number of Purple Heart recipients, as the award was extended to include injuries from accidents, non-combat incidents, and mental health conditions. This expansion has led to controversy, with some veterans' groups arguing that mental health conditions should be recognized as legitimate injuries, while others believe that the Purple Heart should remain reserved for those who have been directly wounded or killed in combat.\n\nCongress has played an increasing role in shaping the eligibility criteria for the Purple Heart, particularly through the National Defense Authorization Act (NDAA). In 2015, the NDAA expanded eligibility to include attacks by foreign terrorist organizations, leading to the awarding of Purple Hearts to victims of the 2009 Fort Hood and Little Rock shootings. This decision has raised concerns about the potential for subjective interpretations of what constitutes a legitimate combat-related injury or attack.\n\nThe report also highlights the ongoing debate over whether mental health conditions such as PTSD should qualify for the Purple Heart. While some argue that recognizing these injuries could reduce stigma and encourage veterans to seek help, others maintain that the Purple Heart should remain a symbol of physical combat injuries. The Department of Defense currently does not consider PTSD a qualifying condition for the Purple Heart, citing the lack of direct enemy action.\n\nIn addition to eligibility debates, the report discusses legislative efforts to protect the Purple Heart from being sold or misused, such as the Private Corrado Piccoli Purple Heart Preservation Act. There have also been proposals to expand benefits for Purple Heart recipients, including access to commissary privileges and other morale and welfare benefits.\n\nOverall, the Purple Heart remains a symbol of sacrifice and valor, but its evolving criteria reflect the complex and changing nature of modern warfare, terrorism, and the psychological toll on service members. As the military continues to adapt to",
+  "answers": [
+   "The Purple Heart is one of the oldest and most recognized American military medals, awarded to servicemembers who were killed or wounded by enemy action. The conflicts 2001 to the present have greatly increased the number of Purple Hearts awarded to servicemembers. Events over the past few years have spurred debate on the eligibility criteria for the Purple Heart. Shootings on U.S. soil and medical conditions such as traumatic brain injury (TBI) and post-traumatic stress disorder (PTSD) have prompted changes to the eligibility requirements for the Purple Heart. Some critics believe that these changes may lessen the value of the medal and the sacrifices of past recipients on the battlefield. In the past, efforts to modify the Purple Heart's eligibility requirements were contentious, and veterans groups were vocal concerning eligibility changes. While medal requirements are often left to the military and executive branch to decide, Congress is involved in Purple Heart eligibility, utilizing its constitutional power \"To Make Rules for the Government and Regulation of the land and naval Forces\" (U.S. Constitution, Article I, Section 8, clause 14). The Carl Levin and Howard P. \"Buck\" McKeon National Defense Authorization Act for Fiscal Year 2015 (P.L. 113-291) included language that expands eligibility for the Purple Heart. Previous debates have raised several questions about the Purple Heart. In some respects, how an event is defined can determine eligibility: Is a servicemember the victim of a crime or a terrorist attack? Conversely, arguing that killed or wounded servicemembers \"should\" be eligible for the Purple Heart can redefine an event: Is the servicemember an advisor to a foreign military or a combatant? Are PTSD and other mental health conditions adequate injuries to warrant the Purple Heart? These are questions that Congress might consider if it chooses to act on this issue."
+  ],
+  "time": 29.08404541015625,
+  "ratio": 15.73306831124189
+ },
+ {
+  "id": "479484905f84b59a8459804f54db2315c0d136bde0260424",
+  "task": "triviaqa",
+  "n": 6154,
+  "score": 0.023529411764705882,
+  "pred": "Taiwan",
+  "answers": [
+   "Zhonghua Minguo",
+   "Republic of China",
+   "Taiwan country",
+   "Tawian",
+   "China, the Republic of",
+   "China (Taiwan)",
+   "Tai-Wan",
+   "Ilha formosa",
+   "Chung-hua Min-kuo",
+   "Republic of China(Taiwan)",
+   "臺灣",
+   "Ts'ai Tai-wan te Chung-hua Min-kuo",
+   "Taioaan",
+   "R.O.C",
+   "Tâi-oân",
+   "ISO 3166-1:TW",
+   "Tiawan",
+   "Taiwan, ROC",
+   "Min Guo",
+   "TAIWAN",
+   "Taiwan (nation)",
+   "Republic of CHina",
+   "Free China (modern)",
+   "Republic of China (R.O.C.)",
+   "Taiwan (country)",
+   "Jhong-hua Min-guo",
+   "Taiwan Island",
+   "台湾",
+   "JhongHua MinGuo",
+   "台灣",
+   "Taioan",
+   "Taiwan, Republic of China",
+   "Taïwan",
+   "Minguo",
+   "Chung-Hua Min-Kuo",
+   "Chuka Minkoku",
+   "Republic Of China",
+   "Jhonghua Minguo",
+   "RoC",
+   "Tai-oan",
+   "China (Republic of)",
+   "Republic of China/Taiwan",
+   "Taiwan (ROC)",
+   "Republic of China (1945–71)",
+   "Chunghwa Minkuo",
+   "Zhōnghuá Mínguó",
+   "Taiwan ROC",
+   "Taiwan Country",
+   "Chunghwa Republic",
+   "Republic China",
+   "R China",
+   "R.o.China",
+   "Republic of China, Taiwan",
+   "Chunghwaminkuo",
+   "Republic of china",
+   "Republic of China on Taiwan",
+   "Taiwan (state)",
+   "China (ROC)",
+   "Republic of China (ROC)",
+   "Republic of China (Taiwan)",
+   "Táiwān",
+   "RO China",
+   "The R.O.C.",
+   "Chūka Minkoku",
+   "Taiwan (Republic of China)",
+   "China (Republic : 1949-)",
+   "TPKM",
+   "China, Republic of (Taiwan)",
+   "ROC (China)",
+   "Tawan",
+   "Jhonghuá Mínguó",
+   "Zhonghuá Mínguó",
+   "中华民国",
+   "R.O. China",
+   "The Republic of China",
+   "Chung Min Kuo",
+   "Zhōnghuá Mín'guó",
+   "JhongHuá MínGuó",
+   "Republic of China (1949–present)",
+   "中華民國",
+   "T'aiwan",
+   "Táiwan",
+   "China, Republic of",
+   "Taiwan",
+   "Chunghua Minkuo"
+  ],
+  "time": 63.39229989051819,
+  "ratio": 15.545609553234891
+ },
+ {
+  "id": "1a1daeb5809cde7c7131d972f42ee43654a378c78d5182c8",
+  "task": "qasper",
+  "n": 7047,
+  "score": 0.0,
+  "pred": "A group of 50 native people who were well-versed in both English and Tamil languages acted as annotators for the evaluation.",
+  "answers": [
+   "50 human annotators ranked a random sample of 100 translations by Adequacy, Fluency and overall ranking on a 5-point scale.",
+   "adequacy, precision and ranking values"
+  ],
+  "time": 8.010732889175415,
+  "ratio": 16.110265698297965
+ },
+ {
+  "id": "5903aee0dcdbc196af2dfbb5cc6f46e44b13d22796b3cf39",
+  "task": "triviaqa",
+  "n": 8919,
+  "score": 0.047619047619047616,
+  "pred": "Madrid",
+  "answers": [
+   "Madrid, Madrid",
+   "Madrilene",
+   "Mayrit",
+   "Madrileña",
+   "The weather in Madrid",
+   "Madrileño",
+   "Madrid (Spain)",
+   "Madrid",
+   "Madrid, Spain",
+   "Madrilenian",
+   "Madrid (city)",
+   "Capital of Spain",
+   "Madrid capital",
+   "Madrilena",
+   "Madrid City",
+   "Madrid (City)",
+   "Madrid- Spain",
+   "UN/LOCODE:ESMAD",
+   "Madrileno",
+   "Demographics of Madrid",
+   "City of Madrid"
+  ],
+  "time": 24.22956681251526,
+  "ratio": 15.434870000401727
+ },
+ {
+  "id": "faf59e122b5cf0c3acab0447bcd6a53f208c972065c8414a",
+  "task": "lcc",
+  "n": 5080,
+  "score": 1.0,
+  "pred": "Here is the **completed code** for the `DefInscription` class, continuing from the line you provided:\n\n```csharp\n                this.AddRes(index, typeof(BlackPearl), 1044353, 1, 1044253);\n                this.AddRes",
+  "answers": [
+   "                this.AddRes(index, typeof(BlackPearl), 1044353, 1, 1044253);"
+  ],
+  "time": 5.027109622955322,
+  "ratio": 15.169829968833739
+ },
+ {
+  "id": "f328905600a19b088f0d4e91dc305b59262a8f2b4b77682e",
+  "task": "gov_report",
+  "n": 7252,
+  "score": 0.0,
+  "pred": "**Summary of the SBA Appropriations Report (FY2000–FY2019)**\n\nThe U.S. Small Business Administration (SBA) plays a critical role in supporting small businesses through a variety of programs, including loan guarantees, disaster assistance, contracting opportunities, and management and technical assistance training. This report examines the SBA’s appropriations and funding trends from fiscal year 2000 to 2019, highlighting the agency’s evolving budget and the factors influencing its financial support.\n\nSince FY2000, SBA appropriations have fluctuated significantly, driven by economic conditions, natural disasters, and congressional priorities. The SBA’s budget is divided into three main categories: disaster assistance, business loan credit subsidies, and \"other programs,\" which include salaries, expenses, and administrative functions. The most notable volatility has occurred in disaster assistance, which saw significant spikes following major hurricanes such as Katrina, Sandy, Harvey, Irma, and Maria. These supplemental appropriations were often spent over multiple fiscal years, helping to smooth out annual budget fluctuations.\n\nBusiness loan credit subsidies, which represent the net present value of cash flows from the SBA’s loan portfolios, have also experienced variation. During economic downturns, such as the Great Recession, the SBA faced financial shortfalls due to increased loan defaults and reduced collateral values. These shortfalls necessitated additional appropriations, which are guaranteed by the full faith and credit of the United States.\n\nThe \"other programs\" category, which includes salaries, expenses, and administrative functions, has generally seen steady growth, often exceeding the rate of inflation. Congress has historically increased funding for these programs, particularly during times of economic stress, such as the Great Recession. Notably, FY2009 and FY2010 saw significant temporary increases to support small businesses in accessing capital.\n\nThe report also details the funding and expenditures for various SBA programs, including the Small Business Development Centers (SBDCs), Microloan Technical Assistance Program, Women Business Centers, SCORE, the Office of Veterans Business Development, and the National Women’s Business Council. These programs have seen varying levels of funding, with some experiencing growth and others facing budget constraints or reductions.\n\nThe report highlights the SBA’s efforts to adapt to changing economic conditions and congressional priorities, often through adjustments in funding and program structure. It also notes the increasing reliance on third-party providers for training and technical assistance, as well as the growing importance of programs supporting veteran-owned and minority-owned businesses.\n\nOverall, the SBA’s budget",
+  "answers": [
+   "This report examines the Small Business Administration's (SBA's) appropriations (new budget authority, minus rescissions and sequestration) over time, focusing on developments and trends since FY2000. It also provides total available funding (which includes carryover from the prior fiscal year, carryover into the next fiscal year, account transfers, rescissions, and sequestration) and, for entrepreneurial development noncredit programs, actual and anticipated expenditures for comparative purposes. SBA appropriations, as a whole, have varied significantly from year to year since FY2000 and across all three of the agency's major spending categories: disaster assistance, business loan credit subsidies, and \"other programs,\" a category that includes salaries and expenses, business loan administration, the Office of Inspector General, the Office of Advocacy, and entrepreneurial development programs. Overall, the SBA's appropriations have ranged from a high of $2.359 billion in FY2018 to a low of $571.8 million in FY2007. Much of this volatility is due to significant variation in appropriations for disaster assistance, which ranged from a high of $1.7 billion in FY2006 to a low of $0 in FY2009. This variation can be attributed primarily to supplemental appropriations provided to address disaster needs arising from the impact of major hurricanes, such as Hurricanes Katrina and Sandy, and more recently, Hurricanes Harvey, Irma, and Maria. The SBA's appropriations for business loan credit subsidies have also varied since FY2000, ranging from a high of $319.7 million in FY2013 ($337.3 million before sequestration and rescission) to a low of $1.3 million in FY2006 and FY2007. This variation is due to the impact of changing economic conditions on the SBA's guaranteed loan portfolios. During good economic times, revenue from SBA fees and collateral liquidation is typically sufficient to cover the costs of purchasing guaranteed loans that have defaulted. During and immediately following recessions, however, that revenue is typically insufficient to cover the costs of purchasing guaranteed loans that have defaulted. The SBA's appropriations for other programs, as a collective, have also varied since FY2000, ranging from a high of $1.6253 billion in FY2010 to a low of $455.6 million in FY2007. This variation is primarily due to congressional response to changing economic conditions. For example, Congress approved significant, temporary increases in appropriations for the SBA's other programs spending category in FY2009 and FY2010. Overall, since FY2000, appropriations for other programs have increased at a pace that exceeds inflation. This report provides appropriations for all five major components of the other programs spending category, including the SBA's entrepreneurial development programs. The SBA's appropriations for FY1954 through FY1999 are provided in the Appendix."
+  ],
+  "time": 27.856006622314453,
+  "ratio": 16.049618922621903
+ },
+ {
+  "id": "8b4c90dab64e764b8bc95f6277cc7888235228898710e557",
+  "task": "multi_news",
+  "n": 6171,
+  "score": 0.0,
+  "pred": "**Summary of News on Planet Nine and the Pluto Controversy**\n\nAstronomers have recently proposed the existence of a ninth planet, dubbed \"Planet Nine,\" which may be lurking in the distant reaches of our solar system. This hypothetical planet, estimated to be five to 10 times the mass of Earth, has not yet been directly observed but is inferred from the gravitational influence it may exert on other distant objects in the outer solar system. The discovery of Planet Nine could potentially reclassify the solar system, possibly replacing Pluto as the ninth planet.\n\nThe controversy surrounding Pluto's status as a planet began in 2006 when the International Astronomical Union (IAU) redefined the criteria for a planet, leading to Pluto's reclassification as a dwarf planet. This decision was largely influenced by the discovery of Eris, a dwarf planet more massive than Pluto, which prompted the IAU to reconsider the definition of a planet. Mike Brown, an astronomer at Caltech, played a pivotal role in this reclassification. His discovery of Eris, along with other dwarf planets, led to the demotion of Pluto, a decision he has since embraced, even calling himself the \"Pluto Killer.\"\n\nBrown, along with co-author Konstantin Batygin, has been at the forefront of the search for Planet Nine. Their research suggests that the gravitational pull of this unseen planet could explain the unusual orbital patterns of several distant objects in the Kuiper Belt. While the existence of Planet Nine remains unconfirmed, the evidence is compelling enough to warrant further investigation. The search for this planet is ongoing, with telescopes on multiple continents scanning the skies for signs of this elusive world.\n\nDespite the scientific community's interest in Planet Nine, the debate over Pluto's status continues. Some scientists and the public still advocate for Pluto's reinstatement as a planet, citing its planetary characteristics and the emotional attachment many people have to it. However, Mike Brown and others argue that Pluto's reclassification was necessary to maintain scientific accuracy and clarity in our understanding of the solar system.\n\nThe search for Planet Nine is not only a scientific endeavor but also a cultural and educational one. It represents a new era of exploration and discovery, challenging our understanding of the solar system and the boundaries of what we consider a planet. As the search continues, the hope is that the discovery of Planet Nine will not only expand our knowledge of the cosmos but also foster a deeper appreciation for the complexity and diversity of our solar system.",
+  "answers": [
+   "Pluto is gonna be PO'd. While the dwarf planet tries to fight its way back into the good graces of Those Who Deem What Counts as a Planet, another icy orb even further out may snatch that designation first. Astronomers at the California Institute of Technology say a giant celestial body \"lurking at the end of our solar system,\" as the Washington Post puts it, may actually be a planet, and they're even already calling it \"Planet Nine.\" In their research published in the Astronomical Journal, the sky-watching scientists—one of whom is known as the \"Pluto killer\" for his role in getting Pluto demoted—think their find is five to 10 times as massive as Earth, and per the AP, almost as big as Neptune and orbiting billions of miles past that planet's orbit. Michael \"Pluto Killer\" Brown and Konstantin Batygin haven't seen the supposed planet directly, but say they can infer the \"massive perturber\" exists by how the orbits of smaller bodies nearby are affected by its gravitational pull, the Post notes. What's interesting is that Brown and Batygin originally set out to disprove the existence of Planet Nine. \"We thought their idea was crazy,\" Brown says of the scientists who originally floated the idea of a large, hidden planet. But as they did their own research, they soon came to their own conclusion in what Brown calls a \"jaw-dropping moment\" that Planet Nine could be the real deal. Now they're simply hoping more astronomers join in to actually try to spot the alleged planet—and they're not concerned it will face Pluto's fate. \"That's not even a question—it's definitely a planet,\" Brown says. Not everyone's convinced. \"I have seen many, many such claims in my career,\" a planetary scientist at Colorado's Southwest Research Institute tells Nature. \"And all of them have been wrong.\" (The Washington Post caught up with Brown for a Q&A on the latest Pluto-killing endeavor.)"
+  ],
+  "time": 25.57051706314087,
+  "ratio": 15.416635347468258
+ },
+ {
+  "id": "78fb27493dc151b84c10cfaa8723abbe0406e151dca15c17",
+  "task": "lsht",
+  "n": 15518,
+  "score": 0.0,
+  "pred": "根据新闻内容，可以将其归类为以下类别：\n\n### 1. **军事**\n- **新闻内容**：涉及军队、军事行动、军事设施、军事演习、军事政策、军事事件等。\n- **示例**：\n  - “坚持安全工作问责强化危情处置演练南海舰队",
+  "answers": [
+   "社会、劳动"
+  ],
+  "time": 72.8378758430481,
+  "ratio": 15.773028202944335
+ },
+ {
+  "id": "d79fbdd08f5860f855d07eadc5272f9988844a0bf78ecdf8",
+  "task": "dureader",
+  "n": 8598,
+  "score": 0.0,
+  "pred": "广告设计的工资因地区、经验、技能水平以及所在公司的不同而有所差异。根据相关文章内容，广告设计的工资范围大致如下：\n\n- 刚入行的广告设计师工资一般在2000元左右。\n- 随着经验的积累和技能的提升，工资可以达到几千元。\n- 在大城市或大型公司工作的广告设计师，工资可能达到上万元。\n- 一些具有特殊技能或经验丰富的设计师，工资可能更高，甚至达到数万元。\n\n总体而言，广告设计行业的工资水平因多种因素而异，但通常来说，广告设计师的工资在几千",
+  "answers": [
+   "高手高工资不会超过1万，低手低工资不会低于1千。"
+  ],
+  "time": 10.682909488677979,
+  "ratio": 15.047287973333795
+ },
+ {
+  "id": "2e48c3f9b4db6005496ded885fde90f835e79307cd7f79e9",
+  "task": "lsht",
+  "n": 9495,
+  "score": 0.0,
+  "pred": "根据新闻内容，可以将其归类为以下类别：\n\n**类别：法律、法规**\n\n**理由：**\n- 新闻内容主要围绕《西宁市物业管理条例》的解读，特别是对物业费的讨论。\n- 该新闻详细解释了物业费的构成、收费方式以及物业与业主之间的",
+  "answers": [
+   "基本建设、建筑业、房地产"
+  ],
+  "time": 24.104060888290405,
+  "ratio": 15.573413616709649
+ },
+ {
+  "id": "1e8eb08f71a04cd4391fcaa7d98a166627d65284c467a318",
+  "task": "trec",
+  "n": 5522,
+  "score": 1.0,
+  "pred": "The question you provided is:\n\n**\"What color is indigo?\"**\n\n### Type of Question:\n**Definition of something**\n\n### Explanation:\nThe question is asking for a definition or description of the color \"indigo.\" It is not asking for a date, a person, a number, a location, or a technique",
+  "answers": [
+   "Color"
+  ],
+  "time": 5.627694606781006,
+  "ratio": 15.675545641905977
+ },
+ {
+  "id": "dc98c26b2814e005d231d44ee3be96e981f56090a3ca8844",
+  "task": "passage_retrieval_en",
+  "n": 14344,
+  "score": 1.0,
+  "pred": "Paragraph 27",
+  "answers": [
+   "Paragraph 27"
+  ],
+  "time": 18.092602491378784,
+  "ratio": 16.268638671849626
+ },
+ {
+  "id": "3006635c583e7cc9f32ce1496408e750ebb0b589d31d5ae6",
+  "task": "dureader",
+  "n": 13242,
+  "score": 0.0,
+  "pred": "宫腔镜检查是一种微创的妇科诊疗技术，用于检查和治疗子宫腔内的疾病。虽然它是一种相对安全的检查方法，但仍然存在一些潜在的危害和注意事项，主要包括以下几点：\n\n1. **感染风险**：宫腔镜检查是一种进入宫腔的操作，因此存在一定的感染风险。检查后一般建议在两周内避免性生活和盆浴，以预防感染。\n\n2. **出血**：宫腔镜检查后可能会有少量的阴道出血，这是正常的。但如果出血量过多或持续时间较长，可能需要进一步检查和治疗。\n\n3. **子宫内膜损伤**",
+  "answers": [
+   "宫腔镜检查已经是现在常用的一种检查仪器，主要是用来做子宫腔的观察、诊断，能确定病灶存在的部位、大小、外观和范围，一般不会对身体造成伤害。"
+  ],
+  "time": 14.863980531692505,
+  "ratio": 15.219964644789856
+ },
+ {
+  "id": "9aa25a52f65bcb7c5d8ab122d0ab75947f305ed97acadd37",
+  "task": "passage_retrieval_zh",
+  "n": 5932,
+  "score": 1.0,
+  "pred": "段落2",
+  "answers": [
+   "段落2"
+  ],
+  "time": 6.380242347717285,
+  "ratio": 15.307092914043814
+ },
+ {
+  "id": "8b97adebd90c3313fa7eb5ae877bd01ca5fc9e36e0098857",
+  "task": "passage_count",
+  "n": 14016,
+  "score": 0.0,
+  "pred": "To determine the number of unique paragraphs, we need to identify which paragraphs are duplicates of each other. After carefully reviewing all 30 paragraphs, we can identify",
+  "answers": [
+   "9"
+  ],
+  "time": 10.379498958587646,
+  "ratio": 16.121995211710935
+ },
+ {
+  "id": "2c00f9bd5bd326cb84782e13c32ec945489aa2d0dfda522b",
+  "task": "repobench-p",
+  "n": 7362,
+  "score": 0.0,
+  "pred": "Based on the provided code structure and the `DummyTestDDI2FO` class, it looks like you're trying to test the DDI-to-FO generation pipeline. The `mainTest()` method is incomplete, and you're asking for the **next line of code** to complete the test.\n\nHere's the",
+  "answers": [
+   "\t\tGenerationService genServiceDDI2PDF = new GenerationService(preprocessors, ddi2fo, postprocessors);"
+  ],
+  "time": 28.229461669921875,
+  "ratio": 14.718921405142884
+ },
+ {
+  "id": "1e8f992d97411a7f0a833383900a0bf3ab7e8adeade4ff83",
+  "task": "trec",
+  "n": 7172,
+  "score": 0.0,
+  "pred": "The question you provided is:\n\n**\"What is a mirror made out of?\"**\n\n### Type of Question:\n**Definition of something**\n\n### Explanation:\nThis question is asking for a definition or explanation of what a mirror is made of. It is not asking for a person, a number, a location, a reason,",
+  "answers": [
+   "Element and substance"
+  ],
+  "time": 6.328688859939575,
+  "ratio": 15.779850146140749
+ },
+ {
+  "id": "032ee1448dec7751d00cd9f752fc61c5843a47e49dd7fcb6",
+  "task": "multifieldqa_en",
+  "n": 8972,
+  "score": 0.0,
+  "pred": "The function beta(r) is determined by applying the vacuum Einstein equations to a test ball in free fall, leading to a condition on the volume of the test ball, which results in a differential equation that is solved to find beta(r).",
+  "answers": [
+   "Using the vacuum Einstein equation and the Baez-Bunn form."
+  ],
+  "time": 7.9446938037872314,
+  "ratio": 15.224436176961802
+ },
+ {
+  "id": "051da025ed4174d751c0be47d05cce6cf5d36d4d7e0897bc",
+  "task": "gov_report",
+  "n": 7108,
+  "score": 0.0,
+  "pred": "**Summary of the Report**\n\nThe report provides an in-depth analysis of the U.S. Department of Health and Human Services' (HHS) efforts to expand access to Medication-Assisted Treatment (MAT) for individuals with opioid use disorders. It outlines the role of MAT, which combines behavioral therapy with medications such as methadone, buprenorphine, and naltrexone, in treating opioid addiction effectively. The report highlights the challenges associated with opioid use, including the risk of misuse, diversion, and overdose, and emphasizes the importance of MAT in reducing these risks.\n\nHHS has implemented several key initiatives to increase access to MAT, including four major grant programs and a policy change that allows more practitioners to prescribe buprenorphine. These programs aim to expand treatment capacity, particularly in underserved and rural areas, and to improve access through training, outreach, and the integration of MAT into primary care settings. The report also discusses the role of federal agencies, such as the Substance Abuse and Mental Health Services Administration (SAMHSA) and the Centers for Medicare & Medicaid Services (CMS), in supporting these efforts.\n\nDespite these initiatives, the report notes that HHS has not yet established clear performance measures or targets to evaluate the effectiveness of its efforts to expand MAT access. Without these metrics, it is difficult to assess whether the initiatives are achieving their intended outcomes. The report also highlights the importance of diversion control plans, which are required for opioid treatment programs and practitioners who prescribe buprenorphine, to prevent misuse and illicit distribution of MAT medications.\n\nThe report concludes with recommendations for HHS to establish performance measures with specific targets and to finalize a timeline for evaluating the effectiveness of its MAT expansion efforts. It also underscores the need for continued collaboration among federal agencies, state health departments, private insurers, and national associations to address the ongoing opioid crisis and improve access to life-saving treatment options. Overall, the report emphasizes the critical role of MAT in reducing opioid use disorders and overdose deaths, and calls for a more structured and measurable approach to expanding its availability.",
+  "answers": [
+   "The misuse of prescription opioid pain relievers and illicit opioids, such as heroin, has contributed to increases in overdose deaths. According to the most recent Centers for Disease Control and Prevention data, in 2015 over 52,000 people died of drug overdose deaths, and about 63 percent of them involved an opioid. For those who are addicted to or misuse opioids, MAT has been shown to be an effective treatment. GAO was asked to review HHS and other efforts related to MAT for opioid use disorders. This report (1) describes HHS's key efforts to expand access to MAT, (2) examines HHS's evaluation, if any, of its efforts to expand access to MAT, and (3) describes efforts by selected stakeholders (states, private health insurers, and national associations) to expand access to MAT. GAO gathered information from HHS officials as well as a non-generalizable selection of 15 stakeholders selected based on their MAT expansion activities, among other factors. GAO also assessed HHS's evaluation plans using internal control standards for defining objectives and evaluating results. In an effort to reduce the prevalence of opioid misuse and the fatalities associated with it, the Department of Health and Human Services (HHS) established a goal to expand access to medication-assisted treatment (MAT). MAT is an approach that combines behavioral therapy and the use of certain medications, such as methadone and buprenorphine. HHS has implemented five key efforts since 2015 that focus on expanding access to MAT for opioid use disorders—four grant programs that focus on expanding access to MAT in various settings (including rural primary care practices and health centers) and regulatory changes that expand treatment capacity by increasing patient limits for buprenorphine prescribers and allowing nurse practitioners and physician assistants to prescribe buprenorphine. Some of the grant awards were made in 2015, while others were made as recently as May 2017. (See figure.) As of August 2017, efforts under all the grant programs were ongoing. Grant recipients can use funding to undertake a range of activities, such as hiring and training providers and supporting treatments involving MAT. In addition, certain providers and grant recipients are required to develop plans for preventing MAT medications from being diverted for nonmedical purposes. HHS officials told GAO that as of August 2017, the department was in the process of finalizing its plans to evaluate its efforts to address the opioid epidemic. In September 2016, HHS awarded a contract to conduct the evaluation. HHS officials told GAO that they are still working with the contractor to finalize the evaluation approach and that it will focus on whether HHS's efforts to address the opioid epidemic have been implemented as intended. HHS officials said that in the future, HHS may also evaluate whether, or to what extent, its efforts have been effective in expanding access to MAT, in addition to evaluating implementation. While HHS has some of the information that could be used in a future evaluation of the effectiveness of its efforts to expand access to MAT, it has not adopted specific performance measures with targets specifying the magnitude of the increases HHS hopes to achieve through its efforts to expand access to MAT, and by when. For example, HHS has not established a long-term target specifying the percentage increase in the number of prescriptions for buprenorphine HHS would like to achieve, which would help to show whether efforts by HHS and others are resulting in a sufficient number of prescriptions for MAT medications. HHS has also not chosen a specific method of measuring treatment capacity or established targets associated with it, which would help determine whether a sufficient number of providers are becoming available to evaluate and treat patients who may benefit from MAT. Without specifying these performance measures and associated targets, HHS will not have an effective means to determine whether its efforts are helping to expand access to MAT or whether new approaches are needed. Gauging this progress is particularly important given the large gap identified nationwide between the total number of individuals who could benefit from MAT and the limited number who can currently access it based on provider availability. In addition, GAO also found that as of August 2017, HHS had not finalized its approach for its planned evaluation activities, including timeframes. Without timeframes for the evaluation's activities, HHS increases the risk that the evaluation will not be completed as expeditiously as possible. In addition to HHS efforts to expand access to MAT, officials from selected states, private health insurers, and national associations reported using several efforts to expand patients' access to MAT for opioid use disorders. For example, several stakeholders provided GAO with the following examples of their efforts: States. State health officials from all five selected states have implemented or are planning approaches that focus on integrating the use of MAT into primary care, such as by providing services for centralized intake and initial management of patients or through telehealth that connects patients in rural areas with addiction specialists in a different location. Private health insurers. Three private health insurers reported removing prior authorization requirements for MAT medications so patients can avoid a waiting period before receiving the medications. National associations. Officials told GAO that they are conducting outreach and training for their members and developing tools and resource guides. For example, one association developed a road map with strategies that state policymakers can use to address the opioid epidemic, including strategies for reducing the stigma associated with MAT through educating the public and potential providers. GAO recommends that HHS take two actions: (1) establish performance measures with targets related to expanding access to MAT, and (2) establish timeframes for its evaluation of its efforts to expand access to MAT. HHS concurred with both recommendations."
+  ],
+  "time": 23.238873720169067,
+  "ratio": 16.05800852073152
+ },
+ {
+  "id": "c1782bd4952a037eb6b77afd371a1db84bee98311996c442",
+  "task": "vcsum",
+  "n": 6220,
+  "score": 0.0,
+  "pred": "**会议总结：**\n\n本次会议围绕“互联网+教育理论与实践的对话”课程展开，旨在分享课程开展以来的学习成果、学习者体验以及课程设计的创新之处。课程由陈丽老师主持，吸引了来自不同背景的学习者参与，包括教育从业者、创业者、研究生、家长等，体现了课程的广泛影响力和包容性。\n\n会议中，多位学习者分享了他们在课程中的收获与挑战。他们普遍认为，这门课程打破了传统慕课的模式，强调“联通主义”理念，鼓励学习者在开放、互动的环境中进行深度学习与知识建构。课程内容具有高度的不确定性，鼓励学习者主动思考、参与讨论，从而培养批判性思维和解决问题的能力。\n\n学习者们还提到，课程不仅提升了他们的教育理念和实践能力，也帮助他们建立了广泛的社会关系网络，促进了跨领域的交流与合作。此外，课程还激发了他们对教育创新、技术应用和未来教育模式的深入思考。\n\n同时，学习者也坦诚地分享了在课程学习过程中遇到的挑战，如时间管理、信息过载、学习动力不足等。这些挑战反映了现代学习者在面对海量信息和碎片化学习环境时的现实困境，也凸显了课程设计中对学习者支持与引导的重要性。\n\n总体而言，这门课程不仅是一次教育理念的探索，更是一次学习方式的革新。它通过开放、互动、多元的平台，为学习者提供了全新的学习体验，也为未来教育的发展提供了宝贵的实践经验与启示。",
+  "answers": [
+   "通过极具深度权威性的包容学习，了解了以分析、创造、评价为主的倒金字塔模式话题，还有消费如何影响教育供给侧改革话题和社会教育资源共享话题，提出了碎片化知识连接和加工能力提升问题，信息过载，学习不确定性，督促性差的问题，学习内容深加工问题，这些问题，既是困难也是挑战。"
+  ],
+  "time": 16.965456008911133,
+  "ratio": 16.329561419421637
+ },
+ {
+  "id": "5748ce1eca37fc55596e58fcff71e45363396002d28e0af9",
+  "task": "hotpotqa",
+  "n": 12372,
+  "score": 1.0,
+  "pred": "Puli Alam",
+  "answers": [
+   "Puli Alam"
+  ],
+  "time": 7.744328022003174,
+  "ratio": 16.262003283250817
+ },
+ {
+  "id": "8fa5af6a36dd0b6b73900b2ec6f6e43a652a3e7d2b827a58",
+  "task": "qasper",
+  "n": 6574,
+  "score": 0.0,
+  "pred": "CNN/DailyMail, New York Times Annotated Corpus (NYT), and XSum.",
+  "answers": [
+   "CNN/DailyMail news highlights, New York Times Annotated Corpus, XSum",
+   "the CNN/DailyMail news highlights dataset BIBREF24, the New York Times Annotated Corpus (NYT; BIBREF25), XSum BIBREF22"
+  ],
+  "time": 7.386737585067749,
+  "ratio": 15.71761952755065
+ },
+ {
+  "id": "def74c0a4002099b5713c50a5c9f3d497712f27458a59b37",
+  "task": "passage_retrieval_zh",
+  "n": 4203,
+  "score": 1.0,
+  "pred": "段落20",
+  "answers": [
+   "段落20"
+  ],
+  "time": 5.190107345581055,
+  "ratio": 14.996615803009668
+ },
+ {
+  "id": "0f4da7d5be33010bcfb9197d3d910cc40bb8abc0ecc3bd32",
+  "task": "musique",
+  "n": 15201,
+  "score": 1.0,
+  "pred": "Claudia Wells",
+  "answers": [
+   "Claudia Wells"
+  ],
+  "time": 9.873256206512451,
+  "ratio": 15.940224562958651
+ },
+ {
+  "id": "08b1651e474c116295a026a5ec71d58aa1782e780d121794",
+  "task": "qmsum",
+  "n": 15627,
+  "score": 0.0,
+  "pred": "User Interface's presentation is mainly about the design of the remote control, focusing on the layout of buttons, the placement of the L_C_D_ screen, and the overall user experience. They also discussed the integration of a voice recognition feature and the importance of a visually appealing and functional design that appeals to the target audience.",
+  "answers": [
+   "User Interface talked about the method of including the buttons and the implementation of LCD screens. And he mentioned there are new developments in speech recognition systems as they are already being used on uh coffee machines; and since they're cheap, so he thinks they could use them now, as a small gimmick. As for mic and speaker, User Interface thinks that they are the same little hole things."
+  ],
+  "time": 13.474064350128174,
+  "ratio": 16.7418013507466
+ },
+ {
+  "id": "22457dbffc15c77d0a1e81105bbb235069900d99ee11725f",
+  "task": "triviaqa",
+  "n": 13622,
+  "score": 0.6666666666666666,
+  "pred": "seven",
+  "answers": [
+   "Seven",
+   "seven",
+   "7"
+  ],
+  "time": 47.11243486404419,
+  "ratio": 15.493655933243128
+ },
+ {
+  "id": "34896de8d6a2c70e09b6dc3d113475a58899961d2aa356b3",
+  "task": "2wikimqa",
+  "n": 7202,
+  "score": 0.0,
+  "pred": "Bruno II von Berg's paternal grandfather is Adolf III of Berg.",
+  "answers": [
+   "Adolf II of Berg"
+  ],
+  "time": 5.279861927032471,
+  "ratio": 15.556585175970945
+ },
+ {
+  "id": "0c5ef0430cfb35865d7a7089d0680dffca5c6fc47617d4d1",
+  "task": "samsum",
+  "n": 14311,
+  "score": 0.0,
+  "pred": "Jennifer, Jack, and Reece plan to watch *Mad Max* again tomorrow evening.",
+  "answers": [
+   "Jennifer, Jack and Reece will match the latest Mad Max on Netflix tomorrow evening. Jack has already seen it."
+  ],
+  "time": 13.098701238632202,
+  "ratio": 15.825908400297784
+ },
+ {
+  "id": "01aff89f9ce55470c12450b595c268a225a638582dac204f",
+  "task": "hotpotqa",
+  "n": 16146,
+  "score": 1.0,
+  "pred": "Constantine",
+  "answers": [
+   "Constantine"
+  ],
+  "time": 9.824062585830688,
+  "ratio": 16.06740303176375
+ },
+ {
+  "id": "3cdab3983562bc0d09ca6edff3165b60549755f4e9dc5c76",
+  "task": "passage_retrieval_en",
+  "n": 12327,
+  "score": 1.0,
+  "pred": "Paragraph 3",
+  "answers": [
+   "Paragraph 3"
+  ],
+  "time": 17.84203004837036,
+  "ratio": 16.095858696417853
+ },
+ {
+  "id": "0371cc1b07fbeda7a45b02063ca36c1d740834ac14eb2b5f",
+  "task": "gov_report",
+  "n": 10482,
+  "score": 0.0,
+  "pred": "**Summary of the Report**\n\nThe U.S. Federal Energy Regulatory Commission (FERC) oversees approximately 2,500 dams associated with hydropower projects, which account for about 8 percent of the nation’s total electric generating capacity. These dams are owned and operated by both federal and non-federal entities, with FERC playing a key role in ensuring their safe operation through licensing, inspections, and oversight. FERC’s safety oversight approach includes regular inspections, independent consultant evaluations, and relicensing processes to ensure dams meet safety standards.\n\nFERC conducts safety inspections of dams, which are typically performed by regional office engineers. These inspections involve reviewing project components, assessing dam conditions, and identifying potential safety issues. FERC also requires independent consultants to evaluate high-hazard dams and submit reports detailing their findings. The results of these inspections are used to determine whether safety deficiencies exist and to guide necessary remedial actions.\n\nDespite these efforts, the report highlights several challenges. FERC’s approach to recording and analyzing inspection data is inconsistent due to the use of multiple systems and varying methods of categorizing findings. This inconsistency limits the usefulness of the data for broader risk analysis and portfolio-wide assessments. Additionally, FERC has not conducted a comprehensive analysis of safety risks across its entire portfolio of dams, despite the potential benefits of such an approach, as demonstrated by the Oroville Dam incident in 2017.\n\nThe report also examines FERC’s evaluation of engineering studies related to dam performance, including hydrology, seismicity, and stability analyses. These studies are used to assess the safety of dams and guide maintenance and modification efforts. However, the report notes that some studies are outdated, and the lack of original design information for many dams poses challenges for accurate assessments.\n\nDuring relicensing, FERC reviews safety information, including historical data and engineering studies, to evaluate the continued safety of dams. While the process is generally consistent for high-hazard dams, low-hazard dams are reviewed less rigorously. The report recommends that FERC improve its data collection and analysis practices to better identify and address common safety deficiencies across its portfolio.\n\nThe report concludes with two key recommendations: FERC should standardize the language and procedures used to record inspection findings to improve data consistency and enable more effective risk analysis; and FERC should conduct a portfolio-wide assessment of safety risks to better prioritize and address potential issues. These recommendations aim to enhance FERC’s ability to ensure the safety of hydropower dams and protect public welfare.",
+  "answers": [
+   "In February 2017, components of California's Oroville Dam failed, leading to the evacuation of nearly 200,000 nearby residents. FERC is the federal regulator of the Oroville Dam and over 2,500 other dams associated with nonfederal hydropower projects nationwide. FERC issues and renews licenses—which can last up to 50 years—to dam operators and promotes safe dam operation by conducting safety inspections and reviewing technical engineering studies, among other actions. GAO was asked to review FERC's approach to overseeing dam safety. This report examines: (1) how FERC collects information from its dam safety inspections and the extent of its analysis, and (2) how FERC evaluates engineering studies of dam performance to analyze safety, among other objectives. GAO analyzed documentation on a non-generalizable sample of 42 dams associated with projects relicensed from fiscal years 2014 through 2017, selected based on geography and hazard classifications, among other factors. GAO also reviewed FERC regulations and documents; and interviewed FERC staff associated with the selected projects and technical consultants, selected based on the frequency and timing of their reviews. The Federal Energy Regulatory Commission's (FERC) staff generally followed established guidance in collecting safety information from dam inspections for the dams GAO reviewed, but FERC has not used this information to analyze dam safety portfolio-wide. For these 42 dams, GAO found that FERC staff generally followed guidance in collecting safety information during inspections of individual dams and key structures associated with those dams. (See figure.) However, FERC lacks standard procedures that specify how and where staff should record safety deficiencies identified. As a result, FERC staff use multiple systems to record inspection findings, thereby creating information that cannot be easily analyzed. Further, while FERC officials said inspections help oversee individual dam's safety, FERC has not analyzed this information to identify any safety risks across its portfolio. GAO's prior work has highlighted the importance of evaluating risks across a portfolio. FERC officials stated that they have not conducted portfolio-wide analyses because officials prioritize the individual dam inspections and response to urgent dam safety incidents. However, following the Oroville incident, a FERC-led initiative to examine dam structures comparable to those at Oroville identified 27 dam spillways with varying degrees of safety concerns, on which FERC officials stated they are working with dam licensees to address. A similar and proactive portfolio-wide approach, based on analysis of common inspection deficiencies across the portfolio of dams under FERC's authority, could help FERC identify safety risks prior to a safety incident. Guidelines recognize that each dam is unique and allow for flexibility and exemptions in its use. FERC staff use the studies to inform other components of their safety approach, including the analysis of dam failure scenarios and their review of safety to determine whether to renew a license. GAO recommends that FERC: (1) develop standard procedures for recording information collected as part of its inspections, and (2) use inspection information to assess safety risks across FERC's portfolio of dams. FERC agreed with GAO's recommendations."
+  ],
+  "time": 34.853747606277466,
+  "ratio": 16.6147160920875
+ },
+ {
+  "id": "55de37784391594d4f5015f4ed6d0ed10ca738f0e4bae9c9",
+  "task": "passage_retrieval_en",
+  "n": 11800,
+  "score": 1.0,
+  "pred": "Paragraph 14",
+  "answers": [
+   "Paragraph 14"
+  ],
+  "time": 26.318486213684082,
+  "ratio": 16.333313360787432
+ },
+ {
+  "id": "d19050100b5962ae2b9fb1873da6350a987c25007a87440e",
+  "task": "passage_retrieval_zh",
+  "n": 4714,
+  "score": 1.0,
+  "pred": "段落27",
+  "answers": [
+   "段落27"
+  ],
+  "time": 7.118865489959717,
+  "ratio": 15.07072385234633
+ },
+ {
+  "id": "73807dde6c08ff12d79bd63ce33110082d3126651007be60",
+  "task": "qmsum",
+  "n": 12082,
+  "score": 0.0,
+  "pred": "The Marketing Expert thought they should have an LCD because it allows for a more interactive and visually appealing user experience, and it aligns with current market trends that favor technologically innovative and stylish products.",
+  "answers": [
+   "When Industrial Designer mentioned that LCD was basically feedback from television and questioned the necessity of LCD, Marketing suggested that they could integrate with the television then it could come up with new information about what was on, and users could just see that on the remote rather than TV itself so that users won't get interrupted by viewing pleasure. Also, Marketing thought the group could have a minimalist remote control so that users could flip it open if they wanted to mess about it."
+  ],
+  "time": 9.387200593948364,
+  "ratio": 16.37755865427939
+ },
+ {
+  "id": "a32e9be83cbbda6fc7613f4c366f321fa5d7b56427ac43ab",
+  "task": "passage_count",
+  "n": 12920,
+  "score": 0.0,
+  "pred": "14",
+  "answers": [
+   "10"
+  ],
+  "time": 7.790320873260498,
+  "ratio": 15.974383318803797
+ },
+ {
+  "id": "889c3dba9bb044a17365e4142ef195aef822448af9a51a0e",
+  "task": "repobench-p",
+  "n": 9090,
+  "score": 0.0,
+  "pred": "The code you've provided is part of a larger test suite for a DynamoDB ORM called **bloop**, which is used to interact with Amazon DynamoDB. The test file is using `pytest` and mocking the `search_items` method of a `Session` object to simulate DynamoDB responses.\n\nThe last line of",
+  "answers": [
+   "    validate_key_condition(model, index, key)"
+  ],
+  "time": 73.60321402549744,
+  "ratio": 14.730489175751691
+ },
+ {
+  "id": "31825a24b5f3c14f1abc29af97390e262fab0fa4cf33fd71",
+  "task": "passage_count",
+  "n": 14260,
+  "score": 0.0,
+  "pred": "17",
+  "answers": [
+   "28"
+  ],
+  "time": 8.529463291168213,
+  "ratio": 16.020046243930672
+ },
+ {
+  "id": "d616bbc2ccc30cab16459d0300a1d8c933b33e1455e3aa84",
+  "task": "lcc",
+  "n": 14219,
+  "score": 0.0,
+  "pred": "The code you've provided is part of a regular expression engine implementation in Java, specifically for the Resin Open Source project. It defines a class hierarchy for `RegexpNode`, which represents different types of regular expression patterns, such as characters, groups, loops, and lookaheads.\n\nYou've provided the code up",
+  "answers": [
+   "            char low = string.charAt(offset++);"
+  ],
+  "time": 10.167782068252563,
+  "ratio": 15.216581061476775
+ },
+ {
+  "id": "e568cc6d77a0a433937ab4bcf62e49b36a5cf7b3faa0d3ab",
+  "task": "multifieldqa_en",
+  "n": 7456,
+  "score": 0.0,
+  "pred": "L = 6 and L = 14",
+  "answers": [
+   "L = 8 and L = 14."
+  ],
+  "time": 5.224672079086304,
+  "ratio": 16.136125650300805
+ },
+ {
+  "id": "191c14b84f0c8cdad3297f2bee552fb089178995208d7185",
+  "task": "multifieldqa_en",
+  "n": 5123,
+  "score": 0.0,
+  "pred": "Lasa, Gitastrophe, and Shadoks",
+  "answers": [
+   "Lasa, Gitastrophe, and Shadoks."
+  ],
+  "time": 4.398308992385864,
+  "ratio": 15.833076451635897
+ },
+ {
+  "id": "6ee2c9852cd12d09a04909c461c0bb2fe5713e3e3e2fb799",
+  "task": "qmsum",
+  "n": 6692,
+  "score": 0.0,
+  "pred": "The Project Manager agreed with Marketing when discussing his personal ideas towards the design because he recognized the importance of aesthetics and the need to balance functionality with an appealing appearance, aligning with Marketing's emphasis on making the remote control more visually pleasing and user-friendly.",
+  "answers": [
+   "The Marketing proposed to use voice control on the remote and according to his research, three quarters of people under 35 are in favour of voice control. At the same time, in order to keep the remote not so easy to be lost as its counterparts of other brands, voice control would be an essential technique. For those two reasons, the Marketing persuaded the Project Manager to target their consumers as the youth."
+  ],
+  "time": 6.669052600860596,
+  "ratio": 15.928699900653008
+ },
+ {
+  "id": "bfcfaa4a93f27ba34411adfc4a326e54fa373314b0ba15ab",
+  "task": "musique",
+  "n": 14814,
+  "score": 1.0,
+  "pred": "Sebastian Cabot",
+  "answers": [
+   "Sebastian Cabot"
+  ],
+  "time": 9.985134840011597,
+  "ratio": 16.13383384944327
+ },
+ {
+  "id": "88e4f74376126f62f0f422c2532d2baaaab48998509bea6f",
+  "task": "passage_retrieval_en",
+  "n": 12716,
+  "score": 1.0,
+  "pred": "Paragraph 6",
+  "answers": [
+   "Paragraph 6"
+  ],
+  "time": 19.174727201461792,
+  "ratio": 16.12029685273135
+ },
+ {
+  "id": "52b05f3e84a4fe67c9a1b15719fbecb75dda4932f22567e9",
+  "task": "lcc",
+  "n": 9278,
+  "score": 0.0,
+  "pred": "Here is the completed code for the `Session` class, continuing from the `_finalize_loaded` method:\n\n```python\n    def _finalize_loaded(self, states):\n        \"\"\"Internal method to finalize loaded objects.\"\"\"\n        for state in states:\n            if state._state_strict:\n                state._finalize()\n            else:\n",
+  "answers": [
+   "        for state, dict_ in states.items():"
+  ],
+  "time": 7.0806214809417725,
+  "ratio": 14.985954323347402
+ },
+ {
+  "id": "fbb98ceda2b927fba0dd0c1495f3d69378198cf4dd79acdd",
+  "task": "multifieldqa_zh",
+  "n": 5287,
+  "score": 0.0,
+  "pred": "温度保持在10°C至35°C之间，湿度保持在20%至80%（无凝露）的环境中。",
+  "answers": [
+   "温度10°C至35°C，湿度20%至80%。"
+  ],
+  "time": 4.805824279785156,
+  "ratio": 15.173972996201698
+ },
+ {
+  "id": "ccd61a72c442c4312744465333f1834fbb9aa1fdbd7f909c",
+  "task": "lcc",
+  "n": 4729,
+  "score": 0.0,
+  "pred": "Here is the continuation of the `visitSubroutine` method, completing the code as per the logic and structure of the existing code:\n\n```java\n            if ((l.status & VISITED) == 0) {\n                l.status |= VISITED;\n                l.addToSubroutine(id, nbSubroutines);\n               ",
+  "answers": [
+   "                if ((l.status & VISITED2) != 0) {"
+  ],
+  "time": 4.792668581008911,
+  "ratio": 14.428537391165912
+ },
+ {
+  "id": "c47c8d3b1917f017cafaecbb4cddd6b92171854247957c08",
+  "task": "hotpotqa",
+  "n": 11985,
+  "score": 0.0,
+  "pred": "Robert Jordan",
+  "answers": [
+   "Morgan Llywelyn"
+  ],
+  "time": 7.202026605606079,
+  "ratio": 16.04191655853129
+ },
+ {
+  "id": "2d1e6cb1472ebeaec5c98247db9cfb14106fbfe48ff7492e",
+  "task": "samsum",
+  "n": 13885,
+  "score": 0.0,
+  "pred": "Alex asks Martin to buy milk, but Martin just bought two days ago. Alex admits to craving milk, and Martin agrees to buy more, calling himself Alex's hero.",
+  "answers": [
+   "Martin will get Alex two bottles of milk after he finishes the project."
+  ],
+  "time": 13.208113431930542,
+  "ratio": 15.774460773572326
+ },
+ {
+  "id": "8d1998c8057f760cfa6a5078d569eb8528c94d55ee1d83cd",
+  "task": "dureader",
+  "n": 7506,
+  "score": 0.0,
+  "pred": "根据提供的文章内容，关于英雄联盟中皇子（亚瑟）哪个皮肤的EQ（E技能和Q技能）最快，存在一些讨论和观点，但并没有明确的结论。以下是综合各篇文章的信息：\n\n1. **皮肤与EQ速度的关系**：\n   - 有观点认为皮肤与EQ速度无关，EQ速度主要取决于玩家的操作技巧和手速。\n   - 也有观点提到，某些皮肤可能在视觉效果上让EQ看起来更快，但这只是视觉上的错觉。\n\n2. **具体皮肤的讨论**：\n   - 有玩家提到“屠龙勇士”皮肤的EQ速度",
+  "answers": [
+   "龙骑统帅。",
+   "Fnatic 皮肤快点。",
+   "屠龙这款皮肤 eq 速度最快。"
+  ],
+  "time": 9.922266721725464,
+  "ratio": 15.026132855670525
+ },
+ {
+  "id": "628dffa806ccbd5b0d3ea898071a5bba1fa322937a13b3d0",
+  "task": "trec",
+  "n": 7302,
+  "score": 0.0,
+  "pred": "The question you provided is:\n\n**\"How many feet in a mile?\"**\n\n### Type of Question:\n**Distance, linear measure**\n\n### Explanation:\nThis question is asking for a conversion between two units of length: miles and feet. It is a standard unit conversion question, which falls under the category of **\"Distance",
+  "answers": [
+   "Number of something"
+  ],
+  "time": 6.475109100341797,
+  "ratio": 15.780622317934036
+ },
+ {
+  "id": "0c99db6d59964424eb2ba16665b243445d4121f17d134cf2",
+  "task": "vcsum",
+  "n": 8150,
+  "score": 0.0,
+  "pred": "**会议总结：**\n\n本次会议围绕“儿童与国乐教育”主题，邀请了多位在儿童教育、艺术培训、国乐创作及文化传播领域具有丰富经验的嘉宾，共同探讨如何激发儿童的创造力与艺术潜能，以及如何将传统文化与现代教育方式相结合，推动国乐教育的发展。\n\n会议中，嘉宾们一致认为，**激发儿童兴趣是教育的起点**。无论是通过音乐、戏剧、动画还是国乐，兴趣是儿童学习和创作的原动力。郭阳强调，应以儿童喜好的内容为切入点，通过趣味化、互动化的形式激发他们的参与感和创造力。苏一同则提出，教学应注重启发式教育，鼓励儿童在音乐中表达自我，培养其艺术感知力和创作能力。\n\n此外，会议还深入探讨了**国乐教育的现状与未来**。嘉宾们指出，当前国乐教育在儿童群体中仍面临挑战，如内容创新不足、市场开发有限、传统与现代结合不够紧密等。同时，随着国潮文化的兴起，国乐正逐渐受到更多关注，尤其是在青少年群体中，国乐与流行文化、动漫、影视等结合，展现出广阔的发展空间。\n\n会议还强调了**教育方式的创新与融合**。例如，通过将国乐与现代科技、IP开发、多媒体形式结合，可以提升儿童对国乐的兴趣与认同感。同时，教育者应注重教学方法的多样性，如采用启发式教学、互动式学习、沉浸式体验等方式，使儿童在学习过程中获得更丰富的艺术体验。\n\n最后，会议指出，**国乐教育不仅是艺术教育的一部分，更是文化传承的重要载体**。通过教育，可以让儿童在学习中感受中华文化的魅力，增强文化自信，培养对传统艺术的热爱与传承意识。未来，国乐教育应更加注重创新与实践，推动传统文化与现代教育的深度融合，为儿童提供更丰富、更具吸引力的艺术成长环境。",
+  "answers": [
+   "儿童与国乐板块的嘉宾从激发儿童创造力和创作力的方法，培养孩子兴趣点的方法来探讨国风国乐的未来发展方向，对创作力的形成国风国乐的市场前景作和儿童内容IP和创作题材的空间分析，让孩子学以致用，增加想象力，要追溯和尽量传承最本源的内容，才能使创新的内容更具灵魂，如今将传统的内容加入趣味性的表达是新的启蒙方式，营造了一种很有趣的成长环境或专业的环境，同时可以在创造力方面增加想象力，从源头IP追求本源的传统文化，用最优质的制作团队向优质内容靠齐，投入更多的精力和时间去开发，共同探讨国风教学和流行教学以及民歌教学内容上面的教学方法，来增加孩子的趣味性激发孩子的创造力和创作力。"
+  ],
+  "time": 23.552001237869263,
+  "ratio": 16.787755944129042
+ },
+ {
+  "id": "1937c256433911ec3025e6383525c9c4ef22d52b445a0a0c",
+  "task": "samsum",
+  "n": 4919,
+  "score": 0.0,
+  "pred": "Luke and Martial decide to inform Coach Jose that they are ready to play despite their injuries and meet at Carrington early the next day.",
+  "answers": [
+   "luke and martial want to help the team and play despite their injuries. They will meet at carrington and go to the coach's office."
+  ],
+  "time": 10.424525022506714,
+  "ratio": 15.340218231407096
+ },
+ {
+  "id": "7f79b578bbf2be26a0023ff22e53155b1255029dcd6cf3b2",
+  "task": "triviaqa",
+  "n": 6759,
+  "score": 0.5,
+  "pred": "Breakfast at Tiffany's",
+  "answers": [
+   "Breakfast At Tiffanys",
+   "Breakfast at Tiffanies",
+   "Breakfast at Tiffany’s",
+   "Breakfast at Tiffany",
+   "Breakfast At Tiffany'S",
+   "Breakfast at tiffany's",
+   "Breakfast at Tiffany's (disambiguation)",
+   "Breakfast at Tiffany's",
+   "Breakfast At Tiffany's",
+   "Breakfast at Tiffanys"
+  ],
+  "time": 22.224709272384644,
+  "ratio": 15.422131416621783
+ },
+ {
+  "id": "218479b7f5e7c0262980327140cfff36f84b53b2cb244cdd",
+  "task": "trec",
+  "n": 6038,
+  "score": 1.0,
+  "pred": "The question you provided is:\n\n**\"When is the official first day of summer?\"**\n\n### Type of Question:\n**Date**\n\n---\n\n### Explanation:\nThis question is asking for a specific **date** — the official first day of summer. It is not asking for a city, country, individual, definition, or any",
+  "answers": [
+   "Date"
+  ],
+  "time": 5.816416263580322,
+  "ratio": 15.716772925399502
+ },
+ {
+  "id": "c5d6aa8cb0ad17a88eb66d578e86f783e3ac1f3684df9425",
+  "task": "hotpotqa",
+  "n": 8009,
+  "score": 0.0,
+  "pred": "72 feet (22 m)",
+  "answers": [
+   "37.5"
+  ],
+  "time": 5.206878900527954,
+  "ratio": 16.154648633704443
+ },
+ {
+  "id": "c509e3bda123ac08967781ad78a55a157b876e9d0aa97adc",
+  "task": "qasper",
+  "n": 5674,
+  "score": 0.0,
+  "pred": "InferSent, Universal Sentence Encoder, average GloVe embeddings, and average BERT embeddings.",
+  "answers": [
+   "GloVe, BERT, Universal Sentence Encoder, TF-IDF, InferSent",
+   "Avg. GloVe embeddings, Avg. fast-text embeddings, Avg. BERT embeddings, BERT CLS-vector, InferSent - GloVe and Universal Sentence Encoder."
+  ],
+  "time": 6.799668312072754,
+  "ratio": 15.601818389213634
+ },
+ {
+  "id": "ecea6edebcc35113fa1a678484536301955bcdca26a0e669",
+  "task": "lsht",
+  "n": 11215,
+  "score": 1.0,
+  "pred": "根据新闻内容，可以将其分类如下：\n\n1. **体育**  \n   - 新闻内容涉及体育赛事、运动员、体育组织、体育政策等。\n   - 例如：  \n     - 前辽宁广原球员在新加坡被判刑  \n     - 新加坡足球联赛中受贿踢假",
+  "answers": [
+   "体育"
+  ],
+  "time": 29.661336183547974,
+  "ratio": 15.614618910761767
+ },
+ {
+  "id": "026af6b27965bf8a6572d64fc70cc2269b01b37509086d74",
+  "task": "samsum",
+  "n": 14335,
+  "score": 0.0,
+  "pred": "Charlee is studying Portuguese theatre at university and is preparing a performance of a Polish play translated into Portuguese. The play is written by Mrożek.",
+  "answers": [
+   "Charlee is attending Portuguese theater as a subject at university. He and other students are preparing a play by Mrożek translated into Portuguese."
+  ],
+  "time": 15.16120982170105,
+  "ratio": 15.819836655222096
+ },
+ {
+  "id": "1d81e1f410acc77f1d9a844f811045c2cecb0fdc9e717d41",
+  "task": "hotpotqa",
+  "n": 10070,
+  "score": 0.0,
+  "pred": "Lev Yilmaz",
+  "answers": [
+   "Levni Yilmaz"
+  ],
+  "time": 6.6382293701171875,
+  "ratio": 15.898469376004835
+ },
+ {
+  "id": "6e64c9c62d8e1170c6341cde12aa2fe75a35762012ab8d30",
+  "task": "musique",
+  "n": 15786,
+  "score": 0.0,
+  "pred": "Wenzhou, Zhejiang",
+  "answers": [
+   "Yongjia County"
+  ],
+  "time": 9.400708675384521,
+  "ratio": 16.02972639349752
+ },
+ {
+  "id": "3bc5dc69539d70453519054888e8d01ad4aa6dca0699e056",
+  "task": "vcsum",
+  "n": 10246,
+  "score": 0.0,
+  "pred": "**会议总结：**\n\n本次会议围绕期货交易理念、交易策略、品种选择、资金管理、止损止盈、市场分析等多个方面展开，多位交易者和投资专家分享了各自的经验与见解，内容丰富、观点多元，体现出期货市场中不同交易风格和理念的碰撞与融合。\n\n会议中，多位交易者强调了**风险控制**的重要性，尤其是止损机制的必要性。例如，有交易者提到“宁愿不赚也不能亏”，并强调在交易中必须严格设置止损线，避免亏损扩大。同时，也有交易者认为，止损是交易中最重要的部分，必须坚决执行，不能犹豫。\n\n在交易策略方面，会议中出现了**短线交易**、**趋势交易**、**套利交易**、**量化交易**等多种风格。短线交易者强调快速反应和精准捕捉市场波动，而趋势交易者则更注重长期趋势的把握，强调“让子弹飞一会儿”。此外，也有交易者提到**程序化交易**和**量化分析**的重要性，认为这些方法能够提高交易的系统性和稳定性。\n\n在品种选择上，不同交易者有不同的偏好。有人专注于**黑色系商品**，如螺纹钢、铁矿石等，认为其基本面稳定、波动性大；也有人倾向于**农产品**，认为其价格受季节性影响较大，更容易把握。还有交易者强调**单一品种的长期跟踪**，认为选择一个品种深入研究，比频繁切换品种更有利于稳定收益。\n\n在资金管理方面，会议中多次提到**仓位控制**、**资金分配**和**风险控制**。有交易者指出，资金管理是交易成功的关键，必须根据市场情况灵活调整仓位，避免过度集中风险。同时，也有交易者强调，资金管理应与交易策略相匹配，不能盲目追求高收益而忽视风险。\n\n此外，会议还涉及了**市场分析方法**，包括基本面分析、技术面分析、情绪分析、资金流向分析等。有交易者认为，基本面是交易的根基，而技术分析则是辅助工具，两者结合才能更全面地把握市场走势。\n\n总体而言，本次会议内容广泛，涵盖了期货交易的多个方面，既有经验分享，也有理念探讨，为交易者提供了丰富的参考和启发。会议强调了**风险控制**、**策略选择**、**品种研究**和**资金管理**的重要性，为不同风格的交易者提供了多样化的思路和方法。",
+  "answers": [
+   "投资交易人对期货交易的经验进行分享，告知新晋投资人在交易过程中要训练研究方法，要用数据化进行分析，推崇资金管理，在关键时间找关键合约和品种，设置止损前提，并在交易过程中训练研究方法，重点关注短线交易过程，按震荡的方式做，赚该赚的钱，将总月度收益固定好，研究价值规律，并且根据不同周期掌控代码作为立场，以主观交易为主，寻找市场的热点，树立止损概念的内容，把握止盈止损度，通过总结今天的经验各位投资交易人定出今年的大目标和小目标，希望明年的行情更顺畅能够符合交易系统，迎合教育系统，并将自身的革命保住，按自身比例进行。"
+  ],
+  "time": 33.62648129463196,
+  "ratio": 16.597770040944745
+ },
+ {
+  "id": "69b0462ff955b459b70c0eefe0dd4d8ea39db80b77d92351",
+  "task": "multi_news",
+  "n": 6509,
+  "score": 0.0,
+  "pred": "**Summary of News on Acute Flaccid Myelitis (AFM)**\n\nAcute Flaccid Myelitis (AFM), a rare but serious condition that causes paralysis similar to polio, has been on the rise in the United States, prompting concern among health officials and families. The condition affects the spinal cord and can lead to muscle weakness, loss of movement, and in severe cases, respiratory failure requiring ventilator support. While the exact cause of AFM remains unknown, it is often linked to viral infections, including enteroviruses, and has been associated with outbreaks of enterovirus D68 (EV-D68) in the past.\n\nIn 2014, a significant outbreak of AFM occurred, with 120 cases reported across the U.S., primarily affecting children. This outbreak coincided with a large EV-D68 outbreak, leading to speculation that the virus might be a contributing factor. However, the CDC has not confirmed a direct link, and the cause of AFM remains under investigation.\n\nIn 2016, the number of confirmed AFM cases surged, with 50 cases reported across 24 states by August, nearly double the number from the previous year. This increase has raised alarms, as it mirrors the 2014 outbreak. The CDC and other health authorities are closely monitoring the situation, urging the public to practice good hygiene, such as frequent handwashing, to reduce the spread of viruses that may contribute to AFM.\n\nThe symptoms of AFM include sudden weakness in the arms and legs, facial drooping, and difficulty breathing or swallowing. Most cases occur in children, though adults can also be affected. While there is no specific treatment for AFM, physical therapy and supportive care are often used to manage symptoms. Some studies suggest that intravenous immunoglobulin (IVIG) and other treatments may offer limited benefits, but more research is needed.\n\nSeveral families have shared their personal experiences with AFM, highlighting the emotional and physical toll of the illness. For example, 3-year-old Carter Roberts of Virginia developed AFM after a seemingly minor illness, leading to paralysis and requiring hospitalization. Similarly, McKenzie Anderson, a 6-year-old girl, became paralyzed after a cold, leaving her with severe mobility issues. Despite the challenges, some children have shown improvement with time and therapy, offering hope for recovery.\n\nThe CDC continues to investigate the causes of AFM, emphasizing the importance of vaccination and preventive measures to reduce the risk of",
+  "answers": [
+   "At first, it seemed like 4-year-old Laura Carson was suffering from a simple headache. Then came rapid shallow breathing, a tremor, double vision. Within days in August 2014, she was \"a limp rag doll,\" reports Today—but it took doctors some time to diagnose her with acute flaccid myelitis, a rare disease the CDC warns is becoming increasingly more common. Not much is known about the polio-like disease that plagues mostly children, including what causes it. What is known is that AFM affects the spinal cord and causes weak limbs or paralysis, drooping in the face, and slurred speech or difficulty breathing. About 200 kids have been diagnosed since 2014, and this year's figures are especially troubling. The CDC reports 121 cases of AFM were confirmed in 2014, but that was followed by just 21 cases in 2015, reports Fox News. From January to August of this year, however, there were 50 confirmed cases in 24 states. Among that first spike of cases in 2014, the Washington Post reports that 85% of kids recovered partially, but only three recovered fully. A CDC study found 68% of patients had a fever and 81% had a respiratory illness before AFM symptoms appeared. Some had been diagnosed with the West Nile virus, and others with an enterovirus. \"August to October is typically when enteroviruses circulate\" and \"we see more acute flaccid myelitis during that season,\" a doctor tells NBC News. Washing your hands and covering your mouth when coughing or sneezing are among the ways suggested to help. (Four siblings suffer from a mysterious disease.)"
+  ],
+  "time": 27.48200511932373,
+  "ratio": 15.484234127081116
+ },
+ {
+  "id": "b8d674585c2854a71ff59d091611a1181f7327620a70524e",
+  "task": "lcc",
+  "n": 4248,
+  "score": 0.0,
+  "pred": "To complete the test method `validate_cant_read_when_readNotInACL`, we need to simulate a scenario where a user does **not** have the `READ` permission in the ACL, and the test should verify that the `validate()` method throws a `PermissionDeniedException`.\n\nHere's the completed test method:\n\n",
+  "answers": [
+   "        final Subject mockUser = EasyMock.createMock(Subject.class);"
+  ],
+  "time": 4.54686713218689,
+  "ratio": 14.986960984734592
+ },
+ {
+  "id": "7718d2b7aa8414bded5873fc0267c228d37ff988b4203188",
+  "task": "passage_count",
+  "n": 14384,
+  "score": 0.0,
+  "pred": "15",
+  "answers": [
+   "20"
+  ],
+  "time": 8.581758975982666,
+  "ratio": 15.9725206692649
+ },
+ {
+  "id": "b126cad8f81aed3c5cc29c20c25b1adc7d1f33e1c4e264c3",
+  "task": "2wikimqa",
+  "n": 8478,
+  "score": 1.0,
+  "pred": "All-American Co-Ed",
+  "answers": [
+   "All-American Co-Ed"
+  ],
+  "time": 5.990158319473267,
+  "ratio": 15.870412993799729
+ },
+ {
+  "id": "d0c11021958645526ba804268eca84e297488cf62e98125c",
+  "task": "dureader",
+  "n": 8552,
+  "score": 0.0,
+  "pred": "根据文章内容，成都做人流的费用大致如下：\n\n1. **术前检查费用**：包括妇科检查、孕囊大小和位置的确认、生殖道与宫腔的检查等，以确保手术的安全性。\n\n2. **人流手术费用**：影响手术价格的因素包括手术医师的级别和水平、手术室等级、手术耗材质量、麻醉安全级别、手术监控方式等。因此，手术费用会因这些因素而有所不同。\n\n3. **术后消炎费用**：术后消炎费用与所用药物种类和数量有关，因个体差异而有所不同。\n\n4. **",
+  "answers": [
+   "可能要一两千。"
+  ],
+  "time": 11.01928973197937,
+  "ratio": 15.001618441267862
+ },
+ {
+  "id": "c39072bf6a7c93c80f4fcd316f7e7e825bad4e8dad4b5c22",
+  "task": "lsht",
+  "n": 13899,
+  "score": 0.0,
+  "pred": "根据新闻内容，可以将其分类如下：\n\n1. **政治**  \n   - 新闻内容：中国农村改革开放30年特色村成就展在山西开展  \n   - 新闻内容：江苏省各界表示：反对一切形式的“台独”分裂行径  \n   - 新闻内容：企业",
+  "answers": [
+   "财政、金融"
+  ],
+  "time": 128.7986192703247,
+  "ratio": 15.479565157871303
+ },
+ {
+  "id": "efea9c05de081efb7ef76741d3f24da2e993d54d99677b72",
+  "task": "2wikimqa",
+  "n": 6997,
+  "score": 0.0,
+  "pred": "1753",
+  "answers": [
+   "13 March 1753"
+  ],
+  "time": 4.849697589874268,
+  "ratio": 15.682091613451526
+ },
+ {
+  "id": "fe8275738f337cc423752bea9b254da45cecdf2559f38352",
+  "task": "musique",
+  "n": 15717,
+  "score": 1.0,
+  "pred": "Denver, Colorado",
+  "answers": [
+   "Denver",
+   "Denver, Colorado"
+  ],
+  "time": 9.988487958908081,
+  "ratio": 16.11362682262443
+ },
+ {
+  "id": "31c5f574ec43360f5a60fcf17441ce6267560dd577f8f5af",
+  "task": "multifieldqa_zh",
+  "n": 4604,
+  "score": 0.0,
+  "pred": "21479元",
+  "answers": [
+   "21479元。"
+  ],
+  "time": 4.059272050857544,
+  "ratio": 15.60245289168174
+ },
+ {
+  "id": "a69eb1cde291c2dfaf05bd095fc5dd39cf5171398ed4efb1",
+  "task": "repobench-p",
+  "n": 4746,
+  "score": 0.0,
+  "pred": "It looks like you're working on a complex Android application that involves database operations, data models, and UI components. You've provided a large portion of the code, and it seems like you're at the point where you're trying to complete the implementation of a class that's likely part of a main activity or fragment.\n\n",
+  "answers": [
+   "            subcategoryFilter.setVisibility(presenter.getProduceData().getCategory().equals(Constants.VEGETABLE) ? VISIBLE : GONE);"
+  ],
+  "time": 62.62565803527832,
+  "ratio": 14.269149025125099
+ },
+ {
+  "id": "b16c38bf627891a3bf60ee57f9f3c2f5730f4ea3a0f44b0e",
+  "task": "multifieldqa_en",
+  "n": 8964,
+  "score": 0.0,
+  "pred": "power-law distribution",
+  "answers": [
+   "Power-law functions."
+  ],
+  "time": 5.739690065383911,
+  "ratio": 16.11686097173486
+ },
+ {
+  "id": "a6005b1ac2dec9c661b1dec2b0d4e27939a56dff3d049992",
+  "task": "musique",
+  "n": 12963,
+  "score": 0.0,
+  "pred": "the Tony Award for Best Actor",
+  "answers": [
+   "for Best Performance by a Leading Actress in a Play in Ondine",
+   "leading role",
+   "star",
+   "leading actress",
+   "lead"
+  ],
+  "time": 8.281026601791382,
+  "ratio": 15.933391633531217
+ },
+ {
+  "id": "591249c5522d87dcf4eeb6e1fc35bbf56a2290d23c83544d",
+  "task": "qasper",
+  "n": 5120,
+  "score": 0.0,
+  "pred": "eight publicly available biomedical NER tasks",
+  "answers": [
+   "BC5CDR-disease, NCBI-disease, BC5CDR-chem, BC4CHEMD, BC2GM, JNLPBA, LINNAEUS, Species-800",
+   "BC5CDR-disease, NCBI-disease, BC5CDR-chem, BC4CHEMD, BC2GM, JNLPBA, LINNAEUS, Species-800"
+  ],
+  "time": 6.069610118865967,
+  "ratio": 15.101940008164922
+ },
+ {
+  "id": "430d3be5c7562e4fb48c4aca077343768c468ca3577aebe0",
+  "task": "multifieldqa_zh",
+  "n": 7583,
+  "score": 0.0,
+  "pred": "科学发展观",
+  "answers": [
+   "报告强调要坚持科学发展观。"
+  ],
+  "time": 4.505444288253784,
+  "ratio": 15.85865304249216
+ },
+ {
+  "id": "f451b3e14cd86fe58243acb14ed5a8922ea50f1696c1552c",
+  "task": "vcsum",
+  "n": 9402,
+  "score": 0.0,
+  "pred": "**会议总结：**\n\n本次医药行业圆桌论坛围绕医药行业的投资机会与挑战展开深入探讨，多位资深投资经理和行业专家从不同角度分析了医药行业的现状、未来趋势及投资策略。会议内容主要涵盖以下几个方面：\n\n1. **医药行业的现状与挑战**：医药行业作为A股中长期表现优异的板块，近年来经历了大幅调整，部分公司估值偏高，政策影响显著。同时，行业内部存在结构性分化，部分细分领域如创新药、CRO、医疗器械等表现突出，而部分传统仿制药和高耗材企业则面临较大压力。\n\n2. **医药行业的投资机会**：多位嘉宾认为，尽管当前医药行业面临一定风险，但长期来看仍具有巨大投资价值。特别是创新药、创新医疗器械、消费类医药（如二类疫苗、医美、眼科和口腔耗材等）等领域，未来增长空间广阔，具备长期投资潜力。\n\n3. **政策与市场的影响**：医保控费、集采等政策对医药行业产生深远影响，但同时也为优质企业提供了估值修复的机会。部分企业因政策调整被低估，成为投资的“价值洼地”。\n\n4. **一二级市场的联动**：李秋实指出，随着创新药企业逐步上市，一二级市场界限逐渐模糊，投资机会增多，投资策略也需更加注重产业链整合与价值创造。\n\n5. **投资策略与风险控制**：嘉宾普遍强调，医药行业投资需注重深度研究，关注企业核心竞争力、长期增长潜力及政策影响。同时，应避免盲目追高，注重估值合理性和风险控制，尤其是在创新药领域，需关注研发成功率与市场推广能力。\n\n6. **未来展望**：多位嘉宾认为，医药行业仍将是未来十年的重要投资领域，尤其是创新药和消费类医药，未来有望成为推动行业增长的核心动力。同时，随着人口老龄化、健康意识提升，医药行业将持续受益。\n\n综上所述，本次论坛为投资者提供了对医药行业深入理解的机会，强调了在政策波动与市场调整中把握结构性机会的重要性，也为未来医药投资提供了多维度的参考与启示。",
+  "answers": [
+   "医药行业不仅是一个非常好的长期投资行业，而且机会远大于风险，因为价值方面的连动，所以一二级市场的界限也变得模糊，想要避免创新药行业投资踩雷，首先要用深度研究、分散投资、来降低风险，还可以买海外的指数基金，在细分行业像第三方实验室、双抗、ADC、小分子靶点，创新药和创新械，以及消费领域的二类疫苗和口腔及眼科的消费品耗材方面都有投资价值。"
+  ],
+  "time": 27.77039647102356,
+  "ratio": 16.510521151073696
+ },
+ {
+  "id": "ed2f9dae770b8bee6ab8f7b9f5155b1e32c1bad1552c679f",
+  "task": "samsum",
+  "n": 14943,
+  "score": 0.0,
+  "pred": "Regina gave a presentation to three people, and the feedback was positive. Milena comments that a small, interested audience is better than a large, uninterested one.",
+  "answers": [
+   "Kate, Milena and Regina's presentation went well. Three people came to listen to them."
+  ],
+  "time": 13.89110779762268,
+  "ratio": 15.823799925426663
+ },
+ {
+  "id": "e92afc1ff29961bc4eba976e990a40abe21bbe90c86c44df",
+  "task": "passage_count",
+  "n": 9285,
+  "score": 0.0,
+  "pred": "The task is to determine how many **unique paragraphs** there are after removing duplicates from the given list of 19 paragraphs.\n\n### Step-by-step Analysis:\n\n",
+  "answers": [
+   "10"
+  ],
+  "time": 7.334170341491699,
+  "ratio": 15.960756046105756
+ },
+ {
+  "id": "a9f6a7314fe1487061a12f8c1f82c5214e7855c9196fe58a",
+  "task": "dureader",
+  "n": 10256,
+  "score": 0.0,
+  "pred": "鳄鱼流泪是一种自然的生理现象，其主要目的是为了排泄体内多余的盐分。由于鳄鱼的肾功能不完善，无法通过肾脏有效排泄盐分，同时它们也不能通过出汗来排盐。因此，鳄鱼进化出一种特殊的盐腺，通过这个盐腺，它们能够将血液中的多余盐分分离出来，并通过导管排出体外。由于导管开口在眼睛附近，这些盐分在排出时看起来就像是鳄鱼在流泪一样。因此，鳄鱼的“眼泪”实际上是高盐分的液体，而不是真正的眼泪。",
+  "answers": [
+   "它们流泪的目的是在排泄体内多余的盐分。"
+  ],
+  "time": 11.76244854927063,
+  "ratio": 15.045567929899102
+ },
+ {
+  "id": "eb21bd05c76ca2311382f8e825791447d89404c643025695",
+  "task": "gov_report",
+  "n": 10625,
+  "score": 0.0,
+  "pred": "**Summary of the U.S. Fourth National Climate Assessment and Carbon Tax Considerations**\n\nThe U.S. Fourth National Climate Assessment, released in 2018, highlights the increasing impacts of climate change in the United States and underscores the need for action to mitigate future risks. The report emphasizes that the severity of these impacts will depend largely on the actions taken to reduce greenhouse gas (GHG) emissions and adapt to the changes that are already occurring. While international and sub-national efforts to reduce emissions are underway, there is significant debate among federal policymakers regarding the appropriate response to climate change.\n\nA key policy consideration is the potential implementation of a carbon tax or GHG emissions fee. This approach would involve placing a price on carbon emissions or the inputs that generate them, such as fossil fuels. The goal of a carbon tax is to increase the relative cost of carbon-intensive energy sources, thereby encouraging the adoption of cleaner technologies, energy efficiency improvements, and shifts toward less carbon-intensive alternatives.\n\nThe report outlines several key design considerations for a carbon tax, including the point of taxation, the rate of taxation, and the inclusion of border carbon adjustments to address concerns about competitiveness and emissions leakage. The tax could be applied at various stages of the fossil fuel supply chain, from upstream production to midstream refining, with the potential to leverage existing administrative frameworks for federal excise taxes.\n\nThe economic and social impacts of a carbon tax are significant. While the tax could lead to reduced GHG emissions and promote innovation in clean energy, it may also result in higher energy prices and economic challenges for certain industries, particularly those that are \"emission-intensive, trade-exposed.\" These industries may face reduced competitiveness if the U.S. implements a carbon tax without corresponding measures in other countries. To address these concerns, the report suggests the possibility of border carbon adjustments or industry-specific rebates.\n\nThe distribution of carbon tax revenues is another critical issue. Policymakers must decide whether to use the revenue for deficit reduction, tax cuts, or other public goods, such as energy efficiency programs, climate adaptation, or technological development. Economic analyses suggest that using carbon tax revenues to reduce distortionary taxes, such as payroll or corporate income taxes, could yield significant economic benefits. However, the distributional impacts of a carbon tax are a concern, particularly for low-income households, which may face a regressive burden due to higher energy costs.\n\nThe report also highlights the uncertainty surrounding the economic impacts of a carbon tax, with estimates of GDP effects varying depending on the tax rate, scope, and revenue use. While",
+  "answers": [
+   "The U.S. Fourth National Climate Assessment, released in 2018, concluded that \"the impacts of global climate change are already being felt in the United States and are projected to intensify in the future—but the severity of future impacts will depend largely on actions taken to reduce greenhouse gas [GHG] emissions and to adapt to the changes that will occur.\" Members of Congress and stakeholders articulate a wide range of perspectives over what to do, if anything, about GHG emissions, future climate change, and related impacts. If Congress were to consider establishing a program to reduce GHG emissions, one option would be to attach a price to GHG emissions with a carbon tax or GHG emissions fee. In the 115th Congress, Members introduced nine bills to establish a carbon tax or emissions fee program. However, many Members have expressed their opposition to such an approach. In particular, in the 115th Congress, the House passed a resolution \"expressing the sense of Congress that a carbon tax would be detrimental to the United States economy.\" Multiple economic studies have estimated the emission reductions that particular carbon tax would achieve. For example, a 2018 study analyzed various impacts of four carbon tax rate scenarios: a $25/metric ton of CO2 and $50/metric ton of CO2 carbon tax, increasing annually by 1% and 5%. The study concluded that each of the scenarios would likely achieve the U.S. GHG emission reduction target pledged under the international Paris Agreement (at least in terms of CO2 emissions). A carbon tax system would generate a new revenue stream, the magnitude of which would depend on the scope and rate of the tax, among other factors. In 2018, the Congressional Budget Office (CBO) estimated that a $25/metric ton carbon tax would yield approximately $100 billion in its first year. CBO projected that federal revenue would total $3.5 trillion in FY2019. Policymakers would face challenging decisions regarding the distribution of the new carbon tax revenues. Congress could apply revenues to support a range of policy objectives but would encounter trade-offs among the objectives. The central trade-offs involve minimizing economy-wide costs, lessening the costs borne by specific groups—particularly low-income households and displaced workers in certain industries (e.g., coal mining)—and supporting other policy objectives. A primary argument against a carbon tax regards it potential economy-wide impacts, often measured as impacts to the U.S. gross domestic product (GDP). Some may argue that projected impacts should be compared with the climate benefits achieved from the program as well as the estimated costs of taking no action. The potential impacts would depend on a number of factors, including the program's magnitude and design and, most importantly, the use of carbon tax revenues. In general, economic literature finds that some of the revenue applications would reduce the economy-wide costs from a carbon tax but may not eliminate them entirely. In addition, some studies cite particular economic modeling scenarios in which certain carbon tax revenue applications produce a net increase in GDP compared to a baseline scenario. These scenarios involve using carbon tax revenues to offset reductions in other tax rates (e.g., corporate income or payroll taxes). Although economic models generally indicate that these particular revenue applications would yield the greatest benefit to the economy overall, the models also find that lower-income households would likely face a disproportionate impact under such an approach. As lower-income households spend a greater proportion of their income on energy needs (electricity, gasoline), these households are expected to experience disproportionate impacts from a carbon tax if revenues were not recycled back to them in some fashion (e.g., lump-sum distribution). A price on GHG emissions could create a competitive disadvantage for some industries, particularly \"emission-intensive, trade-exposed industries.\" Policymakers have several options to address this concern, including establishing a \"border carbon adjustment\" program, which would levy a fee on imports from countries without comparable GHG reduction programs. Alternatively, policymakers could allocate (indefinitely or for a period of time) some of the carbon tax revenues to selected industry sectors or businesses. Relatedly, a carbon tax system is projected to disproportionately impact fossil fuel industries, particularly coal, and the communities that rely on their employment. To alleviate these impacts, policymakers may consider using some of the revenue to provide transition assistance to employees or affected communities."
+  ],
+  "time": 34.585834980010986,
+  "ratio": 16.256270171507115
+ },
+ {
+  "id": "569808d9d65b3e6d8d7ea00c4e77009acf10a517466532dd",
+  "task": "trec",
+  "n": 10605,
+  "score": 1.0,
+  "pred": "The question you provided is:\n\n**\"When was Rosa Parks born?\"**\n\n### Type of Question:\n**Date**\n\n### Explanation:\nThis question is asking for a specific **date** (the year of birth), which is a temporal fact. It is not asking for a definition, a person, a group, a location",
+  "answers": [
+   "Date"
+  ],
+  "time": 8.19711685180664,
+  "ratio": 15.994988375493753
+ },
+ {
+  "id": "464f89d5c7bce539575f56018a404625af0a69fb44dd02cf",
+  "task": "multifieldqa_zh",
+  "n": 9962,
+  "score": 0.0,
+  "pred": "松本零士",
+  "answers": [
+   "《银河铁道999》是由松本零士创作的作品。"
+  ],
+  "time": 5.969611406326294,
+  "ratio": 15.603099650887078
+ },
+ {
+  "id": "6a2ea7cf0cb92105de41e322db410d220312ab98ce2919eb",
+  "task": "qmsum",
+  "n": 12775,
+  "score": 0.0,
+  "pred": "The loss of EU funding due to Brexit has had a significant impact on Welsh universities, particularly in terms of research funding and the ability to compete for UK-wide and international research grants. To address this, the Reid review recommended strategies to mitigate the impact, including increased investment in Welsh research, better embedding Welsh institutions in UK research networks, and improving the ability of Welsh universities to access funding from organizations like UK Research and Innovation (UKRI). Solutions include allocating additional funds for research, enhancing collaboration with UK research bodies, and improving the capacity of Welsh universities to compete for competitive research funding.",
+  "answers": [
+   "Dr David Blaney suggested that the main challenge was finding the money. Although there was an additional £6.6 million allocated for research very recently by the Government, that was not sustainable and certainly not enough. Also, the Welsh government had recently issued their own vision for research and innovation and more investment in the Welsh research base would make the Welsh universities be more competitive in accessing funding at a UK level."
+  ],
+  "time": 15.236212730407715,
+  "ratio": 16.449660865480503
+ },
+ {
+  "id": "875f0d58563e09541c15ee0d2c54e83e71188b16b16e0f5a",
+  "task": "vcsum",
+  "n": 4746,
+  "score": 0.0,
+  "pred": "**会议总结：**\n\n本次会议围绕当前市场环境下的投资机会与策略展开深入探讨，主要聚焦于通货膨胀应对、资产配置、期货与股票市场分析以及国际局势对投资的影响等方面。会议由贯通期货主办，联合境内外机构共同举办，旨在为投资者提供专业、系统的市场洞察与投资建议。\n\n首先，张总从通胀预期出发，分析了当前全球通胀形势，指出美国通胀水平的上升及美联储政策的不确定性对市场的影响。他提出，投资者可通过黄金、大宗商品、房地产及特定股票等资产类别来抵御通胀风险，并强调了期货市场在通胀背景下的投资价值。\n\n随后，杨先生从财政与货币政策角度分析了当前美国经济形势，指出虽然通胀问题受到关注，但美联储仍保持相对稳定，同时强调了全球局势，尤其是中东冲突对市场情绪和大宗商品价格的影响。\n\n林先生则聚焦于杠杆ETF与反向ETF的投资策略，提醒投资者注意其高风险特性，建议投资者在充分了解产品机制后谨慎操作，并指出科技股在当前市场环境下的投资潜力。\n\n会议还涉及国际热点问题，如巴以冲突对全球市场的影响，杨先生指出冲突升级可能引发地缘政治风险，进而影响油价、股市及全球经济。\n\n最后，张总分享了贯通期货在国际业务方面的规划，强调通过与境外机构合作，为客户提供更全面的资产配置方案，提升投资体验与收益能力。\n\n总体而言，本次会议内容丰富、观点多元，为投资者提供了多维度的市场分析与投资策略建议，有助于提升其在复杂市场环境中的应对能力。",
+  "answers": [
+   "通货膨胀需要观察通胀预期，投资者可以通过购买黄金股票、大宗商品的期货和股票、房地产、重资产轻现金的股票等方式购置资产，目前财政政策有很多新发展，货币政策没有新变化，但是美联储失业率和整体经济增长也值得关注，杠杆反向操作目标的杠杆倍数按天计算，长期持有杠杆产品需要了解复合效应和股市，从长远来看创新性科技股票是未来的投资机会，美国一直在介入巴以冲突，不过冲突扩大比较困难，需要持续关注，同时贯通期货和国际交易所有很好的合作，疫情期间主要是线上的研讨会活动，在国际业务中下一步可能会关注投资市场、大宗商品和农产品的投资工具，并和惯例金融集团、港交所、其他的交易所、境外机构紧密合作。"
+  ],
+  "time": 15.751501560211182,
+  "ratio": 16.14053428244182
+ },
+ {
+  "id": "b93cdb70f28fb1e103681a4b3bd5fdf26d3434411df67bbe",
+  "task": "multi_news",
+  "n": 6065,
+  "score": 0.0,
+  "pred": "**Summary of News:**\n\nWilbur Ross, the U.S. Secretary of Commerce, has been at the center of controversy due to discrepancies in his reported net worth and allegations of misleading financial disclosures. Forbes initially listed Ross at $2.9 billion in 2017, but after examining his financial disclosures, the magazine concluded that Ross had exaggerated his wealth, claiming he had transferred over $2 billion into trusts to avoid disclosure. Ross denied these claims, asserting that the assets were not subject to federal reporting, and even suggested that the transfer occurred between the 2016 election and his nomination to the Cabinet. However, the Department of Commerce later denied the existence of such a transfer, and Ross himself was the source of the claim.\n\nThe controversy surrounding Ross is not new. Forbes has long questioned the accuracy of his net worth, which has been inflated over the years. Ross has been accused of misleading investors, colleagues, and the public, with former employees reporting that he exaggerated his wealth and engaged in deceptive practices that led to legal and financial consequences for his firm, WL Ross & Co. These practices included misrepresenting the value of his firm’s assets, leading to regulatory fines and lawsuits.\n\nRoss’s career has been marked by a pattern of self-promotion and financial maneuvering. He rose to prominence in the 1990s as a bankruptcy negotiator and later built a successful private equity firm, which he sold to Invesco in 2006. Despite his financial success, his net worth was never as high as he claimed, and Forbes has consistently underestimated his actual wealth. His reputation for exaggeration and manipulation has been well-documented by former colleagues and investors.\n\nIn 2016, Ross was appointed as Secretary of Commerce by President Donald Trump, who defended the appointment by stating that he preferred appointing wealthy individuals to key positions, arguing that they were better equipped to drive economic growth. Trump highlighted Ross’s wealth and experience, despite the controversy surrounding his financial disclosures. This appointment was part of a broader trend in Trump’s administration, which included appointing several billionaires to high-profile roles, making it the wealthiest administration in U.S. history.\n\nThe controversy surrounding Ross has raised questions about transparency, ethics, and the potential for conflicts of interest in government. His financial disclosures have been scrutinized, and his past behavior has cast doubt on his integrity. Despite these concerns, Ross has continued to hold his position, and the administration has largely defended his appointment, emphasizing his business acumen and economic expertise",
+  "answers": [
+   "Earlier this year, President Trump noted \"I just don't want a poor person\" in charge of economic posts in his administration, then touted Commerce Secretary Wilbur Ross as \"a very rich person\" who was up to the task. But just how rich Ross really is is now up in the air, Forbes reports, noting it's yanked Ross off its billionaires list after a one-month probe revealed that $2 billion or so or Ross' alleged fortune \"never existed,\" and that Ross had engaged in an \"apparent sequence of fibs, exaggerations, omissions, fabrications, and whoppers\" with the magazine going back 13 years. The discovery came when Ross, 79, contacted Forbes in October to refute his ranking: Last year he was listed with a net worth of $2.9 billion on the Forbes 400; he claimed he was worth closer to $3.7 billion. Then Forbes talked with 10 of Ross' ex-employees at his private equity firm, who noted a \"penchant for misleading\" that affected fellow workers and investors and spurred big fines, suits, and refunds to backers. \"Wilbur doesn't have an issue with bending the truth,\" one longtime colleague says, while another is more blunt: \"He's lied to a lot of people.\" The magazine delves into Ross' back story, including how, when he first made the Forbes billionaires list in 2004 with a net worth of $1 billion, \"everyone that I knew that worked with Wilbur knew it wasn't true,\" per a former colleague. When Forbes told Ross he was being removed from its billionaires club, Ross retorted the magazine wasn't counting family trusts that he wasn't obligated to inform the feds about—in the amount of \"more than $2 billion,\" assets Ross said he put into the trusts sometime \"between the election and [my] nomination.\" When Forbes asked to see a paper trail proving that, Ross cited \"privacy issues\"—and the magazine lays out other problems with Ross' story on the supposed $2 billion transfer. Read the in-depth findings here."
+  ],
+  "time": 25.72303032875061,
+  "ratio": 15.461949708070154
+ },
+ {
+  "id": "6c46adce88e2967d7f47b60afd409758f2fd778d1fdd6453",
+  "task": "multi_news",
+  "n": 5941,
+  "score": 0.0,
+  "pred": "**Summary of News Articles:**\n\nThe news articles collectively present a detailed look at the issue of missing persons in Humboldt County, California, with a particular focus on the case of Rebekah (Bekah) Martinez, a 22-year-old woman who was reported missing in November 2017 but was later identified as a contestant on the reality TV show *The Bachelor*. Her case highlights the complexities of missing persons reporting in Humboldt County, which has the highest per-capita rate of missing persons in California.\n\nRebekah Martinez was reported missing by her mother, who believed she had gone to work on a marijuana farm. However, Martinez was found to be on *The Bachelor*, where she gained attention for her age difference with the lead, Arie Luyendyk Jr. Her case was initially listed on the California Department of Justice’s missing persons website, but after her identity was confirmed, she was removed from the list. Martinez had previously posted on social media about her missing status, humorously referring to the photo used in the missing persons report as “The Worst Drivers License Photo Of All Time.”\n\nThe articles also delve into the broader context of missing persons in Humboldt County, referring to the “Humboldt 35”—the 35 individuals currently listed as missing on the California Attorney General’s website. These individuals range in age and include both adults and children. The county’s high rate of missing persons reports is attributed to a combination of factors, including the presence of the cannabis industry, which attracts people from across the country, and the county’s permissive standards for filing missing persons reports. Many of these cases are resolved quickly, with individuals reappearing or being found, but some remain unresolved, particularly those involving the mentally ill, the homeless, or those who have gone off the grid.\n\nThe articles also highlight the challenges faced by law enforcement in tracking down missing persons, especially in remote areas where communication is limited. The case of Jeff Joseph, a dispensary owner who disappeared in 2014, illustrates the difficulties families face in seeking justice when the local authorities are unresponsive or uncooperative. His case remains unsolved, and his family has had to take an active role in the search.\n\nAdditionally, the articles mention the case of the Stuart family, who disappeared in 1977, and the ongoing investigation into the mysterious disappearance of Karen Mitchell in 1997. These cases, along with others, underscore the long-standing issue of missing persons in Humboldt",
+  "answers": [
+   "It turns out missing people are pretty easy to find when they appear every week in your living room. The San Francisco Chronicle reports a 22-year-old woman reported missing in November in California was found this week—because she's a current contestant on The Bachelor. The strange story started when Bekah Martinez's mom reported her missing to the Humboldt County Sheriff's Office on Nov. 18. According to BuzzFeed, Martinez's mom said her daughter had gone to the area to work on a marijuana farm and she hadn't heard from her in a week. The Sheriff's Office was unable to find Martinez or contact anyone who might know her, so Martinez was added to the California Department of Justice's list of missing people. That list was the basis for a story in the North Coast Journal about the high number of missing people in Humboldt County. The newspaper shared the story Thursday on Facebook and asked readers if they recognized any of the missing people. Amy O'Brien did. \"I was like wait a minute, she looks so familiar,\" O'Brien tells the Chronicle. \"I instantly thought of The Bachelor.\" The Journal informed the sheriff's office, which contacted Martinez and removed her from the list. \"MOM. how many times do I have to tell you I don’t get cell service on The Bachelor??,\" Martinez tweeted after learning she was a missing person. The Bachelor started filming in September, and it's unclear if Martinez was still filming when she was reported missing. She tweets \"the scariest thing\" about being a missing person \"is that my efforts to conceal The Worst Drivers License Photo Of All Time have been thwarted\""
+  ],
+  "time": 25.487318515777588,
+  "ratio": 15.689503619066524
+ },
+ {
+  "id": "3ffd770618500268d97a2a6b829fc9c4df122a893d26c98c",
+  "task": "multifieldqa_zh",
+  "n": 7100,
+  "score": 1.0,
+  "pred": "每日一次，每次一片，建议餐后服用。",
+  "answers": [
+   "每日一次，每次一片，建议餐后服用。"
+  ],
+  "time": 4.7158637046813965,
+  "ratio": 15.283932165603435
+ },
+ {
+  "id": "89f6836d9c737da4f726b2b596a49393db7aa758b2c39532",
+  "task": "triviaqa",
+  "n": 14726,
+  "score": 0.09,
+  "pred": "Martin Luther King, Jr.",
+  "answers": [
+   "MARTIN LUTHER KING",
+   "The Reverend Doctor Martin Luther King, Junior",
+   "Martin Luther King,Jr.",
+   "MLK Jr.",
+   "Luther king jr",
+   "Rev. Martin Luther King, Jr.",
+   "Michael luther king, jr.",
+   "M. L. K., Junior",
+   "Dr. Martin Luther King, Jr.",
+   "M L K Jr",
+   "Michael King II",
+   "Mlkj",
+   "M.L.K.",
+   "M. L. K.",
+   "M.L.K., Junior",
+   "Martin Luther, Jr. King",
+   "Martin Luther King Jr",
+   "King, Martin Luther, Jr.",
+   "Rev. Dr. Martin Luther King, Jr.",
+   "Martin Luther King",
+   "Michael King, Jr.",
+   "M L K, Jr.",
+   "Dr.martin luther king jr.",
+   "M.L.K., Jr",
+   "M. L. K., Jr",
+   "Rev. Dr. Martin Luther King, Jr",
+   "Martin Luther King, Jr",
+   "Rev. Dr. Martin Luther King Jr.",
+   "Martin Luther King, Junior",
+   "Dr King",
+   "Dr Martin Luther King",
+   "M.L.K.,Jr.",
+   "DMLKJ",
+   "M L K Jr.",
+   "Martin Luther King Junior",
+   "M. L. King",
+   "M.L.K. Jr.",
+   "M. L. K. Jr.",
+   "Why Jesus Called A Man A Fool",
+   "Biography of Martin Luther King",
+   "MLK,Jr.",
+   "Martin Luther-King",
+   "Martin Luther King Jr.",
+   "Kingian",
+   "M. L. K. Junior",
+   "M.L.K. Junior",
+   "Rev. Martin Luther King Jr.",
+   "Dr. Martin L. King",
+   "Doctor Martin Luther King",
+   "Dr. King",
+   "Martin King, Jr.",
+   "Martain Luther King",
+   "M.L.K.,Jr",
+   "Martin Luther King, Jr.",
+   "Martin Luther King, Jr,",
+   "M L K, Junior",
+   "MLK,Jr",
+   "Doctor King",
+   "Martin luther king",
+   "Dr. Martin Luther King Jr.",
+   "Martin Luther King, jr.",
+   "Martin L. King",
+   "MLK, Jr.",
+   "Doctor Martin Luther King, Jr.",
+   "M L K, Jr",
+   "Martin L. King Jr.",
+   "Mlk",
+   "Martin Luther King, jr",
+   "M L K Junior",
+   "Martin luther ling",
+   "MLK, Junior",
+   "M L K",
+   "Why Jesus Called Man a Fool",
+   "Rev. Dr. Martin Luther King Jr",
+   "MLK, Jr",
+   "Mlk Jr.",
+   "M. L. K., Jr.",
+   "M.L.K., Jr.",
+   "The Reverend Dr. Martin Luther King, Jr.",
+   "Reverend Martin Luther King Jr.",
+   "Reverend Martin Luther King, Jr.",
+   "Martin Luther King,Jr",
+   "Martin Luther King II",
+   "Reverend Martin Luther King, Jr",
+   "Dr. Martin Luther King",
+   "Mlk jr",
+   "Martin Luther king",
+   "MLK",
+   "Luther King",
+   "Reverend King",
+   "Martin luthur king jr",
+   "Martin Luther King Jr. (redirects)",
+   "Martin luther king changes the world",
+   "MLK Jr",
+   "Mlk junior",
+   "Mlk jr.",
+   "Dr. Martin Luther King, Jr",
+   "M.L.K. Jr",
+   "M. L. K. Jr",
+   "Martin luther king jr"
+  ],
+  "time": 46.21123719215393,
+  "ratio": 15.738346717428215
+ },
+ {
+  "id": "fbb0e563daaf7c8f9a5a96c034adce6168574685885c208e",
+  "task": "passage_retrieval_zh",
+  "n": 4434,
+  "score": 1.0,
+  "pred": "段落30",
+  "answers": [
+   "段落30"
+  ],
+  "time": 7.589462757110596,
+  "ratio": 14.924593129467954
+ },
+ {
+  "id": "dd771b6e98a15ceb55e41e4c6e948e1ab1248d51111fb5c1",
+  "task": "qasper",
+  "n": 5901,
+  "score": 0.0,
+  "pred": "Penn Treebank and Wall Street Journal (WSJ) corpus",
+  "answers": [
+   " Wall Street Journal (WSJ) portion of the Penn Treebank",
+   "Unanswerable"
+  ],
+  "time": 6.537075757980347,
+  "ratio": 16.039743653244862
+ }
+]

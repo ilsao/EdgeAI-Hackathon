@@ -1,0 +1,1291 @@
+[
+ {
+  "id": "aea9522fd0bc34379944ded926003b0570fe34095eed5764",
+  "task": "passage_retrieval_en",
+  "n": 13642,
+  "score": 1.0,
+  "pred": "The answer is: Paragraph 30",
+  "answers": [
+   "Paragraph 30"
+  ],
+  "time": 20.83343005180359,
+  "ratio": 1.0
+ },
+ {
+  "id": "46cbb91f855819d2efe512e789fdd8b396e01410b16a2362",
+  "task": "samsum",
+  "n": 11534,
+  "score": 0.0,
+  "pred": "Alexa confessed to asking Ethan to insult Hunter out of jealousy. She apologized and said they would talk about it the next day.",
+  "answers": [
+   "Alexa asked Ethan to insult Hunter out of jealousy."
+  ],
+  "time": 10.025590896606445,
+  "ratio": 1.0
+ },
+ {
+  "id": "bf8ee342564ae21a17b169023f83a20220a63198827a0232",
+  "task": "hotpotqa",
+  "n": 14597,
+  "score": 1.0,
+  "pred": "Babylon",
+  "answers": [
+   "Babylon"
+  ],
+  "time": 8.03876519203186,
+  "ratio": 1.0
+ },
+ {
+  "id": "762bbae0f96b627fae55e27766fb628fbd4056a696eef0e8",
+  "task": "triviaqa",
+  "n": 9285,
+  "score": 0.06666666666666667,
+  "pred": "Gene Vincent",
+  "answers": [
+   "Gene Vincent & the Blue Caps",
+   "Blue-caps",
+   "Eugene Craddock",
+   "Say Mama",
+   "Vincent Eugene Craddock",
+   "Blue Caps",
+   "Bluecaps",
+   "Gene Vincent and the Bluecaps",
+   "Blue caps",
+   "Gene Vincent",
+   "Gene Vincent & His Blue Caps",
+   "Gene Vincent and the Blue Caps",
+   "Blue-cap",
+   "Vincent Craddock",
+   "The Blue Caps"
+  ],
+  "time": 21.218917846679688,
+  "ratio": 1.0
+ },
+ {
+  "id": "4e79b0e55e463d6c664a2a8b867ab34513b278c40bf9da27",
+  "task": "passage_retrieval_en",
+  "n": 13659,
+  "score": 1.0,
+  "pred": "Paragraph 4",
+  "answers": [
+   "Paragraph 4"
+  ],
+  "time": 15.06037187576294,
+  "ratio": 1.0
+ },
+ {
+  "id": "d0f71889df9e30e798986b675ac723e1bf73ddff28a5e147",
+  "task": "multifieldqa_zh",
+  "n": 5673,
+  "score": 0.0,
+  "pred": "4.6万户",
+  "answers": [
+   "4.6万户。"
+  ],
+  "time": 3.5944082736968994,
+  "ratio": 1.0
+ },
+ {
+  "id": "c8c4c4059667ba3b5a8923e02210eaef195848d393bc3655",
+  "task": "passage_retrieval_en",
+  "n": 12852,
+  "score": 1.0,
+  "pred": "The answer is: Paragraph 22",
+  "answers": [
+   "Paragraph 22"
+  ],
+  "time": 20.7935848236084,
+  "ratio": 1.0
+ },
+ {
+  "id": "17cb34da8ac4cba50c3cd902f4bb130d217b32fbce400737",
+  "task": "lcc",
+  "n": 4929,
+  "score": 1.0,
+  "pred": "Here is the **completed** code for the `GridBaseWin` class, including the missing lines and ensuring the class is fully functional and consistent with the rest of the code:\n\n```csharp\n            set { this.Enabled = value; }\n        }\n\n        /// <summary>\n        /// Deletes the selected business object(s",
+  "answers": [
+   "            set { this.Enabled = value; }"
+  ],
+  "time": 4.119515895843506,
+  "ratio": 1.0
+ },
+ {
+  "id": "259c17d6e4a5e4c74669836fec3c6de0730bf65e67e6d988",
+  "task": "2wikimqa",
+  "n": 6601,
+  "score": 0.0,
+  "pred": "Michael Sorvino",
+  "answers": [
+   "Mira Sorvino"
+  ],
+  "time": 3.7813217639923096,
+  "ratio": 1.0
+ },
+ {
+  "id": "d28282eded860607e75bed90ce7af09e05042b3142190e9c",
+  "task": "passage_count",
+  "n": 12170,
+  "score": 0.0,
+  "pred": "To determine the number of unique paragraphs, we need to identify which paragraphs are duplicates of each other. A duplicate paragraph is one that is identical in content to another",
+  "answers": [
+   "7"
+  ],
+  "time": 7.811859607696533,
+  "ratio": 1.0
+ },
+ {
+  "id": "18646800bab12fff72981cac843c72cecf0ff3bcff5e9a19",
+  "task": "dureader",
+  "n": 11728,
+  "score": 0.0,
+  "pred": "合欢皮的功效与作用主要包括以下几个方面：\n\n1. **安神解郁**：合欢皮具有安神解郁的作用，可用于治疗虚烦不安、忧郁忿怒、健忘失眠等症。它能够帮助缓解因情志不遂、忧郁而引起的失眠和心神不宁。\n\n2. **活血消肿**：合欢皮具有活血、消肿、止痛的功效，可用于治疗肺脓肿咳吐痰浊、跌打损伤等。在治疗肺脓肿时，常与芦根、公英、桃仁、薏苡仁、冬",
+  "answers": [
+   "一、活血消肿的功效，合欢皮具有活血、消肿、止痛的功效，用于肺脓肿咳吐痰浊，也可用于跌打损伤。用于肺脓肿咳吐痰浊，可用合欢皮与芦根、公英、桃仁、薏苡仁、冬瓜仁等同用；用于跌打损伤，可用合欢皮与当归、赤芍、川芎、桃仁等同用；二、安神解郁的功效，合欢皮具用于安神解郁的作用，可用于虚烦不安、忧郁忿怒、健忘失眠等的治疗，具有很好的疗效；三、抗生育的作用，合欢皮具有抗生育的功能。合欢皮水提物具有显著的抗生育作用。合欢皮皂苷皮下注射有显著的抗着床作用，能减少大鼠妊娠数和正常胚胎数，大鼠妊娠后4-6日也有显著的抗早孕作用。已孕大鼠羊膜腔内给药，可使胎仔萎缩，而终止妊娠；四、抗肿瘤功能，合欢皮具有一定的抗肿瘤作用，合欢皮多糖对小鼠移植性肿瘤s180有显著的抑制作用；五、镇静的作用，合欢皮具有镇静的功效，合欢皮能显著抑制小鼠自发活动，呈现镇静催眠作用；六、抗过敏作用，合欢皮具有抗过敏的功效。合欢皮水煎剂大鼠灌胃能抑制腹膜肥大细胞脱颗粒，明显抑制抗原对大鼠的致敏过程和抗体的产生过程。"
+  ],
+  "time": 12.043967723846436,
+  "ratio": 1.0
+ },
+ {
+  "id": "0efe9b8bd5ade04ff3030e3d944b21b0ac4aa9527e17bde6",
+  "task": "musique",
+  "n": 16257,
+  "score": 1.0,
+  "pred": "1986",
+  "answers": [
+   "1986"
+  ],
+  "time": 7.814967155456543,
+  "ratio": 1.0
+ },
+ {
+  "id": "df3e5609c90d005be658424c07eb26e84a9eda20ca24742d",
+  "task": "vcsum",
+  "n": 9167,
+  "score": 0.0,
+  "pred": "**会议总结：**\n\n本次圆桌论坛围绕“开源”的核心议题展开，聚焦于开源的定义、合规使用、社区贡献以及开源对中小企业和产业发展的推动作用。会议由多位开源领域的专家、基金会代表及行业领袖共同参与，深入探讨了开源的本质、实践中的挑战与机遇，以及如何构建更加健康、可持续的开源生态系统。\n\n会议首先明确了开源的定义，强调开源不仅是一种开发模式，更是一种协作方式和理念。与会嘉宾指出，开源应具备开放性、协作性、合规性等特征，并需符合相应的许可证要求。同时，开源并非仅限于软件领域，也适用于硬件、数据和知识等多领域。\n\n在合规与使用方面，嘉宾们强调了开源合规的重要性，指出企业在使用开源软件时需遵循相关许可证要求，避免法律风险。同时，开源的使用应与创新相结合，通过合规、安全、低成本的方式推动企业技术发展。对于中小企业而言，开源不仅是降低成本的工具，更是实现创新的重要途径。\n\n此外，会议还探讨了开源社区的建设与生态发展。嘉宾们指出，开源社区应鼓励更多企业与个人参与，推动开源项目的孵化与成长。通过建立完善的机制、提供工具支持、加强人才培养，可以进一步激发开源生态的活力。同时，开源雨林计划作为推动开源生态发展的重要举措，将在促进产业协同、推动技术共享方面发挥关键作用。\n\n最后，会议呼吁各方共同努力，推动开源理念深入人心，提升企业对开源的正确认知，鼓励更多人参与到开源社区中，共同构建开放、协作、共赢的开源生态。",
+  "answers": [
+   "开源在国内外有多种定义，它既能够帮助中小企业降低成本，也能够帮助它们促进创新，但在应用过程中也会出现不合规等问题，因此企业间需要协同合作，建立开源雨林，实现互帮互助。"
+  ],
+  "time": 20.193867206573486,
+  "ratio": 1.0
+ },
+ {
+  "id": "5ea18c5a205ada5371ab2ee14b3c8e83cc57f5d2db742e30",
+  "task": "repobench-p",
+  "n": 7466,
+  "score": 0.0,
+  "pred": "Based on the code you've provided, it looks like you're working on a **PESTERCHUM**-like application, likely a **chat client** with **quirks** (custom message transformations), **themes**, **message formatting**, and **UI components** using **PyQt5**.\n\nYou've provided",
+  "answers": [
+   "            text = convertTags(serverMsg, \"ctag\")"
+  ],
+  "time": 67.5358636379242,
+  "ratio": 1.0
+ },
+ {
+  "id": "0e285d4f4c44a19ddcf2545c71b7e51ac2219b8d941a64e0",
+  "task": "multi_news",
+  "n": 7174,
+  "score": 0.0,
+  "pred": "**Summary of News: Operation Protective Edge in Gaza (July 2014)**\n\nAs of July 31, 2014, Israel's military operation in the Gaza Strip, known as Operation Protective Edge, had entered its 24th day. The Israeli government, led by Prime Minister Benjamin Netanyahu, has continued its offensive, focusing on the destruction of Hamas' tunnel network along the Gaza-Israel border. Despite international efforts to broker a ceasefire, the conflict has resulted in significant casualties and widespread destruction.\n\nThe operation has led to over 1,442 Palestinian deaths and more than 8,295 injuries, with the majority of the casualties being civilians. Over 225,000 Palestinians have been displaced, seeking shelter in UN-run schools and other facilities. The Israeli military has reported 56 soldiers killed and three civilians injured, with the death toll on the Israeli side remaining relatively low compared to the Palestinian casualties.\n\nInternational reactions have been mixed. The United Nations has condemned Israeli strikes on UN schools, calling them \"outrageous\" and \"unjustifiable.\" UN High Commissioner for Human Rights Navi Pillay accused both Israel and Hamas of committing war crimes, citing the targeting of civilian areas. The U.S. has expressed concern over the civilian toll and called for a humanitarian ceasefire, while also reaffirming its support for Israel's right to defend itself.\n\nA 72-hour ceasefire agreement was announced by U.S. Secretary of State John Kerry and UN Secretary-General Ban Ki-moon, set to begin on Friday, August 1. The ceasefire, however, does not include the withdrawal of Israeli ground forces, and negotiations are expected to take place in Cairo with Egyptian mediation. Hamas has agreed to the ceasefire, but only if it receives guarantees that the Gaza border blockade will be lifted.\n\nThe Israeli military has called up 86,000 reserve troops, with an additional 16,000 being deployed to relieve frontline forces. The operation has seen heavy fighting, including strikes on U.N. schools and civilian areas, which have drawn international condemnation. Israeli officials have stated that they will continue their mission to destroy Hamas' tunnels and infrastructure, regardless of the ceasefire efforts.\n\nThe conflict has also sparked domestic and international political tensions, with some Israeli politicians calling for a more aggressive approach to dismantle Hamas' leadership and infrastructure. Meanwhile, Palestinian President Mahmoud Abbas has declared Gaza a \"humanitarian disaster area\" and urged the international community to provide aid and protection to the",
+  "answers": [
+   "Benjamin Netanyahu today vowed to destroy Hamas' tunnels at all costs, even as Israel called up an additional 16,000 reservists—bringing the total so far to 86,000 troops. \"We are determined to complete this mission with or without a ceasefire,\" he said of the tunnels' destruction, as per Haaretz. \"Therefore I will not agree to any offer that does not allow the military to complete this important mission for the security of the people of Israel.\" He also issued a get-in-line message to two ministers who have been critical of his actions against Hamas, saying \"beware of what you're doing.\" Netanyahu's statement vis a vis the tunnels comes as ceasefire efforts are sputtering anyway, notes the AP, and on the heels of the worst day of casualties thus far in Gaza."
+  ],
+  "time": 26.398045778274536,
+  "ratio": 1.0
+ },
+ {
+  "id": "cf16ba255ad4b7b0fdae56093ac7d5fb58487dc24f2659e2",
+  "task": "hotpotqa",
+  "n": 13497,
+  "score": 1.0,
+  "pred": "India",
+  "answers": [
+   "India"
+  ],
+  "time": 6.311696290969849,
+  "ratio": 1.0
+ },
+ {
+  "id": "07484380079dcec47eb573ab62eaff39a1a44b32006ec74e",
+  "task": "qasper",
+  "n": 5433,
+  "score": 0.0,
+  "pred": "33.16% of the speakers are women, but they account for only 22.57% of the total speech time.",
+  "answers": [
+   "Women represent 33.16% of the speakers"
+  ],
+  "time": 6.372032403945923,
+  "ratio": 1.0
+ },
+ {
+  "id": "284dc215c36aa894d1779ec2a3d0ae6aa745158c176ce894",
+  "task": "passage_count",
+  "n": 8258,
+  "score": 0.0,
+  "pred": "To determine the number of unique paragraphs, we need to compare each paragraph and identify duplicates.\n\n### Step-by-step comparison:\n\n- **Paragraph 1** is unique",
+  "answers": [
+   "16"
+  ],
+  "time": 5.765004396438599,
+  "ratio": 1.0
+ },
+ {
+  "id": "5b694234cb20808d3d18d8ac6e669e84e2244815f8e613b7",
+  "task": "passage_retrieval_zh",
+  "n": 4193,
+  "score": 1.0,
+  "pred": "段落18",
+  "answers": [
+   "段落18"
+  ],
+  "time": 5.237097978591919,
+  "ratio": 1.0
+ },
+ {
+  "id": "597368bf1bb15b0f8c9f9dc01144a5b73b138ebb0256210c",
+  "task": "lsht",
+  "n": 10690,
+  "score": 1.0,
+  "pred": "类别：教育",
+  "answers": [
+   "教育"
+  ],
+  "time": 23.23867917060852,
+  "ratio": 1.0
+ },
+ {
+  "id": "b7fa31fa1320f5bbf5a51575708f2772053aa30fb3401bb9",
+  "task": "triviaqa",
+  "n": 10197,
+  "score": 0.23076923076923078,
+  "pred": "The end of the piece",
+  "answers": [
+   "The End.",
+   "The End (television)",
+   "The End (book)",
+   "The End",
+   "The End (disambiguation)",
+   "The END",
+   "The End (album)",
+   "The End(album)",
+   "The End (Single)",
+   "The End (band)",
+   "The End (film)",
+   "The End (song)",
+   "The end"
+  ],
+  "time": 20.92907428741455,
+  "ratio": 1.0
+ },
+ {
+  "id": "0b17925cad5c3390e9294b318b7049338619abe2362a1b07",
+  "task": "samsum",
+  "n": 5223,
+  "score": 0.0,
+  "pred": "Tina and Steve plan to have pasta for dinner with broccoli, ham, cheese, and cream. They will do the grocery shopping together after work and meet in the car park. They both miss each other and express their love.",
+  "answers": [
+   "Tina and Steve are having pasta for dinner. They'll meet in the car park after Steve finishes work. They'll do the shopping together."
+  ],
+  "time": 13.008045434951782,
+  "ratio": 1.0
+ },
+ {
+  "id": "caadc4f6cb84112de819ef9e101db674e3367c7902d20285",
+  "task": "passage_count",
+  "n": 15933,
+  "score": 0.0,
+  "pred": "The final answer is: 23",
+  "answers": [
+   "27"
+  ],
+  "time": 8.238773345947266,
+  "ratio": 1.0
+ },
+ {
+  "id": "7f733b8563f3a6aac3fe940f6a201bab76ee6b216aaaf4ba",
+  "task": "trec",
+  "n": 9748,
+  "score": 1.0,
+  "pred": "The question you provided is:\n\n**\"What are the spots on dominoes called?\"**\n\n### Type of the Question:\n**Equivalent term**\n\n---\n\n### Explanation:\nThe question is asking for the **name** of the **spots** on a domino. This is not asking for a definition, a person, a",
+  "answers": [
+   "Equivalent term"
+  ],
+  "time": 6.767685413360596,
+  "ratio": 1.0
+ },
+ {
+  "id": "eb1b46866411bfef383d5ab1459a45171460322c71efbb20",
+  "task": "dureader",
+  "n": 8031,
+  "score": 0.0,
+  "pred": "李沁参加《奔跑吧兄弟》第五季（也称为《奔跑吧》）的期数是**2017年4月28日**和**2017年5月5日**的两期节目。",
+  "answers": [
+   "奔跑吧第五季20170428和20170505。",
+   "奔跑吧第五季第二期2017年4月28日。"
+  ],
+  "time": 5.51508903503418,
+  "ratio": 1.0
+ },
+ {
+  "id": "15220a828a22448dd5d3554b404aabdcd667acd9bd598f21",
+  "task": "passage_retrieval_zh",
+  "n": 4802,
+  "score": 1.0,
+  "pred": "段落11",
+  "answers": [
+   "段落11"
+  ],
+  "time": 6.765807628631592,
+  "ratio": 1.0
+ },
+ {
+  "id": "5b22abc309e4b20874bf31aeb172aea9e433581d6a5719b4",
+  "task": "lsht",
+  "n": 14628,
+  "score": 0.0,
+  "pred": "根据新闻内容，以下是对每条新闻的类别判断：\n\n1. **新闻内容：**  \n   **类别：** 社会、劳动  \n   **理由：** 新闻内容涉及失业保险金发放标准的调整，属于社会福利和劳动政策范畴。\n\n2. **新闻内容：**",
+  "answers": [
+   "医药、卫生"
+  ],
+  "time": 41.67482542991638,
+  "ratio": 1.0
+ },
+ {
+  "id": "5cad3eee00e491fe1a877fdab30d596f0d192880ffdfbb11",
+  "task": "passage_count",
+  "n": 8690,
+  "score": 0.0,
+  "pred": "To determine the number of unique paragraphs, we need to compare each paragraph and identify duplicates. After a careful review of all the paragraphs, the following observations are made",
+  "answers": [
+   "7"
+  ],
+  "time": 5.969602346420288,
+  "ratio": 1.0
+ },
+ {
+  "id": "048e82b64b5651b74d452db7151c2110a718128dfd12a774",
+  "task": "2wikimqa",
+  "n": 7716,
+  "score": 0.0,
+  "pred": "1220",
+  "answers": [
+   "16 September 1360"
+  ],
+  "time": 4.554081201553345,
+  "ratio": 1.0
+ },
+ {
+  "id": "572885ea30b492ff74a095593e06280ec217de9a598d26bd",
+  "task": "multifieldqa_zh",
+  "n": 4593,
+  "score": 0.0,
+  "pred": "10.8%",
+  "answers": [
+   "10.8%.。"
+  ],
+  "time": 3.0952115058898926,
+  "ratio": 1.0
+ },
+ {
+  "id": "1557ed14965abff444449a5577d63f6a869a3bb1cad1a58c",
+  "task": "passage_count",
+  "n": 12782,
+  "score": 0.0,
+  "pred": "To determine the number of unique paragraphs, we need to identify which paragraphs are duplicates of each other. After a careful review of all the paragraphs, we can see",
+  "answers": [
+   "14"
+  ],
+  "time": 8.18955945968628,
+  "ratio": 1.0
+ },
+ {
+  "id": "b1034d8bbeeba5f9001f48311c182d2a20782462f0c2ed65",
+  "task": "2wikimqa",
+  "n": 5615,
+  "score": 0.0,
+  "pred": "Ottensen",
+  "answers": [
+   "Prenzlau"
+  ],
+  "time": 3.3668015003204346,
+  "ratio": 1.0
+ },
+ {
+  "id": "21796d27a139621bb700b4c10606c458d20d343207ee0b95",
+  "task": "repobench-p",
+  "n": 5064,
+  "score": 0.0,
+  "pred": "The code you've provided is incomplete and appears to be part of a class that's not fully defined. Based on the context and the code you've shared, it looks like you're working on a class that handles WiFi connection logic, possibly a `WifiConnectionManager` or similar class.\n\nLet's complete the code for",
+  "answers": [
+   "            reenableAllHotspots(mWifiManager);"
+  ],
+  "time": 79.93013143539429,
+  "ratio": 1.0
+ },
+ {
+  "id": "36dbedfcfff9cf25756ef5722c15ee174563a56adcba7770",
+  "task": "triviaqa",
+  "n": 11750,
+  "score": 0.027777777777777776,
+  "pred": "Apple",
+  "answers": [
+   "Apple Blossom",
+   "Appleblossom",
+   "Green Apples",
+   "Malus domesticus",
+   "Appleblossoms",
+   "Culture of apple",
+   "Malus domestica",
+   "Apple blossom",
+   "Apple/Nutritional information",
+   "Nutritional information about the apple",
+   "Apple production",
+   "Apple-blossoms",
+   "Apple blossoms",
+   "Apple peel",
+   "An apple a day",
+   "Apple (fruit)",
+   "Apple trees",
+   "Malus pumila",
+   "Malus communis",
+   "Pyrus malus",
+   "Apple tree",
+   "🍏",
+   "🍎",
+   "Apple Popularity",
+   "Apples",
+   "Dried apple",
+   "سێو",
+   "Apple (Fruit)",
+   "Green Apple",
+   "Apple-tree",
+   "Green apples",
+   "Apple",
+   "Apples and teachers",
+   "Aplle",
+   "Apple-blossom",
+   "Apple (tree)"
+  ],
+  "time": 42.98034977912903,
+  "ratio": 1.0
+ },
+ {
+  "id": "eb127ceeb0fa22f16ede23e30329e40fb6129bffa87f2ec6",
+  "task": "vcsum",
+  "n": 6318,
+  "score": 0.0,
+  "pred": "**会议总结：**\n\n本次会议由“随拍看青年应对气候变化”与“新东网络”联合发起的“20300探校园”项目组织，旨在推动中国高校低碳转型，探索校园绿色低碳发展的路径与实践。会议围绕“校园能耗管理与低碳转型”主题，邀请了来自高校、科研机构、企业及非政府组织的多位嘉宾，共同探讨校园绿色转型的机遇与挑战。\n\n会议首先由项目执行总监介绍了“20300碳校园”项目，该项目自2018年起启动，旨在通过示范高校的建设，带动更多高校参与低碳转型，并建立校方、企业、NGO和青年多方协作机制。项目以“2030”为关键节点，呼应全球气候行动目标，推动青年参与、理念倡导、青年赋能与影响改变等多维度战略手段，助力实现全球温控目标。\n\n随后，嘉宾们围绕绿色校园的规划、建设、学习体系及创新实践进行了深入分享。中教能源研究院副院长黄刚介绍了绿色校园建设的技术路线、标准体系及实际案例，强调了校园能源管理系统的智能化、数据化和可持续发展的重要性。他指出，绿色校园建设不仅是技术问题，更是文化与理念的传播，需通过政策引导、技术创新和青年参与，推动校园向低碳、零碳方向转型。\n\n会议还介绍了“灵探校园”项目，该项目致力于通过青年力量推动校园低碳转型，结合线上线下的活动与传播策略，提升青年对气候变化的认知与行动力。同时，会议强调了多方协作机制的重要性，包括校方、企业、科研机构和青年组织的共同参与，以实现校园绿色转型的可持续发展。\n\n总体而言，本次会议聚焦校园低碳转型的实践与探索，强调政策支持、技术创新、青年参与和多方协作，为未来校园绿色发展的路径提供了重要参考与方向指引。",
+  "answers": [
+   "在全球面临着严重资源和环境问题的背景下，构建低碳低能耗可持续发展的绿色校园是非常重要的，为促进绿色校园的建设，各类环保组织和项目对低碳排放、光伏太阳能的应用以及绿色建筑的建设进行了持续性的钻研，不断探索着高校的低碳转型路径，通过对广东低碳机制的分享学习了城市低碳建设的思路，其中安装太阳能在校园中有很大的操作空间，而隆基公司一直用光伏加教育的方式来汇聚教育，未来随着制度的发展，越来越多的学校会进行绿色建筑的改造，改造需要考虑到当地的气候条件，需要考虑对交通的研究，要实现节能目标又能让建筑具有实用性和观赏性，因此需要不断的探索绿色校园的组织模式。"
+  ],
+  "time": 19.353620290756226,
+  "ratio": 1.0
+ },
+ {
+  "id": "6fad774cc5f171170fdfb0d4bd8b6cd6f8c549aa618627f8",
+  "task": "passage_retrieval_zh",
+  "n": 4940,
+  "score": 1.0,
+  "pred": "段落25",
+  "answers": [
+   "段落25"
+  ],
+  "time": 5.713426113128662,
+  "ratio": 1.0
+ },
+ {
+  "id": "aada1209ca1567aca1b2f03c255d7dd61ea713ac7a9a9f70",
+  "task": "dureader",
+  "n": 8688,
+  "score": 0.0,
+  "pred": "浦发信用卡查询额度的方法如下：\n\n1. **手机银行查询**：\n   - 下载并安装浦发银行手机银行App。\n   - 打开App，输入申请信用卡时填写的手机号，然后输入查询密码（默认为888888）。\n   - 输入手机收到的验证码，即可成功登录手机银行。\n   - 登录后，在手机银行首页即可查看信用卡的额度和取现额度。\n\n2. **电话查询**：\n   - 拨打浦发银行信用卡24小时客服热线：400-820-8788。\n",
+  "answers": [
+   "1、下载浦发银行手机银行到手机上，并安装。2、打开浦发银行手机银行，输入申请信用卡时填写的手机号，然后输入查询密码，不论是否开卡是否设置查询密码，这个地方只能输入888888进入激活。3、然后输入手机收到验证码，即可成功登录手机银行。在手机银行首页就会显示该信用卡的额度和取现额度。",
+   "收到浦发银行已邮寄卡片的通知后，可以注册手机银行，然后查询信用卡额度。",
+   "手机下载app浦发个人银行，输入身份证手机号就可以，前提是已批卡。"
+  ],
+  "time": 9.696220636367798,
+  "ratio": 1.0
+ },
+ {
+  "id": "40d1b9a01d766f2f30c52a4522a1f486a888156e7ec03da4",
+  "task": "passage_retrieval_en",
+  "n": 12839,
+  "score": 1.0,
+  "pred": "Paragraph 5",
+  "answers": [
+   "Paragraph 5"
+  ],
+  "time": 18.982788562774658,
+  "ratio": 1.0
+ },
+ {
+  "id": "96f0c4d1b590939c125858a43e1bf33b766337c6570b8c72",
+  "task": "repobench-p",
+  "n": 9699,
+  "score": 0.0,
+  "pred": "The code you've provided is a large portion of the Nylas API client implementation. It includes classes for various models like `Thread`, `Message`, `Draft`, `Event`, `Calendar`, and more, along with utility functions and error handling.\n\nYou've mentioned that you're looking for the **next line of",
+  "answers": [
+   "        return RestfulModelCollection(Webhook, self)"
+  ],
+  "time": 57.011789321899414,
+  "ratio": 1.0
+ },
+ {
+  "id": "d982b054f226d4ed1ccc41c2e42df05e1c62449d1b85e726",
+  "task": "multifieldqa_zh",
+  "n": 4438,
+  "score": 0.0,
+  "pred": "增长3.6%",
+  "answers": [
+   "3.6%。"
+  ],
+  "time": 2.9293012619018555,
+  "ratio": 1.0
+ },
+ {
+  "id": "a61971d6aebb74ace0e7c436c66e24d408c7bad423b95877",
+  "task": "gov_report",
+  "n": 8072,
+  "score": 0.0,
+  "pred": "**Summary of the Report**\n\nThis report provides an overview of the federal financial assistance programs available to individuals, households, state and local governments, and businesses following major disasters, including natural disasters and terrorist attacks. The assistance is primarily authorized under the Robert T. Stafford Disaster Relief and Emergency Assistance Act (Stafford Act), which allows the President to declare a major disaster and trigger a range of federal support mechanisms.\n\nKey programs include the Individuals and Households Program (IHP), which offers financial assistance for temporary housing, repairs, and other needs, with FEMA covering 100% of housing costs and a 75% federal share for other needs assistance. The Disaster Unemployment Assistance (DUA) program provides unemployment benefits to those affected by a disaster, while the Dislocated Worker Program funds job training and temporary employment for those displaced by disasters.\n\nThe Small Business Administration (SBA) offers disaster loans to individuals, homeowners, and businesses, with repayment terms up to 30 years. The Hazard Mitigation Grant Program (HMGP) and Pre-Disaster Mitigation (PDM) Grant Program aim to reduce future disaster risks through infrastructure improvements and preparedness measures. The National Flood Insurance Program (NFIP) provides flood insurance to property owners in high-risk areas.\n\nOther programs include the Crisis Counseling Assistance and Training Program, which offers mental health support, and the Disaster Legal Services (DLS) program, which provides free legal assistance to low-income individuals. The Community Disaster Loan (CDL) program offers financial support to local governments suffering revenue losses due to disasters.\n\nThe report also highlights the importance of general assistance programs, such as Temporary Assistance for Needy Families (TANF), Medicaid, and the Community Development Block Grant, which can be adapted for disaster response. It emphasizes the need for up-to-date information and encourages congressional offices to consult with Congressional Research Service (CRS) analysts and agency program officers for detailed guidance.\n\nOverall, the report serves as a resource for understanding the complex landscape of federal disaster assistance, highlighting the various programs available, their eligibility criteria, and the role of Congress in shaping and funding these initiatives. It underscores the importance of coordination among federal, state, and local entities to ensure effective disaster response and recovery.",
+  "answers": [
+   "This report is designed to assist Members of Congress and their staff as they address the needs of their states, communities, and constituents after a disaster. It includes a summary of federal programs that provide federal disaster assistance to individual survivors, states, territories, local governments, and nongovernmental entities following a natural or man-made disaster. A number of federal agencies provide financial assistance through grants, loans, and loan guarantees to assist in the provision of critical services, such as temporary housing, counseling, and infrastructure repair. The programs summarized in this report fall into two broad categories. First, there are programs specifically authorized for use during situations occurring because of a disaster. Most of these programs are administered by the Federal Emergency Management Agency (FEMA). Second are general assistance programs that in some instances may be used either in disaster situations or to meet other needs unrelated to a disaster. Many federal agencies, including the Departments of Health and Human Services (HHS) and Housing and Urban Development (HUD), administer programs that may be included in the second category. The programs in the report are primarily organized by recipient: individuals, state and local governments, nongovernmental entities, or businesses. These programs address a variety of short-term needs, such as food and shelter, and long-term needs, such as the repair of public utilities and public infrastructure. The report also includes a list of Congressional Research Service (CRS) reports on disaster assistance as well as relevant federal agency websites that provide information on disaster responses, updates on recovery efforts, and resources on federal assistance programs. This report will be updated as significant legislative or administrative changes occur."
+  ],
+  "time": 42.60469841957092,
+  "ratio": 1.0
+ },
+ {
+  "id": "5cc5f5c961f7b577dfaa8358352b7c546639540628871a2a",
+  "task": "trec",
+  "n": 11181,
+  "score": 1.0,
+  "pred": "The question provided is:\n\n**\"What does cc in engines mean?\"**\n\n### Type: **Definition of something**\n\n---\n\n### Explanation:\n\nThe question is asking for the **definition** of the term \"cc\" in the context of engines. \"CC\" stands for **\"cubic centimeters\"**, which is a",
+  "answers": [
+   "Definition of something"
+  ],
+  "time": 15.356844902038574,
+  "ratio": 1.0
+ },
+ {
+  "id": "25256db5d953fa971b88f06502dfecacbc5532aea7fb6d91",
+  "task": "multifieldqa_zh",
+  "n": 5159,
+  "score": 0.0,
+  "pred": "庾亮",
+  "answers": [
+   "郗鉴拒绝了外戚庾亮废王导的建议。"
+  ],
+  "time": 5.9908766746521,
+  "ratio": 1.0
+ },
+ {
+  "id": "91c198d5820bfba5caf396532a0b30a531e9d09a7a9005a4",
+  "task": "multifieldqa_en",
+  "n": 9376,
+  "score": 0.0,
+  "pred": "Answer: ultracold neutral plasmas formed from molecular Rydberg gases",
+  "answers": [
+   "A subset that form via kinetic rate processes from state-selected Rydberg gases."
+  ],
+  "time": 11.121966361999512,
+  "ratio": 1.0
+ },
+ {
+  "id": "ac92ae6728bdfb340f9270a188da65795eec3273550ca498",
+  "task": "musique",
+  "n": 15922,
+  "score": 0.5,
+  "pred": "Association for Computing Machinery",
+  "answers": [
+   "Association for Computing Machinery",
+   "ACM"
+  ],
+  "time": 16.35103750228882,
+  "ratio": 1.0
+ },
+ {
+  "id": "9724776e8c8210a47eae48302b73a9e2603c238d417a63f2",
+  "task": "musique",
+  "n": 16136,
+  "score": 1.0,
+  "pred": "1964",
+  "answers": [
+   "1964"
+  ],
+  "time": 19.691176414489746,
+  "ratio": 1.0
+ },
+ {
+  "id": "e9b5249c001ca9eab599bc3ddfd315d790726d9c147ce018",
+  "task": "trec",
+  "n": 10647,
+  "score": 0.0,
+  "pred": "The question you provided is:\n\n**\"What is leukemia ?\"**\n\n### Type: **Disease and medicine**\n\n---\n\n### Explanation:\nThe question is asking for a definition or explanation of **leukemia**, which is a type of **cancer** that affects the **blood and bone marrow**. It falls under",
+  "answers": [
+   "Definition of something"
+  ],
+  "time": 14.50326657295227,
+  "ratio": 1.0
+ },
+ {
+  "id": "ddfed65e5495d0257b22a9537993c3453d8590cc94b8e0d6",
+  "task": "multifieldqa_en",
+  "n": 8299,
+  "score": 0.0,
+  "pred": "14,520",
+  "answers": [
+   "There are 14,520 attendees, including 7,152 chemical scientists, 5,059 students, 1,283 exhibitors, 119 precollege teachers, 573 exposition visitors, and 453 guests."
+  ],
+  "time": 9.589273452758789,
+  "ratio": 1.0
+ },
+ {
+  "id": "247a87b0f44225a8d6dd250bf0c701dfd44819d5d314416a",
+  "task": "lsht",
+  "n": 9398,
+  "score": 1.0,
+  "pred": "类别：政治",
+  "answers": [
+   "政治"
+  ],
+  "time": 76.60397601127625,
+  "ratio": 1.0
+ },
+ {
+  "id": "718451981624500204d9248fd18aa0f62b9e16673d171e37",
+  "task": "gov_report",
+  "n": 4923,
+  "score": 0.0,
+  "pred": "**Summary of the Unemployment Insurance Report**\n\nThe Unemployment Insurance (UI) system in the United States is designed to provide temporary, partial wage replacement for workers who lose their jobs involuntarily and to stabilize the economy during recessions. The system is jointly administered by the federal government and individual states, with the primary program being the Unemployment Compensation (UC) program. Most states offer up to 26 weeks of UC benefits, with the possibility of extension through the Extended Benefit (EB) program under certain economic conditions. However, as of the report's publication, no state is currently in an active EB period.\n\nThe UC program is funded through federal and state taxes, with the Federal Unemployment Tax Act (FUTA) and State Unemployment Tax Act (SUTA) providing the primary sources of revenue. The Federal government covers 50% of EB payments, while states fund the remaining 50% through SUTA. The UI system is also subject to federal laws and regulations, which set broad guidelines for eligibility, benefit amounts, and administrative procedures, while allowing states significant flexibility in implementing their own programs. This results in 53 distinct state programs, each with its own rules and benefit structures.\n\nEligibility for UC benefits is generally based on meeting wage and employment requirements during a 12-month base period, and recipients must be available for work and actively seeking employment. The system also includes special programs for former federal employees (UCFE) and former military members (UCX), which provide benefits under similar conditions as regular UC.\n\nThe report highlights the impact of recent government shutdowns on UI eligibility, particularly for furloughed federal employees. While some legislative proposals have been introduced to provide UCFE benefits to unpaid federal workers during shutdowns, none have been enacted as of the report's publication. Additionally, the report discusses the potential for overpayment of benefits in such cases and the need for coordination between federal and state agencies to address these issues.\n\nThe report also outlines the financial challenges faced by some states, particularly in the event of prolonged recessions, and the role of the Unemployment Trust Fund (UTF) in providing loans to insolvent states. It notes that the U.S. Virgin Islands currently has an outstanding loan of $68.4 million.\n\nRecent legislative proposals, such as the ELEVATE Act and the BRIDGE for Workers Act, aim to expand UI benefits and improve reemployment services. These include new self-employment assistance and relocation benefits, as well as expanded eligibility for unemployment",
+  "answers": [
+   "The 116th Congress has begun to consider several issues related to two programs in the unemployment insurance (UI) system: Unemployment Compensation (UC) and Unemployment Compensation for Federal Employees (UCFE). The lapse in federal appropriations that occurred from December 22, 2018, to January 25, 2019, created a partial government shutdown. As a result, agencies without funding furloughed many federal employees, and many federal employees excepted from furlough were working without pay during the lapse in appropriations. Furloughed federal employees may be eligible for UCFE benefits. Private-sector workers who are furloughed or laid off due to the partial government shutdown because they were employed by government contractors may be eligible for regular UC benefits. But, according to guidance from the U.S. Department of Labor (DOL), excepted federal employees who are performing services (without pay) would generally be ineligible for UCFE benefits based on states' definitions of \"unemployment.\" In this climate, there has been congressional interest in assisting furloughed and excepted federal employees through the UI system. UI legislative issues currently facing the 116th Congress include the following: the effects of the FY2019 sequester order on UI programs and benefits, the role of UI in providing temporary income replacement during a government shutdown, state fiscal concerns related to financing UC benefits, reemployment services and eligibility assessments (RESEA), potential consideration of the UI proposals included in the President's FY2020 budget, and congressional oversight related to a proposed UC drug testing rule reissued by DOL after previously being disapproved using the Congressional Review Act. In the 116th Congress, policymakers have introduced legislation related to UCFE benefits in response to the recent partial government shutdown (S. 165, H.R. 720, H.R. 725, and H.R. 1117), legislation to provide self-employment and relocation assistance benefits (S. 136 and H.R. 556), legislation to require that states consider an individual who quit employment because of sexual harassment, domestic violence, sexual assault, or stalking to be eligible for UC benefits (H.R. 1585), and legislation to amend Title III of the Social Security Act to extend RESEA to all UC claimants (H.R. 1759). For a brief overview of UC, see CRS In Focus IF10336, The Fundamentals of Unemployment Compensation."
+  ],
+  "time": 23.039745092391968,
+  "ratio": 1.0
+ },
+ {
+  "id": "679f8b9b9a028f34abb79be22c978d1d4b377ce6ca1f12f9",
+  "task": "gov_report",
+  "n": 11708,
+  "score": 0.0,
+  "pred": "**Summary of the FY2019 Department of State and Foreign Operations Appropriations Report**\n\nIn February 2018, the Trump Administration submitted a FY2019 budget request for the Department of State, Foreign Operations, and Related Programs (SFOPS), proposing $41.86 billion in base funds. This represented a 23.3% decrease from FY2018 actual funding levels, with a 18.7% cut for State operations and a 25.2% reduction for foreign operations. However, the Consolidated Appropriations Act, 2019 (P.L. 116-6), ultimately provided $54.377 billion for SFOPS, a 0.3% decrease from FY2018 and 30% more than the Administration's request.\n\nThe FY2019 enacted legislation included $16.46 billion for the State Department and related agencies, a 0.9% increase from FY2018, and $37.92 billion for foreign operations, with $8.0 billion designated as Overseas Contingency Operations (OCO), or 14.7% of total SFOPS funding. The State Department had sought to reduce its budget by 19%, but Congress largely maintained funding levels, with both the House and Senate committee bills aiming to preserve or slightly increase funding.\n\nThe report highlights key areas of focus, including embassy security, which received $6.08 billion in total funding, with $4.10 billion allocated to the Worldwide Security Protection (WSP) program and $1.98 billion to the Embassy Security, Construction, and Maintenance (ESCM) account. The State Department also requested $246.2 million for the Leadership and Modernization Impact Initiative, aimed at modernizing operations and improving efficiency, though this initiative was not specifically named in the final legislation.\n\nForeign operations funding totaled $37.92 billion, with $3.63 billion designated as OCO, bringing total foreign aid to $39.85 billion, slightly below FY2018 levels but significantly higher than the Administration's request. The report details proposed cuts to various programs, including a 33% reduction in bilateral economic development assistance and a 23% cut in global health funding. However, Congress largely rejected the Administration's proposed changes, maintaining or increasing funding for many key programs.\n\nThe report also outlines the",
+  "answers": [
+   "The Trump Administration submitted to Congress its FY2019 budget request on February 12, 2018. The proposal included $41.86 billion for the Department of State, Foreign Operations, and Related Programs (SFOPS). Of that amount, $13.26 billion was for State Department operations, international broadcasting, and related agencies, and $28.60 billion for foreign operations. With the enactment of the Bipartisan Budget Act of 2018 (BBA; P.L. 115-123, February 9, 2018), which raised discretionary spending limits set by the Budget Control Act of 2011 (BCA; P.L. 112-25), the Administration's FY2019 foreign affairs funding request was entirely within enduring (base) funds; no Overseas Contingency Operations (OCO) funding was included the SFOPS request for the first time since FY2012. The FY2019 request would have represented a 23.3% decrease in SFOPS funding compared with FY2018 actual funding levels. The proposed State and related agency funding would have been 18.7% below FY2018 funding and the foreign operations funding would have been reduced by 25.2%. In the State and related programs budget, cuts were proposed for several accounts, including the diplomatic security accounts, contributions to international organizations, and contributions for international peacekeeping activities. In the foreign operations budget, cuts would have been applied across all accounts, with disproportionately large cuts proposed for humanitarian assistance, multilateral assistance, and funding for bilateral development programs focused on agriculture, education, and democracy promotion. Both the House and Senate appropriations committees approved FY2019 SFOPS bills that included funding at higher levels than the Administration requested and closer to FY2018 funding. H.R. 6385, approved by the House appropriations committee on June 20, 2018, would have funded SFOPS accounts at $54.177 billion. S. 3108, approved by the Senate appropriations committee on June 21, 2018, would have provided $54.602 billion for SFOPS accounts. FY2019 began with seven appropriations bills, including SFOPS, unfinished. Congress and the President approved continuing resolutions to fund the affected federal agencies through December 21, 2018 at the FY2018 level (P.L. 115-245, Division C and P.L. 115-298). After December 21, a partial shutdown of the government, including SFOPS funded agencies, occurred. On January 25, 2019, an agreement was reached to continue funding for SFOPS and other appropriations that had lapsed through February 15, at the FY2018 level (P.L. 116-5). On February 14, Congress passed, and the President later signed into law, a full year omnibus appropriation that included SFOPS funding (P.L. 116-6, Division F). P.L. 116-6 included a total of $54.377 billion for SFOPS accounts in FY2019, a 0.3% decrease from the FY2018 funding level and about 30% more than the Administration's request. Of that enacted total, $8.0 billion, or 14.7%, was designated as OCO. This report provides an account-by-account comparison of the FY2019 SFOPS request, House and Senate SFOPS legislation and the final FY2019 SFOPS appropriation to FY2018 funding in Appendix A. The International Affairs (function 150) budget in Appendix B provides a similar comparison. This report will not be further updated unless there is further congressional activity on FY2019 appropriations."
+  ],
+  "time": 35.39574837684631,
+  "ratio": 1.0
+ },
+ {
+  "id": "11a7ad9d646184c16480376226d58f1b2754b095563c8344",
+  "task": "hotpotqa",
+  "n": 16061,
+  "score": 1.0,
+  "pred": "Thirukkalacherry is a village in the Indian town of Tharangambadi.",
+  "answers": [
+   "Tharangambadi"
+  ],
+  "time": 9.075681447982788,
+  "ratio": 1.0
+ },
+ {
+  "id": "7063d967f17cbdacb1879c859620410698ce77f6574f2db8",
+  "task": "passage_retrieval_zh",
+  "n": 4586,
+  "score": 1.0,
+  "pred": "段落29",
+  "answers": [
+   "段落29"
+  ],
+  "time": 6.421601057052612,
+  "ratio": 1.0
+ },
+ {
+  "id": "088f63f5603e5d81dbee5cbc194b1942cc6e16aec56b24c8",
+  "task": "multi_news",
+  "n": 5616,
+  "score": 0.0,
+  "pred": "**Summary of News Passages:**\n\nIn late 2017, a wave of public outrage and activism surrounding sexual misconduct in Hollywood reached a critical point, sparked by the #MeToo movement. The controversy centered on comments made by actor Matt Damon during an interview with ABC News, where he suggested that there is a \"spectrum\" of sexual misconduct, differentiating between \"shameful and gross\" behavior and more severe crimes like rape and child molestation. Damon argued that society should \"delineate\" between these behaviors, with the more serious offenses requiring legal consequences, while less severe actions should be addressed through social condemnation.\n\nThis statement drew sharp criticism from several prominent figures, including actress Alyssa Milano and co-star Minnie Driver. Milano responded with a series of tweets, emphasizing that the #MeToo movement was not about trivializing sexual misconduct but about addressing a systemic culture of silence, gaslighting, and normalization of abuse. She likened the different levels of sexual misconduct to different stages of cancer, all of which are serious and require attention. Milano concluded her tweets with the hashtag #MeToo, reinforcing the movement's message of solidarity and accountability.\n\nMinnie Driver, who had previously worked with Damon on the film *Good Will Hunting*, also criticized his comments on social media, calling them \"tone deaf\" and \"Orwellian.\" She argued that men, even those who are well-intentioned, cannot fully understand the daily experience of abuse by women. Driver emphasized that it is not the role of men to define or judge the severity of abuse, as it is deeply personal and individual. She called for men to listen and support women without attempting to categorize or minimize their experiences.\n\nDamon's comments were also scrutinized in the context of broader allegations against powerful figures in Hollywood, including Harvey Weinstein, Al Franken, Kevin Spacey, and Louis C.K. Damon defended Louis C.K. for his public remorse, suggesting that his actions were not as severe as those of Weinstein or others. However, this stance was criticized by Driver, who argued that Damon's defense of C.K. reflected a dangerous double standard, implying that some forms of misconduct are less severe than others.\n\nIn a separate interview with ABC News, Damon acknowledged the \"watershed moment\" in the culture of sexual misconduct, expressing support for women who have come forward to share their experiences. He acknowledged the need for a \"spectrum\" of behavior but stressed that all forms of misconduct should be addressed with seriousness and accountability. He also expressed concern about",
+  "answers": [
+   "Matt Damon opined this week that the wave of sex harassment and assault claims sweeping Hollywood and society at large include \"a spectrum of behavior\" and that \"none of us came here perfect,\" and the woman he once dumped on Oprah wasted no time in shutting him down. \"Gosh it’s so interesting (profoundly unsurprising) how men with all these opinions about women’s differentiation between sexual misconduct, assault and rape reveal themselves to be utterly tone deaf and as a result, systemically part of the problem,\" Minnie Driver tweeted. She further unloaded to the Guardian: \"I’ve realized that most men, good men, the men that I love, there is a cut-off. They simply cannot understand what abuse is like on a daily level. I honestly think that until we get on the same page, you can’t tell a woman about their abuse. ... It is so individual and so personal, it’s galling when a powerful man steps up and starts dictating the terms, whether he intends it or not.” Damon was also getting zero sympathy from Alyssa Milano, reports USA Today, who tweeted that, \"as a victim of each component of the sexual assault spectrum of which you speak,\" \"they all hurt.\" \"We are not outraged because someone grabbed our a---s in a picture. We are outraged because we were made to feel this was normal. We are outraged because we have been gaslighted. We are outraged because we were silenced for so long.\" (Damon has said he had no idea that Harvey Weinstein routinely sexually harassed and assaulted women; his full interview this week with ABC News is here.)"
+  ],
+  "time": 24.136542081832886,
+  "ratio": 1.0
+ },
+ {
+  "id": "815b1cb762d5f13120230eaf064a656a1ca14cb3e80de012",
+  "task": "multifieldqa_zh",
+  "n": 6572,
+  "score": 0.0,
+  "pred": "是",
+  "answers": [
+   "是的，该产品对水生生物毒性极大并具有长期持续影响。"
+  ],
+  "time": 3.1843342781066895,
+  "ratio": 1.0
+ },
+ {
+  "id": "2346492191f355edebe4d225675fc41eba732cfb40eafb06",
+  "task": "multi_news",
+  "n": 4616,
+  "score": 0.0,
+  "pred": "**Summary of News on Malaysia Airlines Flight 370 and Related Search Efforts**\n\nThe disappearance of Malaysia Airlines Flight 370 (MH370) on March 8, 2014, remains one of the most mysterious aviation incidents in history. Despite extensive search efforts, the plane's whereabouts and the cause of its disappearance have not been definitively determined. However, the search has highlighted the use of advanced statistical methods, particularly Bayesian inference, in locating missing aircraft and solving complex mysteries.\n\nBayesian statistics, named after 18th-century Presbyterian minister Thomas Bayes, provide a framework for updating probabilities based on new information. This method has been successfully applied in past searches, including the recovery of Air France Flight 447 in 2011, which crashed in the Atlantic Ocean in 2009. In that case, statisticians from Metron Scientific Solutions, working with French investigators, used Bayesian techniques to narrow down the search area and eventually locate the wreckage. Their approach involved analyzing historical data, flight paths, ocean currents, and previous search results to create a probability map of where the plane might be.\n\nSimilarly, Bayesian methods have been proposed for the search for MH370. These techniques allow search teams to consider multiple scenarios, including the possibility of a deliberate act, and update probabilities as new information emerges. For example, the likelihood of the plane being in a specific location can be adjusted based on factors such as the plane’s last known position, ocean currents, and the results of previous searches. However, the search for MH370 has been complicated by the lack of clear data and the vast search area, which spans the Indian Ocean.\n\nThe search for MH370 has also raised questions about the effectiveness of Bayesian methods in situations where new evidence significantly changes the initial assumptions. Some experts, like Stanford statistician Bradley Efron, argue that Bayesian techniques may not be well-suited for cases where the situation changes dramatically. Others, such as University of Sheffield professor Tony O’Hagan, believe that Bayesian methods are ideal for adapting to new information and maintaining flexibility in search strategies.\n\nDespite the challenges, Bayesian statistics have proven valuable in other search operations, such as locating sunken treasure, missing persons, and plane crash debris. The success of the Air France 447 search demonstrated the power of combining statistical analysis with expert judgment, even in the face of uncertainty. However, the MH370 search has also highlighted the limitations of such methods, particularly when data",
+  "answers": [
+   "Forget satellite images and aerial searches—the best way to find Malaysia Airlines Flight MH370 may be with mathematical techniques dating back to the 18th century, the BBC reports. That's how Air France flight 447 was found in 2009, using \"Bayesian statistics\" to measure the probability of the plane being in one place or another. Named after Presbyterian minister and mathematician Thomas Bayes, the technique allowed experts to apply several factors to each point on a map: For example, what was the chance it crashed from mechanical failure? How far do planes tend to crash from their last known location? What was the chance that search teams missed debris in various locations? It's like picking a restaurant by balancing how full it is, what your favorite restaurant-review website says, and so on—except that experts hunting for Airbus A330 did that for each point where plane may have crashed in the Atlantic, Five Thirty-Eight notes. It was so hard that the US team of statisticians invited by France gave up, until they de-emphasized one statistic: that a plane's black box emits a signal after a crash 90% of the time. They changed their findings, and presto, the plane was found. Bayesian techniques have helped people find World War II U-boats, men overboard, and sunken treasure, but there's no evidence that Malaysia is employing them now. \"I suspect that they just guess, like professional baseball managers used to do before Moneyball,\" says a biostatistician."
+  ],
+  "time": 22.681225538253784,
+  "ratio": 1.0
+ },
+ {
+  "id": "752a89a5b36c7b8f6f0e35bfd40db4c72421fcad3b20b85b",
+  "task": "lcc",
+  "n": 7084,
+  "score": 0.0,
+  "pred": "Here's the continuation of the `UpdateRpcList()` method, which is responsible for updating the RPC list used by PUN to ensure compatibility across builds:\n\n```csharp\n        // Get all RPC methods from the project\n        var allRPCs = new List<string>();\n        var allTypes = Assembly.GetAssembly(typeof",
+  "answers": [
+   "        HashSet<string> currentRpcs = new HashSet<string>();"
+  ],
+  "time": 4.976594924926758,
+  "ratio": 1.0
+ },
+ {
+  "id": "ec28c83d86786bc03d79c6f25e301f85f0fdba6018f20a7a",
+  "task": "trec",
+  "n": 5916,
+  "score": 1.0,
+  "pred": "The question you provided is:\n\n**\"What does Phi Beta Kappa mean ?\"**\n\n### Type: **Definition of something**\n\n---\n\n### Explanation:\n\nThe question is asking for the **meaning** or **definition** of the term \"Phi Beta Kappa.\" This is a **symbolic or academic** term, and",
+  "answers": [
+   "Definition of something"
+  ],
+  "time": 4.847884178161621,
+  "ratio": 1.0
+ },
+ {
+  "id": "a4d8d097bd76b3030a954d9943fd96cdbb51393ce75c43a5",
+  "task": "musique",
+  "n": 11599,
+  "score": 0.0,
+  "pred": "Pécs",
+  "answers": [
+   "Green Bay"
+  ],
+  "time": 6.070249557495117,
+  "ratio": 1.0
+ },
+ {
+  "id": "d485afe6e98d03460b94014d77c3083884f58f19e5be4c70",
+  "task": "multi_news",
+  "n": 4669,
+  "score": 0.0,
+  "pred": "**Summary of News Passages on the Film \"Detroit\"**\n\nThe film *Detroit*, directed by Kathryn Bigelow and written by Mark Boal, is a harrowing depiction of the 1967 Algiers Motel incident in Detroit, a pivotal moment in the city's history marked by racial tension and police brutality. The film centers on the deaths of three young Black men during a police raid on the Algiers Motel, which occurred amid the broader Detroit riots of 1967. These riots, which resulted in 43 deaths, nearly 1,200 injuries, and 7,200 arrests, were fueled by deep-seated racial inequalities and systemic oppression.\n\nThe Algiers Motel incident, which remains shrouded in mystery, is portrayed as a tragic culmination of racial tensions, with the Detroit Police Department being officially exonerated but not blameless. The film highlights the brutal treatment of Black citizens by white officers, including torture, beatings, and the killing of unarmed individuals. The narrative is set against the backdrop of a city in turmoil, where the National Guard and local police were deployed to restore order.\n\nThe film features a diverse cast of characters, including rising R&B singer Larry Reed (Algee Smith), his friend Fred Simple (Jacob Latimore), private security guard Melvin Dismukes (John Boyega), a Vietnam veteran (Anthony Mackie), and two white visitors from Ohio (Hannah Murray and Kaitlyn Dever). The story unfolds as a series of escalating confrontations, culminating in the deaths of three Black men and the brutal interrogation of motel guests.\n\nWhile the film is praised for its visceral and immersive portrayal of the events, it has also been criticized for its lack of character development and for not fully resolving the historical ambiguities surrounding the incident. The film's script, based on real events but with some fictional elements, aims to provoke outrage and reflection on the enduring issues of racial injustice and police brutality in America.\n\nBigelow and Boal, known for their work on *The Hurt Locker* and *Zero Dark Thirty*, use a documentary-style approach to depict the events, emphasizing the raw and unfiltered reality of the situation. The film's opening includes an animated history lesson on the Great Migration and the resulting racial segregation in urban areas, setting the stage for the tensions that led to the riots.\n\nDespite its controversial reception, *Detroit* is seen as a powerful and necessary film that brings attention to the systemic issues of racism and police violence that continue to",
+  "answers": [
+   "Kathryn Bigelow's Detroit tells the story of a black singer who takes refuge in a dingy motel to escape the 1967 Motor City riots. Based on real events, the film reunites Bigelow with screenwriter Mark Boal, both of the Oscar-winning film The Hurt Locker. It's got a strong 89% \"fresh\" rating at Rotten Tomatoes. Here's what critics are saying: \"Bigelow drills down into one of American history's most egregious cases of abuse of police power, bringing it to life with visceral detail and slowed-down meticulousness\" in what \"feels like her timeliest movie yet,\" writes Ann Hornaday at the Washington Post. It's \"daring, sophisticated and unforgettably disturbing.\" And \"in scale, scope and the space it offers for a long-awaited moral reckoning, it's nothing less than monumental.\" \"It's hard to overstate just how visceral and harrowing an experience it is,\" writes Lindsey Bahr at the AP, calling Detroit \"a well-made and evocative film\" jam-packed with \"stomach-churning horror.\" She argues there could be more nuance and perspective. But \"maybe anger is all you're supposed to feel when you step outside the theater. Maybe not feeling satisfied with Detroit is the point.\" Chris Klimek says Detroit is \"maddeningly imperfect but still honorable,\" citing \"lightly fictionalized\" aspects of the otherwise true story that set it up \"for maximum outrage.\" This is \"messy work, even when it’s done in good faith,\" he writes at NPR. He applauds John Boyega, previously of The Force Awakens. Radiating a \"Denzel-like calm,\" he shows \"he's a bonafide movie star,\" Klimek writes. Peter Howell's main gripe is that the film \"tries to tell us everything about the circumstances without telling us much about the people.\" But Detroit still makes for \"urgent viewing,\" he writes at the Toronto Star. Why? \"The injustice and anger behind it all feels like current reality, even a half-century on,\" when \"a person's skin can still determine everything from employment opportunities to treatment by police.\""
+  ],
+  "time": 22.76822280883789,
+  "ratio": 1.0
+ },
+ {
+  "id": "35702fb495ed7d8c2e9e8316e0e456a50378a632f98ada4b",
+  "task": "gov_report",
+  "n": 14761,
+  "score": 0.0,
+  "pred": "**Summary of the Report**\n\nThe U.S. Department of Housing and Urban Development (HUD) plays a central role in addressing lead paint hazards in federally-assisted housing, working alongside the Environmental Protection Agency (EPA) and the Centers for Disease Control and Prevention (CDC). The Residential Lead-Based Paint Hazard Reduction Act (Title X) mandates HUD to implement lead hazard control programs, enforce regulations, and conduct research. Key regulations include the Lead Disclosure Rule and the Lead Safe Housing Rule, which require sellers and landlords to disclose lead hazards and take action when children have elevated blood lead levels. In 2017, HUD aligned its elevated blood lead level threshold with CDC’s blood lead reference value of 5 micrograms per deciliter, improving early intervention for children.\n\nHUD’s Lead Office administers lead hazard control grant programs, which have awarded over $527 million since 2013. These grants primarily go to local jurisdictions, with a focus on areas with high lead paint hazards. However, HUD lacks detailed documentation of its grant award processes and has not fully evaluated its scoring criteria or risk assessment models. The agency also faces challenges in ensuring compliance with lead paint regulations by Public Housing Authorities (PHAs), including reliance on self-certifications and limited data for the voucher program.\n\nHUD has made strides in strengthening compliance monitoring, including new databases and risk assessment tools, but gaps remain in addressing noncompliance and enforcing regulations. The agency has not fully documented procedures for handling noncompliance or established clear timeframes for evaluating its compliance processes. Additionally, HUD’s inspection standards for voucher units are less stringent than for public housing, potentially leaving children in voucher units at greater risk.\n\nHUD has not consistently measured or reported on the performance of its lead safety programs, despite Title X requiring annual and biennial reporting. The agency has not issued an annual report on lead efforts since 1997, limiting transparency and accountability. The report recommends that HUD improve documentation of grant processes, evaluate its compliance monitoring approach, align inspection standards for voucher units with public housing, and enhance performance measurement and reporting.\n\nOverall, while HUD has made progress in addressing lead hazards, the report highlights areas for improvement to better protect children in low-income housing from the long-term health effects of lead exposure. The recommendations aim to strengthen HUD’s efforts to ensure housing is lead-safe and to improve the effectiveness of its programs.",
+  "answers": [
+   "Lead paint in housing is the most common source of lead exposure for U.S. children. HUD awards grants to state and local governments to reduce lead paint hazards in housing and oversees compliance with lead paint regulations in its rental assistance programs. The 2017 Consolidated Appropriations Act, Joint Explanatory Statement, includes a provision that GAO review HUD’s efforts to address lead paint hazards. This report examines HUD’s efforts to (1) incorporate statutory requirements and other relevant federal standards in its lead grant programs, (2) monitor and enforce compliance with lead paint regulations in its rental assistance programs, (3) adopt federal health guidelines and environmental standards for its lead grant and rental assistance programs, and (4) measure and report on the performance of its lead efforts. GAO reviewed HUD documents and data related to its grant programs, compliance efforts, performance measures, and reporting. GAO also interviewed HUD staff and some grantees. The Department of Housing and Urban Development’s (HUD) lead grant and rental assistance programs have taken steps to address lead paint hazards, but opportunities exist for improvement. For example, in 2016, HUD began using new tools to monitor how public housing agencies comply with lead paint regulations. However, HUD could further improve efforts in the following areas: Lead grant programs. While its recent grant award processes incorporate statutory requirements on applicant eligibility and selection criteria, HUD has not fully documented or evaluated these processes. For example, HUD’s guidance is not sufficiently detailed to ensure consistent and appropriate grant award decisions. Better documentation and evaluation of HUD’s grant program processes could help ensure that lead grants reach areas at risk of lead paint hazards. Further, HUD has not developed specific time frames for using available local-level data to better identify areas of the country at risk for lead paint hazards, which could help HUD target its limited resources. Oversight. HUD does not have a plan to mitigate and address risks related to noncompliance with lead paint regulations by public housing agencies. We identified several limitations with HUD’s monitoring efforts, including reliance on public housing agencies’ self-certifying compliance with lead paint regulations and challenges identifying children with elevated blood lead levels. Additionally, HUD lacks detailed procedures for addressing noncompliance consistently and in a timely manner. Developing a plan and detailed procedures to address noncompliance with lead paint regulations could strengthen HUD’s oversight of public housing agencies. Inspections. The lead inspection standard for the Housing Choice Voucher program is less strict than that of the public housing program. By requesting and obtaining statutory authority to amend the standard for the voucher program, HUD would be positioned to take steps to better protect children in voucher units from lead exposure as indicated by analysis of benefits and costs. Performance assessment and reporting. HUD lacks comprehensive goals and performance measures for its lead reduction efforts. In addition, it has not complied with annual statutory reporting requirements, last reporting as required on its lead efforts in 1997. Without better performance assessment and reporting, HUD cannot fully assess the effectiveness of its lead efforts. GAO makes nine recommendations to HUD including to improve lead grant program and compliance monitoring processes, request authority to amend its lead inspection standard in the voucher program, and take additional steps to report on progress. HUD generally agreed with eight of the recommendations. HUD disagreed that it should request authority to use a specific, stricter inspection standard. GAO revised this recommendation to allow HUD greater flexibility to amend its current inspection standard as indicated by analysis of the benefits and costs."
+  ],
+  "time": 40.71354961395264,
+  "ratio": 1.0
+ },
+ {
+  "id": "ad753e5807afddae5d0a133de86b5224cb074edfcc9477bf",
+  "task": "multifieldqa_en",
+  "n": 14861,
+  "score": 0.0,
+  "pred": "Anemia, bruising, nosebleeds, bleeding of the gums, and heavy menstrual bleeding.",
+  "answers": [
+   "Symptoms of vitamin K deficiency include anemia, bruising, nosebleeds, bleeding of the gums, and heavy menstrual bleeding in women."
+  ],
+  "time": 8.351761102676392,
+  "ratio": 1.0
+ },
+ {
+  "id": "0040aff29f9f6ccd4819e0793a5a66b9d75d882f56fae40c",
+  "task": "lcc",
+  "n": 8484,
+  "score": 0.0,
+  "pred": "Here is the continuation of the `collect` method in the `SoSReport` class, followed by the completion of the `SoSReport` class and the `main` function to run the `sosreport` tool:\n\n```python\n    def collect(self):\n        self.ui_log.info(_(\" Running plugins.",
+  "answers": [
+   "        for i in zip(self.loaded_plugins):"
+  ],
+  "time": 5.586678743362427,
+  "ratio": 1.0
+ },
+ {
+  "id": "56a700676625c22e773b7f7631ef99982ba56e2cb64b2586",
+  "task": "qmsum",
+  "n": 5936,
+  "score": 0.0,
+  "pred": "The meeting involved a discussion on the design and functionality of a new remote control. The Industrial Designer presented the technical aspects of remote controls, the challenges in designing a cost-effective one, and proposed features like a menu button and a changeable cover. The User Interface Designer discussed the importance of usability and simplicity, emphasizing the need for an easy-to-use remote. The Marketing expert shared findings from a usability lab test, highlighting user preferences and market trends, suggesting targeting younger users with features like an LCD screen. The Project Manager facilitated the discussion, outlined new product requirements, and decided to focus on essential functions like power, channel, and volume controls, with plans to move to the conceptual design phase next. The meeting concluded with a lunch break and a plan to continue work afterward.",
+  "answers": [
+   "The team introduced their findings in turns and gradually came to some agreements. First, Industrial Designer introduced the structure of the device and suggested one battery and small size. Meanwhile, Project Manager questioned the cover design since it would not be cheap. Then, User Interface left a question whether the technical function should be basic or multi-functional. After that, Marketing concluded that less important functions should be discarded and the device should be user friendly. Lastly, Project Manager suggested discarding the teletext and asked for ideas about button design."
+  ],
+  "time": 9.495696544647217,
+  "ratio": 1.0
+ },
+ {
+  "id": "c09b5bb530096fc69175db872ab72008426cc95168195ebf",
+  "task": "vcsum",
+  "n": 8221,
+  "score": 0.0,
+  "pred": "**会议总结：**\n\n本次会议围绕“下一代区块链基础设施”这一主题，深入探讨了区块链技术的未来发展方向、隐私保护、公链与联盟链的融合、技术挑战与应用场景等多个关键议题。会议由多位区块链领域的专家、创始人及研究者共同参与，内容涵盖技术前沿、行业趋势与实际应用。\n\n首先，与会嘉宾普遍认为，下一代区块链基础设施将更加注重**隐私保护**与**可扩展性**，并强调隐私计算技术（如零知识证明、安全多方计算、同态加密等）将在其中发挥核心作用。隐私不仅是技术需求，更是合规与用户信任的关键，尤其在金融、医疗、数据共享等敏感领域具有重要价值。\n\n其次，关于**公链与联盟链的融合**，多位嘉宾提出，未来区块链技术将向“聚合链”架构发展，即结合公链的去中心化与联盟链的可控性，形成跨链、多链协同的混合架构。这种模式能够更好地满足现实商业场景中的隐私、效率与监管需求，推动区块链在供应链金融、贸易金融等领域的落地应用。\n\n此外，会议还讨论了区块链技术的**可扩展性瓶颈**与**用户习惯**问题。尽管技术层面已有诸多突破，但实际应用中仍面临性能不足、用户隐私意识薄弱、商业环境不成熟以及政策监管不明确等挑战。嘉宾们一致认为，只有通过技术融合、生态共建与政策引导，才能推动区块链基础设施真正服务于实体经济。\n\n最后，会议强调，下一代区块链基础设施不仅是技术的革新，更是对社会价值的重新定义。它应具备更强的**实用性**与**场景适配性**，能够与5G、AI、物联网等技术深度融合，推动数字经济与实体经济的协同发展，真正实现“改变世界”的愿景。",
+  "answers": [
+   "下一代区块链的基础设施技术是很大的障碍，必须有很强的隐私计算功能，要解决现实商业场景下或现实世界，比如供应链金融、贸易金融等领域现实存在的协同效率监管等问题，联盟链要从性能方面解决联盟认可与实体商业经济所连接，通过跨链，要解决联盟链与公有链之间的已经数字化的资产之间的交换或交易的问题，同时能够在联盟链和供应链上有更多的应用空间，需要打通联盟链和供应链的信任逻辑，更好的让联盟链和供应链体系进行统一。"
+  ],
+  "time": 20.827417373657227,
+  "ratio": 1.0
+ },
+ {
+  "id": "4d6aafffd109cb61fd543f44bda770fda0cf1e1c3798548b",
+  "task": "hotpotqa",
+  "n": 4683,
+  "score": 1.0,
+  "pred": "Albert Park",
+  "answers": [
+   "Albert Park"
+  ],
+  "time": 3.716210126876831,
+  "ratio": 1.0
+ },
+ {
+  "id": "56c19047272f3785a637e0b7692829391727d1ef1be1b8c0",
+  "task": "triviaqa",
+  "n": 10298,
+  "score": 0.0,
+  "pred": "eight ends",
+  "answers": [
+   "Curling sheet",
+   "Curling",
+   "Chess on ice",
+   "Curling (sport)",
+   "Button (curling)",
+   "Curling rock",
+   "Curling rink",
+   "Curling shoes",
+   "Roaring game",
+   "The roaring game",
+   "Curling stone",
+   "Hammer (curling)",
+   "Sweeping (sport)",
+   "Curling broom",
+   "Free guard zone",
+   "History of curling"
+  ],
+  "time": 74.14736294746399,
+  "ratio": 1.0
+ },
+ {
+  "id": "c109a25d23a8c5c95af8697ef1ac51cd3bee93c67521af6d",
+  "task": "qasper",
+  "n": 5472,
+  "score": 1.0,
+  "pred": "Yes",
+  "answers": [
+   "Yes",
+   "Yes"
+  ],
+  "time": 5.3121538162231445,
+  "ratio": 1.0
+ },
+ {
+  "id": "7e071e42fb5e378e081ca620c8dfd51814e305f0d5c93631",
+  "task": "samsum",
+  "n": 10866,
+  "score": 0.0,
+  "pred": "Mike asks Sara to do the washing up since he did it last time. Sara agrees but mentions she'll be at the cinema with Jack. Sam is disappointed he can't join them.",
+  "answers": [
+   "Mike wants someone else to do the washing up this time. Sara agrees, but when she returns from the cinema she is at with Jack."
+  ],
+  "time": 11.734106063842773,
+  "ratio": 1.0
+ },
+ {
+  "id": "56514cd4cf8dac4f9081927e3ffaaca1ff1231198b7b16e9",
+  "task": "multifieldqa_en",
+  "n": 9859,
+  "score": 0.0,
+  "pred": "A research opportunity for children, teens, and young adults with autism studying the effects of Brazilian Jiu Jitsu, and psychotherapy on helping people with autism develop subjective awareness of others.",
+  "answers": [
+   "A study on the effects of Brazilian Jiu Jitsu and psychotherapy on people with autism."
+  ],
+  "time": 6.734440803527832,
+  "ratio": 1.0
+ },
+ {
+  "id": "fdaaa0f4e577d1473e56c075168e0ea314e6dd0da0ab812b",
+  "task": "dureader",
+  "n": 13107,
+  "score": 0.0,
+  "pred": "徐州三胞广场的开业时间根据不同的资料来源略有不同，但综合来看，其预计开业时间为**2016年中旬**。具体来说，有以下几点信息：\n\n1. **文章2**提到，三胞广场位于解放南路西，投资30亿，占地105亩，整个工程将在**2016年中旬竣工**，并作为集购物、餐饮、娱乐等功能为一体的大型商业综合体，将打造成一个南区核心商圈。\n\n2. **文章3**提到，三胞广场计划于**2016年开业**。\n\n3. **",
+  "answers": [
+   "2016年中旬开业。"
+  ],
+  "time": 13.309587955474854,
+  "ratio": 1.0
+ },
+ {
+  "id": "0da7747b164232cac911a34f6d0421028b27db0ce70e26a7",
+  "task": "multifieldqa_en",
+  "n": 15589,
+  "score": 0.0,
+  "pred": "Answer: 1.3$\\pm$0.2$\\times$10$^{8}$\\,cm",
+  "answers": [
+   "4.5x10^8 cm."
+  ],
+  "time": 9.500968933105469,
+  "ratio": 1.0
+ },
+ {
+  "id": "c32eb5c8f3c8880273a439cf5d69d544e7100960c40711c8",
+  "task": "trec",
+  "n": 10650,
+  "score": 0.0,
+  "pred": "The question provided is:\n\n**\"What must be exceeded to produce a sonic boom?\"**\n\n### Type: **Other entity**\n\n### Explanation:\nThe question is asking about a **physical condition or threshold** (i.e., a speed or a condition) that must be exceeded in order to produce a **sonic boom**",
+  "answers": [
+   "Date"
+  ],
+  "time": 7.199283599853516,
+  "ratio": 1.0
+ },
+ {
+  "id": "9396f3e11c00514f980ba5cffca589e2dc16f61d1558849a",
+  "task": "vcsum",
+  "n": 7871,
+  "score": 0.0,
+  "pred": "**会议总结：**\n\n本次会议围绕“矿业国际化发展”主题，邀请了多位在矿业、地质、投资、资本运作等领域具有丰富经验的专家和企业代表，共同探讨海外矿业投资、资源开发、技术应用、风险控制及人才培养等关键议题。会议内容涵盖以下几个方面：\n\n1. **海外矿业投资与风险控制**：多位嘉宾强调，海外矿业投资需综合考虑资源、政治环境、资金规划、技术能力等多方面因素，尤其要重视前期详尽的可行性研究和资金安排，避免因资金链断裂或技术不足导致项目失败。同时，建议企业注重“抱团出海”，提升抗风险能力。\n\n2. **技术与资源开发**：在资源勘探与开发方面，专家指出，快速锁定优质资源、提升勘探效率是关键。同时，技术能力是支撑项目成功的核心，企业应加强技术研发与应用，提升竞争力。\n\n3. **国际化战略与人才培养**：会议强调，国际化人才的培养是企业走向海外的重要保障。应注重外语能力、野外实践能力及国际视野的培养，推动地质、矿业等专业人才的国际化发展。\n\n4. **资本运作与项目融资**：部分嘉宾分享了矿业企业如何通过资本市场融资、上市及资本运作实现资源开发与项目拓展，强调项目质量、技术条件和市场前景是获得资本认可的关键。\n\n5. **非洲与蒙古等重点区域投资机遇**：非洲和蒙古等地区因资源丰富、开发潜力大，成为众多企业关注的热点。但同时也需警惕政治、法律及环境等风险，需做好充分调研与风险评估。\n\n6. **企业文化与可持续发展**：部分企业代表分享了自身在企业文化建设方面的经验，强调以客户为中心、注重员工关怀、强化技术实力和品牌建设，是推动企业快速发展的核心动力。\n\n会议最后总结指出，矿业国际化是大势所趋，企业应以务实态度、前瞻视野和合作共赢理念，推动资源开发与国际合作，实现可持续发展。同时，加强行业交流、信息共享与专家协作，是推动矿业行业高质量发展的关键路径。",
+  "answers": [
+   "海外投资最大的风险是资源和政治环境，有资源后考虑如何采矿，需要将详细的资金规划计划好保证项目顺利生产，并且要把握好技术，快速找到好矿，打开思路因地制宜做好规划，从各种细节考虑，倡导抱团走出去的核心理念，另外，中矿资源的核心关键点在于抓住海外风险看基金大力投入海外的机遇，投资转型不要被思想束缚，将矿产理解成投资项目，不能就矿论矿，要控制好风险，找好根据地找准项目，同时抓住自身优势，抓住市场机会，风险控制大于追求利益，要做到充分考虑好非矿因素，走向海外，以国际化的视野，以前瞻性的视野打开思维，务实的态度走出去，到国外去合作共赢。"
+  ],
+  "time": 29.990736484527588,
+  "ratio": 1.0
+ },
+ {
+  "id": "37555b3a43b9c65a02a522310fe737913a5863a33bf81c32",
+  "task": "qasper",
+  "n": 4834,
+  "score": 1.0,
+  "pred": "The previous state of the art for this task was the hierarchical LSTM (hLSTM) model with attention ablated but with access to the complete context.",
+  "answers": [
+   "hLSTM",
+   "hLSTM"
+  ],
+  "time": 12.469701051712036,
+  "ratio": 1.0
+ },
+ {
+  "id": "d90774766148b54ce28f127ce14b124bce7380910c1dce36",
+  "task": "qmsum",
+  "n": 8202,
+  "score": 0.0,
+  "pred": "The User Interface mentioned that the icons on the buttons were not very clear in terms of their function, and they agreed that the icons needed to be reconsidered or replaced with letters for better clarity.",
+  "answers": [
+   "User Interface believed that the team should design the case and the whole remote control in the company. And for colors and the logo, User Interface would recommend a yellow case, with round edges and the logo at the bottom. User Interface also suggested a set of buttons with its own color to make it recognizable. But this idea was turned down by Project Manager."
+  ],
+  "time": 11.501628160476685,
+  "ratio": 1.0
+ },
+ {
+  "id": "74d14da2e6248fcd21fad3749d8ad5235d60eb277411ee0d",
+  "task": "lsht",
+  "n": 11228,
+  "score": 0.0,
+  "pred": "类别：时政",
+  "answers": [
+   "政治"
+  ],
+  "time": 71.99566507339478,
+  "ratio": 1.0
+ },
+ {
+  "id": "e207f0cd648c4dd4516b519a490faacd3dae921aac636340",
+  "task": "samsum",
+  "n": 14053,
+  "score": 0.0,
+  "pred": "Leah shares a discount coupon with Kristi and reminds her she needed new trainers. In return, Kristi agrees to add Leah's ID as a reference code, which will give Leah accumulated money for future shopping.",
+  "answers": [
+   "Kristi needs new trainers. Leah has a link for a discount coupon at an online store."
+  ],
+  "time": 45.40587759017944,
+  "ratio": 1.0
+ },
+ {
+  "id": "7cd98589d3258d7092dca6d3e6d28e56f7a10f2fe06810c4",
+  "task": "triviaqa",
+  "n": 13065,
+  "score": 0.0,
+  "pred": "Martin Austin Ruane",
+  "answers": [
+   "Loch Ness (wrestler)",
+   "Martin Ruane",
+   "Giant Haystacks",
+   "Giant Haystack",
+   "The Loch Ness Monster (wrestler)"
+  ],
+  "time": 94.77482867240906,
+  "ratio": 1.0
+ },
+ {
+  "id": "b20e2c92fd64fead714dda54300a45b181166af517391530",
+  "task": "repobench-p",
+  "n": 7648,
+  "score": 1.0,
+  "pred": "Here's the continuation of the `ClientMaster` class based on the code you've provided. This class is likely part of a game client that manages entities, controllers, views, and resources.\n\n```java\n\tprivate final Physics physics;\n\tprivate final FringeLayer fringeLayer;\n\tprivate final Config config;\n\tprivate final PingP",
+  "answers": [
+   "\tprivate final Physics physics;"
+  ],
+  "time": 32.08098220825195,
+  "ratio": 1.0
+ },
+ {
+  "id": "2e723619f6cb5b2fe9cffb3e419841f96bbfd79a13f07f18",
+  "task": "musique",
+  "n": 16019,
+  "score": 0.0,
+  "pred": "Francis Bacon",
+  "answers": [
+   "Nicholas Bacon",
+   "Sir Nicholas Bacon"
+  ],
+  "time": 7.593538999557495,
+  "ratio": 1.0
+ },
+ {
+  "id": "bc83a8e90bc7b17d698b5bc6036824545184d9d83226cb17",
+  "task": "samsum",
+  "n": 11381,
+  "score": 0.0,
+  "pred": "Cora and Ellie discuss the media frenzy around James Charles' meet and greet in Birmingham, where 8000 fans caused a gridlock. The British media made negative comments, with some hosts struggling to understand who James Charles was or that he wears makeup. Ellie jokes about the outdated media and the popularity of male makeup artists.",
+  "answers": [
+   "There was a meet-and-greet with James Charles in Birmingham which gathered 8000  people."
+  ],
+  "time": 27.793916702270508,
+  "ratio": 1.0
+ },
+ {
+  "id": "d0e735b5709aecfc3b98bc0e4bf071d35096c7f39c0dcce0",
+  "task": "qmsum",
+  "n": 10184,
+  "score": 0.0,
+  "pred": "The User Interface thought their previous suggestions were good ideas and believed they were heading in the right direction, expressing appreciation for the concepts and ideas shared during the discussion.",
+  "answers": [
+   "The User Interface affirmed their previous efforts at first, but he thought that was not enough, so he went on to propose that they might consider buying another face plate and include a touch screen. In terms of the buttons on the screen, the User Interface found the existing problem that some of the buttons would be stuck in the screen and not so easy to be found and touched, so he suggested making those essential buttons in conspicuous colours like red."
+  ],
+  "time": 6.556056499481201,
+  "ratio": 1.0
+ },
+ {
+  "id": "0d0cde60646500ee0bc1722890c2028964f73962a2ccdcc9",
+  "task": "vcsum",
+  "n": 5548,
+  "score": 0.0,
+  "pred": "**会议总结：**\n\n本次会议围绕心理咨询行业的历史发展、职业化进程以及苏总个人的创业经历展开。会议中，苏总分享了自己从计算机领域转向心理学行业的过程，强调了技术赋能传统行业的重要性。他提到，自己在20世纪80年代接受过国家资助的计算机专业培训，随后在IT领域创业成功，并于2000年成立投资公司，致力于通过IT技术推动心理咨询行业的职业化发展。\n\n苏总还讲述了与郭建鹏老师结缘的过程，以及如何通过互联网技术推动心理咨询师的培训与职业资格认证。他指出，心理咨询行业在早期发展过程中面临诸多挑战，如缺乏国家主管部门、职业资格认证体系不完善等，但正是这些困难促使行业在民间需求的推动下逐步发展。\n\n会议还提到，心理咨询师职业资格考试在2017年被叫停，这一事件引发了对行业职业化路径的深刻反思。苏总认为，心理咨询行业在职业化过程中缺乏统一的管理体系，证书制度的设计未能充分考虑行业特性，导致行业在发展过程中面临诸多争议与挑战。\n\n总体而言，本次会议不仅回顾了心理咨询行业的发展历程，也探讨了技术与行业结合的路径，以及职业化进程中所面临的现实问题，为当前创业者和行业从业者提供了宝贵的借鉴与思考。",
+  "answers": [
+   "IT技术作为心理咨询行业启蒙者，不仅可培养咨询师，也可实现个人化学习，在心理学创业初期提供契合发展的机遇，并连带自身计算机行业兴起，因而任何行业与IT互联网技术结合均将使自身行业具备广泛性，此时心理学职业化发展的社会价格意义远大于商业价值，在行业职业化过程中依靠劳动社会保障局站稳脚跟，通过国家政策和用户需求则野生环境得以发展，心理咨询师的中国历史特殊背景也与行业属性有关，心理学主管部门由劳动社会保障局颁发职业证书，行业诞生初期也存在证书管理缺陷，还需制定统一立法和协会助力实现行业职业化，因而行业的兴起也推动中国心理健康知识和观念意识的普及，后续则通过制定统一模板升级行业标准。"
+  ],
+  "time": 13.344575881958008,
+  "ratio": 1.0
+ },
+ {
+  "id": "1614ea21f8d039debfc655015f8133d0ef220837804ddf62",
+  "task": "qasper",
+  "n": 5171,
+  "score": 0.0,
+  "pred": "RNN-based NMT and Transformer-NMT models.",
+  "answers": [
+   "RNN-based NMT model, Transformer-NMT"
+  ],
+  "time": 5.453168869018555,
+  "ratio": 1.0
+ },
+ {
+  "id": "e8c2e5c8d393b186e21c75788f7e93efeaef12a9c44880d9",
+  "task": "2wikimqa",
+  "n": 7846,
+  "score": 1.0,
+  "pred": "Dhuen Ki Lakeer",
+  "answers": [
+   "Dhuen Ki Lakeer"
+  ],
+  "time": 4.61680793762207,
+  "ratio": 1.0
+ },
+ {
+  "id": "b8ffb375e75ee2976b8825d05d48c34638c7ffeb6d67baff",
+  "task": "2wikimqa",
+  "n": 5132,
+  "score": 0.0,
+  "pred": "Fernando Flaínez",
+  "answers": [
+   "Flaín Muñoz"
+  ],
+  "time": 3.3331074714660645,
+  "ratio": 1.0
+ },
+ {
+  "id": "837dcdc595cabd1df2ffe38aeec0464032bc96b95bb36f75",
+  "task": "lcc",
+  "n": 4191,
+  "score": 0.0,
+  "pred": "Here's the continuation of the `steric_check` class, completing the `steric_check` method as per the structure and logic of the existing code:\n\n```python\n    def steric_check(self, theta_res=0.1, phi=np.pi/2, flag='off_center', print_path=None):\n",
+  "answers": [
+   "        for theta in np.arange(0,np.pi,theta_res):"
+  ],
+  "time": 3.8422324657440186,
+  "ratio": 1.0
+ },
+ {
+  "id": "62d13b7a4d82174165aff7eb6ed3bd7b4cb0b87255a7173e",
+  "task": "gov_report",
+  "n": 6237,
+  "score": 0.0,
+  "pred": "**Summary of the Report**\n\nThe U.S. government has long imposed restrictions on the use of federal funds to promote the sale or export of tobacco and tobacco products, primarily through appropriations acts targeting the Departments of State, Commerce, and the U.S. Department of Agriculture (USDA). These restrictions, which have been in place since the 1990s, aim to align U.S. export promotion efforts with public health goals and prevent the appearance of government support for tobacco sales abroad. Despite these restrictions, the report highlights ongoing challenges in ensuring consistent implementation and awareness among overseas officials.\n\nThe report found that while most overseas officials from State, Commerce, and USDA are aware of the restrictions, more than half have not received formal training on them. This lack of training and clarity in guidance has led to confusion about permissible activities, particularly regarding attendance at events involving tobacco company representatives and the types of services that can be provided to tobacco companies. The interagency guidance cable, which serves as the primary source of direction, has been updated several times to address emerging issues such as electronic nicotine delivery systems, but it remains ambiguous in key areas.\n\nThe report also notes that while no instances of direct promotion of U.S. tobacco products were identified, the current guidance may not be sufficient to prevent the perception of government support for tobacco sales. To address these issues, the report makes three recommendations: including information about tobacco export restrictions in training materials for overseas officials, updating the interagency guidance cable to clarify ambiguities, and ensuring consistent implementation across agencies.\n\nOverall, the report underscores the need for improved communication, training, and clarity in guidance to ensure that U.S. agencies effectively and consistently adhere to their funding restrictions on promoting tobacco exports.",
+  "answers": [
+   "The World Health Organization estimates that tobacco use kills over 7 million people each year, more than tuberculosis, HIV/AIDS, and malaria combined. Since the 1990s, Congress has enacted restrictions regarding the use of certain appropriated funds to promote U.S. tobacco exports. GAO was asked to review the implementation of these restrictions. This report examines (1) guidance select U.S. agencies have issued to implement these restrictions, (2) whether overseas officials from select U.S. agencies were aware of the restrictions and guidance, and (3) select U.S. agencies' implementation of the guidance overseas. GAO reviewed U.S. laws, agency guidance, and internal communications; analyzed Commerce data; and interviewed agency officials in Washington, D.C. and in 24 offices across 11 overseas posts in 9 countries. GAO selected these countries based on criteria that included U.S. tobacco export totals, smoking rates, and geographic dispersion. Congress has restricted the use of certain appropriated funding to promote tobacco exports and the Departments of State (State), Commerce (Commerce), and Agriculture (USDA) have issued interagency guidance through the cable system that they rely on to implement these restrictions. State collaborates with these and other agencies to periodically update this cable. The cable informs officials about the types of actions they should take—such as providing routine business facilitation services to all U.S. companies—and the types of actions they should not take—such as attending events sponsored by tobacco companies. Most, but not all, officials overseas that GAO interviewed were aware of the restrictions and received some guidance concerning the restrictions. However, GAO found that some officials did not recall receiving the interagency guidance cable. In addition, State and USDA's current training materials do not address the restrictions. Federal internal control standards state that appropriate training is essential to an organization's operational success. Thus, providing officials overseas with training about the funding restrictions and related guidance would help to ensure that officials are aware of the restrictions. U.S. officials overseas have implemented restrictions on promoting tobacco, but some officials said that the interagency guidance lacks clarity. Officials said that they have not promoted tobacco by, for example, attending events sponsored solely by tobacco companies. However, officials identified three areas of the guidance that are unclear: (1) attendance at events not sponsored by U.S. tobacco companies but attended by representatives of these companies; (2) the types of services officials can provide tobacco companies; and (3) the description of tobacco products, such as whether component parts for electronic cigarettes are included. Federal standards for internal control state that management should clearly document internal controls in policies and guidance to prevent officials from failing to achieve an objective or address a risk. By providing more specific guidance, the agencies would help ensure that officials consistently implement the funding restrictions on promoting tobacco. GAO recommends that (1) State and USDA include information about the funding restrictions and guidance in training materials for relevant employees and (2) State, in consultation with Commerce and USDA, assess and update the interagency guidance cable, as needed, on promoting tobacco in light of questions raised by officials at posts overseas. State and USDA concurred with the recommendations."
+  ],
+  "time": 17.53343105316162,
+  "ratio": 1.0
+ },
+ {
+  "id": "bfa8cae7a4d93002461470be0784b0b57393175bdb2293a0",
+  "task": "repobench-p",
+  "n": 11130,
+  "score": 0.0,
+  "pred": "Here is the continuation of the `NavigationDrawerFragment` class, completing the code from where you left off:\n\n```java\n        return header;\n    }\n\n    private void initializeEvents() {\n        mEvents = new ArrayList<>();\n        mEventParents = new ArrayList<>();\n\n        // Example Event data - this should be populated from",
+  "answers": [
+   "        if (Utils.getPrefs(getActivity(), Constants.FACEBOOK_PROFILE_DATA) == null) {"
+  ],
+  "time": 81.3995635509491,
+  "ratio": 1.0
+ },
+ {
+  "id": "e0c679d347f92c7080defcad260cdf8bdaa8f5377b60e03a",
+  "task": "qmsum",
+  "n": 16228,
+  "score": 0.0,
+  "pred": "The intensity of demand for services in the early implementer areas is not evenly spread across Wales due to varying economic and cultural factors. Some areas have a tradition of informal childcare provided by family members, which affects the demand for formal childcare services. Additionally, there are differences in economic conditions and the availability of resources, leading to uneven distribution of demand.",
+  "answers": [
+   "Huw Irranca-Davies mentioned there were some economic issues and cultural issues to deal with, rather than the capacity problems."
+  ],
+  "time": 13.232051134109497,
+  "ratio": 1.0
+ },
+ {
+  "id": "7d40e1fda479442b3036ee0eac74bfc78fb55f2078e861c1",
+  "task": "passage_retrieval_en",
+  "n": 12606,
+  "score": 1.0,
+  "pred": "The answer is: Paragraph 14",
+  "answers": [
+   "Paragraph 14"
+  ],
+  "time": 14.542599439620972,
+  "ratio": 1.0
+ },
+ {
+  "id": "caf4ee2315e7782e651f443c2b635e258cb5c7aea3ede55c",
+  "task": "lcc",
+  "n": 5186,
+  "score": 0.0,
+  "pred": "Here is the continuation of the code you provided, completing the `setContext` method and adding the necessary context menu setup for the form:\n\n```java\n\t\t// Context Menus\n\t\t// This is where you would add your context menu definitions\n\t\t// For example, if you have a context menu",
+  "answers": [
+   "\t\tcontextMenus = new ContextMenus();"
+  ],
+  "time": 4.21832537651062,
+  "ratio": 1.0
+ },
+ {
+  "id": "b327931725816462e83d93331c85a4d4ae3cbe0c0e63e5a3",
+  "task": "passage_retrieval_zh",
+  "n": 4620,
+  "score": 1.0,
+  "pred": "段落2",
+  "answers": [
+   "段落2"
+  ],
+  "time": 6.63564395904541,
+  "ratio": 1.0
+ },
+ {
+  "id": "73be471dc4df4d6206ae83c1cabfd03639f0a8ea024e18a6",
+  "task": "lsht",
+  "n": 11791,
+  "score": 0.0,
+  "pred": "类别：经济",
+  "answers": [
+   "商业、外贸、海关"
+  ],
+  "time": 22.40014958381653,
+  "ratio": 1.0
+ },
+ {
+  "id": "274323138561357bf8a1fbd2e63863add766d5587fbe69dc",
+  "task": "qmsum",
+  "n": 10867,
+  "score": 0.0,
+  "pred": "The group thought of the locator when presenting the functional requirements because they wanted to address the issue of losing the remote control, suggesting features like a beeper button on the TV that would help locate the remote.",
+  "answers": [
+   "When Marketing mentioned about the long battery life, the group came up with the locator that the remote could beep when users clapped. Also, this function should be designed to not beep every five minutes so that users would not like the remote. The group mates agreed on it and thought it was an interesting and excellent idea."
+  ],
+  "time": 7.301567792892456,
+  "ratio": 1.0
+ },
+ {
+  "id": "fc6267db9ba02bbb251960231bc87251c581110e4e2b5f3f",
+  "task": "hotpotqa",
+  "n": 11716,
+  "score": 1.0,
+  "pred": "Miller v. California",
+  "answers": [
+   "Miller v. California"
+  ],
+  "time": 6.0433595180511475,
+  "ratio": 1.0
+ },
+ {
+  "id": "684bba4366023073e981b421ad69b092611399428ac4c02a",
+  "task": "dureader",
+  "n": 10485,
+  "score": 0.0,
+  "pred": "“emmmm”通常是一种语气词，用来表达说话者在思考、犹豫、无语或尴尬等情绪。它常常出现在网络聊天或日常交流中，用来传达一种不确定、犹豫或无奈的情绪。\n\n具体来说，“emmmm”可以有以下几种含义：\n\n1. **表示无语或不知道说什么好**：当一个人不知道如何回应或感到无语时，可能会用“emmmm”来表达这种情绪。\n2. **表示惊讶或疑惑**：有时候，“emmmm”也可以用来表达惊讶或疑惑，类似于“嗯……”或“哇”。\n3. **表示尴尬或",
+  "answers": [
+   "就那种便秘上厕所那种憋的脸红脖子粗时候的语气声emmmmmmmmmmmm。",
+   "表示思考或者沉默。"
+  ],
+  "time": 10.963633298873901,
+  "ratio": 1.0
+ },
+ {
+  "id": "76f663a13234c9da9f1d78c72b52d73ab37da0977e0001d8",
+  "task": "qasper",
+  "n": 5695,
+  "score": 0.0,
+  "pred": "The method's improvements of F1 for NER task are +0.29 on CoNLL2003 and +0.96 on OntoNotes5.0 for English datasets, and +0.97 on MSRA and +2.36 on OntoNotes4.0 for Chinese datasets.",
+  "answers": [
+   "English datasets including CoNLL2003 and OntoNotes5.0, our proposed method outperforms BERT-MRCBIBREF38 by +0.29 and +0.96 respectively, Chinese datasets, achieving F1 improvements by +0.97 and +2.36 on MSRA and OntoNotes4.0, respectively",
+   "For English datasets including CoNLL2003 and OntoNotes5.0, our proposed method outperforms BERT-MRCBIBREF38 by +0.29 and +0.96 respectively., huge performance boosts on Chinese datasets, achieving F1 improvements by +0.97 and +2.36 on MSRA and OntoNotes4.0, respectively"
+  ],
+  "time": 8.518013000488281,
+  "ratio": 1.0
+ },
+ {
+  "id": "fe7c116236300ecf37b16456cbd8ca3a9d25711bbf552e0d",
+  "task": "multi_news",
+  "n": 7738,
+  "score": 0.0,
+  "pred": "**Summary of News:**\n\nA groundbreaking archaeological discovery in the Flinders Ranges of South Australia has revealed one of the most significant prehistoric sites in Australia, pushing back the timeline of human settlement in the arid interior of the continent by approximately 10,000 years. The site, known as Warratyi rock shelter, was discovered by archaeologist Giles Hamm and local elder Clifford Coulthard during a survey of the area. The discovery was serendipitous, as Coulthard, needing to use the restroom, ventured into a gorge and found a rock shelter with a blackened roof, indicating human activity through the use of fire.\n\nExcavations at Warratyi uncovered a wealth of artifacts and remains, including over 4,300 objects and 200 bone fragments from various mammals and one reptile. Scientific analysis, including optical dating and radiocarbon dating, has determined that the site was occupied between 49,000 and 46,000 years ago. This finding challenges previous assumptions about the timing and route of human migration into Australia, suggesting that Aboriginal Australians may have reached the northern parts of the continent even earlier than the widely accepted 50,000-year estimate.\n\nThe site also provides the first reliably dated evidence of human interaction with megafauna, such as the Diprotodon optatum, a massive marsupial, and the extinct giant bird Genyornis. The presence of juvenile Diprotodon bones and eggshells in the shelter suggests that humans may have hunted or scavenged these animals, contributing to the ongoing debate over the causes of megafauna extinction—whether due to climate change or human activity.\n\nThe discovery at Warratyi has also pushed back the development of key technologies, including the use of ochre, bone tools, and stone axes, indicating that Indigenous Australians developed sophisticated cultural practices much earlier than previously thought. This challenges the Eurocentric view that Indigenous Australian material culture was simplistic or less advanced, highlighting the ingenuity and adaptability of early human societies.\n\nThe site's significance is further underscored by its location in the arid interior, which was likely more hospitable during the time of human occupation. The findings suggest that Aboriginal Australians were able to adapt to and thrive in the harsh desert environment, demonstrating their resilience and technological innovation.\n\nThe research, published in *Nature*, has sparked considerable debate within the archaeological community, with some experts emphasizing the importance of the site's well-documented strat",
+  "answers": [
+   "\"A man getting out of the car to go to the toilet led to the discovery of one of the most important sites in Australian pre-history,\" archaeologist Giles Hamm tells ABC News. Hamm was surveying a section of Australia's Flinders Ranges when his partner, aboriginal elder Clifford Coulthard, had to go to the bathroom. \"Nature called and Cliff walked up this creek bed into this gorge and found this amazing spring surrounded by rock art,\" Hamm says. At the time, Hamm thought the newly discovered human settlement, a site called Warratyi, was only 5,000 years old. It turns out it's closer to 49,000 years old, and that has huge ramifications for our knowledge of ancient Australian civilization, Sky News reports. Hamm and his team published a study on Warratyi this week in Nature. The discovery of Warratyi in the arid interior of the continent means humans either arrived in Australia up to 10,000 years earlier than previously believed—or they expanded across the continent at a much quicker rate, Science Alert reports. Researchers at the site found 4,300 objects, including tools, and 200 bone fragments from multiple animals, including a 5,500-pound marsupial. The bones help explain how early Australians interacted with megafauna, including hunting them. The tools show Australians were using bone and stone axes earlier than believed and are evidence that early Australians developed some technologies on their own rather than adopting them from other peoples as previously believed. (Ninety rocks in Australia could rank up there with Stonehenge.)"
+  ],
+  "time": 27.301631927490234,
+  "ratio": 1.0
+ }
+]
