@@ -1,0 +1,401 @@
+id,task,score,bf16_prediction
+ee53f01eb9a44de54723ab03918b7361f2eb630a35ce7b81,multifieldqa_en,0.6428571428571429,The recommended space for using the VR headset is at least 2 meters by 2 meters.
+8b4c90dab64e764b8bc95f6277cc7888235228898710e557,multi_news,0.24498885915565904,"**Summary of News Passages:**
+
+Astronomer Mike Brown, known as the ""Pluto Killer,"" has once again made headlines with his latest claim: the existence of a ninth planet in our solar system, dubbed ""Planet Nine."" Brown, along with his colleague Konstantin Batygin, has presented compelling evidence for this elusive planet, which is believed to be a massive, icy world orbiting far beyond Neptune. While the planet has not yet been directly observed, its existence is inferred from the gravitational effects it appears to have on other distant objects in the solar system.
+
+Brown's journey in planetary science began with the discovery of Eris, a dwarf planet that was initially thought to be the tenth planet. This discovery played a pivotal role in the 2006 reclassification of Pluto as a dwarf planet by the International Astronomical Union (IAU). Brown has not shied away from the nickname ""Pluto Killer,"" which he adopted on Twitter, and he has even written a book titled *How I Killed Pluto and Why It Had It Coming*. He maintains that the demotion of Pluto was necessary for scientific accuracy and that the controversy surrounding it has been more about public perception than scientific fact.
+
+The search for Planet Nine is based on mathematical models and computer simulations that suggest the gravitational influence of a massive, unseen planet could explain the unusual clustering of certain dwarf planets and other small bodies in the outer solar system. The planet is estimated to be five to 10 times the mass of Earth and could be the fifth-largest planet in the solar system. However, due to its extreme distance from the sun, it would reflect very little light, making it difficult to detect with current technology.
+
+Despite the excitement surrounding the potential discovery of Planet Nine, scientists like NASA's Jim Green caution that extraordinary claims require extraordinary evidence. While the evidence for Planet Nine is stronger than before, more observations and data are needed to confirm its existence. Brown and Batygin hope that their research will inspire further exploration and that the search for Planet Nine will lead to a new era of discovery in our understanding of the solar system.
+
+The debate over Pluto's status continues to be a point of contention, with some scientists and the public still advocating for its reinstatement as a planet. Brown, however, believes that the focus should shift to the broader implications of these discoveries and the importance of understanding the true nature of our solar system. He remains confident that Planet Nine will be found and that it will be recognized as a planet, reinforcing the idea that the solar"
+def74c0a4002099b5713c50a5c9f3d497712f27458a59b37,passage_retrieval_zh,1.0,段落20
+e568cc6d77a0a433937ab4bcf62e49b36a5cf7b3faa0d3ab,multifieldqa_en,0.8000000000000002,L = 6 and L = 14
+c5d6aa8cb0ad17a88eb66d578e86f783e3ac1f3684df9425,hotpotqa,0,72 feet (22 m)
+a69eb1cde291c2dfaf05bd095fc5dd39cf5171398ed4efb1,repobench-p,0.14,"It looks like you're working on a Java Android project, and you've provided a partial code snippet from a class that seems to be a fragment or activity (likely using AndroidAnnotations). The code is incomplete, and the last line is:
+
+```java
+setBottomInfo();
+```
+
+This line is likely part of a"
+3ffd770618500268d97a2a6b829fc9c4df122a893d26c98c,multifieldqa_zh,0.923076923076923,每日一次，每次一片，餐后服用。
+9f364b72d418b0b3e9c6dbb3de18ea7b07c749b2882f9033,multi_news,0.26732672770463684,"**Summary of News Passages**
+
+Recent archaeological discoveries in Kenya’s Olorgesailie Basin have significantly reshaped our understanding of early human evolution and technological development. Three new studies published in *Science* reveal that dramatic climate shifts in East Africa around 320,000 years ago may have driven significant behavioral and technological changes among early humans, including Homo sapiens and their close relatives. These findings challenge previous assumptions about the timeline of human innovation and the emergence of ""modern"" behaviors.
+
+The research highlights the transition from the Early Stone Age to the Middle Stone Age, marked by the development of smaller, more specialized stone tools. These tools, including spear points and blades, were made from materials like obsidian, which originated from distant locations, indicating long-distance trade and social networking among hominin groups. The presence of red ochre pigment, with signs of grinding and cutting, suggests the use of color for symbolic or communicative purposes, further pointing to complex social and cultural practices.
+
+The study also notes that these technological advancements occurred in response to environmental instability, such as frequent droughts and shifts in landscape due to geological activity. These conditions likely prompted early humans to expand their foraging ranges, develop more sophisticated tools, and form cooperative networks with neighboring groups. This adaptability may have been crucial for survival during periods of environmental stress.
+
+The findings challenge the long-held ""human revolution"" theory, which posited that modern behaviors like art, symbolism, and complex language emerged only around 40,000 to 50,000 years ago. Instead, evidence from the Olorgesailie Basin suggests that such behaviors began much earlier, possibly as early as 300,000 years ago, and were not exclusive to Homo sapiens. This implies that the development of complex cognition and culture may have been a gradual process across multiple hominin species.
+
+The research also underscores the importance of environmental factors in shaping human evolution. Climate variability and resource scarcity appear to have driven innovation, mobility, and social cooperation, laying the groundwork for the cognitive and cultural advancements that define modern humans. These discoveries highlight the complexity of human evolution and the need for a more nuanced understanding of the interplay between environment, technology, and social behavior in our distant past."
+78fb27493dc151b84c10cfaa8723abbe0406e151dca15c17,lsht,0.0,"新闻内容：
+中国端午节申遗不受韩国端午祭影响
+类别：文化、旅游"
+0f4da7d5be33010bcfb9197d3d910cc40bb8abc0ecc3bd32,musique,1.0,Claudia Wells
+191c14b84f0c8cdad3297f2bee552fb089178995208d7185,multifieldqa_en,1.0,"Lasa, Gitastrophe, and Shadoks"
+c509e3bda123ac08967781ad78a55a157b876e9d0aa97adc,qasper,0.6666666666666665,"InferSent, Universal Sentence Encoder, average GloVe embeddings, and average BERT embeddings."
+b16c38bf627891a3bf60ee57f9f3c2f5730f4ea3a0f44b0e,multifieldqa_en,0.5,power-law distribution
+89f6836d9c737da4f726b2b596a49393db7aa758b2c39532,triviaqa,1.0,"Martin Luther King, Jr."
+5c3829f10f9daf565e9b5b52ca19f5c044550e916479da74,2wikimqa,1.0,Changeland
+d79fbdd08f5860f855d07eadc5272f9988844a0bf78ecdf8,dureader,0.06976743929421318,"广告设计的工资范围较广，具体取决于多个因素，如地区、经验、技能水平以及所在公司的规模等。根据相关文章内容，广告设计的工资大致如下：
+
+1. **初级或刚入行的广告设计师**：工资一般在2000元左右，尤其是在普通广告公司工作。如果主要从事一些技术含量较低的工作，如招牌、喷绘、单位宣传栏等，工资可能更低。
+
+2. **有一定经验的广告设计师**：工资可能在3000到5000元之间，甚至更高。如果能够独立完成一些需要审美、配色、"
+08b1651e474c116295a026a5ec71d58aa1782e780d121794,qmsum,0.15999999503200013,"User Interface's presentation is mainly about the design of the remote control, focusing on the layout of buttons, the placement of the L_C_D_ screen, and the integration of features like voice recognition and a touchpad. They also discussed the aesthetic aspects, such as the shape and color of the remote, and how these elements should align with current trends and user preferences."
+6ee2c9852cd12d09a04909c461c0bb2fe5713e3e3e2fb799,qmsum,0.14999999552812515,"The Project Manager agreed with Marketing because Marketing emphasized the importance of simplicity and aesthetics, aligning with the Project Manager's focus on targeting a younger demographic and incorporating modern, sleek design elements."
+ecea6edebcc35113fa1a678484536301955bcdca26a0e669,lsht,1.0,类别：体育
+a6005b1ac2dec9c661b1dec2b0d4e27939a56dff3d049992,musique,0.16666666666666669,Best Actor
+fbb0e563daaf7c8f9a5a96c034adce6168574685885c208e,passage_retrieval_zh,1.0,段落30
+30da039b34de89757a048d6ada97c24def61dc30a7706b77,qmsum,0.23255813470795034,"The conclusion of the discussion about intuitive when presenting on evaluation criteria was that the design was given a score of five because, while it had a unique layout, it was not the immediate thing users are used to, making it somewhat less intuitive."
+2e48c3f9b4db6005496ded885fde90f835e79307cd7f79e9,lsht,0.0,"根据提供的新闻内容，以下是对每条新闻的类别判断：
+
+1. **新闻内容：**  
+   **类别：医药、卫生**
+
+2. **新闻内容：**  
+   **类别：文学、艺术**
+
+3. **新闻内容：**  
+   **类别：经济**
+
+4. **新闻"
+22457dbffc15c77d0a1e81105bbb235069900d99ee11725f,triviaqa,1.0,Seven
+bfcfaa4a93f27ba34411adfc4a326e54fa373314b0ba15ab,musique,1.0,Sebastian Cabot
+026af6b27965bf8a6572d64fc70cc2269b01b37509086d74,samsum,0.6341463364663892,Charlee is studying Portuguese theatre at university and is preparing a performance of a Polish play translated into Portuguese. The play is written by Mrożek.
+591249c5522d87dcf4eeb6e1fc35bbf56a2290d23c83544d,qasper,0,eight publicly available biomedical NER tasks
+dd771b6e98a15ceb55e41e4c6e948e1ab1248d51111fb5c1,qasper,0.7999999999999999,Penn Treebank's Wall Street Journal (WSJ) portion
+72bc6cb3180b0c795cc89de1708ae4a07b6351ce49a2cfda,lsht,1.0,类别：体育
+1e8eb08f71a04cd4391fcaa7d98a166627d65284c467a318,trec,0.0,"The question you provided is:
+
+**""What color is indigo ?""**
+
+### Type: **Definition of something**
+
+---
+
+### Explanation:
+
+The question is asking for a **definition or description** of the color ""indigo."" It is not asking for a person, a place, a number, a date, or"
+34896de8d6a2c70e09b6dc3d113475a58899961d2aa356b3,2wikimqa,0.75,Adolf III of Berg
+88e4f74376126f62f0f422c2532d2baaaab48998509bea6f,passage_retrieval_en,1.0,Paragraph 6
+1d81e1f410acc77f1d9a844f811045c2cecb0fdc9e717d41,hotpotqa,0.5,Lev Yilmaz
+430d3be5c7562e4fb48c4aca077343768c468ca3577aebe0,multifieldqa_zh,0.5,科学发展观
+1f7987b7c7a14eba9fe978296c1704af5c27aff2a0bf0ff0,passage_retrieval_en,1.0,The answer is: Paragraph 20
+dc98c26b2814e005d231d44ee3be96e981f56090a3ca8844,passage_retrieval_en,1.0,Paragraph 27
+0c5ef0430cfb35865d7a7089d0680dffca5c6fc47617d4d1,samsum,0.3428571378612245,"Jennifer, Jack, and Reece plan to watch *Mad Max* again tomorrow evening. They all enjoy the movie."
+52b05f3e84a4fe67c9a1b15719fbecb75dda4932f22567e9,lcc,0.0,"Here is the completed code for the `Session` class, continuing from the `_finalize_loaded` method:
+
+```python
+    def _finalize_loaded(self, states):
+        """"""Internal method to finalize loaded objects.""""""
+        for state in states:
+            if state._state_str is not None:
+                state._state_str ="
+6e64c9c62d8e1170c6341cde12aa2fe75a35762012ab8d30,musique,0,Wenzhou
+f451b3e14cd86fe58243acb14ed5a8922ea50f1696c1552c,vcsum,0.15447154054167503,"**会议总结：**
+
+本次医药行业圆桌论坛围绕医药行业的投资机会与风险展开了深入探讨，多位资深基金经理和行业专家从不同角度分析了当前医药行业的整体趋势、细分领域的发展前景以及投资策略。
+
+会议指出，尽管医药行业近年来经历了较大的波动，尤其是受政策影响（如集采、医保控费等）导致部分企业估值承压，但整体来看，医药行业仍具备长期投资价值。行业内部存在结构性分化，部分细分领域如创新药、CRO、医疗器械、医疗服务等展现出较强的增长潜力。
+
+与会嘉宾普遍认为，**创新药**是未来医药行业最具投资价值的细分领域之一，其增长空间巨大，且受政策影响相对较小。同时，**消费类医药**（如二类疫苗、医美、口腔及眼科耗材等）也因人口结构变化和消费升级趋势而具备长期增长潜力。
+
+在投资策略方面，嘉宾强调了**估值与基本面的结合**，建议投资者关注具备核心竞争力、成长性强、估值合理的优质企业。同时，也提醒投资者注意政策风险、市场波动及研发失败等潜在风险，建议通过**分散投资、深度研究**等方式降低风险。
+
+此外，会议还探讨了一二级市场联动、医药行业与消费行业的融合趋势，以及医药行业未来可能迎来的结构性机会。多位嘉宾表示，医药行业作为关乎人类健康的重要领域，其长期投资价值不可忽视，未来仍将是资本关注的重点方向。
+
+总体而言，本次论坛为投资者提供了对医药行业未来发展的多维度洞察，强调了在政策与市场波动中把握结构性机会的重要性，也为医药行业的投资策略提供了有益参考。"
+f2c380901413d687f5153f54212145b6451a0e3277a08475,repobench-p,0.0,"Based on the code you've provided, it looks like you're working on a messaging system for a communication app, and you're currently in the middle of implementing a `ChatService` class that handles incoming and outgoing messages. The code you've shared includes a partial implementation of the `handleMessage` method, and you"
+3006635c583e7cc9f32ce1496408e750ebb0b589d31d5ae6,dureader,0.1886792409950161,"宫腔镜检查是一种微创的妇科诊疗技术，主要用于观察和治疗子宫腔内的病变。虽然它是一种相对安全的检查方法，但检查后仍可能有一些潜在的危害和注意事项，主要包括以下几点：
+
+1. **感染风险**：宫腔镜检查是一种进入宫腔的操作，检查后一般建议两周内避免性生活及盆浴，以预防感染。如果在检查后过早进行性生活，可能会增加生殖器感染的风险。
+
+2. **出血**：检查后可能会有少量的阴道出血，通常在一周内干净。如果出血量超过月经量，或持续时间较长，"
+01aff89f9ce55470c12450b595c268a225a638582dac204f,hotpotqa,1.0,Constantine
+fbb98ceda2b927fba0dd0c1495f3d69378198cf4dd79acdd,multifieldqa_zh,0.5333333333333333,温度保持在10°C至35°C之间，湿度保持在20%至80%之间(无凝露)，避免阳光直射、温度过高、有明火、有腐蚀性气体、潮湿或多尘的环境。
+3bc5dc69539d70453519054888e8d01ad4aa6dca0699e056,vcsum,0.09756097104833152,"**会议总结：**
+
+本次会议围绕期货交易理念、交易策略、品种选择、资金管理、止损止盈等核心议题展开，多位资深交易者分享了各自的经验与见解，内容丰富、观点多元，体现出期货市场中不同风格与理念的碰撞与融合。
+
+会议中，多位讲者强调了**交易理念的重要性**，如“求稳”、“不亏为先”、“顺势而为”等，反映出交易者在面对市场波动时的不同心态与策略。部分交易者倾向于**短线交易**，注重快速反应与精准操作，而另一些人则更偏好**趋势交易**，强调长期持有与趋势判断。此外，也有交易者采用**量化分析**、**基本面研究**、**套利交易**等多样化方法，展现出期货市场的多元性与复杂性。
+
+在**品种选择**方面，交易者普遍认为应根据市场热点、资金动向、政策导向等因素进行选择，部分人偏好**农产品**，因其波动性相对可控，而另一些人则关注**黑色系**等工业品，认为其具备较大的波动空间与投资机会。
+
+关于**资金管理与止损止盈**，多位讲者强调了**严格止损**的重要性，认为这是控制风险、保护本金的关键。同时，也有交易者提出，**止盈与止损的把握需结合市场实际情况与个人交易系统**，不能一概而论。此外，**重仓操作**与**轻仓操作**的优劣也引发了讨论，部分人认为重仓可放大收益，但也需承担更大风险。
+
+会议还涉及**交易心理与长期发展**，多位讲者提到，交易不仅是技术问题，更是心理与经验的积累，需长期学习与实践。同时，**交易风格与性格密切相关**，如急躁者适合短线，沉稳者适合趋势交易。
+
+总体而言，本次会议为期货交易者提供了丰富的思路与经验，既有实战技巧的分享，也有对市场规律的深入探讨，有助于交易者在复杂多变的市场中找到适合自己的交易路径。"
+ed2f9dae770b8bee6ab8f7b9f5155b1e32c1bad1552c679f,samsum,0.16216215760409072,"Kate and Regina gave a presentation to three people, and they received positive feedback. They believe a small, interested audience is better than a larger, disengaged one."
+cab5465c3f7663e5d72c15a32bc04c8a917dac3c03828814,2wikimqa,0,Seville
+9aa25a52f65bcb7c5d8ab122d0ab75947f305ed97acadd37,passage_retrieval_zh,1.0,段落2
+3cdab3983562bc0d09ca6edff3165b60549755f4e9dc5c76,passage_retrieval_en,1.0,Paragraph 3
+ccd61a72c442c4312744465333f1834fbb9aa1fdbd7f909c,lcc,0.0,"Here is the completed code for the `visitSubroutine` method, continuing from where you left off:
+
+```java
+            if ((l.status & VISITED) == 0) {
+                l.status |= VISITED;
+                l.addToSubroutine(id, nbSubroutines);
+                // add the current block to"
+69b0462ff955b459b70c0eefe0dd4d8ea39db80b77d92351,multi_news,0.23557691817411713,"**Summary of News on Acute Flaccid Myelitis (AFM)**
+
+Acute Flaccid Myelitis (AFM), a rare but serious condition that affects the nervous system and is similar to polio, has been on the rise in the United States, prompting concern among health officials and families. AFM causes muscle weakness and paralysis, often affecting the arms, legs, and facial muscles, and can lead to respiratory failure requiring ventilator support. The Centers for Disease Control and Prevention (CDC) has been tracking the condition since 2014, and recent reports indicate a significant increase in cases.
+
+In 2016, the CDC reported 50 confirmed cases of AFM across 24 U.S. states, nearly double the number of cases reported in 2015. This surge has raised alarms, as it mirrors the 2014 outbreak, which saw 120 cases, mostly in children under the age of 21. The average age of those affected in 2014 was 7, and many required hospitalization, with some needing ventilators. While 85% of children showed partial recovery, only three fully recovered.
+
+The cause of AFM remains unknown, though it has been linked to viral infections, including enteroviruses, adenoviruses, and the mosquito-borne West Nile virus. In 2014, the outbreak coincided with a surge in enterovirus D68 (EV-D68), a respiratory virus that typically causes mild illness in children. However, the CDC has not confirmed a direct link between EV-D68 and AFM, as the virus was not found in AFM specimens from that year. Despite this, some researchers believe that EV-D68 may still be a contributing factor, as it has been detected in some recent cases.
+
+Symptoms of AFM include sudden limb weakness, facial drooping, difficulty breathing or swallowing, and slurred speech. There is currently no specific treatment for the condition, though physical therapy and other supportive care measures are used to manage symptoms. Some studies suggest that intravenous immunoglobulin (IVIG) may be beneficial, and research is ongoing to develop more effective treatments.
+
+Parents and caregivers are advised to practice good hygiene, such as frequent hand washing, to reduce the risk of viral infections. The CDC also recommends staying up-to-date on vaccinations to prevent diseases that can lead to severe neurological complications.
+
+Several families have shared their experiences with AF"
+e92afc1ff29961bc4eba976e990a40abe21bbe90c86c44df,passage_count,0.0,"To determine the number of unique paragraphs, we need to identify which paragraphs are duplicates of each other.
+
+### Step-by-step comparison:
+
+- **Paragraph 1**"
+0ae810e0fc9655f6aa6ba9669847026da3f89a610aa2b132,passage_retrieval_zh,1.0,段落18
+8b97adebd90c3313fa7eb5ae877bd01ca5fc9e36e0098857,passage_count,0.0,"To determine the number of unique paragraphs, we need to identify which paragraphs are duplicates of each other. After a careful review of the provided paragraphs, we can identify"
+0371cc1b07fbeda7a45b02063ca36c1d740834ac14eb2b5f,gov_report,0.32214764605298063,"**Summary of the Report**
+
+The U.S. Federal Energy Regulatory Commission (FERC) oversees the safety of approximately 2,500 dams associated with non-federal hydropower projects, which account for about 8% of the nation’s total electric generating capacity. These dams are owned and operated by a variety of entities, including private utility companies, state agencies, and federal agencies such as the U.S. Army Corps of Engineers and the Bureau of Reclamation. FERC ensures dam safety through a multi-layered approach that includes inspections, engineering studies, and relicensing processes.
+
+FERC conducts regular safety inspections of dams, requiring licensees to maintain safety programs and submit reports on findings. Independent consultants are also involved in evaluating high-hazard dams, and potential failure mode analyses are conducted to assess risks. During relicensing, FERC reviews engineering studies, historical data, and other safety-related information to evaluate the continued operation of hydropower projects.
+
+Despite these efforts, the report highlights several challenges. FERC’s approach to recording and analyzing inspection data is inconsistent due to the use of multiple, non-integrated systems, which limits the usefulness of the information for broader risk assessments. Additionally, FERC has not conducted a comprehensive portfolio-wide analysis of safety risks across its regulated dams, despite the potential benefits of such an approach, as demonstrated by its response to the Oroville Dam incident.
+
+The report also notes that while FERC relies on engineering studies to assess dam performance, the age and quality of these studies can vary, and some critical design information may be missing. FERC’s review process is guided by its Engineering Guidelines, which allow for professional judgment and flexibility, but the lack of standardization in data collection and analysis poses challenges for consistent oversight.
+
+To improve its safety oversight, the report recommends that FERC establish standard language and procedures for recording inspection information and conduct a portfolio-wide analysis of safety risks. These steps could enhance FERC’s ability to identify and prioritize common safety deficiencies across its regulated dams, ultimately improving the safety and reliability of hydropower projects nationwide."
+c47c8d3b1917f017cafaecbb4cddd6b92171854247957c08,hotpotqa,1.0,Morgan Llywelyn
+b8d674585c2854a71ff59d091611a1181f7327620a70524e,lcc,0.0,"Here's the continuation of the `validate_cant_read_when_readNotInACL` test method, completing the code as per the logic and structure of the existing tests:
+
+```java
+        final Database mockDatabase = EasyMock.createMock(Database.class);
+        final Subject mockCurrentSubject = EasyMock.createMock(Subject.class"
+a9f6a7314fe1487061a12f8c1f82c5214e7855c9196fe58a,dureader,0.19780219567685065,鳄鱼流泪是一种自然的生理现象，其目的是为了排泄体内多余的盐分。由于鳄鱼的肾功能不完善，无法通过肾脏排泄盐分，同时它们也不能通过出汗来排盐，因此鳄鱼进化出一种特殊的盐腺来完成这一任务。盐腺中间有一根导管，并向四周辐射出几千根细管，这些细管与血管交错，能够将血液中的多余盐分离析出来，然后通过中央导管排出体外。由于导管开口位于眼睛附近，因此这些盐分在排出时会呈现出类似眼泪的形式，从而让人误以为鳄
+155b4463acdcae23bc511ceeab892e0fe590c47c8acb48fd,repobench-p,0.0,"Here is the continuation of the `fitGC` method in the `MeteorSingleStation` class, completing the code:
+
+```python
+        # Compute alt of the begining and the last point
+        self.meteor_begin_alt = np.arccos(np.dot(self.beg_vect, EARTH.EQUATORIAL"
+2c00f9bd5bd326cb84782e13c32ec945489aa2d0dfda522b,repobench-p,0.0,"The `DummyTestDDI2FO` class is a JUnit test that sets up a test scenario for the Eno generation pipeline. It defines a list of `Preprocessor` and `Postprocessor` instances that are used in the `GenerationService` to process a DDI file and generate a PDF.
+
+You"
+55de37784391594d4f5015f4ed6d0ed10ca738f0e4bae9c9,passage_retrieval_en,1.0,Paragraph 14
+2d1e6cb1472ebeaec5c98247db9cfb14106fbfe48ff7492e,samsum,0.16666666205246927,"Alex asks Martin to buy milk, but Martin just bought some yesterday. Alex admits they're just craving milk, and Martin agrees to get more soon, calling himself Alex's hero."
+7718d2b7aa8414bded5873fc0267c228d37ff988b4203188,passage_count,0.0,"To determine the number of unique paragraphs, we need to identify which paragraphs are duplicates of each other. After a careful review of the provided paragraphs, we can identify"
+eb21bd05c76ca2311382f8e825791447d89404c643025695,gov_report,0.3264604763051925,"**Summary of the U.S. Fourth National Climate Assessment and Carbon Tax Considerations**
+
+The U.S. Fourth National Climate Assessment (2018) highlights that climate change is already affecting the United States and is expected to worsen without significant action. The report underscores that the severity of future impacts will depend largely on efforts to reduce greenhouse gas (GHG) emissions and adapt to climate change. While international and sub-national efforts to cut emissions are underway, federal policymakers and stakeholders remain divided on the best approach to address climate change. Some view it as an existential threat requiring immediate and substantial emission reductions, while others question the risks and potential economic costs of such measures.
+
+A carbon tax or GHG emissions fee has emerged as a potential policy tool to reduce emissions. This approach would increase the cost of carbon-intensive energy sources, such as coal, and could incentivize the adoption of cleaner technologies, energy efficiency, and alternative fuels. The report outlines key considerations in designing a carbon tax, including the point of taxation (e.g., upstream, midstream, or downstream), the tax rate, and the inclusion of border adjustments to address competitiveness concerns with international trade.
+
+The report notes that the majority of U.S. GHG emissions come from fossil fuel combustion, which accounts for 76% of total emissions. A carbon tax could be applied directly to emissions or to the carbon content of fossil fuels. The tax could be used to generate revenue, which could be recycled in various ways, such as reducing other taxes, supporting deficit reduction, or providing rebates to households. Economic analyses suggest that revenue recycling strategies, particularly those that reduce distortionary taxes, could mitigate the economic impacts of a carbon tax and yield broader economic benefits.
+
+However, a carbon tax could disproportionately affect certain industries, particularly those that are ""emission-intensive, trade-exposed,"" such as steel, aluminum, and cement. To address these concerns, the report discusses the potential for border carbon adjustments (BCAs), which would impose tariffs on imported goods with high carbon content. While BCAs could help level the playing field, they also raise concerns about international trade rules and the feasibility of implementation.
+
+The report also highlights the potential for a carbon tax to reduce GHG emissions, with estimates suggesting that a $50/mtCO₂ tax could meet U.S. emission reduction targets under the Paris Agreement. However, the effectiveness of a carbon tax in reducing emissions across all sectors, particularly the transportation sector, remains a challenge. Complementary policies, such as vehicle efficiency standards, may be necessary to"
+8625a7e0b0cb0d069221e65122f0db0d02c2ea98099b8dfd,gov_report,0.2766439860593066,"**Summary of the Report on Purple Heart Eligibility and Military Awards**
+
+The Purple Heart, originally established in 1782 as the Badge of Military Merit by General George Washington, has evolved over time to reflect changing military, political, and social conditions. Initially awarded for ""singularly meritorious action,"" the Purple Heart became focused on combat-related injuries and deaths after its revival in 1932 by General Douglas MacArthur. Over the decades, eligibility criteria have expanded to include various scenarios, such as terrorist attacks, peacekeeping operations, and prisoner of war conditions, often in response to new challenges faced by U.S. servicemembers.
+
+The wars in Iraq and Afghanistan have significantly increased the number of Purple Heart recipients, raising new questions about the criteria for eligibility. Conditions such as traumatic brain injuries (TBI) and post-traumatic stress disorder (PTSD), as well as accidents and other non-combat incidents, have sparked debate over whether these should qualify for the award. Veterans' groups and military organizations have expressed differing views, with some arguing that mental health conditions can be as debilitating as physical injuries, while others believe that the Purple Heart should remain reserved for those wounded or killed in direct combat.
+
+Congress has played an increasing role in shaping Purple Heart eligibility, particularly through the National Defense Authorization Act (NDAA). In 2015, the NDAA expanded eligibility by redefining what constitutes an attack by a foreign terrorist organization, leading to the awarding of Purple Hearts to victims of the 2009 shootings at Fort Hood and Little Rock. This change has raised concerns about the potential for subjective interpretations of what qualifies as a terrorist attack, potentially blurring the line between criminal acts and acts of war.
+
+The report also highlights ongoing legislative efforts to address issues such as the sale of Purple Hearts, the recognition of mental health conditions, and the establishment of a searchable database of recipients. For example, H.R. 7097, the ""Find Our Hearts Act,"" aimed to create a centralized database of Purple Heart recipients but did not advance beyond committee. Additionally, the Purple Heart Preservation Act seeks to prevent the sale of the medal, inspired by the case of Private Corrado Piccoli, whose Purple Heart was found for sale in an antique store.
+
+The Department of Defense continues to evaluate eligibility for the Purple Heart, particularly in light of the growing number of veterans with invisible wounds. While some TBIs are considered eligible due to objective medical evidence, PTSD remains a contentious issue. The military services have different"
+1e8f992d97411a7f0a833383900a0bf3ab7e8adeade4ff83,trec,0.0,"The question you provided is:
+
+**""What is a mirror made out of?""**
+
+### Type of the Question:
+**Element and substance**
+
+---
+
+### Explanation:
+The question is asking about the **composition** of a mirror — specifically, what **material** it is made from. This falls under the category of **"""
+d19050100b5962ae2b9fb1873da6350a987c25007a87440e,passage_retrieval_zh,1.0,段落27
+8d1998c8057f760cfa6a5078d569eb8528c94d55ee1d83cd,dureader,0.13333333171358025,"根据提供的文章内容，关于“皇子哪个皮肤EQ最快”的讨论，综合各篇文章的信息，可以得出以下结论：
+
+1. **皮肤与EQ速度的关系**：多数文章提到，皮肤本身并不会影响EQ的速度。EQ速度主要取决于玩家的操作技巧，如手速、双指协调能力等。因此，皮肤的视觉特效并不会实际改变EQ的速度。
+
+2. **玩家主观感受**：一些玩家表示，某些皮肤（如屠龙勇士、龙骑统帅）在视觉上看起来EQ更快，这可能是由于动画特效的差异造成的。但实际操作中，EQ速度并没有明显区别。
+
+"
+b126cad8f81aed3c5cc29c20c25b1adc7d1f33e1c4e264c3,2wikimqa,1.0,All-American Co-Ed
+569808d9d65b3e6d8d7ea00c4e77009acf10a517466532dd,trec,0.0,"The question you provided is:
+
+**""When was Rosa Parks born?""**
+
+### Type of Question:
+**Date**
+
+---
+
+### Explanation:
+This question is asking for a **specific date** in history — the birth date of Rosa Parks. It is not asking for a definition, a description, a number, a location,"
+479484905f84b59a8459804f54db2315c0d136bde0260424,triviaqa,1.0,Taiwan
+032ee1448dec7751d00cd9f752fc61c5843a47e49dd7fcb6,multifieldqa_en,0.2222222222222222,"The function beta(r) is determined by applying the vacuum Einstein equations to a test ball in free fall, leading to a differential equation that is solved using separation of variables and boundary conditions from the Newtonian limit and initial conditions for infalling observers."
+73807dde6c08ff12d79bd63ce33110082d3126651007be60,qmsum,0.17021276140108657,"The Marketing Expert thought they should have an LCD because it aligns with current market trends towards technologically innovative and visually appealing products, and it can enhance user experience by providing feedback and integrating with the television."
+628dffa806ccbd5b0d3ea898071a5bba1fa322937a13b3d0,trec,0.0,"The question you provided is:
+
+**""How many feet in a mile?""**
+
+### Type: **Distance, linear measure**
+
+---
+
+### Explanation:
+
+This question is asking for a **conversion** between two units of **length** — **feet** and **miles**. It is not asking for a definition,"
+d0c11021958645526ba804268eca84e297488cf62e98125c,dureader,0.02816901302122599,"根据文章内容，成都做人流的费用大致如下：
+
+1. **术前检查费用**：这是人流手术前必须进行的检查，包括妇科检查、确认孕囊大小、位置以及是否有妇科炎症等。这些检查的费用会根据医院和具体检查项目有所不同。
+
+2. **人流手术费用**：手术费用会受到多个因素的影响，包括手术医师的级别和水平、手术室等级、手术耗材质量、手术麻醉安全级别以及手术中监控与手术方式等。因此，手术费用会有一定的差异。
+
+3. **术后消炎费用**：术后消炎费用也是整个"
+464f89d5c7bce539575f56018a404625af0a69fb44dd02cf,multifieldqa_zh,0.3076923076923077,松本零士
+1a1daeb5809cde7c7131d972f42ee43654a378c78d5182c8,qasper,0.21621621621621623,A group of 50 native people who were well-versed in both English and Tamil languages acted as annotators for the evaluation.
+051da025ed4174d751c0be47d05cce6cf5d36d4d7e0897bc,gov_report,0.3396825350050391,"**Summary of the Report**
+
+The U.S. Department of Health and Human Services (HHS) has implemented a comprehensive strategy to expand access to Medication-Assisted Treatment (MAT) for individuals with opioid use disorders. MAT, which combines behavioral therapy with FDA-approved medications such as methadone, buprenorphine, and naltrexone, has been shown to be more effective than abstinence-based treatment in reducing opioid use and improving treatment retention. However, the report highlights significant challenges in expanding access to MAT, including a large treatment gap and a lack of standardized performance measures to evaluate the effectiveness of HHS’s efforts.
+
+HHS has launched several grant programs to increase MAT access, including the Targeted Capacity Expansion: Medication Assisted Treatment – Prescription Drug and Opioid Addiction (MAT-PDOA), the Substance Abuse Service Expansion Supplement to Health Centers, the Increasing Access to Medication-Assisted Treatment in Rural Primary Care Practices, and the State Targeted Response to the Opioid Crisis Grants (Opioid STR). These programs aim to support health centers, rural primary care practices, and state-level initiatives to improve access to MAT. Additionally, HHS has expanded the number of practitioners authorized to prescribe buprenorphine through the Drug Addiction Treatment Act of 2000 (DATA 2000) waiver, allowing up to 275 patients to be treated by qualified providers.
+
+Despite these efforts, the report notes that HHS has not yet established specific performance measures or targets to assess the success of its MAT expansion initiatives. Without clear metrics, it will be difficult to determine whether these efforts are effectively increasing access to MAT and reducing opioid use disorders and overdose deaths. The report also emphasizes the importance of diversion control plans to prevent the misuse or illegal distribution of MAT medications, particularly for methadone and buprenorphine, which have a potential for misuse.
+
+Federal agencies, including the Centers for Medicare & Medicaid Services (CMS) and the Food and Drug Administration (FDA), have also taken steps to support MAT by expediting drug approvals and allowing states to reform substance abuse services through Medicaid. Private health insurers and national associations have also contributed by removing prior authorization requirements, modifying coverage policies, and offering incentives for providers and patients to use MAT.
+
+The report concludes that while HHS has made progress in expanding MAT access, it needs to establish clear performance measures and evaluation timeframes to effectively assess the impact of its efforts. The Assistant Secretary for Planning and Evaluation is recommended to develop these measures and set a"
+a32e9be83cbbda6fc7613f4c366f321fa5d7b56427ac43ab,passage_count,0.0,"To determine the number of unique paragraphs, we need to identify which paragraphs are duplicates of each other. After a careful review of all the paragraphs, we can see"
+0c99db6d59964424eb2ba16665b243445d4121f17d134cf2,vcsum,0.14074073615802485,"**会议总结：**
+
+本次会议围绕“儿童与国乐教育”主题，邀请了多位在儿童教育、艺术培训、国乐创作及文化传播领域具有丰富经验的嘉宾，共同探讨如何在儿童成长过程中激发其创造力与艺术潜能，推动国乐教育的创新发展。
+
+会议中，嘉宾们一致认为，**兴趣是激发儿童创造力和学习动力的核心**。郭阳指出，应从儿童的兴趣出发，结合其喜好的内容形式，通过寓教于乐的方式，引导孩子主动探索和创造。苏一同强调，教学应注重启发式教育，鼓励孩子在音乐中展开想象，提升感知力与创作力。而讲者4则通过自身经历，分享了如何通过音乐教育培养孩子的艺术素养与创造力，并提出应将国乐与现代流行元素结合，打造适合儿童接受的国风内容。
+
+此外，嘉宾们还讨论了**国乐教育与传统文化传承的关系**。他们指出，国乐不仅是传统文化的重要组成部分，更是培养儿童文化自信与审美能力的重要载体。在当前“国潮”兴起的背景下，国乐教育应借助现代传播手段，如动画、IP、新媒体等，提升其吸引力与影响力。
+
+会议还涉及**儿童IP与内容创作**的现状与挑战。嘉宾们指出，当前国产儿童IP仍存在原创性不足、内容同质化等问题，需加强原创内容的开发，结合传统文化与现代审美，打造具有中国特色的高质量儿童内容。同时，应注重将国乐与生活场景结合，让音乐真正融入儿童的日常生活，提升其学习的实用性与趣味性。
+
+最后，会议强调，**教育者在教学方法与理念上的创新至关重要**。应注重“教什么”与“怎么教”的结合，通过科学的教学方法与多元化的教学形式，激发儿童的创造力与艺术潜能，推动国乐教育的可持续发展。"
+c39072bf6a7c93c80f4fcd316f7e7e825bad4e8dad4b5c22,lsht,0.0,"根据新闻内容，可以将其分类如下：
+
+1. **政治**  
+   - 中国农村改革开放30年特色村成就展在山西开展  
+   - 江苏省各界表示：反对一切形式的“台独”分裂行径  
+   - 企业没有党组织，运转起来难度"
+6a2ea7cf0cb92105de41e322db410d220312ab98ce2919eb,qmsum,0.18644067300201103,"The loss of EU funds due to leaving the EU is expected to have a significant impact on future research in Wales. To mitigate this, the Reid review recommended strategies to help universities transition away from EU funding, including increased investment in research and innovation, better alignment with UK-wide research developments, and improved access to funding from organizations like UKRI. Solutions include allocating additional funds for research, enhancing the Welsh research base's competitiveness, and embedding Wales more effectively in UK research conversations."
+5903aee0dcdbc196af2dfbb5cc6f46e44b13d22796b3cf39,triviaqa,1.0,Madrid
+c1782bd4952a037eb6b77afd371a1db84bee98311996c442,vcsum,0.1767068240047742,"**会议总结：**
+
+本次会议围绕一门名为《互联网+教育理论与实践的对话》的慕课展开，课程由讲者1（陈丽）主持，旨在探索互联网时代教育的新理念与实践方式。课程不同于传统慕课，强调学习者的主动参与、知识的共建与共享，以及学习过程中的不确定性与创造性。
+
+会议中，多位学习者分享了他们在课程中的收获与挑战。他们普遍认为，这门课程具有极强的学术深度与实践价值，不仅拓宽了他们的视野，也激发了他们对教育问题的深入思考。课程通过社会交互网络分析和内容分析，识别出积极参与、贡献突出的学习者，并邀请他们进行交流分享。
+
+学习者们提到，课程最大的收获在于：  
+1. **理念的启发**：课程引入了联通主义理念，强调知识的连接与共创，鼓励学习者在不确定中构建自己的学习路径。  
+2. **实践的启发**：课程内容贴近现实，涉及教育供给侧改革、社会教育资源共享等热点议题，激发了学习者对教育实践的思考与探索。  
+3. **人际网络的建立**：课程为学习者提供了与教育界专家、创业者、一线教师等建立联系的机会，促进了社会关系网络的构建。  
+4. **自我反思与成长**：学习者在课程中不仅获得了知识，也通过反思自己的学习方式、时间管理、技术使用等方面，实现了自我提升。
+
+同时，学习者也提到了在课程学习中遇到的挑战，如信息过载、时间管理困难、学习动力不足等。这些挑战反映了在开放性、碎片化学习环境中，学习者需要具备更强的批判性思维、信息筛选与整合能力。
+
+讲者1作为课程发起人，也分享了自己作为学习者的体验，强调课程不仅对学习者有启发，也对教师自身带来了新的思考与成长。她指出，课程所面临的挑战，正是当代学习者在信息爆炸时代所普遍面临的问题，而这些挑战也恰恰是学习与成长的契机。
+
+总体而言，本次会议不仅展示了课程的创新性与影响力，也反映了学习者在互联网教育环境下的多元体验与成长，为未来教育模式的探索提供了宝贵的参考。"
+889c3dba9bb044a17365e4142ef195aef822448af9a51a0e,repobench-p,0.0,"The code you've provided is part of a larger system for interacting with Amazon DynamoDB using a Python library called `bloop`. The code includes classes and functions for querying, scanning, and validating search conditions and projections.
+
+You've asked to **complete the code**. However, the last line of code you've provided"
+1937c256433911ec3025e6383525c9c4ef22d52b445a0a0c,samsum,0.22727272231404969,"Luke and Martial decide to inform Coach Jose about their readiness to play despite injuries, and they plan to meet at Carrington's office early the next day."
+efea9c05de081efb7ef76741d3f24da2e993d54d99677b72,2wikimqa,0.5,1753
+875f0d58563e09541c15ee0d2c54e83e71188b16b16e0f5a,vcsum,0.1952861905882621,"**会议总结：**
+
+本次会议围绕当前市场环境下期货与股票市场的投资机会、通货膨胀应对策略、杠杆ETF与反向ETF的使用、以及国际局势对市场的影响等核心议题展开深入探讨。会议由贯通期货主办，联合境内外多家机构共同举办，旨在为投资者提供专业、系统的市场分析与投资建议。
+
+会议中，张总重点分析了通货膨胀的现状与未来趋势，指出通胀预期下投资者应通过黄金、大宗商品、房地产及优质股票等资产进行配置，以抵御通胀风险。同时，他强调了期货市场在资产配置中的重要作用，并介绍了港交所黄金合约等投资工具的特性与优势。
+
+杨先生则从宏观政策角度出发，分析了美联储政策、财政政策与通胀之间的关系，指出当前通胀虽受关注，但美联储仍保持相对克制，市场应关注其后续政策动向。此外，他还对中东局势及巴以冲突可能带来的全球影响进行了分析，认为冲突升级可能对金融市场造成较大冲击。
+
+林先生则聚焦于ETF产品，特别是杠杆ETF与反向ETF的使用，提醒投资者注意其高风险特性，建议投资者在充分了解产品机制后谨慎操作，并强调中长期科技股仍具投资价值，适合分批布局。
+
+最后，张总分享了贯通期货在国际业务方面的规划，表示未来将继续加强与境外机构、交易所的合作，为投资者提供更多元化的投资工具与专业化的资产配置方案，助力客户在全球市场中实现保值增值。
+
+总体而言，本次会议内容丰富、观点鲜明，为投资者提供了宝贵的市场洞察与投资思路，也为贯通期货进一步拓展国际业务、提升服务质量奠定了坚实基础。"
+faf59e122b5cf0c3acab0447bcd6a53f208c972065c8414a,lcc,0.0,"Here's the **completed code** for the `DefInscription` class, continuing from the line you provided:
+
+```csharp
+                this.AddRes(index, typeof(BlackPearl), 1044353, 1, 1044253);
+                this.AddRes"
+5748ce1eca37fc55596e58fcff71e45363396002d28e0af9,hotpotqa,1.0,Puli Alam
+31825a24b5f3c14f1abc29af97390e262fab0fa4cf33fd71,passage_count,0.0,"To determine the number of unique paragraphs, we need to identify and remove any duplicates from the list of 35 paragraphs provided.
+
+### Step-by-step Analysis:
+
+"
+7f79b578bbf2be26a0023ff22e53155b1255029dcd6cf3b2,triviaqa,1.0,Breakfast at Tiffany's
+fe8275738f337cc423752bea9b254da45cecdf2559f38352,musique,1.0,"Denver, Colorado"
+b93cdb70f28fb1e103681a4b3bd5fdf26d3434411df67bbe,multi_news,0.23162583021016772,"**Summary of News Passages**
+
+In late 2017, Forbes magazine published a detailed investigation into the financial disclosures of Wilbur Ross, the U.S. Secretary of Commerce under President Donald Trump. The article revealed that Ross had long exaggerated his net worth, initially claiming to be worth $3.7 billion, while his official financial disclosures showed less than $700 million in assets. Forbes sought to remove Ross from its list of the 400 richest Americans, citing discrepancies in his reported wealth. Ross claimed that his family's assets were held in trusts and not subject to disclosure, but he refused to provide documentation. Forbes concluded that the $2 billion Ross claimed to have transferred to trusts between the 2016 election and his nomination did not exist, suggesting that Ross had lied about his wealth.
+
+The article traced Ross's financial history, revealing that he had built his fortune through private equity and bankruptcy negotiations, notably with the steel industry. His firm, WL Ross & Co., was involved in several high-profile deals, including the restructuring of LTV and the creation of International Steel Group. Despite his success, Ross's net worth was significantly lower than what he claimed, and Forbes noted that his wealth was largely derived from carried interest and the performance of his investments, not personal assets.
+
+Ross's financial misrepresentations were not limited to his Forbes listing. He had a history of misleading investors and colleagues, leading to legal issues, including a $2.3 million fine from the SEC and the refund of $11.8 million to investors. His former employees described him as someone who frequently exaggerated his achievements and financial status, which may have influenced investors to fund his ventures.
+
+In 2016, Ross was appointed to the Trump administration, a move that raised questions about his financial transparency. His appointment as Commerce Secretary required him to disclose his assets, which he did in a detailed breakdown that Forbes later found to be inflated. Ross claimed to have transferred $2 billion to trusts after the election, but this was later refuted by the Department of Commerce, which stated that no such transfer occurred. Ross himself confirmed the transfer, raising ethical concerns about his financial dealings while in government.
+
+Meanwhile, Trump defended Ross's appointment, stating that he wanted a wealthy individual to lead the Commerce Department, arguing that such a person would be more effective in promoting economic growth. Trump emphasized that Ross and other high-profile appointees had to give up significant personal wealth for their roles, and he expressed a preference for having wealthy individuals in"
+f328905600a19b088f0d4e91dc305b59262a8f2b4b77682e,gov_report,0.3825665809613705,"**Summary of the SBA Appropriations Report (FY2000–FY2019)**
+
+The U.S. Small Business Administration (SBA) plays a critical role in supporting small businesses through a variety of programs, including loan guarantees, disaster assistance, contracting opportunities, and management and technical assistance training. This report examines the SBA’s appropriations from FY2000 to FY2019, highlighting trends, variations, and the impact of economic conditions on funding levels.
+
+Since FY2000, SBA appropriations have fluctuated significantly, influenced by a range of factors. Disaster assistance appropriations, for instance, have varied widely due to supplemental funding for major hurricanes such as Katrina, Sandy, Harvey, Irma, and Maria. These funds are often spent over multiple fiscal years, contributing to the ""evening out"" of budgetary fluctuations.
+
+Business loan credit subsidies, which represent the net present value of SBA loan portfolios, have also experienced significant variation. During economic downturns, the SBA faces higher default costs and lower revenue from fees and collateral liquidation, necessitating additional appropriations. These costs are guaranteed by the full faith and credit of the United States.
+
+The ""other programs"" category, which includes salaries, expenses, the Office of Inspector General (OIG), the Office of Advocacy (Advocacy), and entrepreneurial development (ED) noncredit programs, has seen overall increases in funding, generally exceeding inflation. Notable temporary increases occurred in FY2009 and FY2010 to address the economic challenges of the Great Recession.
+
+The SBA’s salaries and expenses account has grown from $176.49 million in FY2000 to $267.50 million in FY2019, with transfers from the business loan administration account contributing to this growth. Business loan administration appropriations, however, have not kept pace with inflation.
+
+The OIG’s funding has increased from $11.405 million in FY2000 to $21.900 million in FY2019, reflecting its expanding role in oversight and audits. Advocacy, which promotes policies supporting small businesses, has also seen increased funding, with its independence strengthened by legislation in 2010.
+
+ED programs, including Small Business Development Centers (SBDCs), Microloan Technical Assistance, Women Business Centers, SCORE, and others, have received varying levels of funding. SBDCs and SCORE have seen funding increases that outpace"
+8fa5af6a36dd0b6b73900b2ec6f6e43a652a3e7d2b827a58,qasper,0.823529411764706,"CNN/DailyMail, New York Times Annotated Corpus, and XSum"
+d616bbc2ccc30cab16459d0300a1d8c933b33e1455e3aa84,lcc,0.0,"The code you've provided is part of a regular expression engine implementation in Java, specifically for the Resin Open Source project. It defines a `RegexpNode` class and various subclasses representing different types of regex constructs like characters, sets, loops, groups, and more.
+
+You've mentioned that you want to **complete"
+218479b7f5e7c0262980327140cfff36f84b53b2cb244cdd,trec,0.0,"The question you provided is:
+
+**""When is the official first day of summer?""**
+
+### Type: **Date**
+
+---
+
+### Explanation:
+This question is asking for a **specific date** that marks the beginning of the summer season. It is not asking for a person, a place, a definition, a product,"
+31c5f574ec43360f5a60fcf17441ce6267560dd577f8f5af,multifieldqa_zh,0.6666666666666666,21479
+6c46adce88e2967d7f47b60afd409758f2fd778d1fdd6453,multi_news,0.19796953829614278,"**Summary of News Passages**
+
+This set of news passages explores the complex and often misunderstood issue of missing persons in Humboldt County, California, with a particular focus on the ""Humboldt 35""—the 35 individuals listed as missing on the California Attorney General’s website. The stories highlight the challenges of tracking down missing persons, the role of the local cannabis industry, and the emotional toll on families.
+
+Rebekah Martinez, a 22-year-old woman from Fresno, was reported missing in November 2017 by her mother, who believed she had gone to Humboldt County to work on a marijuana farm. Her case gained attention when she was identified as a contestant on the reality show *The Bachelor*, leading to her removal from the missing persons list. Martinez had been actively posting on social media, often referencing her missing person report and even joking about the photo used in the report. Her case illustrates how some missing persons reports can be resolved quickly, especially when individuals are found in unexpected places.
+
+The broader issue of missing persons in Humboldt County is explored through the lens of the ""Humboldt 35."" The county has the highest per-capita rate of missing persons reports in California, with an average of 717 reports per 100,000 residents annually. This high rate is attributed to several factors, including the large number of children in transitional and foster care, the presence of the cannabis industry, and the county’s liberal standards for filing missing persons reports. Many of these cases are not necessarily criminal in nature but are often the result of estrangement, voluntary absence, or lack of communication.
+
+The article also delves into the challenges faced by law enforcement in investigating missing persons cases. Some individuals may disappear for extended periods without any foul play, while others may be victims of crimes with no clear leads. The lack of a centralized national database for missing persons reports contributes to the confusion and frustration for both families and investigators. The National Missing and Unidentified Persons System (NamUs) is mentioned as a potential solution, but it is not fully integrated with local and state databases.
+
+The stories of individuals like Karen Mitchell, who disappeared in 1997, and the Stuarts, who vanished in 1977, highlight the long-standing nature of some missing persons cases. These cases often remain unsolved, with no clear resolution or closure for the families involved. The article also touches on the emotional impact of these cases, as seen in the story of Vik"

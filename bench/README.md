@@ -1,5 +1,18 @@
 # Qwen3-8B LongBench v1 experiment
 
+For the current submission packages, see the [project README](../README.md). For the query-agnostic high-rate benchmark with questions supplied after prefill, see the [reproduction guide](highrate/RESEARCH.md) and [held-out submission results](highrate/results/submissions.md).
+
+## Experiment reports
+
+| Experiment | Reports |
+| --- | --- |
+| CompressKV and calibration | [Original baseline](results.md) · [Bilingual](bilingual-results.md) · [Calibration scale](scale-results.md) · [192 English passages](english192-results.md) |
+| Retention, quantization and prompts | [Retention and precision](frontier-results.md) · [Kitty and MixKVQ](channel-results.md) · [Full-position controls](full-positions-results.md) · [Delayed questions](prompt-audit-results.md) |
+| KVTC, D2O and attention methods | [KVTC](kvtc-results.md) · [D2O](d2o-results.md) · [xKV, PuzzleKV and RazorAttention](papers-results.md) |
+| RazorAttention combinations | [MixKVQ](razor-mix-results.md) · [PuzzleKV comparison](razor-mix-puzzle-results.md) · [Four combined configurations](razor-factor-results.md) · [Conditional gains](razor-stack-results.md) · [Guarded extensions](guard-extensions-results.md) |
+
+## Original benchmark
+
 Run commands from the repository root. Set `KV_WORK` to a shared directory visible on every worker (default `/work/$USER/edgeai-kv`). Allow 200 GiB for temporary serialized caches, in addition to the model, data and Python environment. Complete one run before reusing the same directory.
 
 ```bash
@@ -14,7 +27,7 @@ report=$(sbatch --parsable --dependency=afterok:$run bench/job.sbatch report)
 echo "$prep $cal $smoke $run $report"
 ```
 
-Slurm writes `slurm-%A_%a.out` in the submission directory. The report is `bench/results.md`. The sample manifest and per-shard predictions, task scores, actual sizes and timings live under `$KV_WORK`. All four configurations use the same 100 v1 examples and task-specific output caps. The evaluation harness stores the greedy first token computed during prefill and evaluates subsequent tokens against restored KV in a fresh process. The official competition runner was unavailable. The benchmark measures H200 allocator peak and elapsed time including filesystem I/O. Each configuration is charged the common prefill time.
+When submitted from the repository root, Slurm writes `logs/slurm/slurm-%A_%a.out`. The report is `bench/results.md`. The sample manifest and per-shard predictions, task scores, actual sizes and timings live under `$KV_WORK`. All four configurations use the same 100 v1 examples and task-specific output caps. The evaluation harness stores the greedy first token computed during prefill and evaluates subsequent tokens against restored KV in a fresh process. The official competition runner was unavailable. The benchmark measures H200 allocator peak and elapsed time including filesystem I/O. Each configuration is charged the common prefill time.
 
 The root submission retains 5% of positions on average. The benchmark also runs the same class with its fraction set to 0.015. The standalone 4-bit submission is in `compresskv_kivi/`. Pair each version's `compress.py` with its adjacent calibrated `assets.pt`. The selector uses four query heads per layer. Synthetic calibration ranks heads by last-query attention mass on marked evidence spans and allocates capacity by projected attention-output error from a separate set of passages. This is a simplified calibration for Qwen3. The 4-bit implementation keeps the most recent eight selected positions exact.
 

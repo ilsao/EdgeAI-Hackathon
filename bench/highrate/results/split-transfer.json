@@ -1,0 +1,18 @@
+{
+  "A": {
+    "stage": "holdout",
+    "reference_job": "1013034",
+    "arms": [
+      "pluspq_235"
+    ]
+  },
+  "B": {
+    "stage": "holdout",
+    "manifest": "confirm-set.json",
+    "reference_job": "1013121",
+    "arms": [
+      "plus3_fast",
+      "pluspq_235"
+    ]
+  }
+}

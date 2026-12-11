@@ -1,0 +1,1228 @@
+arm,id,task,prefix,raw,bytes,score,ref,total_s,peak_bytes,prediction
+plus3_15,aea9522fd0bc34379944ded926003b0570fe34095eed5764,passage_retrieval_en,13642,2011594752,63608605,1.0,1.0,14.586092306984938,21119469056,Paragraph 30
+plus3_15,07484380079dcec47eb573ab62eaff39a1a44b32006ec74e,qasper,5433,801128448,26127133,0.16666666666666666,0.16666666666666666,5.220991583992145,18589335040,"The imbalance in analyzed corpora is significant, with men representing 65% of the speakers and accounting for 75% of the speech time."
+plus3_15,21796d27a139621bb700b4c10606c458d20d343207ee0b95,repobench-p,5064,746717184,24384285,0.0,0.0,40.833848995986045,18462794240,"It looks like you're working on a class that manages the connection to a Wi-Fi network, and you're at the point where you're trying to complete the `errorConnect` method in the `WifiConnectionCallback` implementation.
+
+Let's complete the `errorConnect` method in the `WifiConnectionCallback` class,"
+plus3_15,247a87b0f44225a8d6dd250bf0c701dfd44819d5d314416a,lsht,9398,1385791488,44204573,0.0,1.0,22.996448232996045,19775966208,"新闻内容：  
+（港澳台）民进党煽动“台独”大游行引发岛内各界批评  
+类别：**政治**  
+
+---
+
+### 分析说明：
+
+该新闻内容主要围绕台湾地区的一场“台独”游行活动展开，涉及以下关键点：
+
+1. **"
+plus3_15,c09b5bb530096fc69175db872ab72008426cc95168195ebf,vcsum,8221,1212235776,38825309,0.22222221800957423,0.16666666256657492,13.003030629013665,19407643136,"**会议总结：**
+
+本次会议围绕“下一代区块链基础设施”的主题展开，多位行业专家和创始人就区块链技术的未来发展方向进行了深入探讨。会议主要聚焦于以下几个核心议题：
+
+1. **隐私保护的重要性**：多位嘉宾强调，下一代区块链基础设施必须具备强大的隐私计算能力，如零知识证明（ZKP）和安全多方计算（MPC），以满足金融、医疗等对数据隐私要求极高的应用场景。隐私不仅是技术问题，更是合规和商业应用的关键。
+
+2. **技术融合与架构创新**：联盟链与公链的融合成为讨论热点。嘉宾提出，未来的区块链基础设施将采用“聚合链”架构，结合联盟链、公链和跨链技术，实现更广泛的可扩展性、安全性和应用场景的拓展。
+
+3. **可扩展性与性能提升**：尽管部分嘉宾认为当前TPS（每秒交易量）并非区块链发展的核心，但提升性能仍是技术突破的重要方向。同时，嘉宾指出，当前许多项目对TPS的宣传存在夸大，实际应用中更应关注技术的稳定性和实用性。
+
+4. **应用场景与商业化落地**：区块链的真正价值在于其应用场景的拓展，特别是在金融、医疗、供应链等领域。嘉宾强调，区块链基础设施应服务于实体经济，推动行业变革，而非仅停留在虚拟资产或游戏化应用层面。
+
+5. **去中心化与治理模式**：会议指出，去中心化并非唯一目标，而是需要在技术、治理和应用场景之间找到平衡。未来的区块链治理应更加注重生态建设与多方协作。
+
+**总结**：本次会议明确了下一代区块链基础设施的发展方向，即以隐私计算为核心，融合联盟链与公链技术，推动区块链在实体经济中的广泛应用。未来，区块链将不仅仅是技术工具，更是推动社会变革和价值创造的重要力量。"
+plus3_15,2e723619f6cb5b2fe9cffb3e419841f96bbfd79a13f07f18,musique,16019,2362097664,74415645,0.5,0.5,9.580749465007102,21889626624,Francis Bacon
+plus3_15,fc6267db9ba02bbb251960231bc87251c581110e4e2b5f3f,hotpotqa,11716,1727594496,54797085,1.0,1.0,7.052352020997205,20529968128,Miller v. California
+plus3_15,46cbb91f855819d2efe512e789fdd8b396e01410b16a2362,samsum,11534,1700757504,53985565,0.6153846108579881,0.516129028137357,9.415395061994786,20447376896,Alexa confessed to asking Ethan to insult Hunter out of jealousy. She plans to talk about it with Hunter tomorrow.
+plus3_15,284dc215c36aa894d1779ec2a3d0ae6aa745158c176ce894,passage_count,8258,1217691648,38851869,0.0,0.0,5.7054164669971215,19424904192,"To determine the number of unique paragraphs, we need to identify which paragraphs are duplicates of each other.
+
+### Step-by-step comparison:
+
+- **Paragraph 1**"
+plus3_15,36dbedfcfff9cf25756ef5722c15ee174563a56adcba7770,triviaqa,11750,1732608000,54960861,1.0,1.0,18.675462929022615,20528837632,Apple
+plus3_15,718451981624500204d9248fd18aa0f62b9e16673d171e37,gov_report,4923,725925888,23789341,0.2379862650287744,0.2622222172415803,12.631773173969123,18436061184,"**Summary of the Unemployment Insurance Report**
+
+The Unemployment Insurance (UI) system in the United States is designed to provide temporary financial support to workers who lose their jobs involuntarily and to help stabilize the economy during recessions. The system is jointly administered by the federal government and individual states, with each state operating its own program under federal guidelines. Most states offer up to 26 weeks of unemployment benefits, and some have access to the Extended Benefit (EB) program, which can provide additional weeks of support during periods of high unemployment. However, as of the latest report, no state is currently in an active EB period.
+
+Eligibility for UI benefits is determined based on a worker’s earnings and employment history during a 12-month base period. To qualify, workers must have lost their jobs through no fault of their own and must be actively seeking work. The program is funded through the Federal Unemployment Tax Act (FUTA) and state unemployment tax laws (SUTA). Employers pay these taxes, with the federal portion covering administrative costs, loans to insolvent states, and part of EB benefits, while states fund the rest of the benefits and EB costs.
+
+The report highlights concerns about the financial stability of state UI programs, noting that only a minority of states have sufficient reserves to cover benefits during a recession. To address this, the Department of Labor (DOL) has implemented programs like the Reemployment Services and Eligibility Assessment (RESEA), which provides funding for reemployment services and helps prevent overpayments.
+
+The report also discusses recent legislative and regulatory developments, including the repeal of a controversial drug testing rule for UI applicants and ongoing efforts to improve the UI system through measures such as paid parental leave and enhanced eligibility for workers who leave employment due to harassment or safety concerns.
+
+Additionally, the report notes that during government shutdowns, some federal employees may be eligible for unemployment benefits through the Unemployment Compensation for Federal Employees (UCFE) program, though eligibility and benefits vary by state. There is growing congressional interest in expanding UI protections for these workers.
+
+Overall, the UI system remains a critical safety net for unemployed workers, but it faces ongoing challenges related to funding, eligibility, and administrative integrity. Continued efforts to strengthen and modernize the system are essential to ensure its effectiveness in supporting workers during economic downturns."
+plus3_15,4d6aafffd109cb61fd543f44bda770fda0cf1e1c3798548b,hotpotqa,4683,690536448,22665373,1.0,1.0,3.642435741974623,18350584320,Albert Park
+plus3_15,bc83a8e90bc7b17d698b5bc6036824545184d9d83226cb17,samsum,11381,1678196736,53291357,0.12244897569346119,0.16949152198793457,16.328455961018335,20404853760,"Cora tells Ellie about the huge fan turnout for James Charles' meet and greet in Birmingham, causing traffic and drawing negative media attention. Ellie jokes about the media's lack of knowledge about James Charles and male makeup artists. Cora agrees, calling some media outlets dinosaurs."
+plus3_15,684bba4366023073e981b421ad69b092611399428ac4c02a,dureader,10485,1546076160,49175261,0.07692307572320842,0.07999999875555558,8.841790010992554,20129226752,"“emmmm”是一种网络用语，通常用来表示说话者在思考、犹豫、无语或尴尬的情绪。它常用于聊天中，以拟声的方式表达一种不确定、犹豫或不知如何表达的感觉。在某些语境中，它也可能带有轻微的调侃或无奈的意味。
+
+具体来说，“emmmm”可以表示以下几种含义：
+
+1. **表示无语或不知道说什么好**：当一个人对某件事感到困惑、无语或不知道如何回应时，可能会用“emmmm”来表达这种情绪。
+2. **表示思考或犹豫**：当一个人在思考某个"
+plus3_15,bf8ee342564ae21a17b169023f83a20220a63198827a0232,hotpotqa,14597,2152415232,67875997,1.0,1.0,9.791308738000225,21419735552,Babylon
+plus3_15,5b694234cb20808d3d18d8ac6e669e84e2244815f8e613b7,passage_retrieval_zh,4193,618283008,20485149,1.0,1.0,4.388901732003433,18208108032,段落18
+plus3_15,eb127ceeb0fa22f16ede23e30329e40fb6129bffa87f2ec6,vcsum,6318,931627008,30140829,0.191666661792014,0.1073825458544662,9.82792409499234,18825906176,"**会议总结：**
+
+本次会议由“20300探校园”项目组织，旨在推动中国高校的低碳转型，探讨绿色校园建设的路径与实践。会议通过线上形式召开，吸引了来自高校、企业、NGO及研究机构的多方代表参与。
+
+会议内容主要包括以下几个方面：
+
+1. **项目介绍与愿景**：由“灵探校园”项目负责人邵雨薇介绍了“20300探校园”项目，该项目以推动高校低碳转型为核心目标，致力于建立校方、企业与青年之间的协作机制，倡导绿色低碳理念，助力实现碳中和目标。
+
+2. **低碳校园建设实践**：黄刚副院长代表中教能源研究院分享了绿色校园建设的经验，介绍了绿色校园规划、建设、学习体系及创建创意等方面的内容，强调了因地制宜、技术创新和管理优化在绿色校园建设中的重要性。
+
+3. **多方协作与政策支持**：会议强调了政府、企业、高校及青年群体在推动低碳转型中的协同作用，指出政策支持、技术应用与青年参与是实现绿色校园建设的关键。
+
+4. **未来展望与行动方向**：会议提出，未来将通过校园主题周、低碳改造挑战赛、基础研究与传播策略等多种形式，推动低碳理念的普及与实践，探索适合不同地区的低碳转型路径。
+
+总体而言，本次会议聚焦于绿色校园建设与低碳转型，强调多方协作、技术创新与青年参与，为推动中国高校实现可持续发展目标提供了思路与方向。"
+plus3_15,679f8b9b9a028f34abb79be22c978d1d4b377ce6ca1f12f9,gov_report,11708,1726414848,54615261,0.4463894918127452,0.4044444395654321,19.179272744004265,20517352960,"**Summary of the FY2019 Department of State and Foreign Operations Budget Report**
+
+In February 2018, the Trump Administration submitted its FY2019 budget request for the Department of State, Foreign Operations, and Related Programs (SFOPS), proposing a total of $41.86 billion. This represented an 18.7% reduction in State-related funding and a 25.2% cut in foreign operations funding compared to FY2018 levels. However, the Consolidated Appropriations Act, 2019 (P.L. 116-6), which was signed into law in February 2019, provided $54.377 billion for SFOPS, a 0.3% decrease from FY2018 and 30% more than the Administration’s request.
+
+The FY2019 enacted appropriation included $16.46 billion for the State Department and related agencies, and $37.92 billion for foreign operations, with approximately 14.7% ($8.0 billion) designated as Overseas Contingency Operations (OCO). The Administration had moved its entire SFOPS request into base funding due to the increased discretionary spending caps under the Bipartisan Budget Act of 2018. Despite this, the final legislation included OCO funds, reflecting a balance between the Administration’s request and congressional priorities.
+
+Throughout the appropriations process, both the House and Senate introduced bills that maintained funding levels closer to FY2018 than the Administration’s request. Neither bill received floor consideration, and the final legislation was passed as a continuing resolution to avoid a government shutdown. The enacted bill provided funding for key areas such as diplomatic security, global health, humanitarian assistance, and economic development, with some reductions in certain programs.
+
+The report highlights the ongoing debate over the role of OCO funds, the impact of budget cuts on international programs, and the administration’s efforts to streamline and modernize the State Department. It also notes the continued funding of key foreign aid recipients and the prioritization of security assistance, particularly for Israel and Egypt. Overall, the FY2019 appropriation reflects a compromise between the Administration’s budget proposal and congressional priorities, with a focus on maintaining essential programs while addressing fiscal constraints."
+plus3_15,56c19047272f3785a637e0b7692829391727d1ef1be1b8c0,triviaqa,10298,1518501888,48335197,0,0,37.80712834298902,20074498560,eight ends
+plus3_15,d0e735b5709aecfc3b98bc0e4bf071d35096c7f39c0dcce0,qmsum,10184,1501691904,47703261,0.22499999590312506,0.1951219469809638,6.519385086983675,20035175936,"The User Interface thought their previous suggestions were good and agreed that they were on the right track, expressing appreciation for the ideas and concepts discussed."
+plus3_15,76f663a13234c9da9f1d78c72b52d73ab37da0977e0001d8,qasper,5695,839761920,27298845,0.3846153846153846,0.625,5.454387985999347,18656697856,The method's improvements of F1 for NER task are +0.29 for English datasets and +0.97 for Chinese datasets.
+plus3_15,762bbae0f96b627fae55e27766fb628fbd4056a696eef0e8,triviaqa,9285,1369128960,43704413,1.0,1.0,13.84513797199179,19736193024,Gene Vincent
+plus3_15,597368bf1bb15b0f8c9f9dc01144a5b73b138ebb0256210c,lsht,10690,1576304640,50099229,0.0,1.0,15.232137427999987,20190840320,"新闻内容：  
+**（教育）北京１１９所中小学幼儿园限期整改 １７所幼儿园被关闭**  
+类别：**教育**"
+plus3_15,6fad774cc5f171170fdfb0d4bd8b6cd6f8c549aa618627f8,passage_retrieval_zh,4940,728432640,23893917,1.0,1.0,4.77290184602316,18447065600,段落25
+plus3_15,11a7ad9d646184c16480376226d58f1b2754b095563c8344,hotpotqa,16061,2368290816,74489565,0,0.2222222222222222,10.23067528399406,21898088960,Thirukkalacherry is a village in the Indian town of Thiruvaduthurai.
+plus3_15,c109a25d23a8c5c95af8697ef1ac51cd3bee93c67521af6d,qasper,5472,806879232,26289309,1.0,1.0,4.707714617004967,18606265856,Yes
+plus3_15,0d0cde60646500ee0bc1722890c2028964f73962a2ccdcc9,vcsum,5548,818085888,26647581,0.15789473196675916,0.14166666186666685,7.749422419001348,18608006656,"**会议总结：**
+
+本次会议围绕心理学行业的职业化发展历程展开，重点回顾了苏总（即讲者1）的创业经历及其对行业发展的深远影响。会议中，苏总分享了自己从计算机领域转向心理学行业的过程，强调了技术赋能对传统行业转型的重要性。他提到，自己在1990年代创办了深圳杰曼科技有限公司，通过技术手段推动行业发展，并在2000年前后进入心理咨询领域，参与创办了华夏心理网，为心理咨询师的职业化和规范化做出了重要贡献。
+
+会议还提到，心理咨询师职业资格认证的建立过程充满挑战，最初因缺乏明确的主管部门而备受质疑，但最终通过劳动部门的介入，形成了国家职业资格认证体系。这一过程虽存在一定的管理缺陷，但为行业的规范化发展奠定了基础。
+
+此外，会议还讨论了心理咨询行业当前的发展现状，指出其社会价值远大于商业价值，强调了行业在推动心理健康服务方面的重要作用。与会者一致认为，心理咨询行业的发展离不开技术、教育和政策的多方支持，未来仍需持续探索和创新。"
+plus3_15,fe7c116236300ecf37b16456cbd8ca3a9d25711bbf552e0d,multi_news,7738,1141014528,36595613,0.28992628506178736,0.309644665144683,15.57720466797764,19259631616,"**Summary of News: Discovery of the Oldest Human Settlement in Australia**
+
+In a remarkable archaeological discovery, a team led by Dr. Giles Hamm, a consultant archaeologist and doctoral student at La Trobe University, uncovered a 49,000-year-old human settlement in the Flinders Ranges of South Australia. The site, known as Warratyi rock shelter, was found by chance when an aboriginal elder, Clifford Coulthard, took a break from a survey and discovered a spring surrounded by rock art. This accidental discovery has provided critical insights into the early presence of Aboriginal Australians in the arid interior of the continent.
+
+The Warratyi site contains a wealth of archaeological evidence, including approximately 4,300 artifacts and 200 bone fragments from 16 mammals and one reptile. These findings suggest that humans not only inhabited the area but also interacted with megafauna, such as the giant Diprotodon optatum and the extinct Genyornis bird. The presence of juvenile Diprotodon bones in the cave indicates that these animals were likely hunted by early humans, challenging previous assumptions about the relationship between humans and megafauna.
+
+The site also provides evidence of early technological development, including the use of ochre and the creation of stone and bone tools. These artifacts push back the known dates of such technologies in Australia, suggesting that local innovation played a significant role in the development of early Aboriginal cultures. The discovery challenges the notion that Indigenous Australians were less technologically advanced than other global populations, highlighting their ingenuity and adaptability.
+
+Radiocarbon dating and optical dating methods have confirmed the site's age, with some artifacts dated to as early as 49,000 years ago. This finding suggests that humans reached the arid interior of Australia much earlier than previously thought, with evidence of movement from the northern parts of the continent to the southern interior occurring within just 1,000 years of initial coastal settlement. This rapid expansion underscores the resilience and adaptability of Aboriginal Australians, who have maintained a continuous presence in the region for tens of thousands of years.
+
+The Warratyi discovery has significant implications for understanding the history of human migration and settlement in Australia. It also contributes to the broader debate on the causes of megafauna extinction, as it demonstrates that humans and these large animals coexisted and interacted. The study, published in *Nature*, has been widely recognized as a landmark in Australian archaeology, offering new perspectives on the deep history"
+plus3_15,4e79b0e55e463d6c664a2a8b867ab34513b278c40bf9da27,passage_retrieval_en,13659,2014101504,63635677,1.0,1.0,12.494595102005405,21124600832,The answer is: Paragraph 4
+plus3_15,b7fa31fa1320f5bbf5a51575708f2772053aa30fb3401bb9,triviaqa,10197,1503608832,47863581,0.5,0.5,13.216856580998865,20041211904,the end of the piece
+plus3_15,aada1209ca1567aca1b2f03c255d7dd61ea713ac7a9a9f70,dureader,8688,1281097728,40999837,0.3898305036182132,0.5490196028508266,7.635882617018069,19562609152,"回答：浦发信用卡额度可以在以下几种方式中查询：
+
+1. **手机银行查询**：下载并安装浦发银行手机银行APP，使用申请信用卡时填写的手机号登录，输入默认查询密码（888888），登录后即可在首页查看信用卡额度和取现额度。
+
+2. **电话查询**：拨打浦发银行信用卡24小时客服热线400-820-8788，根据语音提示操作，输入身份证号码后转人工服务，客服可查询信用卡额度。
+
+3. **网银查询**：如果已经开通网上银行，"
+plus3_15,7063d967f17cbdacb1879c859620410698ce77f6574f2db8,passage_retrieval_zh,4586,676233216,22265821,1.0,1.0,5.151608387008309,18329260544,段落29
+plus3_15,7e071e42fb5e378e081ca620c8dfd51814e305f0d5c93631,samsum,10866,1602256896,50931357,0.5357142808737245,0.4705882303421761,9.43164734399761,20250522112,"Mike asks Sara to do the washing up since it's her turn. Sara agrees but says she'll do it when she gets back from the cinema with Jack. Sam is disappointed and tries to join them, but Sara declines."
+plus3_15,1614ea21f8d039debfc655015f8133d0ef220837804ddf62,qasper,5171,762494976,24916125,0.6666666666666665,0.6666666666666665,4.789015113012283,18494117888,Transformer-NMT and RNN-based NMT models.
+plus3_15,d0f71889df9e30e798986b675ac723e1bf73ddff28a5e147,multifieldqa_zh,5673,836517888,27182173,0,1.0,4.667065941976034,18632381440,3.6万套
+plus3_15,0b17925cad5c3390e9294b318b7049338619abe2362a1b07,samsum,5223,770162688,25201117,0.5490196030757402,0.5185185138545954,8.512975132995052,18501350400,"Tina and Steve plan to have pasta for dinner with broccoli, ham, cheese, and cream. They will do their shopping together after work and meet in the car park. They both miss each other."
+plus3_15,40d1b9a01d766f2f30c52a4522a1f486a888156e7ec03da4,passage_retrieval_en,12839,1893187584,59936029,1.0,1.0,13.372317837987794,20882558976,The answer is: Paragraph 5
+plus3_15,088f63f5603e5d81dbee5cbc194b1942cc6e16aec56b24c8,multi_news,5616,828112896,26973213,0.26229507703305566,0.2666666617525169,14.10996873001568,18634672640,"**Summary of News on Sexual Misconduct and the #MeToo Movement**
+
+In late 2017, a wave of controversy erupted in Hollywood following comments made by actor Matt Damon regarding the sexual misconduct allegations against powerful figures in the entertainment industry. Damon, in an interview with ABC News, suggested that there is a “spectrum” of behavior when it comes to sexual misconduct, distinguishing between “shameful and gross” actions, such as inappropriate touching, and more severe crimes like rape or child molestation. He argued that these behaviors should be treated differently, with the more serious ones requiring legal consequences.
+
+This statement drew sharp criticism from several prominent figures, including actress Alyssa Milano and co-star Minnie Driver. Milano, a vocal advocate of the #MeToo movement, responded with a series of tweets that emphasized the importance of addressing all forms of sexual misconduct as part of a larger systemic issue. She argued that the “culture of outrage” is justified because it reflects the long-standing silence and gaslighting experienced by women. She likened the different levels of sexual misconduct to a “systemic disease,” emphasizing that all forms of abuse are serious and interconnected.
+
+Minnie Driver, who had previously worked with Damon on the film *Good Will Hunting*, also criticized his comments as “tone deaf” and “Orwellian,” suggesting that men are not equipped to understand the full extent of abuse women face. She argued that men should not be allowed to dictate how abuse is perceived or addressed, and that the focus should be on listening and supporting women rather than assigning blame or hierarchy to different forms of misconduct.
+
+Damon’s comments were part of a broader conversation about the cultural shift sparked by the Harvey Weinstein scandal. Weinstein, a producer of *Good Will Hunting*, had been accused of sexual misconduct by multiple women, though he has denied non-consensual sexual acts. Damon, who had worked with Weinstein, acknowledged that while he knew Weinstein was a “womanizer,” he had not witnessed any specific misconduct. He expressed concern that men might avoid taking responsibility for their actions, fearing the consequences of accountability.
+
+The controversy surrounding Damon’s remarks highlights the ongoing debate about how to address sexual misconduct in the entertainment industry and beyond. While some argue for a nuanced approach that distinguishes between different levels of behavior, others, including Milano and Driver, insist that all forms of abuse must be treated with equal seriousness and that the focus should be on empowering women to speak out and be heard.
+
+The #MeToo movement, which gained momentum in 2017,"
+plus3_15,56514cd4cf8dac4f9081927e3ffaaca1ff1231198b7b16e9,multifieldqa_en,9859,1453768704,46369629,0.5714285714285714,0.5365853658536585,6.497466102024191,19931375616,"A research opportunity for children, teens, and young adults with autism studying the effects of Brazilian Jiu Jitsu and psychotherapy on developing social awareness."
+plus3_15,e8c2e5c8d393b186e21c75788f7e93efeaef12a9c44880d9,2wikimqa,7846,1156939776,37117469,1.0,1.0,4.983428103994811,19294491136,Dhuen Ki Lakeer
+plus3_15,c8c4c4059667ba3b5a8923e02210eaef195848d393bc3655,passage_retrieval_en,12852,1895104512,60004125,1.0,1.0,14.739911807017052,20881640960,The answer is: Paragraph 22
+plus3_15,caadc4f6cb84112de819ef9e101db674e3367c7902d20285,passage_count,15933,2349416448,73937949,0.0,0.0,10.544254434018512,21871693824,"To determine the number of unique paragraphs, we need to compare each paragraph and identify duplicates.
+
+After careful comparison, the following paragraphs are duplicates:
+
+- Paragraph 1"
+plus3_15,96f0c4d1b590939c125858a43e1bf33b766337c6570b8c72,repobench-p,9699,1430175744,45522269,0.0,0.0,28.531711622024886,19892115968,"The next line of code in the `webhooks` property is likely to be:
+
+```python
+        return RestfulModelCollection(Webhook, self)
+```
+
+### Full context of the `webhooks` property:
+
+```python
+    @property
+    def webhooks(self):
+        return RestfulModelCollection(Web"
+plus3_15,815b1cb762d5f13120230eaf064a656a1ca14cb3e80de012,multifieldqa_zh,6572,969080832,31183005,0.13333333333333333,0.13333333333333333,3.872398143983446,18920261120,是
+plus3_15,fdaaa0f4e577d1473e56c075168e0ea314e6dd0da0ab812b,dureader,13107,1932705792,61139613,0.29411764455017303,0.13698630009382626,8.83134699400398,20966017024,根据文章内容，徐州三胞广场预计在**2016年中旬**竣工，并且在**2016年5月**左右有相关开业的讨论和期待。综合来看，**徐州三胞广场的开业时间是2016年5月**。
+plus3_15,b8ffb375e75ee2976b8825d05d48c34638c7ffeb6d67baff,2wikimqa,5132,756744192,24737437,0,0,3.6349036949977744,18482878464,Fernando Flaínez
+plus3_15,17cb34da8ac4cba50c3cd902f4bb130d217b32fbce400737,lcc,4929,726810624,23801885,0.0,0.0,4.651355851005064,18411544064,"Here is the continuation of the code you provided, completing the `IBOColSelector` interface implementation:
+
+```csharp
+            set { this.Enabled = value; }
+        }
+
+        /// <summary>
+        /// Gets and sets whether the Control is enabled or not
+        /// </summary>
+        bool IBOCol"
+plus3_15,7f733b8563f3a6aac3fe940f6a201bab76ee6b216aaaf4ba,trec,9748,1437401088,45657181,0.0,0.0,6.580402540013893,19911608320,"The question is:  
+**""What are the spots on dominoes called?""**
+
+**Type:** **Equivalent term**  
+
+**Explanation:**  
+This question is asking for the term used to describe the spots on dominoes, which is a definition or equivalent term for a specific feature of dominoes. The"
+plus3_15,d982b054f226d4ed1ccc41c2e42df05e1c62449d1b85e726,multifieldqa_zh,4438,654409728,21559261,0.6666666666666666,0.6666666666666666,3.2030652100074803,18294647296,增长3.6%。
+plus3_15,2346492191f355edebe4d225675fc41eba732cfb40eafb06,multi_news,4616,680656896,22410845,0.16711589798766374,0.22549019119389188,12.105248587016831,18338106880,"**Summary of News on Malaysia Airlines Flight 370 and Related Investigations**
+
+Malaysia Airlines Flight 370, which disappeared on March 8, 2014, remains one of the most mysterious aviation incidents in history. Despite extensive search efforts, the plane has not been found, and its exact location and cause of disappearance remain unknown. The search has been complicated by the vast search area in the southern Indian Ocean and the lack of definitive information about the plane’s final moments.
+
+Bayesian statistics have played a significant role in past search operations, including the 2011 search for Air France Flight 447, which crashed in the Atlantic Ocean. These statistical methods allow for the calculation of probabilities across a search area, updating estimates as new information becomes available. In the case of MH370, Bayesian techniques have been used to refine the search area, particularly in light of new evidence suggesting the possibility of a deliberate act rather than an accident.
+
+The search for MH370 has faced numerous challenges, including the difficulty of locating the plane in deep water and the lack of reliable data on ocean currents and previous search efforts. Experts have emphasized the importance of maintaining detailed records and using flexible, data-driven approaches to adapt to new information. However, some statisticians argue that the complexity and uncertainty surrounding MH370 make Bayesian methods less effective compared to past cases.
+
+Despite the use of Bayesian techniques in previous successful searches, such as the recovery of Air France Flight 447, the search for MH370 has not yielded similar results. Colleen Keller, a senior analyst involved in the Air France search, expressed uncertainty about whether MH370 will ever be found, noting the vastness of the search area and the likelihood that the plane may lie undetected at the bottom of the Indian Ocean.
+
+The ongoing mystery of MH370 highlights the limitations of current search technologies and the challenges of locating a missing aircraft in remote and deep waters. While Bayesian methods and other statistical tools offer valuable insights, they are not a guaranteed solution, especially in cases where the circumstances are highly uncertain and the search area is vast."
+plus3_15,0da7747b164232cac911a34f6d0421028b27db0ce70e26a7,multifieldqa_en,15589,2298691584,72248093,0.3333333333333333,0.25,9.890200106980046,21743821312,$1.3 \times 10^8$ cm
+plus3_15,837dcdc595cabd1df2ffe38aeec0464032bc96b95bb36f75,lcc,4191,617988096,20431837,0.0,0.0,3.725686545993085,18207313408,"Here's the continuation of the `steric_check` class, completing the `steric_check` method and adding the necessary logic to compute the steric feasibility and store the results in the container.
+
+```python
+    def steric_check(self, theta_res=0.1, phi=np.pi/2, flag"
+plus3_15,259c17d6e4a5e4c74669836fec3c6de0730bf65e67e6d988,2wikimqa,6601,973357056,31463581,0.5,0.5,4.985372883995296,18906584064,Amanda Sorvino
+plus3_15,eb1b46866411bfef383d5ab1459a45171460322c71efbb20,dureader,8031,1184219136,37966429,0.4615384572781066,0.5499999958,4.824159841999062,19350858752,李沁参加《奔跑吧兄弟》第五季的期数是第3期和第4期。
+plus3_15,a61971d6aebb74ace0e7c436c66e24d408c7bad423b95877,gov_report,8072,1190264832,38061085,0.28571428088433126,0.2763819047704604,15.684823293995578,19365826560,"**Summary of the Report: Federal Disaster Assistance Programs**
+
+This report provides an overview of the various federal assistance programs available to individuals, state and local governments, and non-governmental entities following major disasters, including natural disasters and terrorist attacks. The assistance is primarily governed by the Robert T. Stafford Disaster Relief and Emergency Assistance Act (Stafford Act), which authorizes a range of financial, operational, and technical support mechanisms.
+
+Key programs include the **Individuals and Households Program (IHP)**, which offers financial assistance for temporary housing, repairs, and other needs, with FEMA covering 100% of housing costs and a 75% federal share for other needs. The **Disaster Unemployment Assistance (DUA)** program provides unemployment benefits to those affected by a disaster, administered by the Department of Labor. The **Dislocated Worker Program** funds job training and temporary employment for those displaced by disasters.
+
+The **Small Business Administration (SBA)** offers disaster loans to individuals, businesses, and renters, with repayment terms up to 30 years. The **Hazard Mitigation Grant Program (HMGP)** provides federal funding for mitigation projects to reduce future disaster risks. The **Pre-Disaster Mitigation (PDM) Grant Program** supports cost-effective mitigation efforts before a disaster occurs.
+
+Other programs include the **Public Assistance (PA) Grant Program**, which provides financial aid to state and local governments for emergency and permanent recovery work, and the **Community Disaster Loan (CDL)** program, which offers low-interest loans to local governments suffering revenue losses due to a disaster.
+
+The report also highlights the **National Flood Insurance Program (NFIP)**, which provides flood insurance to property owners in participating communities. Additionally, it notes that general assistance programs, such as TANF, Medicaid, and the Workforce Investment Act, may be used to address disaster-related needs, depending on local discretion and available funds.
+
+The report emphasizes that while many programs are available through the Stafford Act, some assistance is provided under emergency declarations or on an as-needed basis. It also notes that the availability and terms of these programs may change, and users are encouraged to consult the Congressional Research Service (CRS) or relevant federal agencies for the most current information.
+
+Overall, this report serves as a guide for understanding the breadth and scope of federal disaster assistance, helping policymakers and officials make informed decisions in the planning, organization, and execution of disaster response and recovery efforts."
+plus3_15,752a89a5b36c7b8f6f0e35bfd40db4c72421fcad3b20b85b,lcc,7084,1044578304,33584797,0.15,0.0,4.910925579984905,19062263808,"Here's the continuation of the code you provided, with the missing part completed:
+
+```csharp
+        // Collect all RPC methods from the project
+        foreach (var type in Assembly.GetAssembly(typeof(PhotonView)).GetTypes())
+        {
+            foreach (var method in type.GetMethods())
+            {
+                if ("
+plus3_15,c32eb5c8f3c8880273a439cf5d69d544e7100960c40711c8,trec,10650,1570406400,49739613,1.0,0.0,5.990065178993973,20179759104,"The type of the question ""When were William Shakespeare's twins born?"" is: **Date**."
+plus3_15,62d13b7a4d82174165aff7eb6ed3bd7b4cb0b87255a7173e,gov_report,6237,919683072,29772573,0.34951455820588656,0.3574660583684814,10.772531217022333,18810129408,"**Summary of the Report**
+
+The U.S. government has long implemented restrictions on the use of federal funds to promote the sale or export of tobacco and tobacco products, dating back to the 1990s. These restrictions were enacted through various appropriations acts and are enforced by the Departments of State, Commerce, and the U.S. Department of Agriculture (USDA). The goal of these policies is to align U.S. export promotion efforts with public health initiatives and to avoid conflicts with international health regulations.
+
+Despite these restrictions, U.S. agencies continue to support a wide range of export-related activities for other goods. To implement the tobacco promotion restrictions, the agencies have developed and updated guidance, including an interagency guidance cable that outlines prohibited actions for overseas officials. However, the report found that not all officials are fully aware of these restrictions, and more than half have not received training on them. This lack of awareness and clarity in the guidance may lead to inconsistent implementation and potential misinterpretation of the rules.
+
+The report also highlights that while no instances of direct promotion of tobacco products were found, some officials expressed uncertainty about whether they could attend events involving tobacco company representatives or engage in certain types of advocacy. The guidance provided is seen as too broad and lacks specific examples or clear definitions, particularly regarding what constitutes a tobacco product and permissible services.
+
+To address these issues, the report makes three recommendations: including tobacco promotion restrictions in training materials for overseas officials, updating the interagency guidance cable to address ambiguities, and ensuring consistent implementation across agencies. The findings underscore the need for clearer policies and more effective communication to ensure compliance with the restrictions and to support the broader goal of aligning U.S. export promotion with public health objectives."
+plus3_15,d28282eded860607e75bed90ce7af09e05042b3142190e9c,passage_count,12170,1794539520,56557789,0.0,0.0,8.853466111017042,20653254144,"To determine the number of **unique paragraphs**, we need to identify which paragraphs are **identical** and remove duplicates.
+
+Let's analyze the content of each paragraph"
+plus3_15,15220a828a22448dd5d3554b404aabdcd667acd9bd598f21,passage_retrieval_zh,4802,708083712,23262493,1.0,1.0,5.2886502939945785,18387030016,段落11
+plus3_15,5cc5f5c961f7b577dfaa8358352b7c546639540628871a2a,trec,11181,1648705536,52160669,0.0,0.0,7.265091765992111,20343323136,"The type of the question **""What does cc in engines mean?""** is:
+
+**Type: Definition of something**
+
+### Explanation:
+The question is asking for the **meaning** of the abbreviation ""cc"" in the context of engines. This falls under the category of **""Definition of something""**, as it seeks"
+plus3_15,ec28c83d86786bc03d79c6f25e301f85f0fdba6018f20a7a,trec,5916,872349696,28263261,1.0,1.0,3.318638859971543,18736726528,Type: Definition of something
+plus3_15,9396f3e11c00514f980ba5cffca589e2dc16f61d1558849a,vcsum,7871,1160626176,37228701,0.1615384568227812,0.15999999539200013,11.715904782016878,19299140096,"**会议总结：**
+
+本次会议围绕矿业投资与开发主题，邀请了多位行业专家、企业代表及学者进行分享，内容涵盖矿业项目的风险控制、资源勘探、国际化战略、技术应用及企业合作等多个方面。会议主要亮点包括：
+
+1. **矿业投资风险与应对策略**：多位嘉宾强调了海外矿业投资中资源、技术、资金及政治环境等关键风险因素，建议通过前期详尽的可行性研究、技术储备和资本运作来降低风险，同时倡导“抱团出海”以增强抗风险能力。
+
+2. **资源勘探与技术应用**：苏尚国教授、吕古贤老师等分享了在矿产勘探中的技术方法与经验，如快速缩小勘探区域、构造物理化学理论等，为高效找矿提供了科学依据。
+
+3. **国际化战略与企业转型**：中矿资源、星海矿业等企业代表介绍了其国际化发展路径，强调技术实力、资本运作及市场定位的重要性，展示了企业在海外拓展中的成功经验。
+
+4. **企业合作与行业交流**：会议倡导矿业企业加强合作，共享资源与信息，推动行业整体发展。同时，多位嘉宾呼吁关注行业前沿动态，提升专业能力，以应对未来挑战。
+
+5. **政策与市场机遇**：部分嘉宾提到，随着国内矿业发展进入新阶段，企业应积极把握海外投资机遇，特别是在资源丰富、成本较低的地区，如非洲、外蒙等，寻求可持续发展。
+
+总体而言，本次会议为矿业从业者提供了宝贵的交流平台，促进了行业经验分享与合作，为推动矿业行业的国际化、专业化和可持续发展奠定了基础。"
+plus3_15,bfa8cae7a4d93002461470be0784b0b57393175bdb2293a0,repobench-p,11130,1641185280,51987421,0.0,0.0,39.58834811800625,20336484352,"Here is the continuation of the `NavigationDrawerFragment` class, completing the code from where you left off:
+
+```java
+        // Set the welcome message
+        String username = Utils.getPrefs(getActivity(), Constants.KEY_USERNAME);
+        if (StringUtils.isNotBlank(username)) {
+            welcomeString.setText(""Bienvenido, "" +"
+plus3_15,18646800bab12fff72981cac843c72cecf0ff3bcff5e9a19,dureader,11728,1729363968,54808605,0.2824858712247439,0.37714285271118375,10.404351806020713,20513705472,"合欢皮的功效与作用主要包括以下几个方面：
+
+1. **安神解郁**：合欢皮具有安神、解郁的作用，适用于心神不安、忧郁、失眠等症状，常与柏子仁、酸枣仁等药物配伍使用，以增强养心开郁、安神定志的效果。
+
+2. **活血消肿**：合欢皮能活血、消肿、止痛，常用于治疗肺痈、痈肿、跌打损伤等病症。例如，可用于肺脓肿咳吐痰浊，或与当归、川芎、桃仁等"
+plus3_15,5b22abc309e4b20874bf31aeb172aea9e433581d6a5719b4,lsht,14628,2156986368,68047261,0.0,0.0,23.640718167982413,21450474496,"以下是新闻内容的分类结果：
+
+---
+
+### **1. 香港天水围将增加新的综合家庭服务中心**  
+**类别：社会、劳动**  
+（涉及社区服务、家庭服务、社会福利等）
+
+---
+
+### **2. 吕文德：“这次报名，我就是冲着"
+plus3_15,25256db5d953fa971b88f06502dfecacbc5532aea7fb6d91,multifieldqa_zh,5159,760725504,24870173,0.19999999999999998,0.19999999999999998,3.36537652098923,18495852032,庾亮
+plus3_15,a4d8d097bd76b3030a954d9943fd96cdbb51393ce75c43a5,musique,11599,1710342144,54210077,0,0,7.028355389003991,20477819904,Pécs
+plus3_15,37555b3a43b9c65a02a522310fe737913a5863a33bf81c32,qasper,4834,712802304,23399069,0,0.0909090909090909,4.809231068007648,18394846208,The previous state of the art for this task was the system proposed by BIBREF0.
+plus3_15,e0c679d347f92c7080defcad260cdf8bdaa8f5377b60e03a,qmsum,16228,2392915968,75282461,0.1785714242091838,0.1463414599881024,11.408532433022629,21948156928,"The intensity of demand for services in the early implementer areas is not spread evenly across Wales because these areas were selected based on specific criteria, such as economic and cultural factors, and the demand varies depending on the local context and the type of provision available."
+plus3_15,0efe9b8bd5ade04ff3030e3d944b21b0ac4aa9527e17bde6,musique,16257,2397192192,75460765,1.0,1.0,10.342281841003569,21927799296,1986
+plus3_15,5cad3eee00e491fe1a877fdab30d596f0d192880ffdfbb11,passage_count,8690,1281392640,40812765,0.0,0.0,5.909717316011665,19569065984,"To determine the number of unique paragraphs, we need to compare each paragraph and identify duplicates.
+
+Here is the list of paragraphs with duplicates marked:
+
+- **Paragraph "
+plus3_15,91c198d5820bfba5caf396532a0b30a531e9d09a7a9005a4,multifieldqa_en,9376,1382547456,44025821,0.33333333333333326,0.3,6.019272325997008,19774341632,Molecular ultracold plasmas formed from Rydberg gases.
+plus3_15,d485afe6e98d03460b94014d77c3083884f58f19e5be4c70,multi_news,4669,688472064,22664541,0.14505494005612868,0.13983050347682077,13.645339108014014,18360736256,"**Summary of News on ""Detroit"" (2017)**
+
+Kathryn Bigelow’s film *Detroit* (2017) is a visceral and controversial portrayal of the 1967 Algiers Motel Incident, a real-life event in which three Black men were killed during a police raid in Detroit during the height of racial tensions. The film, written by Mark Boal, is set against the backdrop of the Detroit riots of 1967, which resulted in 43 deaths, nearly 1,200 injuries, and 7,200 arrests. The riots were sparked by a police raid on an after-hours club, which led to widespread unrest and violence.
+
+The Algiers Motel Incident itself remains shrouded in mystery, with conflicting accounts and no definitive resolution. The film dramatizes the events, depicting a tense confrontation between police and civilians, including a group of Black men and two white visitors. The police, led by the volatile and racist officer Philip Krauss (played by Will Poulter), open fire, killing one of the men and escalating the violence. The film highlights the systemic racism and brutality faced by Black communities, drawing parallels to ongoing issues in American society, including police misconduct and racial inequality.
+
+While the film is praised for its immersive and realistic depiction of the events, it has also been criticized for its lack of character development and for not fully resolving the historical ambiguity. Some viewers argue that the film’s focus on the brutality of the police and the lack of redemption for the perpetrators makes it emotionally overwhelming and difficult to engage with. Others appreciate its unflinching portrayal of a dark chapter in American history.
+
+*Detroit* is not a traditional narrative film but rather a documentary-style recreation of a real event, blending factual accounts with artistic license. It includes real-life figures such as Melvin Dismukes, a security guard who was present during the incident, and Larry Reed, a singer who was part of the group at the motel. The film also incorporates historical context, such as the Great Migration and the racial dynamics of Detroit in the 1960s, to underscore the broader social issues at play.
+
+The film received an R rating for its graphic violence and strong language, and it was met with mixed reviews from critics. Some praised its bold and necessary depiction of racial injustice, while others found it lacking in nuance and emotional depth. Despite its controversies, *Detroit* remains a significant and thought-provoking film that continues to spark"
+plus3_15,d90774766148b54ce28f127ce14b124bce7380910c1dce36,qmsum,8202,1209434112,38610653,0.16438355743291433,0.1686746940571928,5.483844483009307,19394812416,"The User Interface expressed confusion about the icon design on the buttons, stating that it was not very clear what the function of the icons was."
+plus3_15,7d40e1fda479442b3036ee0eac74bfc78fb55f2078e861c1,passage_retrieval_en,12606,1858830336,58852445,1.0,1.0,11.01030477101449,20800438272,Paragraph 14
+plus3_15,df3e5609c90d005be658424c07eb26e84a9eda20ca24742d,vcsum,9167,1351729152,43139421,0.13559321696702745,0.12017167108990776,11.570889845010242,19696583168,"**会议总结：**
+
+本次会议围绕“开源雨林计划”展开，旨在推动开源技术的广泛应用与贡献，构建健康、可持续的开源生态系统。会议通过圆桌论坛的形式，邀请了多位在开源领域具有影响力的专家和代表，深入探讨了开源的定义、实践、合规、创新及未来发展方向。
+
+会议中，嘉宾们就“什么是真正的开源”展开了讨论，强调开源不仅是技术层面的协作，更是一种理念和文化。开源应遵循一定的法律规范，如 OSI 授权协议，同时也要注重合规性与安全性。此外，开源不仅是“使用”，更应鼓励“贡献”，推动技术的持续创新与迭代。
+
+会议还指出，当前国内企业在开源应用方面仍存在一定的认知偏差和合规风险，部分企业对开源的理解停留在“降低成本”层面，缺乏对开源生态的深度参与。为此，会议呼吁加强开源教育，提升企业与个人对开源的正确认知，并推动开源社区的建设与完善，以促进开源技术的健康发展。
+
+最后，会议强调，开源不仅是技术发展的趋势，更是推动产业协同与创新的重要力量。未来，开源雨林计划将继续发挥桥梁作用，助力更多企业与开发者参与开源生态，共同推动中国软件产业的高质量发展。"
+plus3_15,048e82b64b5651b74d452db7151c2110a718128dfd12a774,2wikimqa,7716,1137770496,36508189,0,0,4.937323131991434,19267282944,1275
+plus3_15,ac92ae6728bdfb340f9270a188da65795eec3273550ca498,musique,15922,2347794432,73936669,1.0,1.0,9.697978227006388,21867878912,Association for Computing Machinery
+plus3_15,35702fb495ed7d8c2e9e8316e0e456a50378a632f98ada4b,gov_report,14761,2176598016,68541981,0.34324942312500983,0.37007873516375783,18.176179462010623,21470433280,"**Summary:**
+
+The U.S. Department of Housing and Urban Development (HUD) plays a central role in addressing lead paint hazards in federally-assisted housing, working alongside the Environmental Protection Agency (EPA) and the Centers for Disease Control and Prevention (CDC). HUD is responsible for implementing key regulations, including the Lead Safe Housing Rule and the Lead Disclosure Rule, which require property owners and landlords to disclose lead hazards and take corrective actions when children are exposed. The CDC sets the blood lead reference value, which HUD has aligned with in recent years, lowering the threshold for intervention from 20 to 5 micrograms per deciliter.
+
+HUD also administers lead hazard control grant programs, which have been instrumental in reducing lead exposure in housing. These programs require matching funds from state and local jurisdictions and prioritize areas with high lead paint hazards. However, the report highlights several areas for improvement, including the need for better documentation of grant award processes, more comprehensive performance measures, and a formal evaluation of HUD’s lead regulations.
+
+The report also identifies challenges in HUD’s compliance monitoring of public housing agencies (PHAs), including reliance on self-certifications and limited data on housing conditions. Additionally, HUD’s current inspection standards for voucher units are less stringent than those for public housing, potentially leaving more children in voucher-assisted housing at risk.
+
+To enhance its efforts, HUD is encouraged to adopt more rigorous inspection standards, improve transparency in grant award decisions, and develop a plan to evaluate the effectiveness of its lead-related policies. The report concludes with nine recommendations aimed at strengthening HUD’s lead safety programs and ensuring better protection for children in low-income housing."
+plus3_15,74d14da2e6248fcd21fad3749d8ad5235d60eb277411ee0d,lsht,11228,1655635968,52534429,0.0,0.0,20.69985525899392,20374892032,"新闻内容：  
+（时政）以科学发展观为统领推进青少年工作――中国青少年发展论坛与会专家围绕改革开放３０年青年与青年工作发展热烈讨论  
+类别：**时政**"
+plus3_15,caf4ee2315e7782e651f443c2b635e258cb5c7aea3ede55c,lcc,5186,764706816,24863069,0.0,0.0,4.107082182978047,18496557568,"Here is the continuation of the code for the `GenForm` class, including the `grdResultGrid` and the rest of the form setup:
+
+```java
+		// Grid Controls
+		RuntimeAnchoring anchoringHelper9 = new RuntimeAnchoring(designSize, runtimeSize, 1"
+plus3_15,5ea18c5a205ada5371ab2ee14b3c8e83cc57f5d2db742e30,repobench-p,7466,1100906496,35340125,0.09,0.12,34.081877382996026,19162670592,"To help you complete the code, I need to understand what the code is doing and what the missing parts are. Based on the code you've provided, it looks like you're working on a **chat application** called **PesterChum**, which is likely a **Qt-based** application using **PyQt5"
+plus3_15,572885ea30b492ff74a095593e06280ec217de9a598d26bd,multifieldqa_zh,4593,677265408,22269149,1.0,1.0,3.297345705996122,18323739648,10.8%
+plus3_15,9724776e8c8210a47eae48302b73a9e2603c238d417a63f2,musique,16136,2379350016,74947229,1.0,1.0,10.382402680002997,21919932416,1964
+plus3_15,ad753e5807afddae5d0a133de86b5224cb074edfcc9477bf,multifieldqa_en,14861,2191343616,68913117,0.7142857142857143,0.7142857142857143,9.319845116006036,21543869440,"Anemia, bruising, nosebleeds, bleeding of the gums, and heavy menstrual bleeding."
+plus3_15,e207f0cd648c4dd4516b519a490faacd3dae921aac636340,samsum,14053,2072199168,65478493,0.2926829221891732,0.38095237636054424,14.25497489999907,21276925440,"Leah shares a discount coupon with Kristi and asks her to include her ID code ""Direndia45"" as a favor. In return, Leah will get accumulated money for future shopping."
+plus3_15,b327931725816462e83d93331c85a4d4ae3cbe0c0e63e5a3,passage_retrieval_zh,4620,681246720,22430237,1.0,1.0,5.237109569996392,18353637888,答案是：段落2
+plus3_15,0e285d4f4c44a19ddcf2545c71b7e51ac2219b8d941a64e0,multi_news,7174,1057849344,34019485,0.17575757155757588,0.14723925957450423,15.515063885992276,19071104000,"**Summary of News: Operation Protective Edge and the Gaza Conflict (July 31, 2014)**
+
+As of July 31, 2014, Israel's military operation in the Gaza Strip, known as Operation Protective Edge, had entered its 24th day. The Israeli government, led by Prime Minister Benjamin Netanyahu, continued its offensive with a focus on destroying Hamas' tunnel network along the Gaza-Israel border. Despite ongoing international efforts to broker a ceasefire, including a proposed 72-hour humanitarian truce beginning on Friday, Israel remained committed to its military mission, stating it would proceed ""with or without a cease-fire.""
+
+The operation, which began on July 8, had resulted in significant casualties. According to Palestinian health officials, over 1,442 Palestinians had been killed, including 315 children and 166 women, and more than 8,295 had been wounded. Israeli casualties included 56 soldiers and three civilians. The conflict had also caused widespread destruction, with the Gaza Housing Ministry estimating damage at $4 billion and over 5,238 buildings completely destroyed.
+
+International reactions were mixed. Palestinian President Mahmoud Abbas declared Gaza a ""humanitarian disaster area"" and accused Israel of committing war crimes. The UN's top human rights official, Navi Pillay, condemned both sides for violating international humanitarian law by launching rockets and mortar fire from densely populated areas. The UN also criticized Israel for shelling a U.N. school in Jabaliya, which killed at least 17 Palestinians, and for shelling another U.N. school in Beit Lahiya, which wounded 15 people.
+
+The U.S. Department of State, led by Secretary of State John Kerry, called for a ""lull of opportunity"" to reach a durable ceasefire, while the White House expressed concern over the civilian casualties and the safety of displaced Palestinians in U.N. shelters. The U.S. also agreed to provide Israel with additional ammunition, including 120mm mortar rounds and 40mm grenade launcher ammunition, from a stockpile in Israel.
+
+Hamas, in response to the ongoing violence, agreed to a 72-hour ceasefire beginning on Friday, provided that Israel abides by the terms. However, Israeli officials, including Defense Minister Moshe Yaalon, emphasized that the military would not withdraw from the Gaza border and would continue its operations to neutralize Hamas' threat.
+
+Meanwhile, tensions in Egypt and the broader region continued, with"
+plus3_15,1557ed14965abff444449a5577d63f6a869a3bb1cad1a58c,passage_count,12782,1884782592,59500445,0.0,0.0,8.45502683999075,20868232704,"To determine the number of unique paragraphs, we need to identify which paragraphs are duplicates of each other.
+
+After analyzing all the paragraphs, the following duplicates were found:
+
+"
+plus3_15,e9b5249c001ca9eab599bc3ddfd315d790726d9c147ce018,trec,10647,1569964032,49727645,0.0,0.0,5.868015146013931,20182846464,"The type of the question **""What is leukemia?""** is:
+
+**Type: Definition of something**"
+plus3_15,0040aff29f9f6ccd4819e0793a5a66b9d75d882f56fae40c,lcc,8484,1251016704,39976925,0.0,0.0,5.564706707984442,19502144000,"Here's the continuation of the `collect` method in the `SoSReport` class:
+
+```python
+        for plugname, plug in self.loaded_plugins:
+            try:
+                plugruncount += 1
+                self.ui_log.info(_("" Running plugin: %s"") % plugname)
+                plug.collect"
+plus3_15,7cd98589d3258d7092dca6d3e6d28e56f7a10f2fe06810c4,triviaqa,13065,1926512640,60956573,0.8,0.8,36.72653930699744,20936632832,Martin Austin Ruane
+plus3_15,73be471dc4df4d6206ae83c1cabfd03639f0a8ea024e18a6,lsht,11791,1738653696,55099805,0.0,0.0,16.056567320003523,20567187968,"根据你提供的新闻内容，以下是每条新闻的分类结果：
+
+---
+
+**新闻内容：**  
+（文娱热线）中国第一部“短信小说”被买断  
+**类别：** 文学、艺术  
+
+---
+
+**新闻内容：**  
+中国反对任何国家为台湾当局提供鼓吹“台独"
+plus3_15,cf16ba255ad4b7b0fdae56093ac7d5fb58487dc24f2659e2,hotpotqa,13497,1990213632,62863581,1.0,1.0,8.691554864999489,21048625152,India
+plus3_15,b1034d8bbeeba5f9001f48311c182d2a20782462f0c2ed65,2wikimqa,5615,827965440,26970781,0,0,3.76816708597471,18636640768,Ottensen
+plus3_15,ddfed65e5495d0257b22a9537993c3453d8590cc94b8e0d6,multifieldqa_en,8299,1223737344,39181469,0.0909090909090909,0.08695652173913042,5.135826621029992,19429900288,14520
+plus3_15,56a700676625c22e773b7f7631ef99982ba56e2cb64b2586,qmsum,5936,875298816,28383069,0.21374045302954384,0.2749999950945313,5.613878964009928,18718712832,"The meeting covered several key topics: the Industrial Designer presented the technical aspects of a remote control, including its components and design considerations, while the Marketing team discussed market research and user preferences. The group debated features like teletext, speech recognition, and the importance of design and usability. They also discussed budget constraints and decided to focus on essential functions like power, volume, and channel control. The meeting concluded with plans to finalize the design in the next phase and a lunch break."
+plus3_15,b20e2c92fd64fead714dda54300a45b181166af517391530,repobench-p,7648,1127743488,36185181,0.0,0.0,17.39964525202231,19228810240,"Here's the continuation of the `ClientMaster` class, based on the context and structure of the existing code:
+
+```java
+	private final FringeLayer fringeLayer;
+
+	public ClientMaster(String entityBasePath, ResourceLoader res, FringeLayer fringeLayer) {
+		super(entityBasePath);
+		this.res = res"
+plus3_15,274323138561357bf8a1fbd2e63863add766d5587fbe69dc,qmsum,10867,1602404352,50778973,0.26666666192355565,0.23376622895597918,7.083269722017576,20249492992,"The group thought of the locator when presenting the functional requirements because they wanted to address the issue of losing the remote control, ensuring users could easily find it by triggering a beep."
+pluspq_235,aea9522fd0bc34379944ded926003b0570fe34095eed5764,passage_retrieval_en,13642,2011594752,60542045,1.0,1.0,14.608112436995725,21273372672,The answer is: Paragraph 30
+pluspq_235,07484380079dcec47eb573ab62eaff39a1a44b32006ec74e,qasper,5433,801128448,24896733,0.16666666666666666,0.16666666666666666,4.844796962002874,18589335040,"The imbalance in analyzed corpora is significant, with men representing 65% of the speakers and accounting for 75% of the speech time."
+pluspq_235,21796d27a139621bb700b4c10606c458d20d343207ee0b95,repobench-p,5064,746717184,23103133,0.1,0.0,41.75340376900567,18742895104,"It looks like you're working on a class that manages the connection to a Wi-Fi network using a variety of helper classes and callbacks. The code you've shared is incomplete, and the last line you've provided is:
+
+```java
+if (isAndroidQOrLater()) {
+    DisconnectCallbackHolder.getInstance().disconnect();
+"
+pluspq_235,247a87b0f44225a8d6dd250bf0c701dfd44819d5d314416a,lsht,9398,1385791488,42116253,0.0,1.0,24.488088596015587,20020593152,"根据你提供的新闻内容，以下是对每条新闻的**类别判断**，并附上**判断依据**：
+
+---
+
+### 1. **新闻内容：**
+> 中国累计４万余人接受艾滋病抗病毒治疗  
+> 新华社北京１２月１日电（记者周婷玉、"
+pluspq_235,c09b5bb530096fc69175db872ab72008426cc95168195ebf,vcsum,8221,1212235776,36936733,0.22764227215281915,0.16666666256657492,13.009076825997909,19514121728,"**会议总结：**
+
+本次会议围绕“下一代区块链基础设施”的主题展开，多位行业专家和企业代表就区块链技术的发展方向、应用场景、隐私保护、可扩展性及与现实世界的融合等方面进行了深入探讨。
+
+会议主要观点包括：
+
+1. **隐私保护是下一代区块链基础设施的核心**：多位嘉宾强调，隐私计算技术（如零知识证明、安全多方计算等）将成为下一代区块链的重要组成部分，以满足金融、医疗、数据安全等领域的合规与隐私需求。
+
+2. **公链与联盟链的融合趋势**：随着技术的发展，公链与联盟链的界限将逐渐模糊，未来可能出现“聚合链”架构，结合公链的开放性和联盟链的可控性，实现更广泛的应用场景。
+
+3. **可扩展性与性能优化**：当前区块链在吞吐量、延迟等方面仍面临挑战，需通过技术创新（如分层架构、跨链技术）提升性能，以支持大规模应用。
+
+4. **区块链与现实世界的结合**：区块链技术不应仅停留在虚拟世界，而应与实体经济深度融合，如供应链金融、贸易、医疗数据管理等领域，推动实际业务场景的落地。
+
+5. **政策与合规的重要性**：随着各国对数据隐私和网络安全的重视，区块链项目需在合规框架下发展，尤其在数据存储、传输和使用方面需符合相关法律法规。
+
+6. **技术与生态的协同发展**：区块链基础设施的发展不仅依赖于技术突破，还需要构建完善的生态体系，包括开发者社区、应用场景、监管机制等。
+
+综上所述，下一代区块链基础设施将更加注重隐私保护、可扩展性、跨链融合与现实世界的结合，推动区块链技术从“概念”走向“落地”，真正服务于社会和经济的发展。"
+pluspq_235,2e723619f6cb5b2fe9cffb3e419841f96bbfd79a13f07f18,musique,16019,2362097664,70853661,0.5,0.5,8.895792285038624,21997048832,Francis Bacon
+pluspq_235,fc6267db9ba02bbb251960231bc87251c581110e4e2b5f3f,hotpotqa,11716,1727594496,52191517,1.0,1.0,6.530574734992115,20544420864,Miller v. California
+pluspq_235,46cbb91f855819d2efe512e789fdd8b396e01410b16a2362,samsum,11534,1700757504,51255709,0.44444444069444444,0.516129028137357,9.204037961986614,20469190144,Alexa confessed to asking Ethan to insult Hunter out of jealousy. Hunter is confused and suggests she could have just asked him directly. They agree to talk about it tomorrow.
+pluspq_235,284dc215c36aa894d1779ec2a3d0ae6aa745158c176ce894,passage_count,8258,1217691648,36619741,0.0,0.0,5.460161267998046,19424904192,"To determine the number of unique paragraphs, we need to compare each paragraph and identify duplicates.
+
+### Step-by-step analysis:
+
+- **Paragraph 1**: Unique content"
+pluspq_235,36dbedfcfff9cf25756ef5722c15ee174563a56adcba7770,triviaqa,11750,1732608000,52329885,1.0,1.0,19.66094441099267,20681548288,Apple
+pluspq_235,718451981624500204d9248fd18aa0f62b9e16673d171e37,gov_report,4923,725925888,22652509,0.22168674198937446,0.2622222172415803,10.838954013001057,18436061184,"**Summary:**
+
+The report provides an overview of the U.S. unemployment insurance (UI) system, highlighting its structure, objectives, and key components. The primary goals of the UI system are to offer temporary financial support to workers who lose their jobs involuntarily and to stabilize the economy during periods of recession. The system is administered through a joint federal-state program, with most states offering up to 26 weeks of benefits. Extended Benefits (EB) can be provided in times of economic downturn, though no state is currently utilizing this program.
+
+Eligibility for UI benefits is determined by state laws and typically requires that workers have a certain amount of qualifying wages and be unemployed through no fault of their own. States also have varying methods for calculating benefit amounts, which are generally based on a percentage of the worker’s average weekly wage.
+
+Funding for the UI system comes from both federal and state sources. The Federal Unemployment Tax Act (FUTA) and state unemployment tax acts (SUTA) provide the necessary revenue. The system is supported by the Unemployment Trust Fund (UTF), which can provide loans to states facing financial shortfalls, though these loans must be repaid with interest.
+
+The report also discusses recent developments, including the impact of government shutdowns on UI eligibility, particularly for federal employees. Several legislative proposals have been introduced to address issues such as the treatment of unpaid federal workers and the expansion of UI benefits to include new categories of workers, such as those affected by domestic violence or sexual harassment.
+
+Additionally, the report touches on the Reemployment Services and Eligibility Assessment (RESEA) program, which aims to improve job placement and prevent overpayments. It also outlines proposed changes to the UI system, including the introduction of paid parental leave benefits and enhanced integrity measures to ensure the proper use of UI funds.
+
+Overall, the report underscores the complexity of the UI system, its role in supporting workers during economic hardship, and the ongoing efforts to improve its effectiveness and fairness."
+pluspq_235,4d6aafffd109cb61fd543f44bda770fda0cf1e1c3798548b,hotpotqa,4683,690536448,21514909,1.0,1.0,3.323198041980504,18350584320,Albert Park
+pluspq_235,bc83a8e90bc7b17d698b5bc6036824545184d9d83226cb17,samsum,11381,1678196736,50608797,0.15873015545477456,0.16949152198793457,18.09408259099291,20498105344,"Cora and Ellie discuss the media frenzy around James Charles' meet and greet in Birmingham, where 8000 fans caused traffic chaos. The British media, including the Daily Mail and LBC, reacted negatively, with some hosts struggling to understand James Charles or his makeup. Ellie jokes about the media being outdated, while Cora agrees, noting there are still ""dinosaurs"" in the media."
+pluspq_235,684bba4366023073e981b421ad69b092611399428ac4c02a,dureader,10485,1546076160,46754717,0.08571428438775514,0.07999999875555558,8.696719735991792,20135601152,"根据提供的文章内容，""emmmm"" 通常表示一种语气词，用来表达说话者在思考、犹豫、无语或尴尬等情绪。它常用于网络交流中，尤其是在聊天或社交媒体上，用来传达一种不确定、犹豫或无奈的情绪。
+
+具体来说，""emmmm"" 可以表示以下几种含义：
+
+1. **无语或无奈**：当一个人不知道说什么或感到无语时，可能会用 ""emmmm"" 来表达这种情绪。
+2. **犹豫或思考**：在说话时，如果在思考如何表达，可能会用 ""emmmm"" 来表示"
+pluspq_235,bf8ee342564ae21a17b169023f83a20220a63198827a0232,hotpotqa,14597,2152415232,64643805,1.0,1.0,8.897841628990136,21537649152,Babylon
+pluspq_235,5b694234cb20808d3d18d8ac6e669e84e2244815f8e613b7,passage_retrieval_zh,4193,618283008,19542877,1.0,1.0,4.088882678013761,18208108032,段落18
+pluspq_235,eb127ceeb0fa22f16ede23e30329e40fb6129bffa87f2ec6,vcsum,6318,931627008,28696861,0.2053231891853288,0.1073825458544662,12.713795950985514,18825906176,"**会议总结：**
+
+本次会议围绕“2030碳校园”项目展开，旨在推动中国高校的低碳转型，探索绿色校园建设的可行路径。会议由“CIVI看”（中国青年应对气候变化网络）组织，联合多方力量，包括高校管理者、企业代表、NGO组织及青年群体，共同探讨校园节能减排、低碳发展及可持续未来的实现方式。
+
+会议内容主要包括以下几个方面：
+
+1. **项目背景与目标**：  
+   “2030碳校园”项目由CIVI看发起，旨在通过示范高校的建设，带动更多高校参与低碳转型。项目强调多方协作机制，包括校方、企业、青年组织等，共同推动校园绿色化发展。
+
+2. **项目实施策略**：  
+   项目分为三个阶段，涵盖自下而上的理念普及、自上而下的制度推动以及模块化的环境干预。通过学生社团、校园节能改造、低碳技术应用等手段，逐步实现校园碳中和目标。
+
+3. **合作与支持**：  
+   项目得到了联合国开发计划署、欧盟等国际组织的资金与政策支持，同时与中教能源研究院、高校、企业等多方合作，推动校园能源管理、节能技术应用及低碳文化建设。
+
+4. **青年参与与传播**：  
+   项目注重青年群体的参与，通过线上线下的活动、宣传、培训等方式，提升青年对气候变化和低碳生活的认知与行动力，推动绿色理念的传播。
+
+5. **案例与实践分享**：  
+   会议中，中教能源研究院分享了绿色校园建设的经验，包括校园能源管理系统的建设、节能技术的应用、以及绿色校园创建的政策支持等，为其他高校提供了可借鉴的实践路径。
+
+**总结：**  
+本次会议为推动中国高校低碳转型提供了重要平台，强调多方协作、青年参与和技术创新，为实现“2030碳中和”目标奠定了坚实基础。未来，项目将继续深化校园绿色实践，探索可持续发展的校园模式，助力国家“双碳”战略目标的实现。"
+pluspq_235,679f8b9b9a028f34abb79be22c978d1d4b377ce6ca1f12f9,gov_report,11708,1726414848,51919709,0.34374999512914545,0.4044444395654321,21.539767330992618,20640291840,"**Summary of the FY2019 Department of State and Foreign Operations Budget Report**
+
+The FY2019 budget request submitted by the Trump Administration to Congress included $41.86 billion for the Department of State and related foreign operations programs, marking a significant reduction of 23.3% compared to FY2018 funding levels. The request proposed a 18.7% cut in State operations funding and a 25.2% reduction in foreign operations funding. However, the final enacted legislation, the Consolidated Appropriations Act of 2019 (P.L. 116-6), provided $54.38 billion in total funding for these programs, a 0.3% increase over FY2018 levels and 30% higher than the Administration’s request.
+
+The enacted bill allocated $16.46 billion for State Department operations and $37.92 billion for foreign operations, with approximately 14.7% of the total funding designated as Overseas Contingency Operations (OCO). The bill maintained most funding levels close to FY2018, with some adjustments to reflect the ongoing needs of the Department of State and its international programs.
+
+The report highlights key areas of funding, including the Diplomatic Programs account, which received $9.17 billion—4% more than FY2018. This account supports core operations such as personnel, infrastructure, and security. The report also details the funding for embassy security, including the Worldwide Security Protection (WSP) and Embassy Security, Construction, and Maintenance (ESCM) accounts, which were partially funded through OCO.
+
+The FY2019 budget also included provisions for international aid, with a total of $39.85 billion allocated for foreign operations, including humanitarian assistance, security aid, and development programs. The Administration proposed significant cuts to foreign aid, but Congress largely maintained funding levels, with some adjustments to support strategic priorities such as global health, security, and regional stability.
+
+The report outlines the legislative process, including the role of the Bipartisan Budget Act of 2018 in raising spending caps and the impact of continuing resolutions on government operations. It also discusses the implications of the proposed changes to the Department of State’s structure, including the consolidation of certain programs and the elimination of others.
+
+Overall, the FY2019 appropriations reflect a balance between the Administration’s budget request and Congress’s decision to maintain or increase funding"
+pluspq_235,56c19047272f3785a637e0b7692829391727d1ef1be1b8c0,triviaqa,10298,1518501888,46027805,0,0,40.89333178199013,20448918528,eight ends
+pluspq_235,d0e735b5709aecfc3b98bc0e4bf071d35096c7f39c0dcce0,qmsum,10184,1501691904,45089053,0.2195121908834028,0.1951219469809638,6.206081100986921,20035175936,"The User Interface thought their previous suggestions were good and agreed with the idea of incorporating voice recognition and a simple, intuitive design for the remote control."
+pluspq_235,76f663a13234c9da9f1d78c72b52d73ab37da0977e0001d8,qasper,5695,839761920,26007837,0.30434782608695654,0.625,4.78440779398079,18656697856,The method improves F1 scores for both English and Chinese NER datasets.
+pluspq_235,762bbae0f96b627fae55e27766fb628fbd4056a696eef0e8,triviaqa,9285,1369128960,41568861,1.0,1.0,13.888016441997024,19793769984,Gene Vincent
+pluspq_235,597368bf1bb15b0f8c9f9dc01144a5b73b138ebb0256210c,lsht,10690,1576304640,47715037,0.0,1.0,16.760999835008988,20339395072,"根据你提供的新闻内容，以下是每条新闻的分类结果：
+
+---
+
+### 1. **新闻内容：**
+> （军事）北京军区某部在内蒙古黄河防凌一线演练 首次动用炮兵部队破冰  
+> **类别：军事**
+
+---
+
+### 2. **"
+pluspq_235,6fad774cc5f171170fdfb0d4bd8b6cd6f8c549aa618627f8,passage_retrieval_zh,4940,728432640,22791645,1.0,1.0,4.427081112007727,18447065600,段落25
+pluspq_235,11a7ad9d646184c16480376226d58f1b2754b095563c8344,hotpotqa,16061,2368290816,70906205,0,0.2222222222222222,9.55574861599598,21992781824,Thirukkalacherry is a village in the Indian town of Tranquebar.
+pluspq_235,c109a25d23a8c5c95af8697ef1ac51cd3bee93c67521af6d,qasper,5472,806879232,25053149,1.0,1.0,4.329290080990177,18606265856,Yes.
+pluspq_235,0d0cde60646500ee0bc1722890c2028964f73962a2ccdcc9,vcsum,5548,818085888,25352541,0.14592274193593563,0.14166666186666685,8.001185877001262,18608006656,"**会议总结：**
+
+本次会议围绕心理咨询行业的职业化发展、技术赋能与行业现状展开，重点回顾了心理咨询行业从起步到发展的历程，并探讨了信息技术在推动行业进步中的作用。
+
+会议中，苏总分享了自己从计算机领域转向心理咨询行业的经历，强调了信息技术在提升行业效率、扩大服务范围和推动职业化方面的重要作用。通过引入互联网技术，如远程教育、在线学习平台等，心理咨询行业得以突破传统教学模式的限制，实现更广泛的知识传播和人才储备。
+
+同时，会议也深入讨论了心理咨询行业职业化过程中所面临的挑战，如职业资格认证体系的建立、行业标准的制定以及政府部门的管理职责等问题。苏总提到，心理咨询师职业资格的认证曾一度因缺乏明确的主管部门而陷入困境，但随着行业的发展，逐步形成了较为规范的认证体系。
+
+此外，会议还回顾了心理咨询行业在人才培训、课程开发、市场拓展等方面取得的成果，并指出未来仍需在提升行业专业性、扩大社会影响力和推动技术融合等方面持续努力。
+
+总体而言，本次会议不仅回顾了心理咨询行业的发展历程，也对未来的行业方向提出了建设性的思考，为从业者和相关机构提供了宝贵的参考和启示。"
+pluspq_235,fe7c116236300ecf37b16456cbd8ca3a9d25711bbf552e0d,multi_news,7738,1141014528,34829597,0.30617283463496425,0.309644665144683,16.30071911397681,19259631616,"**Summary of News: Discovery of Ancient Human Settlement in Australia**
+
+A groundbreaking archaeological discovery has been made in the Flinders Ranges of South Australia, revealing evidence of human settlement dating back 49,000 years. The site, known as Warratyi rock shelter, was found by archaeologist Giles Hamm and local elder Clifford Coulthard during a survey of the area. The discovery was serendipitous, as Coulthard, while taking a break, stumbled upon a rock shelter with a blackened roof, indicating the presence of human activity through the use of fire.
+
+Excavations at Warratyi uncovered a wealth of artifacts, including 4,300 objects and 200 bone fragments from various mammals and one reptile. These findings suggest that humans inhabited the area during a time when the climate was more temperate, allowing for the survival and movement of early populations. The site provides crucial evidence of human interaction with megafauna, such as the Diprotodon optatum, an extinct giant wombat-like creature, and the Genyornis, a large flightless bird. The presence of these remains, along with evidence of human tools and ochre use, indicates that early Australians not only coexisted with these animals but may have hunted them.
+
+The discovery challenges previous assumptions about the timeline of human migration and settlement in Australia. It suggests that humans reached the arid interior of the continent much earlier than previously thought, possibly as early as 50,000 years ago. This finding also pushes back the development of key technologies, such as bone and stone tools, ochre use, and the creation of hafted axes, which were previously believed to have emerged much later.
+
+The significance of Warratyi extends beyond its age; it represents a pivotal moment in understanding the cultural and technological evolution of Indigenous Australians. The site has been dated using advanced methods, including optical dating and radiocarbon analysis, ensuring the accuracy of the findings. The research, published in the journal *Nature*, has sparked renewed interest in the early history of human settlement in Australia and has provided valuable insights into the adaptability and ingenuity of Indigenous peoples.
+
+This discovery not only enriches our understanding of Australia's prehistoric past but also highlights the importance of continued archaeological research in uncovering the deep roots of human civilization. The Warratyi rock shelter stands as a testament to the resilience and innovation of the first Australians, offering a window into a time when the continent was still teeming"
+pluspq_235,4e79b0e55e463d6c664a2a8b867ab34513b278c40bf9da27,passage_retrieval_en,13659,2014101504,60453789,1.0,1.0,11.965242580976337,21152334848,Paragraph 4
+pluspq_235,b7fa31fa1320f5bbf5a51575708f2772053aa30fb3401bb9,triviaqa,10197,1503608832,45573149,0.18181818181818182,0.5,13.92719583500002,20120298496,"The word ""Fine"" on sheet music indicates the end of a musical piece."
+pluspq_235,aada1209ca1567aca1b2f03c255d7dd61ea713ac7a9a9f70,dureader,8688,1281097728,39024733,0.4716981082360271,0.5490196028508266,7.475201840992668,19562609152,"浦发信用卡查询额度的方法如下：
+
+1. **手机银行查询**：
+   - 下载并安装浦发银行的手机银行App。
+   - 打开App后，使用申请信用卡时填写的手机号进行登录。
+   - 输入查询密码（默认为888888），若未设置密码，也可直接输入。
+   - 输入手机收到的验证码，登录后即可在首页查看信用卡的额度和取现额度。
+
+2. **电话查询**：
+   - 拨打浦发银行信用卡客服热线：400-820-8788。
+  "
+pluspq_235,7063d967f17cbdacb1879c859620410698ce77f6574f2db8,passage_retrieval_zh,4586,676233216,21250589,1.0,1.0,4.876048868012731,18329260544,答案是：段落29
+pluspq_235,7e071e42fb5e378e081ca620c8dfd51814e305f0d5c93631,samsum,10866,1602256896,48385949,0.518518513628258,0.4705882303421761,9.253401968002436,20250522112,Mike asks Sara to do the washing up since it's her turn. Sara agrees but mentions she'll do it when she gets back from the cinema with Jack. Sam expresses interest in joining but Sara declines.
+pluspq_235,1614ea21f8d039debfc655015f8133d0ef220837804ddf62,qasper,5171,762494976,23735581,0.6666666666666665,0.6666666666666665,4.395827393003856,18494117888,RNN-based NMT and Transformer-NMT models.
+pluspq_235,d0f71889df9e30e798986b675ac723e1bf73ddff28a5e147,multifieldqa_zh,5673,836517888,25951069,1.0,1.0,3.988401023991173,18632381440,4.6万户
+pluspq_235,0b17925cad5c3390e9294b318b7049338619abe2362a1b07,samsum,5223,770162688,23974173,0.535714281122449,0.5185185138545954,8.386510494019603,18501350400,"Tina and Steve plan to have pasta for dinner with broccoli, ham, cheese, and cream. They agree to do the shopping together after work, as Steve is forgetful about shopping lists. They will meet in the car park. They both miss each other."
+pluspq_235,40d1b9a01d766f2f30c52a4522a1f486a888156e7ec03da4,passage_retrieval_en,12839,1893187584,57070429,1.0,1.0,13.534089578010025,21012824576,The answer is: Paragraph 5
+pluspq_235,088f63f5603e5d81dbee5cbc194b1942cc6e16aec56b24c8,multi_news,5616,828112896,25628125,0.2271604888493828,0.2666666617525169,12.525467568004387,18634672640,"**Summary of News:**
+
+Recent news has highlighted a growing public discourse around sexual misconduct in Hollywood, sparked by the #MeToo movement and the fallout from high-profile allegations against figures like Harvey Weinstein. The controversy has drawn attention to the broader cultural and systemic issues surrounding gender inequality and the treatment of women in the entertainment industry.
+
+Actors Alyssa Milano and Minnie Driver have publicly criticized Matt Damon for his comments on the ""spectrum of behavior"" in sexual misconduct. Damon, in an interview with ABC News, suggested that not all forms of sexual misconduct are equally serious, distinguishing between ""shameful"" behavior and criminal acts like rape. Milano and Driver argue that such distinctions are harmful and fail to recognize the systemic nature of sexual harassment and abuse. Milano called for a unified response to all forms of misconduct, emphasizing that the #MeToo movement is about more than individual cases—it is a movement for justice and accountability. Driver, in a powerful response, stated that men, including Damon, cannot fully understand the lived experience of abuse and should not be allowed to define or minimize it. She criticized Damon for defending comedian Louis C.K., whose behavior, while not criminal, was still harmful and inappropriate.
+
+The debate over the ""spectrum of behavior"" has sparked a broader conversation about how society should address sexual misconduct. Critics argue that framing some forms of misconduct as less severe can normalize harmful behavior and downplay the real harm experienced by victims. The discussion has also raised questions about the role of men in supporting women and the importance of listening to survivors without judgment.
+
+Meanwhile, Matt Damon himself has addressed the allegations against Harvey Weinstein, acknowledging that while he was aware of Weinstein’s reputation as a womanizer, he did not know the full extent of the misconduct. Damon has expressed support for the #MeToo movement, emphasizing the importance of accountability and the need for a cultural shift in how sexual misconduct is perceived and addressed.
+
+The ongoing conversations reflect a broader societal reckoning with power, gender, and the structures that enable abuse. As more women come forward with their stories, the call for systemic change continues to grow, with many advocating for a world where all forms of sexual misconduct are taken seriously and where survivors are believed, supported, and protected."
+pluspq_235,56514cd4cf8dac4f9081927e3ffaaca1ff1231198b7b16e9,multifieldqa_en,9859,1453768704,44159901,0.6153846153846155,0.5365853658536585,6.250864729023306,19951385088,"A research opportunity for children, teens, and young adults with autism to participate in a study on the effects of Brazilian Jiu Jitsu and psychotherapy on developing subjective awareness."
+pluspq_235,e8c2e5c8d393b186e21c75788f7e93efeaef12a9c44880d9,2wikimqa,7846,1156939776,35359005,1.0,1.0,4.6136092460074,19294491136,Dhuen Ki Lakeer
+pluspq_235,c8c4c4059667ba3b5a8923e02210eaef195848d393bc3655,passage_retrieval_en,12852,1895104512,57147357,1.0,1.0,14.698422248009592,21014440448,The answer is: Paragraph 22
+pluspq_235,caadc4f6cb84112de819ef9e101db674e3367c7902d20285,passage_count,15933,2349416448,70256733,0.0,0.0,9.177368672011653,21952012288,The final answer is: 25
+pluspq_235,96f0c4d1b590939c125858a43e1bf33b766337c6570b8c72,repobench-p,9699,1430175744,43181341,0.14,0.0,31.062446917028865,19991652352,"The code you've provided appears to be part of a larger Python library, likely the **Nylas API SDK**, which is used to interact with the **Nylas API** for email, calendar, and contact management.
+
+You've included a partial code snippet that ends with:
+
+```python
+    @property
+"
+pluspq_235,815b1cb762d5f13120230eaf064a656a1ca14cb3e80de012,multifieldqa_zh,6572,969080832,29558109,0.13333333333333333,0.13333333333333333,3.5364594219863648,18920261120,是
+pluspq_235,fdaaa0f4e577d1473e56c075168e0ea314e6dd0da0ab812b,dureader,13107,1932705792,58130333,0.36363636012396694,0.13698630009382626,7.120343339003739,20996571648,根据提供的信息，徐州三胞广场的开业时间预计为**2016年中旬**。
+pluspq_235,b8ffb375e75ee2976b8825d05d48c34638c7ffeb6d67baff,2wikimqa,5132,756744192,23559965,0,0,3.25113683201198,18482878464,Fernando Flaínez
+pluspq_235,17cb34da8ac4cba50c3cd902f4bb130d217b32fbce400737,lcc,4929,726810624,22578845,0.0,0.0,4.040424326012726,18411544064,"Here is the continuation of the code you provided, completing the `IBOColSelector` interface implementation and ensuring the class is fully functional:
+
+```csharp
+            set { this.Enabled = value; }
+        }
+
+        /// <summary>
+        /// Gets or sets the delegate that checks whether the user wants to delete selected"
+pluspq_235,7f733b8563f3a6aac3fe940f6a201bab76ee6b216aaaf4ba,trec,9748,1437401088,42853341,0.0,0.0,6.31494467802986,19911608320,"The question **""What are the spots on dominoes called?""** is asking for the **definition of a term** related to dominoes.
+
+### Type: **Definition of something**
+
+---
+
+### Explanation:
+- The question is not asking for a **person**, **place**, **event**, **number**, or"
+pluspq_235,d982b054f226d4ed1ccc41c2e42df05e1c62449d1b85e726,multifieldqa_zh,4438,654409728,20600477,0.5,0.6666666666666666,2.9143785490014125,18294647296,增长了3.6%。
+pluspq_235,2346492191f355edebe4d225675fc41eba732cfb40eafb06,multi_news,4616,680656896,21335645,0.2091836685382394,0.22549019119389188,13.321497723998618,18338106880,"**Summary of News:**
+
+The disappearance of Malaysia Airlines Flight 370 (MH370) has remained one of the most mysterious aviation incidents in history. Despite extensive search efforts, the plane's exact location and cause of disappearance have not been definitively determined. However, recent developments and the use of advanced statistical methods have provided new insights into the search process and the potential fate of the aircraft.
+
+The search for MH370 has been complicated by the lack of clear evidence and the vast area that needs to be covered. Bayesian statistical methods have been proposed as a valuable tool in refining the search. These methods, which originated from the work of 18th-century mathematician Thomas Bayes, allow for the updating of probabilities based on new information. They have been successfully used in past search operations, such as the recovery of the wreckage of Air France Flight 447 in 2011.
+
+In the case of Air France Flight 447, which crashed in 2009, Bayesian techniques were instrumental in narrowing down the search area. Initially, the search teams struggled to locate the wreckage due to the unpredictable ocean currents and the vast search area. However, by applying Bayesian probability models, searchers were able to focus their efforts on a more likely region. This approach involved analyzing historical data, assessing the likelihood of different scenarios, and updating probabilities as new information became available. Eventually, the wreckage was found, and the cause of the crash was determined to be related to pilot error.
+
+Similarly, Bayesian methods have been suggested as a potential solution for the MH370 search. These methods can help account for the uncertainty surrounding the plane's last known location, the possibility of a deliberate act, and the movement of debris over time. However, the complexity of the MH370 case, including the lack of clear data and the possibility of the plane being in a remote area, presents significant challenges.
+
+Experts have debated the effectiveness of Bayesian techniques in the MH370 search. While some argue that the method is well-suited for updating probabilities and adapting to new information, others suggest that the drastic changes in the situation may make it less effective. Nonetheless, the use of Bayesian statistics in past searches has demonstrated its value in improving search efficiency and accuracy.
+
+As the search for MH370 continues, the application of advanced statistical methods remains a key component in the effort to locate the missing aircraft. While the outcome remains uncertain, the lessons learned from past searches, such as the Air France 44"
+pluspq_235,0da7747b164232cac911a34f6d0421028b27db0ce70e26a7,multifieldqa_en,15589,2298691584,68714077,0.125,0.25,9.76991617398744,21875070464,The maximum radius of the emitting region for the black body model is 1.3 × 10⁸ cm.
+pluspq_235,837dcdc595cabd1df2ffe38aeec0464032bc96b95bb36f75,lcc,4191,617988096,19391005,0.0,0.0,3.4178616409917595,18207313408,"Here's the continuation of the `steric_check` class, completing the `steric_check` method and ensuring the code is logically consistent with the rest of the structure:
+
+```python
+    def steric_check(self, theta_res=0.1, phi=np.pi/2, flag='off_center', print"
+pluspq_235,259c17d6e4a5e4c74669836fec3c6de0730bf65e67e6d988,2wikimqa,6601,973357056,29988253,0.5,0.5,4.243666281996411,18906584064,Michael Sorvino
+pluspq_235,eb1b46866411bfef383d5ab1459a45171460322c71efbb20,dureader,8031,1184219136,36101597,0.4615384572781066,0.5499999958,4.4210617689968785,19350858752,李沁参加《奔跑吧兄弟》第五季，具体是在**第三期和第四期**。
+pluspq_235,a61971d6aebb74ace0e7c436c66e24d408c7bad423b95877,gov_report,8072,1190264832,36157597,0.27621482895349986,0.2763819047704604,16.02125484199496,19401748992,"**Summary of the Report**
+
+This report outlines the various federal programs and mechanisms available to support individuals, communities, and businesses affected by major disasters, including natural disasters and terrorist attacks. It provides an overview of the types of assistance available, the legal authorities under which these programs operate, and the eligibility criteria for receiving aid.
+
+Federal assistance is primarily governed by the Robert T. Stafford Disaster Relief and Emergency Assistance Act. Under this law, the Federal Emergency Management Agency (FEMA) plays a central role in coordinating disaster response and recovery efforts. Key programs include the Individuals and Households Program (IHP), which provides financial assistance for temporary housing, repairs, and other essential needs. The IHP is funded through the Disaster Relief Fund and is available to eligible individuals and households following a presidentially declared disaster.
+
+Other critical programs include the Disaster Unemployment Assistance (DUA), which provides temporary unemployment benefits to those who lose their jobs due to a disaster, and the Dislocated Worker Program, which supports job training and employment assistance for displaced workers. The Small Business Administration (SBA) offers disaster loans to small businesses, homeowners, and renters to help them recover from disaster-related losses.
+
+The report also highlights the Public Assistance (PA) Grant Program, which provides financial support to state and local governments for emergency response and recovery efforts. The Hazard Mitigation Grant Program (HMGP) and the Pre-Disaster Mitigation (PDM) Grant Program aim to reduce future disaster risks by funding mitigation projects. Additionally, the report discusses the National Flood Insurance Program (NFIP), which provides flood insurance to property owners in high-risk areas.
+
+The report emphasizes that while many programs are available through the Stafford Act, some assistance is also provided under other legal authorities, such as the Internal Revenue Code, which includes tax relief provisions for disaster victims. It also notes that general assistance programs, such as Medicaid and Temporary Assistance for Needy Families (TANF), may be used to support disaster-affected individuals, depending on the situation.
+
+The report concludes by advising readers to consult with FEMA, the SBA, or local agencies for the most up-to-date information on available assistance programs, as well as to contact Congressional Research Service (CRS) analysts for guidance on specific disaster-related needs. It also highlights the importance of staying informed about program eligibility, application procedures, and any changes in federal disaster assistance policies."
+pluspq_235,752a89a5b36c7b8f6f0e35bfd40db4c72421fcad3b20b85b,lcc,7084,1044578304,31830813,0.0,0.0,4.556842003017664,19062263808,"Here's the continuation of the `UpdateRpcList()` method from your code, which is responsible for managing the RPC list in the PUN (Photon Unity Networking) system:
+
+```csharp
+        // Get all types in the current assembly
+        Assembly assembly = Assembly.GetExecutingAssembly();
+        Type[] types = assembly"
+pluspq_235,c32eb5c8f3c8880273a439cf5d69d544e7100960c40711c8,trec,10650,1570406400,46631709,1.0,0.0,5.621802691995981,20179759104,"The type of the question **""When were William Shakespeare's twins born?""** is **Date**."
+pluspq_235,62d13b7a4d82174165aff7eb6ed3bd7b4cb0b87255a7173e,gov_report,6237,919683072,28310365,0.345549733485239,0.3574660583684814,9.796157801014488,18810129408,"**Summary:**
+
+This report examines the U.S. government's efforts to restrict the promotion of tobacco products through federal agencies, including the Department of State, Department of Commerce, and the U.S. Department of Agriculture (USDA). Since the 1990s, Congress has prohibited the use of federal funds to promote the sale or export of tobacco or tobacco products. Despite these restrictions, the report highlights that guidance on implementing these policies is often unclear and inconsistently applied across agencies.
+
+The report found that while most officials are aware of the restrictions, many have not received adequate training on the policies. Additionally, the current interagency guidance cable, which outlines permissible activities, lacks clarity on key issues such as attending events with tobacco company representatives, defining tobacco products, and the types of services that can be provided to tobacco companies. This ambiguity has led to confusion among overseas officials and has raised concerns among tobacco control organizations about the perception of U.S. government support for tobacco interests.
+
+The report also notes that while no direct promotion of tobacco products has been identified, the lack of clear guidance and training increases the risk of unintentional support for the industry. To address these issues, the report recommends that the Department of State include information on tobacco restrictions in its training materials and that the interagency guidance be updated to reflect current practices and address ambiguities.
+
+Overall, the findings underscore the need for improved clarity, consistent implementation, and enhanced training to ensure that U.S. agencies effectively enforce their tobacco promotion restrictions."
+pluspq_235,d28282eded860607e75bed90ce7af09e05042b3142190e9c,passage_count,12170,1794539520,53249821,0.0,0.0,8.243933071003994,20711429120,"To determine the number of unique paragraphs, we need to identify which paragraphs are duplicates of each other.
+
+### Step-by-step Analysis:
+
+- **Paragraphs 1"
+pluspq_235,15220a828a22448dd5d3554b404aabdcd667acd9bd598f21,passage_retrieval_zh,4802,708083712,22199965,1.0,1.0,4.9713869630068075,18387030016,段落11
+pluspq_235,5cc5f5c961f7b577dfaa8358352b7c546639540628871a2a,trec,11181,1648705536,48940573,1.0,0.0,7.025392003983143,20343323136,"The question **""What does cc in engines mean?""** falls under the category of **""Definition of something""**.
+
+### Reason:
+- **""cc""** stands for **""cubic centimeters""**.
+- In the context of engines, **""cc""** refers to the **engine displacement**,"
+pluspq_235,ec28c83d86786bc03d79c6f25e301f85f0fdba6018f20a7a,trec,5916,872349696,26565021,1.0,1.0,3.0112899799860315,18736726528,**Type: Definition of something**
+pluspq_235,9396f3e11c00514f980ba5cffca589e2dc16f61d1558849a,vcsum,7871,1160626176,35440669,0.16033754787801116,0.15999999539200013,11.11752007099858,19349874688,"**会议总结：**
+
+本次会议围绕矿业投资与开发展开，重点探讨了海外矿业项目的挑战与机遇，涉及资源勘探、资金规划、技术应用、风险控制、国际合作等多个方面。会议邀请了多位行业专家、企业代表及学者，分享了他们在矿业领域的实践经验与见解。
+
+主要讨论内容包括：
+
+1. **海外矿业项目的风险与应对**：如资源获取、政治环境、资金运作、技术能力等，强调前期详尽的可行性研究和资金规划的重要性。
+2. **技术与创新**：如地质勘探技术、矿产资源快速识别方法、工程实施与管理等，强调技术在提升项目效率和成功率中的关键作用。
+3. **国际合作与资本运作**：如中资企业在非洲、蒙古等地的投资实践，以及如何通过资本运作、资源整合实现可持续发展。
+4. **企业战略与文化建设**：如企业文化对企业发展的影响，以及如何通过技术、服务与管理提升企业竞争力。
+5. **政策与市场趋势**：如国家政策对矿业发展的引导，以及全球矿业市场的发展方向和机遇。
+
+会议还强调了“抱团发展”“务实合作”“风险控制”等核心理念，鼓励企业加强信息共享、技术交流与合作，共同应对海外矿业开发中的挑战，推动行业高质量发展。
+
+最后，会议总结指出，矿业发展应坚持“前瞻、务实、国际化、共享共赢”的原则，通过多方协作与资源整合，实现可持续的资源开发与经济效益。"
+pluspq_235,bfa8cae7a4d93002461470be0784b0b57393175bdb2293a0,repobench-p,11130,1641185280,49287837,0.0,0.0,43.33548644899565,20534381056,"It looks like you're working on a `NavigationDrawerFragment` and have reached the line where you're trying to set up the **header** of the navigation drawer. The next line of code you're about to write is likely related to **personalizing the welcome message** in the drawer header.
+
+Here's a **"
+pluspq_235,18646800bab12fff72981cac843c72cecf0ff3bcff5e9a19,dureader,11728,1729363968,52097885,0.20571428128261235,0.37714285271118375,9.929497981021996,20513705472,"合欢皮的功效与作用主要包括以下几个方面：
+
+1. **安神解郁**：合欢皮具有安神解郁的作用，适用于心神不安、忧郁失眠等症状，有助于改善情绪，缓解焦虑和抑郁。
+
+2. **活血消肿**：合欢皮能够活血化瘀，消肿止痛，常用于治疗跌打损伤、筋骨折伤以及肺痈、痈肿等病症。
+
+3. **和血宁心**：合欢皮有和血宁心的功效，有助于调节气血，改善心神不宁的状态。
+
+4. **抗炎抗菌**："
+pluspq_235,5b22abc309e4b20874bf31aeb172aea9e433581d6a5719b4,lsht,14628,2156986368,64759133,0.0,0.0,25.047784833979676,21714844672,"以下是新闻内容的分类结果：
+
+---
+
+### **1. 服务业、旅游业**
+**新闻内容：**  
+香港天水围将增加新的综合家庭服务中心  
+**类别：** 服务业、旅游业  
+**理由：** 该新闻涉及社会福利服务的扩展，属于公共服务领域，与服务业相关"
+pluspq_235,25256db5d953fa971b88f06502dfecacbc5532aea7fb6d91,multifieldqa_zh,5159,760725504,23697629,0.19999999999999998,0.19999999999999998,3.0307570819713874,18495852032,庾亮
+pluspq_235,a4d8d097bd76b3030a954d9943fd96cdbb51393ce75c43a5,musique,11599,1710342144,51617373,0,0,6.5180673509894405,20493024256,Pécs
+pluspq_235,37555b3a43b9c65a02a522310fe737913a5863a33bf81c32,qasper,4834,712802304,22300445,0,0.0909090909090909,4.436366872003418,18394846208,The previous state of the art for this task was the work by BIBREF0.
+pluspq_235,e0c679d347f92c7080defcad260cdf8bdaa8f5377b60e03a,qmsum,16228,2392915968,71487773,0.11764705493079598,0.1463414599881024,11.809289495024132,22165472256,"The intensity of demand for services in the early implementer areas is not evenly spread across Wales due to variations in economic conditions, cultural practices, and the specific needs of different regions. Some areas may have higher demand due to factors such as local employment rates, family structures, and existing childcare infrastructure, while other areas may have lower demand or different patterns of usage."
+pluspq_235,0efe9b8bd5ade04ff3030e3d944b21b0ac4aa9527e17bde6,musique,16257,2397192192,71770077,1.0,1.0,9.350385913014179,21936681472,1986
+pluspq_235,5cad3eee00e491fe1a877fdab30d596f0d192880ffdfbb11,passage_count,8690,1281392640,38584157,0.0,0.0,5.662394455997855,19569065984,"To determine the number of **unique paragraphs**, we need to compare each paragraph and identify which ones are duplicates.
+
+### Step-by-step comparison:
+
+- **Paragraph "
+pluspq_235,91c198d5820bfba5caf396532a0b30a531e9d09a7a9005a4,multifieldqa_en,9376,1382547456,41877981,0.3529411764705882,0.3,5.594859620992793,19784075264,ultracold plasmas formed from Rydberg gases
+pluspq_235,d485afe6e98d03460b94014d77c3083884f58f19e5be4c70,multi_news,4669,688472064,21599325,0.12026725558325624,0.13983050347682077,12.198348963996978,18360736256,"**Summary of News:**
+
+The news passages collectively focus on the 1967 Algiers Motel incident in Detroit, a pivotal event that highlights systemic racism and police brutality in the United States. The incident, which resulted in the deaths of three Black men, is depicted in the film *Detroit*, directed by Kathryn Bigelow and written by Mark Boal. The film is based on real events and is presented as a powerful, if controversial, portrayal of racial injustice and the consequences of institutionalized racism.
+
+The story unfolds against the backdrop of the 1967 Detroit riots, a period of intense racial tension that led to widespread violence, destruction, and loss of life. The film opens with a historical overview of the Great Migration, which brought Black populations to northern cities like Detroit, only to face systemic discrimination and economic hardship. This context sets the stage for the racial and social unrest that culminated in the riots.
+
+The core of the film centers on the Algiers Motel, a seedy establishment that becomes a site of violence when a group of Black individuals, including a young R&B singer and his friend, are detained by police. The officers, led by a racist and trigger-happy patrolman, torture and kill several of the detainees, including the singer, whose death is a central point of the film. The film also includes a subplot involving a white couple who become victims of the same police brutality, highlighting the indiscriminate nature of the violence.
+
+While the film is praised for its raw and unflinching depiction of racial injustice, it has also drawn criticism for its lack of character development and its heavy-handed approach to storytelling. Some viewers and critics argue that the film prioritizes shock value over nuance, and that it fails to fully explore the personal lives and motivations of the individuals involved. However, others see it as a necessary and powerful commentary on the enduring legacy of racism in America.
+
+The film also serves as a reflection on the broader societal issues of police misconduct and systemic inequality, drawing parallels between the events of 1967 and contemporary issues of racial profiling and police violence. Despite its flaws, *Detroit* is regarded as an important and provocative work that challenges audiences to confront the uncomfortable realities of history and its ongoing impact on society."
+pluspq_235,d90774766148b54ce28f127ce14b124bce7380910c1dce36,qmsum,8202,1209434112,36320541,0.1944444403125001,0.1686746940571928,5.139200656005414,19394812416,The User Interface answered that the icons on the buttons were not very clear and that they needed to choose the right icons or letters.
+pluspq_235,7d40e1fda479442b3036ee0eac74bfc78fb55f2078e861c1,passage_retrieval_en,12606,1858830336,56021213,1.0,1.0,11.043894932998228,20869169152,The answer is: Paragraph 14
+pluspq_235,df3e5609c90d005be658424c07eb26e84a9eda20ca24742d,vcsum,9167,1351729152,41033757,0.12244897697092885,0.12017167108990776,18.255435363011202,19866878976,"**会议总结：**
+
+本次会议围绕“开源雨林计划”展开，重点探讨了开源技术的发展现状、开源社区的建设与管理、开源合规的重要性，以及开源在推动企业数字化转型中的作用。会议通过圆桌论坛的形式，邀请了多位在开源领域具有影响力的专家和代表，包括来自Apache软件基金会、中国信通院、华为、开放原子开源基金会等机构的嘉宾，共同分享了对开源生态、开源治理、开源合规及开源应用的深入见解。
+
+会议内容主要包括以下几个方面：
+
+1. **开源的定义与实践**  
+   与会嘉宾围绕“什么是真正的开源”展开了讨论，强调开源不仅是代码的开放，更是一种协作模式、一种理念。开源应具备透明性、可参与性、可复用性，并符合一定的许可证要求。同时，也指出部分“伪开源”行为的存在，如不合规的许可证使用、对用户限制过多等，需引起重视。
+
+2. **开源合规的重要性**  
+   多位嘉宾强调了开源合规在企业应用中的关键作用。开源软件的使用需遵循相应的许可证条款，避免法律风险。合规不仅是技术问题，更是管理问题，需在企业内部建立相应的机制和流程，确保开源软件的合法、安全使用。
+
+3. **开源社区的建设与治理**  
+   会议指出，开源社区的健康发展需要良好的治理机制，包括项目孵化、社区管理、开发者激励等。开源基金会、开源社区平台在推动开源生态建设中发挥着重要作用。同时，也提到应鼓励更多中小企业参与开源，推动开源技术的广泛应用。
+
+4. **开源与企业数字化转型**  
+   开源技术已成为推动企业数字化转型的重要工具。通过开源，企业可以降低技术成本、提升创新能力、加速产品迭代。会议强调，开源不仅是技术手段，更是推动产业协同、促进技术共享的重要方式。
+
+5. **开源的未来展望**  
+   与会嘉宾一致认为，开源生态将持续发展，未来将更加注重标准化、规范化、国际化。同时，开源社区应更加包容，鼓励更多开发者、企业参与，推动开源技术在全球范围内的应用与创新。
+
+**会议成果：**  
+会议为开源生态的建设提供了宝贵的思路和建议，明确了开源合规、社区治理、技术应用等方面的关键方向。同时，也推动了开源雨林计划的进一步落地，为构建开放、协作、可持续的开源生态奠定了基础。"
+pluspq_235,048e82b64b5651b74d452db7151c2110a718128dfd12a774,2wikimqa,7716,1137770496,34724701,0,0,4.589217175001977,19267282944,1373
+pluspq_235,ac92ae6728bdfb340f9270a188da65795eec3273550ca498,musique,15922,2347794432,70368733,1.0,1.0,9.018435943013174,21945737728,Association for Computing Machinery
+pluspq_235,35702fb495ed7d8c2e9e8316e0e456a50378a632f98ada4b,gov_report,14761,2176598016,65143261,0.36989246820432425,0.37007873516375783,22.483989214000758,21714243584,"**Summary:**
+
+This report provides an overview of the U.S. Department of Housing and Urban Development’s (HUD) efforts to address lead paint hazards in housing, focusing on its lead grant programs, regulatory compliance, and the protection of children from lead exposure. HUD, along with the Environmental Protection Agency (EPA) and the Centers for Disease Control and Prevention (CDC), plays a key role in setting standards and implementing programs to mitigate lead hazards in federally-assisted housing.
+
+HUD’s lead grant programs, such as the Lead-Based Paint Hazard Control Grant and the Lead Hazard Reduction Demonstration Grant, aim to reduce lead exposure by funding lead hazard assessments, abatement, and education. These programs are guided by Title X of the Housing and Community Development Act of 1992, which mandates HUD to develop and enforce lead-safe housing standards. The agency has also updated its lead hazard control regulations to align with CDC’s blood lead reference value, which is used to identify children at risk of lead poisoning.
+
+The report highlights HUD’s efforts to monitor compliance with lead paint regulations through its rental assistance programs, including the Housing Choice Voucher and public housing programs. HUD has implemented new tools and databases to track lead-related activities and ensure that housing providers meet safety standards. However, challenges remain, including inconsistent enforcement, limited data on lead hazards, and the need for improved documentation and evaluation of grant processes.
+
+The report also identifies areas for improvement, such as better tracking of noncompliance, more comprehensive performance measures, and the need to update inspection standards for voucher units to match those used for public housing. Additionally, HUD is encouraged to enhance transparency by providing detailed reports on its lead safety initiatives and to seek legislative authority to strengthen lead hazard protections in rental assistance programs.
+
+Overall, while HUD has made significant strides in addressing lead hazards, continued efforts are needed to ensure that all children, particularly those in low-income housing, are protected from the harmful effects of lead exposure. The report concludes with nine recommendations aimed at improving HUD’s lead safety programs, including better documentation of grant processes, enhanced compliance monitoring, and alignment with federal health and environmental standards."
+pluspq_235,74d14da2e6248fcd21fad3749d8ad5235d60eb277411ee0d,lsht,11228,1655635968,50006365,0.0,0.0,22.613076537993038,20600991232,"根据你提供的新闻内容，以下是每条新闻的分类结果：
+
+---
+
+### 1. **新闻内容：**
+> （服务·社会）医药购销“灰色洗钱链条”背后是  
+> ...  
+> 类别：医药、卫生
+
+**分类：** **医药、卫生**
+
+---
+
+###"
+pluspq_235,caf4ee2315e7782e651f443c2b635e258cb5c7aea3ede55c,lcc,5186,764706816,23307869,0.0,0.0,3.787546620995272,18496557568,"Here is the **next line of code** that should follow the `setContext(...)` method in your `GenForm` class, based on the structure of the code you've provided:
+
+```java
+super.setControlValues(this);
+```
+
+### Explanation:
+This line is typically used in the `setContext(...)`"
+pluspq_235,5ea18c5a205ada5371ab2ee14b3c8e83cc57f5d2db742e30,repobench-p,7466,1100906496,33449693,0.12,0.12,36.5303217010005,19371704320,"Based on the code you've provided, it looks like you're working on a **PESTERCHUM**-style application, likely a **IRC client** or **chat application** with **custom quirk systems**, **message formatting**, and **UI components** using **PyQt5**.
+
+You've included several"
+pluspq_235,572885ea30b492ff74a095593e06280ec217de9a598d26bd,multifieldqa_zh,4593,677265408,21274013,1.0,1.0,2.986228884994489,18323739648,10.8%
+pluspq_235,9724776e8c8210a47eae48302b73a9e2603c238d417a63f2,musique,16136,2379350016,71382173,1.0,1.0,9.7849399649931,22021053952,1964
+pluspq_235,ad753e5807afddae5d0a133de86b5224cb074edfcc9477bf,multifieldqa_en,14861,2191343616,65363869,0.7142857142857143,0.7142857142857143,8.831261534996884,21584685056,"Anemia, bruising, nosebleeds, bleeding of the gums, and heavy menstrual bleeding."
+pluspq_235,e207f0cd648c4dd4516b519a490faacd3dae921aac636340,samsum,14053,2072199168,62159709,0.3265306079966681,0.38095237636054424,14.91564533199562,21340692480,"Leah shares a discount coupon with Kristi and reminds her that she needed new trainers. In return, Kristi agrees to include Leah's reference code ""Direndia45"" when shopping, which will give Leah accumulated money for future purchases."
+pluspq_235,b327931725816462e83d93331c85a4d4ae3cbe0c0e63e5a3,passage_retrieval_zh,4620,681246720,21397085,1.0,1.0,4.896753868000815,18353637888,答案是：段落2
+pluspq_235,0e285d4f4c44a19ddcf2545c71b7e51ac2219b8d941a64e0,multi_news,7174,1057849344,32300189,0.14420062267862946,0.14723925957450423,15.42472636900493,19071104000,"**Summary of News:**
+
+The ongoing conflict in the Gaza Strip, now in its 23rd day, has seen intensified military operations by Israel, with the focus on dismantling Hamas' tunnel network along the border. Despite international efforts to broker a ceasefire, the situation remains volatile. The Israeli military has continued its ground offensive, with the goal of eliminating Hamas' infrastructure and ensuring security for Israeli citizens. Over 1,300 Palestinians, including civilians, have been killed, and more than 6,500 have been injured. The death toll among Israeli forces stands at 56, with three civilians also killed.
+
+International reactions have been mixed, with the United Nations and several world leaders condemning the violence and calling for a humanitarian ceasefire. The UN has accused both Israel and Hamas of committing war crimes, particularly in the use of civilian areas for military purposes. The UN Secretary-General, Ban Ki-moon, and U.S. Secretary of State John Kerry have both called for a pause in hostilities, emphasizing the need for a durable ceasefire that addresses the humanitarian crisis in Gaza.
+
+A 72-hour ceasefire agreement was announced, beginning on Friday, with both sides agreeing to a temporary truce. However, the agreement remains conditional, with Israel insisting on the disarming of Hamas as a prerequisite. The ceasefire is expected to allow for negotiations in Cairo, with both Israeli and Palestinian delegations involved. Despite this, some Israeli officials have expressed skepticism about the feasibility of a lasting peace, with calls for the complete destruction of Hamas' capabilities.
+
+The conflict has also led to significant civilian displacement, with over 225,000 Palestinians seeking shelter in UN-run schools. The humanitarian situation is dire, with reports of extensive damage to infrastructure, including the destruction of over 5,000 buildings. The Israeli military has been accused of targeting civilian areas, including the shelling of a UN school in Beit Lahiya, which resulted in multiple casualties. The U.S. has criticized these actions, calling for accountability and a more proportionate response.
+
+Meanwhile, the international community continues to express concern over the escalating violence, with calls for a political solution to the conflict. The situation remains fluid, with the potential for further escalation or de-escalation depending on the willingness of both sides to engage in meaningful dialogue. As the conflict continues, the humanitarian and political challenges in the region grow more complex, with no clear resolution in sight."
+pluspq_235,1557ed14965abff444449a5577d63f6a869a3bb1cad1a58c,passage_count,12782,1884782592,56462109,0.0,0.0,8.052506820982671,20936261120,"To determine the number of unique paragraphs, we need to identify which paragraphs are duplicates of each other.
+
+After analyzing the content of each paragraph, we find that:
+
+"
+pluspq_235,e9b5249c001ca9eab599bc3ddfd315d790726d9c147ce018,trec,10647,1569964032,46620445,0.0,0.0,5.476345010989462,20182846464,"The type of the question **""What is leukemia?""** is:
+
+**Disease and medicine**."
+pluspq_235,0040aff29f9f6ccd4819e0793a5a66b9d75d882f56fae40c,lcc,8484,1251016704,37793309,0.0,0.0,5.233552676974796,19502144000,"Here's the continuation of the `collect` method from the `SoSReport` class, followed by a few more methods that complete the functionality of the `sosreport.py` script:
+
+```python
+        for plugname, plug in self.loaded_plugins:
+            try:
+                plugruncount += 1"
+pluspq_235,7cd98589d3258d7092dca6d3e6d28e56f7a10f2fe06810c4,triviaqa,13065,1926512640,58034845,0.8,0.8,39.891210155023145,21331850752,Martin Austin Ruane
+pluspq_235,73be471dc4df4d6206ae83c1cabfd03639f0a8ea024e18a6,lsht,11791,1738653696,52456413,0.0,0.0,16.695858477978618,20691208704,"根据你提供的新闻内容，以下是每条新闻的分类结果：
+
+---
+
+### 1. **新闻内容：**
+> （文娱热线）中国第一部“短信小说”被买断  
+> 新华社广州８月４日电（记者王攀）一家无线增值业务运营商华友世纪日前与广东省"
+pluspq_235,cf16ba255ad4b7b0fdae56093ac7d5fb58487dc24f2659e2,hotpotqa,13497,1990213632,59834717,1.0,1.0,7.771372453004005,21153768448,India
+pluspq_235,b1034d8bbeeba5f9001f48311c182d2a20782462f0c2ed65,2wikimqa,5615,827965440,25707357,0,0,3.3773338350001723,18636640768,Altona
+pluspq_235,ddfed65e5495d0257b22a9537993c3453d8590cc94b8e0d6,multifieldqa_en,8299,1223737344,37361949,0.0909090909090909,0.08695652173913042,4.752629528011312,19429900288,14520
+pluspq_235,56a700676625c22e773b7f7631ef99982ba56e2cb64b2586,qmsum,5936,875298816,26858269,0.1984732774570248,0.2749999950945313,5.592660506008542,18718712832,"The meeting covered several topics, including updates from the Industrial Designer on the remote control's internal workings, discussions on design and functionality, and insights from the Marketing team on user preferences and market trends. The group also addressed product requirements, such as the use of teletext, the target audience, and the importance of design. Decisions were made regarding the features of the remote control, including the inclusion of a menu button and the use of a LCD screen. The meeting concluded with plans for the next steps, including the conceptual design phase and a lunch break."
+pluspq_235,b20e2c92fd64fead714dda54300a45b181166af517391530,repobench-p,7648,1127743488,34337757,0.0,0.0,18.239608834002865,19228810240,"It looks like you're working on a game client for a 2D game using **libGDX** and some custom code. You've provided a partial code snippet from the `ClientMaster` class, and you're asking for the **next line of code** to be completed.
+
+Let's look at the code"
+pluspq_235,274323138561357bf8a1fbd2e63863add766d5587fbe69dc,qmsum,10867,1602404352,47954589,0.24657533780446617,0.23376622895597918,6.687700055990717,20249492992,"The group thought of the locator when presenting the functional requirements because they wanted to ensure the remote control could be easily found, especially considering the potential inconvenience of losing it."
+plus3_fast,aea9522fd0bc34379944ded926003b0570fe34095eed5764,passage_retrieval_en,13642,2011594752,63608605,1.0,1.0,12.093257864995394,21119469056,Paragraph 30
+plus3_fast,07484380079dcec47eb573ab62eaff39a1a44b32006ec74e,qasper,5433,801128448,26127133,0.16666666666666666,0.16666666666666666,4.22961177599791,18589335040,"The imbalance in analyzed corpora is significant, with men representing 65% of the speakers and accounting for 75% of the speech time."
+plus3_fast,21796d27a139621bb700b4c10606c458d20d343207ee0b95,repobench-p,5064,746717184,24384285,0.0,0.0,39.97099292300118,18462794240,"It looks like you're working on a class that manages the connection to a Wi-Fi network, and you're at the point where you're trying to complete the `errorConnect` method in the `WifiConnectionCallback` implementation.
+
+Let's complete the `errorConnect` method in the `WifiConnectionCallback` class,"
+plus3_fast,247a87b0f44225a8d6dd250bf0c701dfd44819d5d314416a,lsht,9398,1385791488,44204573,0.0,1.0,21.42545529101335,19775966208,"新闻内容：  
+（港澳台）民进党煽动“台独”大游行引发岛内各界批评  
+类别：**政治**  
+
+---
+
+### 分析说明：
+
+该新闻内容主要围绕台湾地区的一场“台独”游行活动展开，涉及以下关键点：
+
+1. **"
+plus3_fast,c09b5bb530096fc69175db872ab72008426cc95168195ebf,vcsum,8221,1212235776,38825309,0.22222221800957423,0.16666666256657492,11.595884791007848,19407643136,"**会议总结：**
+
+本次会议围绕“下一代区块链基础设施”的主题展开，多位行业专家和创始人就区块链技术的未来发展方向进行了深入探讨。会议主要聚焦于以下几个核心议题：
+
+1. **隐私保护的重要性**：多位嘉宾强调，下一代区块链基础设施必须具备强大的隐私计算能力，如零知识证明（ZKP）和安全多方计算（MPC），以满足金融、医疗等对数据隐私要求极高的应用场景。隐私不仅是技术问题，更是合规和商业应用的关键。
+
+2. **技术融合与架构创新**：联盟链与公链的融合成为讨论热点。嘉宾提出，未来的区块链基础设施将采用“聚合链”架构，结合联盟链、公链和跨链技术，实现更广泛的可扩展性、安全性和应用场景的拓展。
+
+3. **可扩展性与性能提升**：尽管部分嘉宾认为当前TPS（每秒交易量）并非区块链发展的核心，但提升性能仍是技术突破的重要方向。同时，嘉宾指出，当前许多项目对TPS的宣传存在夸大，实际应用中更应关注技术的稳定性和实用性。
+
+4. **应用场景与商业化落地**：区块链的真正价值在于其应用场景的拓展，特别是在金融、医疗、供应链等领域。嘉宾强调，区块链基础设施应服务于实体经济，推动行业变革，而非仅停留在虚拟资产或游戏化应用层面。
+
+5. **去中心化与治理模式**：会议指出，去中心化并非唯一目标，而是需要在技术、治理和应用场景之间找到平衡。未来的区块链治理应更加注重生态建设与多方协作。
+
+**总结**：本次会议明确了下一代区块链基础设施的发展方向，即以隐私计算为核心，融合联盟链与公链技术，推动区块链在实体经济中的广泛应用。未来，区块链将不仅仅是技术工具，更是推动社会变革和价值创造的重要力量。"
+plus3_fast,2e723619f6cb5b2fe9cffb3e419841f96bbfd79a13f07f18,musique,16019,2362097664,74415645,0.5,0.5,7.101856414010399,21889626624,Francis Bacon
+plus3_fast,fc6267db9ba02bbb251960231bc87251c581110e4e2b5f3f,hotpotqa,11716,1727594496,54797085,1.0,1.0,5.154984813998453,20529968128,Miller v. California
+plus3_fast,46cbb91f855819d2efe512e789fdd8b396e01410b16a2362,samsum,11534,1700757504,53985565,0.6153846108579881,0.516129028137357,7.194938533997629,20447376896,Alexa confessed to asking Ethan to insult Hunter out of jealousy. She plans to talk about it with Hunter tomorrow.
+plus3_fast,284dc215c36aa894d1779ec2a3d0ae6aa745158c176ce894,passage_count,8258,1217691648,38851869,0.0,0.0,4.297461419017054,19424904192,"To determine the number of unique paragraphs, we need to identify which paragraphs are duplicates of each other.
+
+### Step-by-step comparison:
+
+- **Paragraph 1**"
+plus3_fast,36dbedfcfff9cf25756ef5722c15ee174563a56adcba7770,triviaqa,11750,1732608000,54960861,1.0,1.0,16.787431456003105,20528837632,Apple
+plus3_fast,718451981624500204d9248fd18aa0f62b9e16673d171e37,gov_report,4923,725925888,23789341,0.2379862650287744,0.2622222172415803,11.701055444980739,18436061184,"**Summary of the Unemployment Insurance Report**
+
+The Unemployment Insurance (UI) system in the United States is designed to provide temporary financial support to workers who lose their jobs involuntarily and to help stabilize the economy during recessions. The system is jointly administered by the federal government and individual states, with each state operating its own program under federal guidelines. Most states offer up to 26 weeks of unemployment benefits, and some have access to the Extended Benefit (EB) program, which can provide additional weeks of support during periods of high unemployment. However, as of the latest report, no state is currently in an active EB period.
+
+Eligibility for UI benefits is determined based on a worker’s earnings and employment history during a 12-month base period. To qualify, workers must have lost their jobs through no fault of their own and must be actively seeking work. The program is funded through the Federal Unemployment Tax Act (FUTA) and state unemployment tax laws (SUTA). Employers pay these taxes, with the federal portion covering administrative costs, loans to insolvent states, and part of EB benefits, while states fund the rest of the benefits and EB costs.
+
+The report highlights concerns about the financial stability of state UI programs, noting that only a minority of states have sufficient reserves to cover benefits during a recession. To address this, the Department of Labor (DOL) has implemented programs like the Reemployment Services and Eligibility Assessment (RESEA), which provides funding for reemployment services and helps prevent overpayments.
+
+The report also discusses recent legislative and regulatory developments, including the repeal of a controversial drug testing rule for UI applicants and ongoing efforts to improve the UI system through measures such as paid parental leave and enhanced eligibility for workers who leave employment due to harassment or safety concerns.
+
+Additionally, the report notes that during government shutdowns, some federal employees may be eligible for unemployment benefits through the Unemployment Compensation for Federal Employees (UCFE) program, though eligibility and benefits vary by state. There is growing congressional interest in expanding UI protections for these workers.
+
+Overall, the UI system remains a critical safety net for unemployed workers, but it faces ongoing challenges related to funding, eligibility, and administrative integrity. Continued efforts to strengthen and modernize the system are essential to ensure its effectiveness in supporting workers during economic downturns."
+plus3_fast,4d6aafffd109cb61fd543f44bda770fda0cf1e1c3798548b,hotpotqa,4683,690536448,22665373,1.0,1.0,2.7920352189830737,18350584320,Albert Park
+plus3_fast,bc83a8e90bc7b17d698b5bc6036824545184d9d83226cb17,samsum,11381,1678196736,53291357,0.12244897569346119,0.16949152198793457,14.465055199005292,20404853760,"Cora tells Ellie about the huge fan turnout for James Charles' meet and greet in Birmingham, causing traffic and drawing negative media attention. Ellie jokes about the media's lack of knowledge about James Charles and male makeup artists. Cora agrees, calling some media outlets dinosaurs."
+plus3_fast,684bba4366023073e981b421ad69b092611399428ac4c02a,dureader,10485,1546076160,49175261,0.07692307572320842,0.07999999875555558,7.121322951992624,20129226752,"“emmmm”是一种网络用语，通常用来表示说话者在思考、犹豫、无语或尴尬的情绪。它常用于聊天中，以拟声的方式表达一种不确定、犹豫或不知如何表达的感觉。在某些语境中，它也可能带有轻微的调侃或无奈的意味。
+
+具体来说，“emmmm”可以表示以下几种含义：
+
+1. **表示无语或不知道说什么好**：当一个人对某件事感到困惑、无语或不知道如何回应时，可能会用“emmmm”来表达这种情绪。
+2. **表示思考或犹豫**：当一个人在思考某个"
+plus3_fast,bf8ee342564ae21a17b169023f83a20220a63198827a0232,hotpotqa,14597,2152415232,67875997,1.0,1.0,7.1462779820139986,21419735552,Babylon
+plus3_fast,5b694234cb20808d3d18d8ac6e669e84e2244815f8e613b7,passage_retrieval_zh,4193,618283008,20485149,1.0,1.0,3.6362840219953796,18208108032,段落18
+plus3_fast,eb127ceeb0fa22f16ede23e30329e40fb6129bffa87f2ec6,vcsum,6318,931627008,30140829,0.191666661792014,0.1073825458544662,8.793741368994233,18825906176,"**会议总结：**
+
+本次会议由“20300探校园”项目组织，旨在推动中国高校的低碳转型，探讨绿色校园建设的路径与实践。会议通过线上形式召开，吸引了来自高校、企业、NGO及研究机构的多方代表参与。
+
+会议内容主要包括以下几个方面：
+
+1. **项目介绍与愿景**：由“灵探校园”项目负责人邵雨薇介绍了“20300探校园”项目，该项目以推动高校低碳转型为核心目标，致力于建立校方、企业与青年之间的协作机制，倡导绿色低碳理念，助力实现碳中和目标。
+
+2. **低碳校园建设实践**：黄刚副院长代表中教能源研究院分享了绿色校园建设的经验，介绍了绿色校园规划、建设、学习体系及创建创意等方面的内容，强调了因地制宜、技术创新和管理优化在绿色校园建设中的重要性。
+
+3. **多方协作与政策支持**：会议强调了政府、企业、高校及青年群体在推动低碳转型中的协同作用，指出政策支持、技术应用与青年参与是实现绿色校园建设的关键。
+
+4. **未来展望与行动方向**：会议提出，未来将通过校园主题周、低碳改造挑战赛、基础研究与传播策略等多种形式，推动低碳理念的普及与实践，探索适合不同地区的低碳转型路径。
+
+总体而言，本次会议聚焦于绿色校园建设与低碳转型，强调多方协作、技术创新与青年参与，为推动中国高校实现可持续发展目标提供了思路与方向。"
+plus3_fast,679f8b9b9a028f34abb79be22c978d1d4b377ce6ca1f12f9,gov_report,11708,1726414848,54615261,0.4463894918127452,0.4044444395654321,17.273077830017428,20517352960,"**Summary of the FY2019 Department of State and Foreign Operations Budget Report**
+
+In February 2018, the Trump Administration submitted its FY2019 budget request for the Department of State, Foreign Operations, and Related Programs (SFOPS), proposing a total of $41.86 billion. This represented an 18.7% reduction in State-related funding and a 25.2% cut in foreign operations funding compared to FY2018 levels. However, the Consolidated Appropriations Act, 2019 (P.L. 116-6), which was signed into law in February 2019, provided $54.377 billion for SFOPS, a 0.3% decrease from FY2018 and 30% more than the Administration’s request.
+
+The FY2019 enacted appropriation included $16.46 billion for the State Department and related agencies, and $37.92 billion for foreign operations, with approximately 14.7% ($8.0 billion) designated as Overseas Contingency Operations (OCO). The Administration had moved its entire SFOPS request into base funding due to the increased discretionary spending caps under the Bipartisan Budget Act of 2018. Despite this, the final legislation included OCO funds, reflecting a balance between the Administration’s request and congressional priorities.
+
+Throughout the appropriations process, both the House and Senate introduced bills that maintained funding levels closer to FY2018 than the Administration’s request. Neither bill received floor consideration, and the final legislation was passed as a continuing resolution to avoid a government shutdown. The enacted bill provided funding for key areas such as diplomatic security, global health, humanitarian assistance, and economic development, with some reductions in certain programs.
+
+The report highlights the ongoing debate over the role of OCO funds, the impact of budget cuts on international programs, and the administration’s efforts to streamline and modernize the State Department. It also notes the continued funding of key foreign aid recipients and the prioritization of security assistance, particularly for Israel and Egypt. Overall, the FY2019 appropriation reflects a compromise between the Administration’s budget proposal and congressional priorities, with a focus on maintaining essential programs while addressing fiscal constraints."
+plus3_fast,56c19047272f3785a637e0b7692829391727d1ef1be1b8c0,triviaqa,10298,1518501888,48335197,0,0,36.11281414600671,20074498560,eight ends
+plus3_fast,d0e735b5709aecfc3b98bc0e4bf071d35096c7f39c0dcce0,qmsum,10184,1501691904,47703261,0.22499999590312506,0.1951219469809638,4.851749612993444,20035175936,"The User Interface thought their previous suggestions were good and agreed that they were on the right track, expressing appreciation for the ideas and concepts discussed."
+plus3_fast,76f663a13234c9da9f1d78c72b52d73ab37da0977e0001d8,qasper,5695,839761920,27298845,0.3846153846153846,0.625,4.410917475994211,18656697856,The method's improvements of F1 for NER task are +0.29 for English datasets and +0.97 for Chinese datasets.
+plus3_fast,762bbae0f96b627fae55e27766fb628fbd4056a696eef0e8,triviaqa,9285,1369128960,43704413,1.0,1.0,11.87954608099244,19736193024,Gene Vincent
+plus3_fast,597368bf1bb15b0f8c9f9dc01144a5b73b138ebb0256210c,lsht,10690,1576304640,50099229,0.0,1.0,13.602274958000635,20190840320,"新闻内容：  
+**（教育）北京１１９所中小学幼儿园限期整改 １７所幼儿园被关闭**  
+类别：**教育**"
+plus3_fast,6fad774cc5f171170fdfb0d4bd8b6cd6f8c549aa618627f8,passage_retrieval_zh,4940,728432640,23893917,1.0,1.0,3.8771797900117235,18447065600,段落25
+plus3_fast,11a7ad9d646184c16480376226d58f1b2754b095563c8344,hotpotqa,16061,2368290816,74489565,0,0.2222222222222222,7.750606670000707,21898088960,Thirukkalacherry is a village in the Indian town of Thiruvaduthurai.
+plus3_fast,c109a25d23a8c5c95af8697ef1ac51cd3bee93c67521af6d,qasper,5472,806879232,26289309,1.0,1.0,3.711714707984356,18606265856,Yes
+plus3_fast,0d0cde60646500ee0bc1722890c2028964f73962a2ccdcc9,vcsum,5548,818085888,26647581,0.15789473196675916,0.14166666186666685,6.817944243986858,18608006656,"**会议总结：**
+
+本次会议围绕心理学行业的职业化发展历程展开，重点回顾了苏总（即讲者1）的创业经历及其对行业发展的深远影响。会议中，苏总分享了自己从计算机领域转向心理学行业的过程，强调了技术赋能对传统行业转型的重要性。他提到，自己在1990年代创办了深圳杰曼科技有限公司，通过技术手段推动行业发展，并在2000年前后进入心理咨询领域，参与创办了华夏心理网，为心理咨询师的职业化和规范化做出了重要贡献。
+
+会议还提到，心理咨询师职业资格认证的建立过程充满挑战，最初因缺乏明确的主管部门而备受质疑，但最终通过劳动部门的介入，形成了国家职业资格认证体系。这一过程虽存在一定的管理缺陷，但为行业的规范化发展奠定了基础。
+
+此外，会议还讨论了心理咨询行业当前的发展现状，指出其社会价值远大于商业价值，强调了行业在推动心理健康服务方面的重要作用。与会者一致认为，心理咨询行业的发展离不开技术、教育和政策的多方支持，未来仍需持续探索和创新。"
+plus3_fast,fe7c116236300ecf37b16456cbd8ca3a9d25711bbf552e0d,multi_news,7738,1141014528,36595613,0.28992628506178736,0.309644665144683,14.253861095989123,19259631616,"**Summary of News: Discovery of the Oldest Human Settlement in Australia**
+
+In a remarkable archaeological discovery, a team led by Dr. Giles Hamm, a consultant archaeologist and doctoral student at La Trobe University, uncovered a 49,000-year-old human settlement in the Flinders Ranges of South Australia. The site, known as Warratyi rock shelter, was found by chance when an aboriginal elder, Clifford Coulthard, took a break from a survey and discovered a spring surrounded by rock art. This accidental discovery has provided critical insights into the early presence of Aboriginal Australians in the arid interior of the continent.
+
+The Warratyi site contains a wealth of archaeological evidence, including approximately 4,300 artifacts and 200 bone fragments from 16 mammals and one reptile. These findings suggest that humans not only inhabited the area but also interacted with megafauna, such as the giant Diprotodon optatum and the extinct Genyornis bird. The presence of juvenile Diprotodon bones in the cave indicates that these animals were likely hunted by early humans, challenging previous assumptions about the relationship between humans and megafauna.
+
+The site also provides evidence of early technological development, including the use of ochre and the creation of stone and bone tools. These artifacts push back the known dates of such technologies in Australia, suggesting that local innovation played a significant role in the development of early Aboriginal cultures. The discovery challenges the notion that Indigenous Australians were less technologically advanced than other global populations, highlighting their ingenuity and adaptability.
+
+Radiocarbon dating and optical dating methods have confirmed the site's age, with some artifacts dated to as early as 49,000 years ago. This finding suggests that humans reached the arid interior of Australia much earlier than previously thought, with evidence of movement from the northern parts of the continent to the southern interior occurring within just 1,000 years of initial coastal settlement. This rapid expansion underscores the resilience and adaptability of Aboriginal Australians, who have maintained a continuous presence in the region for tens of thousands of years.
+
+The Warratyi discovery has significant implications for understanding the history of human migration and settlement in Australia. It also contributes to the broader debate on the causes of megafauna extinction, as it demonstrates that humans and these large animals coexisted and interacted. The study, published in *Nature*, has been widely recognized as a landmark in Australian archaeology, offering new perspectives on the deep history"
+plus3_fast,4e79b0e55e463d6c664a2a8b867ab34513b278c40bf9da27,passage_retrieval_en,13659,2014101504,63635677,1.0,1.0,9.980584019009257,21124600832,The answer is: Paragraph 4
+plus3_fast,b7fa31fa1320f5bbf5a51575708f2772053aa30fb3401bb9,triviaqa,10197,1503608832,47863581,0.5,0.5,11.623599679995095,20041211904,the end of the piece
+plus3_fast,aada1209ca1567aca1b2f03c255d7dd61ea713ac7a9a9f70,dureader,8688,1281097728,40999837,0.3898305036182132,0.5490196028508266,6.172819248007727,19562609152,"回答：浦发信用卡额度可以在以下几种方式中查询：
+
+1. **手机银行查询**：下载并安装浦发银行手机银行APP，使用申请信用卡时填写的手机号登录，输入默认查询密码（888888），登录后即可在首页查看信用卡额度和取现额度。
+
+2. **电话查询**：拨打浦发银行信用卡24小时客服热线400-820-8788，根据语音提示操作，输入身份证号码后转人工服务，客服可查询信用卡额度。
+
+3. **网银查询**：如果已经开通网上银行，"
+plus3_fast,7063d967f17cbdacb1879c859620410698ce77f6574f2db8,passage_retrieval_zh,4586,676233216,22265821,1.0,1.0,4.317564233002486,18329260544,段落29
+plus3_fast,7e071e42fb5e378e081ca620c8dfd51814e305f0d5c93631,samsum,10866,1602256896,50931357,0.5357142808737245,0.4705882303421761,7.672682673000963,20250522112,"Mike asks Sara to do the washing up since it's her turn. Sara agrees but says she'll do it when she gets back from the cinema with Jack. Sam is disappointed and tries to join them, but Sara declines."
+plus3_fast,1614ea21f8d039debfc655015f8133d0ef220837804ddf62,qasper,5171,762494976,24916125,0.6666666666666665,0.6666666666666665,3.849444121020497,18494117888,Transformer-NMT and RNN-based NMT models.
+plus3_fast,d0f71889df9e30e798986b675ac723e1bf73ddff28a5e147,multifieldqa_zh,5673,836517888,27182173,0,1.0,3.2798469589761226,18632381440,3.6万套
+plus3_fast,0b17925cad5c3390e9294b318b7049338619abe2362a1b07,samsum,5223,770162688,25201117,0.5490196030757402,0.5185185138545954,7.739233709013206,18501350400,"Tina and Steve plan to have pasta for dinner with broccoli, ham, cheese, and cream. They will do their shopping together after work and meet in the car park. They both miss each other."
+plus3_fast,40d1b9a01d766f2f30c52a4522a1f486a888156e7ec03da4,passage_retrieval_en,12839,1893187584,59936029,1.0,1.0,11.327998793974984,20882558976,The answer is: Paragraph 5
+plus3_fast,088f63f5603e5d81dbee5cbc194b1942cc6e16aec56b24c8,multi_news,5616,828112896,26973213,0.26229507703305566,0.2666666617525169,13.260668981005438,18634672640,"**Summary of News on Sexual Misconduct and the #MeToo Movement**
+
+In late 2017, a wave of controversy erupted in Hollywood following comments made by actor Matt Damon regarding the sexual misconduct allegations against powerful figures in the entertainment industry. Damon, in an interview with ABC News, suggested that there is a “spectrum” of behavior when it comes to sexual misconduct, distinguishing between “shameful and gross” actions, such as inappropriate touching, and more severe crimes like rape or child molestation. He argued that these behaviors should be treated differently, with the more serious ones requiring legal consequences.
+
+This statement drew sharp criticism from several prominent figures, including actress Alyssa Milano and co-star Minnie Driver. Milano, a vocal advocate of the #MeToo movement, responded with a series of tweets that emphasized the importance of addressing all forms of sexual misconduct as part of a larger systemic issue. She argued that the “culture of outrage” is justified because it reflects the long-standing silence and gaslighting experienced by women. She likened the different levels of sexual misconduct to a “systemic disease,” emphasizing that all forms of abuse are serious and interconnected.
+
+Minnie Driver, who had previously worked with Damon on the film *Good Will Hunting*, also criticized his comments as “tone deaf” and “Orwellian,” suggesting that men are not equipped to understand the full extent of abuse women face. She argued that men should not be allowed to dictate how abuse is perceived or addressed, and that the focus should be on listening and supporting women rather than assigning blame or hierarchy to different forms of misconduct.
+
+Damon’s comments were part of a broader conversation about the cultural shift sparked by the Harvey Weinstein scandal. Weinstein, a producer of *Good Will Hunting*, had been accused of sexual misconduct by multiple women, though he has denied non-consensual sexual acts. Damon, who had worked with Weinstein, acknowledged that while he knew Weinstein was a “womanizer,” he had not witnessed any specific misconduct. He expressed concern that men might avoid taking responsibility for their actions, fearing the consequences of accountability.
+
+The controversy surrounding Damon’s remarks highlights the ongoing debate about how to address sexual misconduct in the entertainment industry and beyond. While some argue for a nuanced approach that distinguishes between different levels of behavior, others, including Milano and Driver, insist that all forms of abuse must be treated with equal seriousness and that the focus should be on empowering women to speak out and be heard.
+
+The #MeToo movement, which gained momentum in 2017,"
+plus3_fast,56514cd4cf8dac4f9081927e3ffaaca1ff1231198b7b16e9,multifieldqa_en,9859,1453768704,46369629,0.5714285714285714,0.5365853658536585,4.865058756011422,19931375616,"A research opportunity for children, teens, and young adults with autism studying the effects of Brazilian Jiu Jitsu and psychotherapy on developing social awareness."
+plus3_fast,e8c2e5c8d393b186e21c75788f7e93efeaef12a9c44880d9,2wikimqa,7846,1156939776,37117469,1.0,1.0,3.6340940939844586,19294491136,Dhuen Ki Lakeer
+plus3_fast,c8c4c4059667ba3b5a8923e02210eaef195848d393bc3655,passage_retrieval_en,12852,1895104512,60004125,1.0,1.0,12.35848970898951,20881640960,The answer is: Paragraph 22
+plus3_fast,caadc4f6cb84112de819ef9e101db674e3367c7902d20285,passage_count,15933,2349416448,73937949,0.0,0.0,8.068654471004265,21871693824,"To determine the number of unique paragraphs, we need to compare each paragraph and identify duplicates.
+
+After careful comparison, the following paragraphs are duplicates:
+
+- Paragraph 1"
+plus3_fast,96f0c4d1b590939c125858a43e1bf33b766337c6570b8c72,repobench-p,9699,1430175744,45522269,0.0,0.0,27.057604283007095,19892115968,"The next line of code in the `webhooks` property is likely to be:
+
+```python
+        return RestfulModelCollection(Webhook, self)
+```
+
+### Full context of the `webhooks` property:
+
+```python
+    @property
+    def webhooks(self):
+        return RestfulModelCollection(Web"
+plus3_fast,815b1cb762d5f13120230eaf064a656a1ca14cb3e80de012,multifieldqa_zh,6572,969080832,31183005,0.13333333333333333,0.13333333333333333,2.705489033993217,18920261120,是
+plus3_fast,fdaaa0f4e577d1473e56c075168e0ea314e6dd0da0ab812b,dureader,13107,1932705792,61139613,0.29411764455017303,0.13698630009382626,6.73349415800476,20966017024,根据文章内容，徐州三胞广场预计在**2016年中旬**竣工，并且在**2016年5月**左右有相关开业的讨论和期待。综合来看，**徐州三胞广场的开业时间是2016年5月**。
+plus3_fast,b8ffb375e75ee2976b8825d05d48c34638c7ffeb6d67baff,2wikimqa,5132,756744192,24737437,0,0,2.700590127016767,18482878464,Fernando Flaínez
+plus3_fast,17cb34da8ac4cba50c3cd902f4bb130d217b32fbce400737,lcc,4929,726810624,23801885,0.0,0.0,3.448085270007141,18411544064,"Here is the continuation of the code you provided, completing the `IBOColSelector` interface implementation:
+
+```csharp
+            set { this.Enabled = value; }
+        }
+
+        /// <summary>
+        /// Gets and sets whether the Control is enabled or not
+        /// </summary>
+        bool IBOCol"
+plus3_fast,7f733b8563f3a6aac3fe940f6a201bab76ee6b216aaaf4ba,trec,9748,1437401088,45657181,0.0,0.0,4.955143004015554,19911608320,"The question is:  
+**""What are the spots on dominoes called?""**
+
+**Type:** **Equivalent term**  
+
+**Explanation:**  
+This question is asking for the term used to describe the spots on dominoes, which is a definition or equivalent term for a specific feature of dominoes. The"
+plus3_fast,d982b054f226d4ed1ccc41c2e42df05e1c62449d1b85e726,multifieldqa_zh,4438,654409728,21559261,0.6666666666666666,0.6666666666666666,2.395315849018516,18294647296,增长3.6%。
+plus3_fast,2346492191f355edebe4d225675fc41eba732cfb40eafb06,multi_news,4616,680656896,22410845,0.16711589798766374,0.22549019119389188,11.401989603982656,18338106880,"**Summary of News on Malaysia Airlines Flight 370 and Related Investigations**
+
+Malaysia Airlines Flight 370, which disappeared on March 8, 2014, remains one of the most mysterious aviation incidents in history. Despite extensive search efforts, the plane has not been found, and its exact location and cause of disappearance remain unknown. The search has been complicated by the vast search area in the southern Indian Ocean and the lack of definitive information about the plane’s final moments.
+
+Bayesian statistics have played a significant role in past search operations, including the 2011 search for Air France Flight 447, which crashed in the Atlantic Ocean. These statistical methods allow for the calculation of probabilities across a search area, updating estimates as new information becomes available. In the case of MH370, Bayesian techniques have been used to refine the search area, particularly in light of new evidence suggesting the possibility of a deliberate act rather than an accident.
+
+The search for MH370 has faced numerous challenges, including the difficulty of locating the plane in deep water and the lack of reliable data on ocean currents and previous search efforts. Experts have emphasized the importance of maintaining detailed records and using flexible, data-driven approaches to adapt to new information. However, some statisticians argue that the complexity and uncertainty surrounding MH370 make Bayesian methods less effective compared to past cases.
+
+Despite the use of Bayesian techniques in previous successful searches, such as the recovery of Air France Flight 447, the search for MH370 has not yielded similar results. Colleen Keller, a senior analyst involved in the Air France search, expressed uncertainty about whether MH370 will ever be found, noting the vastness of the search area and the likelihood that the plane may lie undetected at the bottom of the Indian Ocean.
+
+The ongoing mystery of MH370 highlights the limitations of current search technologies and the challenges of locating a missing aircraft in remote and deep waters. While Bayesian methods and other statistical tools offer valuable insights, they are not a guaranteed solution, especially in cases where the circumstances are highly uncertain and the search area is vast."
+plus3_fast,0da7747b164232cac911a34f6d0421028b27db0ce70e26a7,multifieldqa_en,15589,2298691584,72248093,0.3333333333333333,0.25,7.428179057009402,21743821312,$1.3 \times 10^8$ cm
+plus3_fast,837dcdc595cabd1df2ffe38aeec0464032bc96b95bb36f75,lcc,4191,617988096,20431837,0.0,0.0,2.961484212006326,18207313408,"Here's the continuation of the `steric_check` class, completing the `steric_check` method and adding the necessary logic to compute the steric feasibility and store the results in the container.
+
+```python
+    def steric_check(self, theta_res=0.1, phi=np.pi/2, flag"
+plus3_fast,259c17d6e4a5e4c74669836fec3c6de0730bf65e67e6d988,2wikimqa,6601,973357056,31463581,0.5,0.5,3.4368360560183646,18906584064,Amanda Sorvino
+plus3_fast,eb1b46866411bfef383d5ab1459a45171460322c71efbb20,dureader,8031,1184219136,37966429,0.4615384572781066,0.5499999958,3.447948550005094,19350858752,李沁参加《奔跑吧兄弟》第五季的期数是第3期和第4期。
+plus3_fast,a61971d6aebb74ace0e7c436c66e24d408c7bad423b95877,gov_report,8072,1190264832,38061085,0.28571428088433126,0.2763819047704604,14.305979383003432,19365826560,"**Summary of the Report: Federal Disaster Assistance Programs**
+
+This report provides an overview of the various federal assistance programs available to individuals, state and local governments, and non-governmental entities following major disasters, including natural disasters and terrorist attacks. The assistance is primarily governed by the Robert T. Stafford Disaster Relief and Emergency Assistance Act (Stafford Act), which authorizes a range of financial, operational, and technical support mechanisms.
+
+Key programs include the **Individuals and Households Program (IHP)**, which offers financial assistance for temporary housing, repairs, and other needs, with FEMA covering 100% of housing costs and a 75% federal share for other needs. The **Disaster Unemployment Assistance (DUA)** program provides unemployment benefits to those affected by a disaster, administered by the Department of Labor. The **Dislocated Worker Program** funds job training and temporary employment for those displaced by disasters.
+
+The **Small Business Administration (SBA)** offers disaster loans to individuals, businesses, and renters, with repayment terms up to 30 years. The **Hazard Mitigation Grant Program (HMGP)** provides federal funding for mitigation projects to reduce future disaster risks. The **Pre-Disaster Mitigation (PDM) Grant Program** supports cost-effective mitigation efforts before a disaster occurs.
+
+Other programs include the **Public Assistance (PA) Grant Program**, which provides financial aid to state and local governments for emergency and permanent recovery work, and the **Community Disaster Loan (CDL)** program, which offers low-interest loans to local governments suffering revenue losses due to a disaster.
+
+The report also highlights the **National Flood Insurance Program (NFIP)**, which provides flood insurance to property owners in participating communities. Additionally, it notes that general assistance programs, such as TANF, Medicaid, and the Workforce Investment Act, may be used to address disaster-related needs, depending on local discretion and available funds.
+
+The report emphasizes that while many programs are available through the Stafford Act, some assistance is provided under emergency declarations or on an as-needed basis. It also notes that the availability and terms of these programs may change, and users are encouraged to consult the Congressional Research Service (CRS) or relevant federal agencies for the most current information.
+
+Overall, this report serves as a guide for understanding the breadth and scope of federal disaster assistance, helping policymakers and officials make informed decisions in the planning, organization, and execution of disaster response and recovery efforts."
+plus3_fast,752a89a5b36c7b8f6f0e35bfd40db4c72421fcad3b20b85b,lcc,7084,1044578304,33584797,0.15,0.0,3.667126605010708,19062263808,"Here's the continuation of the code you provided, with the missing part completed:
+
+```csharp
+        // Collect all RPC methods from the project
+        foreach (var type in Assembly.GetAssembly(typeof(PhotonView)).GetTypes())
+        {
+            foreach (var method in type.GetMethods())
+            {
+                if ("
+plus3_fast,c32eb5c8f3c8880273a439cf5d69d544e7100960c40711c8,trec,10650,1570406400,49739613,1.0,0.0,4.2495042420050595,20179759104,"The type of the question ""When were William Shakespeare's twins born?"" is: **Date**."
+plus3_fast,62d13b7a4d82174165aff7eb6ed3bd7b4cb0b87255a7173e,gov_report,6237,919683072,29772573,0.34951455820588656,0.3574660583684814,9.625232358012,18810129408,"**Summary of the Report**
+
+The U.S. government has long implemented restrictions on the use of federal funds to promote the sale or export of tobacco and tobacco products, dating back to the 1990s. These restrictions were enacted through various appropriations acts and are enforced by the Departments of State, Commerce, and the U.S. Department of Agriculture (USDA). The goal of these policies is to align U.S. export promotion efforts with public health initiatives and to avoid conflicts with international health regulations.
+
+Despite these restrictions, U.S. agencies continue to support a wide range of export-related activities for other goods. To implement the tobacco promotion restrictions, the agencies have developed and updated guidance, including an interagency guidance cable that outlines prohibited actions for overseas officials. However, the report found that not all officials are fully aware of these restrictions, and more than half have not received training on them. This lack of awareness and clarity in the guidance may lead to inconsistent implementation and potential misinterpretation of the rules.
+
+The report also highlights that while no instances of direct promotion of tobacco products were found, some officials expressed uncertainty about whether they could attend events involving tobacco company representatives or engage in certain types of advocacy. The guidance provided is seen as too broad and lacks specific examples or clear definitions, particularly regarding what constitutes a tobacco product and permissible services.
+
+To address these issues, the report makes three recommendations: including tobacco promotion restrictions in training materials for overseas officials, updating the interagency guidance cable to address ambiguities, and ensuring consistent implementation across agencies. The findings underscore the need for clearer policies and more effective communication to ensure compliance with the restrictions and to support the broader goal of aligning U.S. export promotion with public health objectives."
+plus3_fast,d28282eded860607e75bed90ce7af09e05042b3142190e9c,passage_count,12170,1794539520,56557789,0.0,0.0,6.535615454020444,20653254144,"To determine the number of **unique paragraphs**, we need to identify which paragraphs are **identical** and remove duplicates.
+
+Let's analyze the content of each paragraph"
+plus3_fast,15220a828a22448dd5d3554b404aabdcd667acd9bd598f21,passage_retrieval_zh,4802,708083712,23262493,1.0,1.0,4.4091431649867445,18387030016,段落11
+plus3_fast,5cc5f5c961f7b577dfaa8358352b7c546639540628871a2a,trec,11181,1648705536,52160669,0.0,0.0,5.468958314973861,20343323136,"The type of the question **""What does cc in engines mean?""** is:
+
+**Type: Definition of something**
+
+### Explanation:
+The question is asking for the **meaning** of the abbreviation ""cc"" in the context of engines. This falls under the category of **""Definition of something""**, as it seeks"
+plus3_fast,ec28c83d86786bc03d79c6f25e301f85f0fdba6018f20a7a,trec,5916,872349696,28263261,1.0,1.0,2.24749424897891,18736726528,Type: Definition of something
+plus3_fast,9396f3e11c00514f980ba5cffca589e2dc16f61d1558849a,vcsum,7871,1160626176,37228701,0.1615384568227812,0.15999999539200013,10.37957877900044,19299140096,"**会议总结：**
+
+本次会议围绕矿业投资与开发主题，邀请了多位行业专家、企业代表及学者进行分享，内容涵盖矿业项目的风险控制、资源勘探、国际化战略、技术应用及企业合作等多个方面。会议主要亮点包括：
+
+1. **矿业投资风险与应对策略**：多位嘉宾强调了海外矿业投资中资源、技术、资金及政治环境等关键风险因素，建议通过前期详尽的可行性研究、技术储备和资本运作来降低风险，同时倡导“抱团出海”以增强抗风险能力。
+
+2. **资源勘探与技术应用**：苏尚国教授、吕古贤老师等分享了在矿产勘探中的技术方法与经验，如快速缩小勘探区域、构造物理化学理论等，为高效找矿提供了科学依据。
+
+3. **国际化战略与企业转型**：中矿资源、星海矿业等企业代表介绍了其国际化发展路径，强调技术实力、资本运作及市场定位的重要性，展示了企业在海外拓展中的成功经验。
+
+4. **企业合作与行业交流**：会议倡导矿业企业加强合作，共享资源与信息，推动行业整体发展。同时，多位嘉宾呼吁关注行业前沿动态，提升专业能力，以应对未来挑战。
+
+5. **政策与市场机遇**：部分嘉宾提到，随着国内矿业发展进入新阶段，企业应积极把握海外投资机遇，特别是在资源丰富、成本较低的地区，如非洲、外蒙等，寻求可持续发展。
+
+总体而言，本次会议为矿业从业者提供了宝贵的交流平台，促进了行业经验分享与合作，为推动矿业行业的国际化、专业化和可持续发展奠定了基础。"
+plus3_fast,bfa8cae7a4d93002461470be0784b0b57393175bdb2293a0,repobench-p,11130,1641185280,51987421,0.0,0.0,37.7778788380092,20336484352,"Here is the continuation of the `NavigationDrawerFragment` class, completing the code from where you left off:
+
+```java
+        // Set the welcome message
+        String username = Utils.getPrefs(getActivity(), Constants.KEY_USERNAME);
+        if (StringUtils.isNotBlank(username)) {
+            welcomeString.setText(""Bienvenido, "" +"
+plus3_fast,18646800bab12fff72981cac843c72cecf0ff3bcff5e9a19,dureader,11728,1729363968,54808605,0.2824858712247439,0.37714285271118375,8.122321803035447,20513705472,"合欢皮的功效与作用主要包括以下几个方面：
+
+1. **安神解郁**：合欢皮具有安神、解郁的作用，适用于心神不安、忧郁、失眠等症状，常与柏子仁、酸枣仁等药物配伍使用，以增强养心开郁、安神定志的效果。
+
+2. **活血消肿**：合欢皮能活血、消肿、止痛，常用于治疗肺痈、痈肿、跌打损伤等病症。例如，可用于肺脓肿咳吐痰浊，或与当归、川芎、桃仁等"
+plus3_fast,5b22abc309e4b20874bf31aeb172aea9e433581d6a5719b4,lsht,14628,2156986368,68047261,0.0,0.0,21.31386112299515,21450474496,"以下是新闻内容的分类结果：
+
+---
+
+### **1. 香港天水围将增加新的综合家庭服务中心**  
+**类别：社会、劳动**  
+（涉及社区服务、家庭服务、社会福利等）
+
+---
+
+### **2. 吕文德：“这次报名，我就是冲着"
+plus3_fast,25256db5d953fa971b88f06502dfecacbc5532aea7fb6d91,multifieldqa_zh,5159,760725504,24870173,0.19999999999999998,0.19999999999999998,2.5716959809797117,18495852032,庾亮
+plus3_fast,a4d8d097bd76b3030a954d9943fd96cdbb51393ce75c43a5,musique,11599,1710342144,54210077,0,0,5.129103213010239,20477819904,Pécs
+plus3_fast,37555b3a43b9c65a02a522310fe737913a5863a33bf81c32,qasper,4834,712802304,23399069,0,0.0909090909090909,3.9465070529986406,18394846208,The previous state of the art for this task was the system proposed by BIBREF0.
+plus3_fast,e0c679d347f92c7080defcad260cdf8bdaa8f5377b60e03a,qmsum,16228,2392915968,75282461,0.1785714242091838,0.1463414599881024,8.915888654009905,21948156928,"The intensity of demand for services in the early implementer areas is not spread evenly across Wales because these areas were selected based on specific criteria, such as economic and cultural factors, and the demand varies depending on the local context and the type of provision available."
+plus3_fast,0efe9b8bd5ade04ff3030e3d944b21b0ac4aa9527e17bde6,musique,16257,2397192192,75460765,1.0,1.0,7.46416538800986,21927799296,1986
+plus3_fast,5cad3eee00e491fe1a877fdab30d596f0d192880ffdfbb11,passage_count,8690,1281392640,40812765,0.0,0.0,4.433492516007391,19569065984,"To determine the number of unique paragraphs, we need to compare each paragraph and identify duplicates.
+
+Here is the list of paragraphs with duplicates marked:
+
+- **Paragraph "
+plus3_fast,91c198d5820bfba5caf396532a0b30a531e9d09a7a9005a4,multifieldqa_en,9376,1382547456,44025821,0.33333333333333326,0.3,4.571269905980444,19774341632,Molecular ultracold plasmas formed from Rydberg gases.
+plus3_fast,d485afe6e98d03460b94014d77c3083884f58f19e5be4c70,multi_news,4669,688472064,22664541,0.14505494005612868,0.13983050347682077,12.774963006973849,18360736256,"**Summary of News on ""Detroit"" (2017)**
+
+Kathryn Bigelow’s film *Detroit* (2017) is a visceral and controversial portrayal of the 1967 Algiers Motel Incident, a real-life event in which three Black men were killed during a police raid in Detroit during the height of racial tensions. The film, written by Mark Boal, is set against the backdrop of the Detroit riots of 1967, which resulted in 43 deaths, nearly 1,200 injuries, and 7,200 arrests. The riots were sparked by a police raid on an after-hours club, which led to widespread unrest and violence.
+
+The Algiers Motel Incident itself remains shrouded in mystery, with conflicting accounts and no definitive resolution. The film dramatizes the events, depicting a tense confrontation between police and civilians, including a group of Black men and two white visitors. The police, led by the volatile and racist officer Philip Krauss (played by Will Poulter), open fire, killing one of the men and escalating the violence. The film highlights the systemic racism and brutality faced by Black communities, drawing parallels to ongoing issues in American society, including police misconduct and racial inequality.
+
+While the film is praised for its immersive and realistic depiction of the events, it has also been criticized for its lack of character development and for not fully resolving the historical ambiguity. Some viewers argue that the film’s focus on the brutality of the police and the lack of redemption for the perpetrators makes it emotionally overwhelming and difficult to engage with. Others appreciate its unflinching portrayal of a dark chapter in American history.
+
+*Detroit* is not a traditional narrative film but rather a documentary-style recreation of a real event, blending factual accounts with artistic license. It includes real-life figures such as Melvin Dismukes, a security guard who was present during the incident, and Larry Reed, a singer who was part of the group at the motel. The film also incorporates historical context, such as the Great Migration and the racial dynamics of Detroit in the 1960s, to underscore the broader social issues at play.
+
+The film received an R rating for its graphic violence and strong language, and it was met with mixed reviews from critics. Some praised its bold and necessary depiction of racial injustice, while others found it lacking in nuance and emotional depth. Despite its controversies, *Detroit* remains a significant and thought-provoking film that continues to spark"
+plus3_fast,d90774766148b54ce28f127ce14b124bce7380910c1dce36,qmsum,8202,1209434112,38610653,0.16438355743291433,0.1686746940571928,4.076493204993312,19394812416,"The User Interface expressed confusion about the icon design on the buttons, stating that it was not very clear what the function of the icons was."
+plus3_fast,7d40e1fda479442b3036ee0eac74bfc78fb55f2078e861c1,passage_retrieval_en,12606,1858830336,58852445,1.0,1.0,8.993025030998979,20800438272,Paragraph 14
+plus3_fast,df3e5609c90d005be658424c07eb26e84a9eda20ca24742d,vcsum,9167,1351729152,43139421,0.13559321696702745,0.12017167108990776,9.709911500001908,19696583168,"**会议总结：**
+
+本次会议围绕“开源雨林计划”展开，旨在推动开源技术的广泛应用与贡献，构建健康、可持续的开源生态系统。会议通过圆桌论坛的形式，邀请了多位在开源领域具有影响力的专家和代表，深入探讨了开源的定义、实践、合规、创新及未来发展方向。
+
+会议中，嘉宾们就“什么是真正的开源”展开了讨论，强调开源不仅是技术层面的协作，更是一种理念和文化。开源应遵循一定的法律规范，如 OSI 授权协议，同时也要注重合规性与安全性。此外，开源不仅是“使用”，更应鼓励“贡献”，推动技术的持续创新与迭代。
+
+会议还指出，当前国内企业在开源应用方面仍存在一定的认知偏差和合规风险，部分企业对开源的理解停留在“降低成本”层面，缺乏对开源生态的深度参与。为此，会议呼吁加强开源教育，提升企业与个人对开源的正确认知，并推动开源社区的建设与完善，以促进开源技术的健康发展。
+
+最后，会议强调，开源不仅是技术发展的趋势，更是推动产业协同与创新的重要力量。未来，开源雨林计划将继续发挥桥梁作用，助力更多企业与开发者参与开源生态，共同推动中国软件产业的高质量发展。"
+plus3_fast,048e82b64b5651b74d452db7151c2110a718128dfd12a774,2wikimqa,7716,1137770496,36508189,0,0,3.597625180002069,19267282944,1275
+plus3_fast,ac92ae6728bdfb340f9270a188da65795eec3273550ca498,musique,15922,2347794432,73936669,1.0,1.0,7.327988410994294,21867878912,Association for Computing Machinery
+plus3_fast,35702fb495ed7d8c2e9e8316e0e456a50378a632f98ada4b,gov_report,14761,2176598016,68541981,0.34324942312500983,0.37007873516375783,15.843079657992348,21470433280,"**Summary:**
+
+The U.S. Department of Housing and Urban Development (HUD) plays a central role in addressing lead paint hazards in federally-assisted housing, working alongside the Environmental Protection Agency (EPA) and the Centers for Disease Control and Prevention (CDC). HUD is responsible for implementing key regulations, including the Lead Safe Housing Rule and the Lead Disclosure Rule, which require property owners and landlords to disclose lead hazards and take corrective actions when children are exposed. The CDC sets the blood lead reference value, which HUD has aligned with in recent years, lowering the threshold for intervention from 20 to 5 micrograms per deciliter.
+
+HUD also administers lead hazard control grant programs, which have been instrumental in reducing lead exposure in housing. These programs require matching funds from state and local jurisdictions and prioritize areas with high lead paint hazards. However, the report highlights several areas for improvement, including the need for better documentation of grant award processes, more comprehensive performance measures, and a formal evaluation of HUD’s lead regulations.
+
+The report also identifies challenges in HUD’s compliance monitoring of public housing agencies (PHAs), including reliance on self-certifications and limited data on housing conditions. Additionally, HUD’s current inspection standards for voucher units are less stringent than those for public housing, potentially leaving more children in voucher-assisted housing at risk.
+
+To enhance its efforts, HUD is encouraged to adopt more rigorous inspection standards, improve transparency in grant award decisions, and develop a plan to evaluate the effectiveness of its lead-related policies. The report concludes with nine recommendations aimed at strengthening HUD’s lead safety programs and ensuring better protection for children in low-income housing."
+plus3_fast,74d14da2e6248fcd21fad3749d8ad5235d60eb277411ee0d,lsht,11228,1655635968,52534429,0.0,0.0,18.89233800598595,20374892032,"新闻内容：  
+（时政）以科学发展观为统领推进青少年工作――中国青少年发展论坛与会专家围绕改革开放３０年青年与青年工作发展热烈讨论  
+类别：**时政**"
+plus3_fast,caf4ee2315e7782e651f443c2b635e258cb5c7aea3ede55c,lcc,5186,764706816,24863069,0.0,0.0,3.1775388029927853,18496557568,"Here is the continuation of the code for the `GenForm` class, including the `grdResultGrid` and the rest of the form setup:
+
+```java
+		// Grid Controls
+		RuntimeAnchoring anchoringHelper9 = new RuntimeAnchoring(designSize, runtimeSize, 1"
+plus3_fast,5ea18c5a205ada5371ab2ee14b3c8e83cc57f5d2db742e30,repobench-p,7466,1100906496,35340125,0.09,0.12,32.42473662300108,19162670592,"To help you complete the code, I need to understand what the code is doing and what the missing parts are. Based on the code you've provided, it looks like you're working on a **chat application** called **PesterChum**, which is likely a **Qt-based** application using **PyQt5"
+plus3_fast,572885ea30b492ff74a095593e06280ec217de9a598d26bd,multifieldqa_zh,4593,677265408,22269149,1.0,1.0,2.580489102005231,18323739648,10.8%
+plus3_fast,9724776e8c8210a47eae48302b73a9e2603c238d417a63f2,musique,16136,2379350016,74947229,1.0,1.0,7.974870782996732,21919932416,1964
+plus3_fast,ad753e5807afddae5d0a133de86b5224cb074edfcc9477bf,multifieldqa_en,14861,2191343616,68913117,0.7142857142857143,0.7142857142857143,7.016305717002979,21543869440,"Anemia, bruising, nosebleeds, bleeding of the gums, and heavy menstrual bleeding."
+plus3_fast,e207f0cd648c4dd4516b519a490faacd3dae921aac636340,samsum,14053,2072199168,65478493,0.2926829221891732,0.38095237636054424,12.059487932001502,21276925440,"Leah shares a discount coupon with Kristi and asks her to include her ID code ""Direndia45"" as a favor. In return, Leah will get accumulated money for future shopping."
+plus3_fast,b327931725816462e83d93331c85a4d4ae3cbe0c0e63e5a3,passage_retrieval_zh,4620,681246720,22430237,1.0,1.0,4.381656503999693,18353637888,答案是：段落2
+plus3_fast,0e285d4f4c44a19ddcf2545c71b7e51ac2219b8d941a64e0,multi_news,7174,1057849344,34019485,0.17575757155757588,0.14723925957450423,13.860260952002136,19071104000,"**Summary of News: Operation Protective Edge and the Gaza Conflict (July 31, 2014)**
+
+As of July 31, 2014, Israel's military operation in the Gaza Strip, known as Operation Protective Edge, had entered its 24th day. The Israeli government, led by Prime Minister Benjamin Netanyahu, continued its offensive with a focus on destroying Hamas' tunnel network along the Gaza-Israel border. Despite ongoing international efforts to broker a ceasefire, including a proposed 72-hour humanitarian truce beginning on Friday, Israel remained committed to its military mission, stating it would proceed ""with or without a cease-fire.""
+
+The operation, which began on July 8, had resulted in significant casualties. According to Palestinian health officials, over 1,442 Palestinians had been killed, including 315 children and 166 women, and more than 8,295 had been wounded. Israeli casualties included 56 soldiers and three civilians. The conflict had also caused widespread destruction, with the Gaza Housing Ministry estimating damage at $4 billion and over 5,238 buildings completely destroyed.
+
+International reactions were mixed. Palestinian President Mahmoud Abbas declared Gaza a ""humanitarian disaster area"" and accused Israel of committing war crimes. The UN's top human rights official, Navi Pillay, condemned both sides for violating international humanitarian law by launching rockets and mortar fire from densely populated areas. The UN also criticized Israel for shelling a U.N. school in Jabaliya, which killed at least 17 Palestinians, and for shelling another U.N. school in Beit Lahiya, which wounded 15 people.
+
+The U.S. Department of State, led by Secretary of State John Kerry, called for a ""lull of opportunity"" to reach a durable ceasefire, while the White House expressed concern over the civilian casualties and the safety of displaced Palestinians in U.N. shelters. The U.S. also agreed to provide Israel with additional ammunition, including 120mm mortar rounds and 40mm grenade launcher ammunition, from a stockpile in Israel.
+
+Hamas, in response to the ongoing violence, agreed to a 72-hour ceasefire beginning on Friday, provided that Israel abides by the terms. However, Israeli officials, including Defense Minister Moshe Yaalon, emphasized that the military would not withdraw from the Gaza border and would continue its operations to neutralize Hamas' threat.
+
+Meanwhile, tensions in Egypt and the broader region continued, with"
+plus3_fast,1557ed14965abff444449a5577d63f6a869a3bb1cad1a58c,passage_count,12782,1884782592,59500445,0.0,0.0,6.399757697989116,20868232704,"To determine the number of unique paragraphs, we need to identify which paragraphs are duplicates of each other.
+
+After analyzing all the paragraphs, the following duplicates were found:
+
+"
+plus3_fast,e9b5249c001ca9eab599bc3ddfd315d790726d9c147ce018,trec,10647,1569964032,49727645,0.0,0.0,4.245055203005904,20182846464,"The type of the question **""What is leukemia?""** is:
+
+**Type: Definition of something**"
+plus3_fast,0040aff29f9f6ccd4819e0793a5a66b9d75d882f56fae40c,lcc,8484,1251016704,39976925,0.0,0.0,4.129985222010873,19502144000,"Here's the continuation of the `collect` method in the `SoSReport` class:
+
+```python
+        for plugname, plug in self.loaded_plugins:
+            try:
+                plugruncount += 1
+                self.ui_log.info(_("" Running plugin: %s"") % plugname)
+                plug.collect"
+plus3_fast,7cd98589d3258d7092dca6d3e6d28e56f7a10f2fe06810c4,triviaqa,13065,1926512640,60956573,0.8,0.8,34.698207666006056,20936632832,Martin Austin Ruane
+plus3_fast,73be471dc4df4d6206ae83c1cabfd03639f0a8ea024e18a6,lsht,11791,1738653696,55099805,0.0,0.0,14.167995720999897,20567187968,"根据你提供的新闻内容，以下是每条新闻的分类结果：
+
+---
+
+**新闻内容：**  
+（文娱热线）中国第一部“短信小说”被买断  
+**类别：** 文学、艺术  
+
+---
+
+**新闻内容：**  
+中国反对任何国家为台湾当局提供鼓吹“台独"
+plus3_fast,cf16ba255ad4b7b0fdae56093ac7d5fb58487dc24f2659e2,hotpotqa,13497,1990213632,62863581,1.0,1.0,6.199817398985033,21048625152,India
+plus3_fast,b1034d8bbeeba5f9001f48311c182d2a20782462f0c2ed65,2wikimqa,5615,827965440,26970781,0,0,2.756688283989206,18636640768,Ottensen
+plus3_fast,ddfed65e5495d0257b22a9537993c3453d8590cc94b8e0d6,multifieldqa_en,8299,1223737344,39181469,0.0909090909090909,0.08695652173913042,3.7299759640009142,19429900288,14520
+plus3_fast,56a700676625c22e773b7f7631ef99982ba56e2cb64b2586,qmsum,5936,875298816,28383069,0.21374045302954384,0.2749999950945313,4.571541277007782,18718712832,"The meeting covered several key topics: the Industrial Designer presented the technical aspects of a remote control, including its components and design considerations, while the Marketing team discussed market research and user preferences. The group debated features like teletext, speech recognition, and the importance of design and usability. They also discussed budget constraints and decided to focus on essential functions like power, volume, and channel control. The meeting concluded with plans to finalize the design in the next phase and a lunch break."
+plus3_fast,b20e2c92fd64fead714dda54300a45b181166af517391530,repobench-p,7648,1127743488,36185181,0.0,0.0,16.10164006400737,19228810240,"Here's the continuation of the `ClientMaster` class, based on the context and structure of the existing code:
+
+```java
+	private final FringeLayer fringeLayer;
+
+	public ClientMaster(String entityBasePath, ResourceLoader res, FringeLayer fringeLayer) {
+		super(entityBasePath);
+		this.res = res"
+plus3_fast,274323138561357bf8a1fbd2e63863add766d5587fbe69dc,qmsum,10867,1602404352,50778973,0.26666666192355565,0.23376622895597918,5.327468364004744,20249492992,"The group thought of the locator when presenting the functional requirements because they wanted to address the issue of losing the remote control, ensuring users could easily find it by triggering a beep."

@@ -1,0 +1,98 @@
+[
+  {
+    "arm": "plus3_15",
+    "article": 0,
+    "raw": 603979776,
+    "deflate": 19675471,
+    "plain": 22187919,
+    "zstd": 19847375
+  },
+  {
+    "arm": "pluspq_130",
+    "article": 0,
+    "raw": 603979776,
+    "deflate": 10800335,
+    "plain": 11714447,
+    "zstd": 10943823
+  },
+  {
+    "arm": "rd13",
+    "article": 0,
+    "raw": 603979776,
+    "deflate": 8872235,
+    "plain": 9678187,
+    "zstd": 8992875
+  },
+  {
+    "arm": "plus3_15",
+    "article": 1,
+    "raw": 717225984,
+    "deflate": 23036879,
+    "plain": 25933071,
+    "zstd": 23259343
+  },
+  {
+    "arm": "pluspq_130",
+    "article": 1,
+    "raw": 717225984,
+    "deflate": 12534351,
+    "plain": 13612303,
+    "zstd": 12712847
+  },
+  {
+    "arm": "rd13",
+    "article": 1,
+    "raw": 717225984,
+    "deflate": 10195771,
+    "plain": 11127227,
+    "zstd": 10358907
+  },
+  {
+    "arm": "plus3_15",
+    "article": 2,
+    "raw": 830472192,
+    "deflate": 26461711,
+    "plain": 29721039,
+    "zstd": 26719695
+  },
+  {
+    "arm": "pluspq_130",
+    "article": 2,
+    "raw": 830472192,
+    "deflate": 14312591,
+    "plain": 15509775,
+    "zstd": 14506959
+  },
+  {
+    "arm": "rd13",
+    "article": 2,
+    "raw": 830472192,
+    "deflate": 11587375,
+    "plain": 12620463,
+    "zstd": 11801391
+  },
+  {
+    "arm": "plus3_15",
+    "article": 3,
+    "raw": 943718400,
+    "deflate": 29868239,
+    "plain": 33487951,
+    "zstd": 30168527
+  },
+  {
+    "arm": "pluspq_130",
+    "article": 3,
+    "raw": 943718400,
+    "deflate": 16052623,
+    "plain": 17407887,
+    "zstd": 16261391
+  },
+  {
+    "arm": "rd13",
+    "article": 3,
+    "raw": 943718400,
+    "deflate": 13000303,
+    "plain": 14189679,
+    "zstd": 13264367
+  }
+]

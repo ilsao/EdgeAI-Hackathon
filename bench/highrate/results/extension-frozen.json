@@ -1,0 +1,8 @@
+{
+  "stage": "holdout",
+  "manifest": "confirm-set.json",
+  "arms": [
+    "pluspq_130",
+    "pluspq_115"
+  ]
+}

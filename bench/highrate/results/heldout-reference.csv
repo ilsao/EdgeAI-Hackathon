@@ -1,0 +1,425 @@
+id,task,reference_score,bf16_prediction
+8b1cd2b27adebb1eaba4fc87c682c5e7f8d15ae4a27135c1,dureader,0.30303029906336093,"在 Excel 中计算方差的公式是 `=VAR(range)`，其中 `range` 是你要计算方差的数据范围。例如，如果你的数据在 A5 到 A10 的单元格中，那么公式就是 `=VAR(A5:A10)`。
+
+此外，如果你需要计算均方差（即标准差），可以使用公式 `=STDEV(range)`。例如，同样使用 A5 到 A10 的数据，公式就是 `=STDEV(A5:A10)`。
+
+另外，均方差也可以通过方差的平方根来计算，即 `=SQRT(V"
+1ebf280f607e6a5b65e277b3c2960537006c9860b5325957,gov_report,0.35294117147827764,"**Summary of the Report on the Black Lung Disability Trust Fund**
+
+The report provides an in-depth overview of the federal Black Lung Disability Trust Fund (BLDTF), which finances benefits for coal miners and their survivors affected by coal workers' pneumoconiosis (CWP), commonly known as black lung disease. The trust fund is primarily funded by an excise tax on domestically produced coal, with the tax rates having been reduced significantly since 2019. These lower rates, combined with declining coal production and recent increases in CWP cases, have placed financial strain on the trust fund, which has had to borrow from the general fund of the Treasury to meet its obligations.
+
+The Black Lung Disability Trust Fund was established in 1977 to ensure that miners and their families receive benefits when responsible mine operators are unable or unwilling to pay. The program includes two parts: Part B, which provides benefits to miners and survivors who were affected before 1974, and Part C, which covers claims filed after 1973. Part C benefits are primarily funded by the trust fund, with the excise tax being the main revenue source.
+
+The report outlines the history of the excise tax, which has seen fluctuations in rates over the years. The current tax rates, effective since 2019, are significantly lower than previous rates, contributing to the trust fund's financial challenges. The trust fund has accumulated substantial debt, with projections indicating that without policy changes, the debt could reach $15.4 billion by 2050.
+
+The report also discusses the medical and social impact of CWP, noting that it is a progressive and often fatal lung disease caused by long-term exposure to coal dust. Despite advances in safety measures, CWP remains prevalent, particularly in the Appalachian region, with recent clusters of advanced cases reported.
+
+The report evaluates various policy options to improve the fiscal outlook of the trust fund, including increasing excise tax rates, forgiving debt or interest, reducing benefits, or shifting funding from the general fund. It also highlights the importance of ensuring that responsible mine operators, even those in bankruptcy, pay their obligations to the trust fund.
+
+In conclusion, the report underscores the need for legislative action to address the financial sustainability of the Black Lung Disability Trust Fund, ensuring continued support for miners and their families affected by black lung disease."
+ac42a5a54b029a05be6e6e13d9001a81761d7b40ad1edfe2,multifieldqa_en,0.5106382978723405,"The study concluded that fruit consumption may provide a protective effect against mercury exposure in Amazonian riparians, suggesting that prevention strategies should aim to maintain fish consumption while reducing mercury exposure in fish-eating communities."
+8e994637773ecb1aa1a46681e23f58b9b6e946d95aa0e329,lcc,0.0,"Here is the continuation of the code for the `TestRsyncPgdata` class:
+
+```python
+            'rsync', 'src', 'dst'
+            ],
+            shell=False, env=None,
+            stdout=PIPE, stderr=PIPE, stdin=PIPE,
+            preexec_fn=mock.ANY, close"
+826474c90684b1813df9324f779959a5e060d1cfc893a85f,hotpotqa,1.0,Elvis' Christmas Album
+62d78140a76d693deef36443f368bbe3743c757f1f29c764,triviaqa,1.0,M61
+28fb89a2dcd0cd0162bd82e8e56dc2a3c41dec9f238193e5,vcsum,0.19433198043501784,"**会议总结：**
+
+本次会议围绕“乡村振兴与可持续发展教育”主题，展开了深入的探讨与交流。会议内容主要涵盖以下几个方面：
+
+1. **乡村振兴与集体经济的实践探索**  
+   讲者1分享了在重庆等地的乡村振兴案例，强调通过“三变改革”（资源变资产、资金变股金、农民变股东）激活农村沉睡资源，推动集体经济与市场主体合作，促进贫困户参与发展。通过政府投入、产业培训、技术帮扶等方式，实现贫困群体的可持续发展。同时，强调了在改革过程中需注重村民参与、资源定价、治理能力提升等关键环节。
+
+2. **可持续发展教育与劳动教育的融合**  
+   讲者4介绍了青龙地区在生态文明教育、可持续发展教育与劳动教育之间的融合实践。通过将可持续发展目标融入课程体系，借助劳动教育作为载体，推动教育理念在乡村落地。同时，青龙已与多所学校合作，推动可持续发展理念的普及，并计划开展相关培训，进一步深化教育实践。
+
+3. **农村教育与成人教育的结合**  
+   讲者5分享了在乡村开展的公共文化活动，如广场舞、合唱团、农技培训等，强调通过非正式教育形式促进农村成人学习与社区互助。他指出，农村教育不应局限于学校，而应融入日常生活，通过社区活动提升村民素质、改善家庭关系、促进乡村发展。
+
+4. **职业教育与乡村振兴的结合**  
+   讲者3与讲者5等讨论了职业教育在乡村振兴中的作用，强调应将职业教育与农村成人教育、乡土教育相结合，推动农村人才的培养与返乡创业。同时，提出应探索更灵活的教育模式，如社区学习中心、非正规教育等，以适应农村实际需求。
+
+5. **教育与社区治理的协同发展**  
+   会议还探讨了教育在社区治理中的作用，如通过公共文化活动增强村民凝聚力，促进留守老人与儿童的互动与关怀。同时，强调教育应与乡村治理、产业发展、生态保护等多方面结合，形成共建、共治、共享的乡村发展模式。
+
+6. **标准制定与政策支持**  
+   讲者7提出，应推动乡村振兴相关标准的制定，包括教育、产业、生态等方面，以促进经验推广与政策落地。同时，高校与研究机构应积极参与乡村振兴战略，加强理论研究与实践探索。
+
+**总结：**  
+本次会议"
+8317d375904e2fcba00401b32177f783d5f8d348a1ef503f,narrativeqa,0,Artists laughing at his work and his name being a term of contempt in the studios.
+b5d648e16670882aecaf0e5bfcf338ac1f1fa70a0639719e,passage_retrieval_en,1.0,Paragraph 28
+7316a1d49a4003dcf9bf74c4554707872dbb0ceab70f6e4c,passage_retrieval_zh,1.0,段落9
+960c867d6719e64b9122425a82fded0e8880b792947c9407,multi_news,0.21904761412426316,"**Summary of News Passages**
+
+Recent scientific research has challenged long-standing popular perceptions of how dinosaurs, particularly the Tyrannosaurus rex, sounded. For decades, movies like *Jurassic Park* and *King Kong* have depicted dinosaurs roaring with deep, fearsome voices, but new studies suggest that these ancient creatures may have sounded more like birds—specifically, with low, closed-mouth vocalizations similar to those of doves, ostriches, and other large-bodied birds.
+
+The research, published in the journal *Evolution*, analyzed the vocal behaviors of modern birds and crocodiles, which are considered close relatives of dinosaurs. Scientists found that closed-mouth vocalizations—sounds produced without opening the beak—are more common in larger birds, such as ostriches and cassowaries. These sounds are typically low in pitch and are used in mating displays or territorial defense. The study suggests that dinosaurs, especially those with large body sizes, may have used similar vocalizations, which could have included coos, murmurs, or throaty whooshes rather than the dramatic roars often depicted in films.
+
+The research team, including experts from universities in Texas, Arizona, Utah, and Canada, used a statistical approach to analyze the distribution of closed-mouth vocalizations among birds and other archosaurs. They found that this vocal behavior evolved independently at least 16 times in different lineages, indicating that it was not a trait inherited from a common ancestor but rather a behavior that emerged in response to specific ecological or behavioral needs.
+
+Interestingly, the study also highlights the limitations of reconstructing dinosaur sounds. Unlike bones, vocal organs made of soft tissue do not fossilize, making it difficult to determine the exact sounds dinosaurs made. However, by studying the vocal behaviors of modern birds, scientists can make educated guesses about how dinosaurs might have sounded.
+
+In addition to the scientific findings, the article also touches on the creative process behind the iconic dinosaur sounds in *Jurassic Park*. Sound designer Gary Rydstrom used a variety of animal sounds—such as those from geese, horses, and tortoises—to create the sounds of the dinosaurs. For example, the T. rex roar was based on a baby elephant’s cry, while the velociraptors’ sounds were inspired by tortoises mating and geese hissing.
+
+Overall, the research not only reshapes our understanding of dinosaur vocalizations but also underscores the importance of studying modern birds to gain insights into the behavior and communication of their ancient relatives. While the exact sounds of dinosaurs may remain"
+8e6583b38d624cfe487c0bb7445e9d35cca888a11f28ee4f,gov_report,0.320720715742943,"**Summary of the NASA Commercial Crew Program Report**
+
+NASA’s Commercial Crew Program, initiated in 2010, aims to develop and certify crew transportation systems to ensure continued U.S. access to the International Space Station (ISS) following the retirement of the Space Shuttle. The program has evolved through multiple phases, beginning with Space Act Agreements that offered flexibility to commercial partners like Boeing and SpaceX, and transitioning to Federal Acquisition Regulation (FAR)-based contracts for greater procurement control. These contracts include three main line items: design and development, service missions, and special studies. As of April 2018, NASA had invested over $4.2 billion in Boeing and $2.6 billion in SpaceX, with both companies facing significant schedule delays.
+
+Boeing’s CST-100 Starliner and SpaceX’s Dragon 2 are the two spacecraft under development. Both have encountered technical challenges, including issues with abort systems, parachute deployment, and launch vehicle reliability. NASA has implemented a certification process that includes design reviews, flight tests, and a final certification milestone, which must be met before crewed missions can begin. However, the program has experienced repeated delays, with Boeing and SpaceX projecting certification milestones as late as early 2019, despite NASA’s schedule risk analysis suggesting even later completion dates.
+
+The report highlights NASA’s lack of transparency with Congress regarding the potential for further delays, which could create a gap in U.S. access to the ISS beyond 2019. While NASA has taken steps to secure contingency seats on Russian Soyuz spacecraft, these measures may not be sufficient if delays persist. The report also raises concerns about the program’s safety certification process, particularly the inconsistent application of the ""loss of crew"" metric, which is used to assess risk. Different entities within NASA use varying models and assumptions, leading to confusion and a lack of clear risk tolerance.
+
+Additionally, the report identifies structural issues within NASA’s governance model, particularly the dual-hatted role of the Chief Safety and Mission Assurance Officer, who serves both as a program manager and an independent technical authority. This arrangement may compromise the independence of safety oversight and increase the risk of conflicts of interest.
+
+The report concludes with five recommendations to NASA, including improving transparency with Congress, developing a contingency plan for ISS access, documenting risk tolerance for the loss of crew metric, capturing lessons learned, and restructuring the safety technical authority to ensure independence. While NASA has partially concurred with some recommendations, the report emphasizes the need for continued oversight and reform to ensure the program’s"
+e48405471fa8e3af3ddf67e7e9deb109523dfab05dc9d659,qasper,0,yes
+00cee8bad9ec18d013af6d0e731f1bc7af22da0d06bf6d00,gov_report,0.3426443155193519,"**Summary of the Report**
+
+The report outlines the transition of the U.S. 911 emergency response system from its traditional form to the Next Generation 911 (NG911) system, which leverages IP-based technology to enhance emergency communications. NG911 offers improved capabilities such as multimedia support, enhanced call routing, and better data sharing with first responders. The transition, however, presents significant challenges for states and localities, including technical, operational, and financial hurdles.
+
+Currently, 911 services are managed by approximately 6,000 call centers nationwide, with responsibilities falling primarily to state and local authorities. While the federal government plays a supportive role through agencies like the National Highway Traffic Safety Administration (NHTSA), the Federal Communications Commission (FCC), and the Department of Homeland Security (DHS), there is no federal mandate for the transition to NG911. Instead, the process is gradual and varies by jurisdiction.
+
+Key challenges identified include insufficient funding, which strains state and local budgets as they must support both legacy and new systems during the transition. Additionally, the shift to IP-based systems introduces new technical and cybersecurity risks, as well as interoperability issues between different systems and service providers. Privacy and liability concerns also hinder the adoption of multimedia features in emergency calls.
+
+Federal agencies have taken steps to assist in the transition, including developing grant programs, issuing guidance on technology standards and cybersecurity, and supporting the creation of a National NG911 Roadmap. However, the National 911 Program, which coordinates these efforts, lacks clear goals and performance measures to assess its effectiveness. This limits the ability to evaluate progress and ensure that federal actions are aligned with the goal of a fully interconnected national NG911 system.
+
+The report recommends that the National 911 Program develop specific program goals and performance measures, clarify the roles and responsibilities of federal agencies involved in the NG911 Roadmap initiative, and create an implementation plan to support the roadmap’s objectives. These actions are essential to ensuring the successful and efficient transition to a modern, interconnected 911 system that enhances public safety and emergency response capabilities across the nation."
+b4edb673ab78ecd823ee1354849fa4d58d9d3366d7e54561,multi_news,0.2507288587030915,"**Summary of News on Malaysia Airlines Flight 370 Search**
+
+Malaysia Airlines Flight 370, which disappeared on March 8, 2014, with 239 people on board, remains one of the most mysterious aviation disasters in history. Despite extensive search efforts, the plane's wreckage and black box recorders have not been found. Recent developments in the search have brought new hope, but also caution, as investigators continue to sift through potential leads.
+
+A Chinese ship, the Haixun 01, reported detecting a signal on Saturday with a frequency of 37.5 kHz, the same as the standard frequency used by aircraft black box recorders. This signal was picked up again on Friday, but it was not recorded due to its abrupt termination. The signal was detected at coordinates 25 degrees south latitude and 101 degrees east longitude, approximately 1,640 kilometers west-northwest of Perth, Australia. While the signal is consistent with a black box pinger, there is currently no confirmation that it is linked to Flight 370.
+
+The Australian Maritime Safety Authority (AMSA) is coordinating a large-scale search operation involving up to 10 military planes, two civil aircraft, and 13 ships. The search area spans about 216,000 square kilometers, approximately 2,000 kilometers northwest of Perth. The Australian naval vessel Ocean Shield, equipped with a U.S. Navy towed pinger locator, is pursuing the signal, while the British Royal Navy vessel HMS Echo is also involved in the search.
+
+The signal detected by the Chinese ship is considered a ""fleeting acoustic event,"" not a continuous transmission. Experts note that such signals are difficult to confirm without further evidence. The signal's frequency is standard for black box recorders, but the short duration and lack of continuous transmission raise questions about its origin. The U.S. Navy's hydrophone, which is more advanced than the handheld device used by the Chinese ship, is being deployed to detect the signal more effectively.
+
+In addition to the acoustic signal, white objects were sighted near the search area, raising hopes that they could be related to the missing plane. However, previous sightings of debris have not been confirmed as coming from Flight 370. The search teams are also concerned that the batteries powering the black box pingers may be dying, as they are expected to last only 30 days underwater. With the 30th day"
+1c8cba99535ee9030c1551b8f5dcec4732d5bbcb75bbe271,passage_retrieval_zh,1.0,段落11
+8c37b868ddd737ad08a0ac7665a62f2770e4fbd718b3f1f0,multifieldqa_zh,1.0,1994年4月
+821b5076e7642f35d6db6b0af29ca2ff7694928b53b0dace,lcc,0.0,"Here's the continuation of the `L1bProductInspectorPlots.line()` method, completing the widget interaction and the plotting logic:
+
+```python
+                else:
+                    widget_x_options = sorted(valid_var_names)
+                    widget_x_value = x if x and x in widget_x_options else widget_x_options[0]
+"
+7e22d6a219c6aae8a246db689dd2479c7cf500bff9452115,trec,0.0,"The question you provided is:
+
+**""Who invented the slinky ?""**
+
+### Type of the Question:
+**Individual**
+
+---
+
+### Explanation:
+The question is asking for the **name of a person** (an individual) who invented the slinky. This fits the category **""Individual""**, as it is seeking"
+9a8063232ff3eaa5b36ef3cba810f8bdcb99f8b23620cd9c,qmsum,0.2804878000037181,"The meeting focused on discussing the conceptual design of a new remote control. Key topics included choosing between battery or solar power, material options like titanium or rubber, interface design with push buttons or LCD displays, and incorporating features like speech recognition. The team also considered trends in design, such as a ""fruit and vegetable"" aesthetic and spongy textures, and decided to explore both titanium and spongy options for the remote's shape and feel. They agreed to create prototypes using modeling clay and finalize decisions in the next meeting."
+12c0e9ecc66a1718c836090eb2bd15f1eefd072943eaa8ce,repobench-p,0.0,"Here is the continuation of the `urls.py` file, completing the URL configuration for the `dashboard` app:
+
+```python
+    url(r'^package/(?P<package_name>[\w\-\+]+)/add-ci-pipeline$', staff_member_required(AddPackageCIPipeline.as_view(), login_url=LOGIN"
+9ec79876f8a41112d98817f2adddc00e621f8890e7347a4b,passage_count,0.0,"To determine the number of unique paragraphs, we need to identify which paragraphs are duplicates of each other. After a careful review of the provided paragraphs, the following observations"
+ecab017b3641c8111921c51f510dea9932ed70bb0a083183,multifieldqa_zh,1.0,2.9%
+b39d599d6159eb68a8c2bb5c37ff808ba865983075f05926,triviaqa,0,prison
+7e74ad75b51dd675970fecb014631c801252981eb2a657d1,musique,0.6666666666666666,2010
+d5dde130982bcbe6f095c65d1d5a928669bc3a458df26cc6,lcc,0.0,"Here is the completed code for the `addslash` decorator, which adds a trailing slash to the request path if it is missing:
+
+```python
+def addslash(method):
+    """"""Use this decorator to add a missing trailing slash to the request path.
+    For example, a request to ``/foo`` would redirect"
+781060824875cb0343a110f5e6f83d46e638cbb89e2ad7c6,hotpotqa,0.5714285714285715,Veneto region
+b789904ef73ecece88a2895495f07dae7e62dca902ff81b5,passage_count,0.0,"To determine the number of unique paragraphs, we need to identify which paragraphs are duplicates of each other. After a careful review of the provided paragraphs, we can observe"
+7940c60a5ff2d81b62d118253577d1d891057ca45695e91a,2wikimqa,0,Fredrikstad
+7b0c8560f654ad36cf0deadd5729885dab625e82e869a390,vcsum,0.1523178774544977,"**会议总结：**
+
+本次会议围绕生物医药领域中的跨境交易、商务发展（BD）经验、战略定位及合作模式等核心议题展开，多位来自不同企业的高管分享了各自在跨境合作、创新药引进与出海、投资与BD协同、战略聚焦等方面的经验与思考。
+
+会议内容主要涵盖以下几个方面：
+
+1. **跨境交易与BD经验分享**  
+   多位讲者强调了在激烈的跨境交易竞争中，企业需具备强大的综合实力和临床开发能力。通过认真对待每一个客户和每一次会议，注重细节、准备充分，尤其是在远程视频会议中，通过PPT展示专业度，建立信任，从而提升合作成功率。同时，强调了“落地”是关键，即不仅要有合作意向，更要有将项目在中国成功推进、上市的能力。
+
+2. **BD与投资的关系**  
+   有企业指出，BD不仅是投资的一部分，更是实现公司战略的重要手段。投资可以作为BD的延伸，用于孵化高潜力项目，或为后续合作争取优先权。同时，投资应服务于公司整体战略，而非盲目扩张。
+
+3. **战略聚焦与专业化发展**  
+   多家企业强调了聚焦特定领域（如中枢神经、糖尿病、麻醉镇痛等）的重要性。通过明确战略方向，企业可以更高效地开展BD工作，提升专业能力，形成差异化竞争优势。例如，金星药业专注于中枢神经领域，通过内部研发与外部合作相结合，逐步构建起专业化的团队和产品管线。
+
+4. **初创企业与创新药企的挑战与机遇**  
+   部分讲者提到，当前国内初创企业（Biotag）在国际化过程中面临融资难、市场定位不清、缺乏专业团队等问题。建议这些企业明确自身定位，寻求与大型药企（MNC）的合作，借助其资源和经验，提升产品价值和市场竞争力。
+
+5. **欧洲市场与合作模式**  
+   欧洲市场具有高度分散、监管严格、融资环境相对不活跃等特点。欧洲企业往往倾向于通过并购或与区域合作伙伴合作，将产品推向全球市场。国内企业在与欧洲企业合作时，需具备较强的专业判断力和市场洞察力，帮助其进行产品定位和市场拓展。
+
+6. **合作中的沟通与信任**  
+   会议多次强调，合作不仅仅是交易，更是一个长期的、需要双方深度沟通和信任的过程。通过专业、细致的沟通，建立良好的口碑，"
+da004aec19dbd2eec46d0f15e30a2869628dd94ab06aea04,repobench-p,0.0,"Aqui está a conclusão do código que você solicitou, completando a definição da fixture `cfecancelamento`:
+
+```python
+    def _xml(self, *args, **kwargs):
+        self.erros.clear()
+        return super(CFeCancelamento, self)._xml(*args, **"
+a24cee35ff6ec6914bf94c1ef8b6cd4f9730a77d4caaa8b2,narrativeqa,0.25,An implied contract with the laws of Athens.
+4a4c7c55c7fb1952ff95cbf97499ae21eb93ff1c37e68458,samsum,0.4333333284722222,Martin won two cinema tickets by writing a short review on Facebook for a movie magazine. The film is a new Redford movie showing until the end of the week. Aggie is excited and says they'll find time to go.
+725a8672b9af114882cd69d4246bcc60da8068dbbfdbc91f,samsum,0.5714285667591837,Matt and Nick don't remember their internet connection details. Matt needs it for an application and will figure it out. Nick will let Matt know if he remembers.
+8d72c6709ee1da38a65cdfb4f9d90e7348fd8e356c0a8165,multifieldqa_en,0,C-295
+adfaef239253068f10640814010584910a652989d98072e1,multifieldqa_zh,0.33333333333333337,30万亩
+8050d14c49310d4a924b2e3379ee0e09899ccc6959dc6c66,multifieldqa_zh,0.90625,漳平市属亚热带季风气候，中部河谷地带为南亚热带气候，具有温热湿润、雨水充足、冬短无严寒、夏长无酷暑、垂直气候显著、干湿季节分明等特点。
+94ff9ba401641186e32bc38f8e5a3264cb0b79a8039cc546,lsht,0.0,"根据提供的新闻内容，可以将其分类如下：
+
+1. **社会、劳动**  
+   - 广东养老保险明年实现省内转移  
+   - 我国有25个省、自治区、直辖市建立了少数民族古籍机构  
+
+2. **文化、休闲娱乐**  
+   - 法国筹建移民"
+d66a8fd0eb920fd2fbfe419285c1757cfed715c85078bc8a,lsht,0.0,类别：环境、气候
+fe6ddc36d614820497e4a2681c0b27d7fb6a26100033dc77,passage_retrieval_en,1.0,The answer is: Paragraph 30
+e4725ed7b6df9933d5336f79d5c9d1d803a3e475831f1017,multifieldqa_en,0.31578947368421056,"Justice Kennedy argued that the Internet has caused far-reaching systemic and structural changes in the economy, making Quill now harm States to a degree far greater than could have been anticipated earlier."
+df4cedbee3564340b837ffbb2689b883b365cf921606dc3e,passage_count,0.0,"To determine the number of unique paragraphs, we need to identify which paragraphs are duplicates of each other. After a careful review of all the paragraphs, we can identify"
+bc6f6e35d7693929477458e35f64047609943757931cf783,passage_count,0.0,"To determine the number of unique paragraphs, we need to identify and remove any duplicates from the list of 36 paragraphs provided.
+
+### Step-by-step Analysis:
+
+"
+9a0e04df6b596d54ee680cc5ac509c30d0766f4ee9a570b1,vcsum,0.10526315344343394,"**会议总结：**
+
+本次会议围绕“粉丝经济”与“NFT”结合的主题展开，邀请了来自不同领域的五个项目方进行分享与讨论。会议内容主要分为以下几个部分：
+
+1. **项目介绍**  
+   五个项目方分别介绍了各自在粉丝经济领域的探索与实践：
+   - **ovo**：基于区块链的3D AR教育平台，结合知名IP与原创内容，推出盲盒拍卖、合成挖矿等功能，并采用双重版权验证机制。
+   - **extinga**：专注于ASMR内容的NFT平台，致力于打造疗愈型数字收藏品，与多位ASMR艺术家合作。
+   - **mallos**：音乐创作与粉丝互动的Web3.0平台，通过NFT实现音乐创作的民主化与粉丝参与。
+   - **mogenart**：高端3D数字藏品平台，结合知名IP与艺术家作品，利用AR技术提升收藏体验。
+   - **NBA Top Shot**：作为粉丝经济与NFT结合的典型案例，成功将体育IP转化为数字资产，带动大量圈外用户进入加密世界。
+
+2. **粉丝经济的演变与挑战**  
+   会议讨论了粉丝经济从传统中心化平台（如YouTube、TikTok）向Web3.0和NFT的转变。与会者指出，传统粉丝经济依赖广告和流量变现，而NFT为粉丝提供了更直接的参与方式，如收藏、互动、共创等。同时，也面临版权管理、法律合规、市场教育等挑战。
+
+3. **NFT在粉丝经济中的作用**  
+   与会者普遍认为，NFT为粉丝经济带来了新的可能性：
+   - **版权归属与价值确认**：NFT使创作者与粉丝之间的关系更加透明，粉丝不仅是消费者，也可以成为创作者的“合伙人”。
+   - **互动性与共创性**：NFT支持动态、可交互的数字资产，粉丝可以参与创作、再创作，甚至影响作品的后续发展。
+   - **全球化与去中心化**：NFT打破了地域限制，使粉丝经济能够更广泛地覆盖全球市场。
+
+4. **法律与市场挑战**  
+   会议提到，不同国家和地区对NFT和版权的法律框架存在差异，项目方需在合法合规的前提下进行市场拓展。同时，NFT市场也面临“劣币驱逐良币”的风险，需坚持精品路线，提升内容"
+4c7891d780eb3f45e8c4e5bf14fd9ed6c0bf898fb159b329,multifieldqa_en,0.1818181818181818,The SI unit of power is the watt.
+599409eeecf634d84a56ff6b47703f235f0f655a318e44b0,narrativeqa,0.39999999999999997,On Atlas' mountain in a cavern by a secret fountain.
+44c1e3d51ee56bb2e0496c09966a0d75766e517d44b59672,qmsum,0.2058823480968859,"The Industrial Designer recommended coming up with a fuzzy and cool name for the remote control, suggesting something like leopard print, to make it stand out and appeal to users."
+51b5e2f9d57addb32b37800c1aa25e067357779523a3f5cf,passage_retrieval_zh,0.0,段落27
+741f37778b75805b150988026cf24e53885d61d47a64bd05,multifieldqa_zh,0.4666666666666667,用无尘干布轻轻擦掉喷嘴板上过量的油墨。
+93e8810d0a734c54479486a4b3e62b5037a567e1798bb611,multi_news,0.2239185701687937,"**Summary of News:**
+
+In a tragic incident that sparked global outrage, Australian radio hosts Mel Greig and Michael Christian, known for their prank call to a London hospital where the Duchess of Cambridge, Kate Middleton, was receiving treatment, have publicly expressed deep remorse following the death of nurse Jacintha Saldanha. The prank call, in which the DJs impersonated Queen Elizabeth II and Prince Charles, was made on February 14, 2012, and led to Saldanha's apparent suicide. The call was initially intended as a harmless joke, but it had devastating consequences.
+
+Saldanha, a 46-year-old nurse at King Edward VII Hospital, was found dead in her London home on February 15, 2012. While the police have not confirmed the cause of death, they are treating it as unexplained and are awaiting the results of a postmortem examination. The hospital's chairman, Simon Glenarthur, condemned the prank call as ""truly appalling"" and called for the radio station to take responsibility for its actions.
+
+Greig and Christian, who are part of the Australian radio station 2Day FM, have since gone into hiding and have been undergoing counseling. They have spoken publicly for the first time, expressing their heartbreak and offering their deepest sympathies to Saldanha's family. They have apologized for their actions and have stated that they never intended to cause harm. Both have also admitted that they were unaware of the full implications of their prank call.
+
+The radio station, owned by Southern Cross Austereo, has taken several measures in response to the incident. It has suspended all prank calls, canceled the show hosted by Greig and Christian, and halted all advertising on 2Day FM. The company has also initiated a comprehensive review of its policies and procedures to prevent such incidents in the future. The CEO, Rhys Holleran, expressed deep regret for the tragedy and stated that the station would cooperate fully with any investigations.
+
+The incident has sparked a broader debate about the ethics of prank calls and the responsibilities of media outlets. The Australian Communications and Media Authority (ACMA) has not yet commented on the case, but it has indicated that it will engage with the station regarding the incident. The case has also raised concerns about the need for stricter regulations in the media industry.
+
+Saldanha's family has requested privacy and has directed questions to the police. They have expressed their deep sorrow over the loss of their loved one, who was"
+0675535ed1dda2d20a6a2d41fb4e8d2a6cacd6c6d953cafd,musique,1.0,Greek mythology
+81d43196cac0effe1645b207f826a30550efc3126c35371e,hotpotqa,1.0,100 metres
+9ef1c9e836fb3844fe16369a346088af89b8da29e24aab1f,2wikimqa,1.0,"Sir Paul Gore, 1st Baronet"
+a032ffad12a8da2b10fa70b628ddefdd6dc40c57c56eba04,trec,0.0,"The question you provided is:
+
+**""What is the capital of Persia?""**
+
+### Type of the Question:
+**City**
+
+---
+
+### Explanation:
+The question is asking for the **capital city** of a country (Persia), which is a **geopolitical entity**. The answer would be a **city"
+fe95b01ef6da0d7227679dff2cea623ca72453fb84011590,multi_news,0.24528301388394458,"**Summary of News on Government Shutdown Crisis**
+
+As the U.S. government approaches a potential shutdown, tensions between Congress and the White House have reached a critical point. The core issue revolves around the Affordable Care Act (Obamacare), with House Republicans pushing to delay its implementation and repeal its medical device tax, while Senate Democrats and President Barack Obama insist on preserving the law in its current form. The House passed a spending bill on Sunday that funds federal agencies through December 15, but includes provisions to delay the health law and repeal the medical device tax. However, Senate Democrats, led by Majority Leader Harry Reid, have vowed to block these changes, threatening to kill the House bill unless it is stripped of anti-Obamacare provisions.
+
+Reid has taken a firm stance, arguing that any compromise on a short-term funding bill would embolden Republicans to demand more concessions on long-term issues like the debt ceiling. He has also urged President Obama not to engage in negotiations on the debt ceiling or continuing resolution (CR), believing that such talks would be ineffective. Reid’s strategy is to force Speaker John Boehner to either pass a clean funding bill or risk a government shutdown, which he believes would be politically damaging to Republicans.
+
+The potential shutdown has significant economic implications, particularly for the Washington, D.C., region, which is home to the largest concentration of federal workers and contractors in the country. Local economists estimate that a shutdown could cost the region up to $200 million per day and impact over 700,000 jobs. Federal services such as Medicare, Social Security, and child-care subsidies would be affected, and federal agencies would face furloughs, leading to ripple effects on local businesses and communities. The shutdown could also disrupt critical services like air traffic control, clinical trials, and passport processing.
+
+While some essential services, such as mail delivery and Amtrak, would continue, many federal workers and contractors would be furloughed. Local governments in the D.C. area, including Maryland and Virginia, have set aside emergency funds to mitigate the financial impact of a shutdown. However, the economic and political fallout could be severe, with potential consequences for both the national and local economies.
+
+As the deadline approaches, the situation remains uncertain. A short-term funding bill may be passed to avoid a full shutdown, or a partial shutdown could occur, increasing pressure on both parties to reach a compromise. The outcome of this crisis will have lasting implications for the U.S. government and the American people."
+1f9f1148ab9f65a9a43ff2ca02dcfebfda9dcf59f9fdedb9,passage_retrieval_en,1.0,The answer is: Paragraph 8
+67d0e52d92fdafa500ab2a8121549881272965a4f04b416c,qmsum,0.19999999514693892,"The team considered grey or black as more appropriate colors for the remote control, as these colors are more universally accepted and fit better with the televisions and DVD players they plan to sell."
+37dfd65b9a8316b9569875b8bcfc5a8bd65e044a88b2e894,multifieldqa_en,0.4444444444444444,The paper aims to solve nonlinear system vibration problems by computing transient responses of nonlinear oscillators under arbitrary irregular excitations using a generalized pole-residue method based on Volterra series.
+683491d13d7e217dddecef6d6458f39706399068a80159b5,triviaqa,1.0,Buddy Holly
+d9e8583477ebf870fb0c379dc3a75b798a92e5ee882dd93d,gov_report,0.18829516066248417,"**Summary of the Report on Presidential Emergency Powers**
+
+The report provides a comprehensive overview of the legal and historical framework of presidential emergency powers in the United States. It traces the evolution of these powers from the early days of the Republic through the 20th century, highlighting the interplay between constitutional authority, statutory law, and the discretion of the executive branch.
+
+Originally, emergency powers were exercised at the President's discretion, often through proclamations. However, after World War I, Congress began delegating more specific emergency powers through statutes, which could be activated by a presidential proclamation declaring a national emergency. These standby authorities remained dormant until invoked, and Congress retained the power to modify, rescind, or render them dormant.
+
+The report notes that the exercise of emergency powers has long been a subject of debate among political theorists, including John Locke, who argued that the executive may exercise broad discretion in times of crisis to protect the public good. This philosophy influenced early American leaders, such as President Theodore Roosevelt, who championed a ""stewardship"" theory of the presidency, asserting that the President had a duty to act in the nation's interest even in the absence of explicit legal authority.
+
+The report also examines key historical cases, such as those of Abraham Lincoln, Woodrow Wilson, and Franklin D. Roosevelt, who expanded the scope of presidential emergency powers during times of war and economic crisis. These actions often faced legal and political scrutiny, but were generally accepted or later ratified by Congress.
+
+A major turning point came in 1976 with the passage of the National Emergencies Act, which established formal procedures for declaring and regulating national emergencies. The Act required the President to specify the powers being activated, mandated automatic termination after one year unless extended, and provided mechanisms for congressional oversight. It also returned many standby emergency powers to dormancy, necessitating new declarations to activate them.
+
+The report highlights the growing reliance on statutory law to define and limit emergency powers, as opposed to the more expansive discretion seen in earlier periods. It also notes that while the National Emergencies Act has been a cornerstone of emergency governance, it has not been significantly revised since its enactment, leaving room for further reform.
+
+The report concludes that the exercise of emergency powers remains a dynamic and contested area of presidential authority, shaped by both legal frameworks and the personal interpretation of the President. It underscores the importance of balancing executive discretion with legislative oversight to ensure accountability and prevent the abuse of emergency powers."
+c84d7df6e4889807a25b8fb80db29c8c3d419c09387ef9e1,trec,1.0,Type: Definition of something
+184929a3ff00c41a966da9d53444da794af70ce90d624205,2wikimqa,0.5,Trịnh Cương
+1bd0813f5c2f786a0e730c7cc3a72b6e2157e6704af5a4f3,repobench-p,0.0,"The code you've provided is part of a query expansion system for an IR (Information Retrieval) engine called **AlvisIR**. The class `AdvancedQueryNodeExpander` is responsible for expanding query nodes into more complex query structures, such as `AlvisIRAndQueryNode`, `AlvisIROr"
+616a17b42a836d0cbc6def391f1ad2c62a6951e8da18f14c,lcc,0.0,"Here's the continuation of the `PlaceNPC` method, completing the logic for spawning NPCs based on the parsed spawn file:
+
+```csharp
+            else if (smaxtime.Contains(""h""))
+                maxtime = TimeSpan.FromHours(dmaxtime);
+
+            // Walking range
+            int walkingrange = Utility.ToInt3"
+7040aea54d4f2c64eeeebd9b0989f56551279e5a2cd1f362,triviaqa,1.0,Hattie Jacques
+b9c425813bffb04d38b99178dde9427e640d80d667accfe5,dureader,0.24242423797979806,三上悠亚的无码作品是《ALL NUDE》。
+5188d3c87c6fead7f796c62c3f1bd13ea8576bab724ea06d,musique,0,"The country where Fuser and Alberto meet the indigenous couple traveling to look for work is Chile. Chile observes Daylight Saving Time, changing clocks forward by one hour"
+d9c3760a85583f2d8ac07e187469d43a384f9f67019b6507,dureader,0.3414634098245093,"QQ旋风下载速度慢或没有速度的问题，可以通过以下几个方法尝试解决：
+
+1. **使用会员账号**：  
+   - 搜索并使用网友分享的QQ旋风会员账号。通常这些账号可以提供更快的下载速度。  
+   - 登录会员账号后，开启极速下载功能（下载前勾选或在下载界面直接启动加速），以提升下载速度。
+
+2. **检查网络连接**：  
+   - 确认网络连接正常，排除网络问题导致的下载速度慢。  
+   - 如果网络不稳定，尝试重启路由器或切换网络环境。
+
+3. **"
+e8ba4badc3c5d30cc0942ede8df86a72257c492c07025dab,hotpotqa,0.6666666666666666,French forces
+2870c545dabc3da8055aef59cab7c7fe031694a7e7d30dbc,dureader,0.15584415321302078,"60Hz和75Hz的区别主要在于刷新率的高低。刷新率指的是显示器屏幕图像每秒刷新的次数，刷新率越高，图像的稳定性越好，画面越清晰。75Hz的刷新率比60Hz高，这意味着在75Hz下，屏幕图像每秒刷新的次数更多，画面更加流畅，减少了闪烁感。
+
+对于液晶显示器来说，通常默认的刷新率是60Hz，一般不可调。而CRT显示器则可以通过调整刷新率来减少闪烁，提高视觉舒适度。因此，75Hz的刷新率在某些情况下（如玩游戏或观看"
+e2e6ffa71314a016aeee4cee15994d739a0bb4951e7294ca,lsht,1.0,类别：体育
+46a3ac970586ded096807792994cd41a4df08059bde547a7,repobench-p,0.0,"To complete the `ChatTray` class, we need to implement the `IGui` interface and provide the necessary functionality for drawing the chat tray, handling events, and managing its layout and appearance.
+
+Here's the completed code for `ChatTray.java`:
+
+---
+
+### ✅ `src/main/java/mnm"
+4c352d84523e227d261645b0ceb0a513154e9c0cc2e68986,qmsum,0.2045454501265497,"The discussion about the functional design of the remote control focused on creating a user-friendly, original, and trendy product. The team decided to start with individual work on the functional design, focusing on the necessary functions of the remote control, and then come together for meetings to collaborate. The functional design would involve identifying the specific functions the remote control must perform, while the conceptual design would address how users will interact with the product. The team also emphasized the importance of balancing innovation with usability to ensure the product is accessible to new users."
+6f2a2f0c88cbee51e522d4b951d6ae54945531b12b30bd99,lsht,0.0,"根据提供的新闻内容，以下是新闻的分类结果：
+
+1. **印度农家爱攀比，青年偷渡竟为荣**  
+   **类别：对外关系、国际关系**
+
+2. **（财经·国际）综述：非洲移动通信市场竞争加剧**  
+   **类别：电子信息产业**
+
+3"
+b37b693a6fddf5d33590780ebe83bac0a9132031c3f473d4,samsum,0.19047618562862195,"Julia and Gail discuss their social media habits, admitting they enjoy sharing updates and spying on friends. They joke about Jessica's fake fitness posts and Julia's transparent social media behavior, which Gail says makes her seem like she has no real life."
+fb56d8983b841c1ea86292021609db4d422f0616a17159dd,triviaqa,0,Supercontinents
+0f9368e96dde1615381dc1be9aa0f8252cbbe613d80d90d1,qmsum,0.2499999952469137,"User Interface thought they should use more buttons than the current one when discussing the technical function design because they believed the current remote was engineering-centred and had the most functions, and they wanted to incorporate more features to meet the needs of the target audience, even though they later realized they had to reduce the number of buttons due to project requirements."
+14a2115039b3d9033f315a5d4af43f02ce48f3e5b8277e77,vcsum,0.1984732780592624,"**会议总结：**
+
+本次“后疫情时代让未来教育尽早发生”线上圆桌论坛，由哈尔滨市第三中学校长黄明伟主持，邀请了六位来自不同地区的校长，围绕“未来教育是否是当前教育的雏形”、“如何构建未来教育一体化格局”以及“技术赋能下的未来教育如何不跑偏”三大议题展开深入探讨。
+
+会议中，各位校长结合自身学校在疫情期间的线上教学实践，分享了对未来教育的思考与探索。他们普遍认为，疫情不仅推动了线上教育的普及，也加速了教育模式的转型，促使教育从传统课堂走向线上线下融合的混合式学习。未来教育应以学生为中心，打破学校围墙，构建家庭、学校与社会协同育人的新格局。
+
+在技术赋能方面，校长们强调，技术是教育的辅助工具，而非主导力量。技术的应用应服务于教育本质，即立德树人、促进学生全面发展。同时，技术的使用必须把握好方向，避免教育异化，确保教育公平与质量，防止技术过度介入导致教育“跑偏”。
+
+此外，会议还指出，未来教育应注重个性化、智能化、终身化的发展趋势，推动教育理念、教学方式、评价体系的全面变革。教育者应具备前瞻性思维，跳出教育看教育，关注社会、经济、科技的发展趋势，为培养适应未来社会的人才做好准备。
+
+总体而言，本次论坛为教育工作者提供了宝贵的思考与实践方向，也为后疫情时代教育的转型与创新注入了新的动力。未来教育的发展，需要教育者、家庭与社会的共同努力，共同探索更加开放、包容、多元的教育生态。"
+16db4ccc32ee8b04e3daee094ef5e8cfb985a4f0c2c999d5,musique,0,Deptford Creek
+0325e0e154a3263241e653db1ac552429e9b1cb07920ca2a,passage_retrieval_zh,1.0,段落18
+d98eeb4b7b84e6839f44ed065a9e872f0470d57e1e49ad90,vcsum,0.15503875521993885,"**会议总结：**
+
+本次会议围绕“国有企业数字化转型”这一主题，邀请了来自不同行业的五位专家，分别从企业实践、战略规划、组织变革、创新生态等多个角度，深入探讨了数字化转型的现状、挑战与应对策略。
+
+会议首先由广西东岩互联网研究中心主任王杰斌分享了烟草行业在数字化转型中的实践与挑战，指出当前转型过程中面临理念转变、组织结构优化、文化变革、价值链重构以及创新生态建设等多重障碍，并强调数字化转型不仅是技术问题，更是管理与组织变革的系统工程。
+
+随后，南方航空科技信息与流程管理部副总经理赵总介绍了南航在“十四五”规划中的数字化转型思路，提出信息化是基础，数字化是手段，智能化是目标，强调通过补齐信息化短板、构建支撑体系、推动业务创新，逐步实现从信息化向数字化、智能化的跨越。
+
+安徽合力集团董秘张梦汀则从企业战略与信息化战略的关系出发，强调信息化部门应从“后台服务”转向“业务核心”，推动数字化能力与企业战略深度融合，并分享了其所在企业在战略制定与实施中的实践经验。
+
+最后，北大光华理学院董晓英教授从对标世界一流企业的角度，提出数字化转型应超越传统对标模式，注重跨界融合与创新引领，强调通过学习国内外优秀企业的经验，推动国有企业在创新、管理、组织等方面实现跨越式发展。
+
+总体来看，本次会议内容丰富、观点鲜明，既有理论深度，又有实践案例，为国有企业在数字化转型过程中提供了宝贵的思路与借鉴。"
+5c835b4c358e5f2e8c577dbc38c4857599539968e593a322,musique,1.0,TML Entertainment
+f4aa62dcbb2bac20bc9ef1361ad811d6822f66df83f0930d,qasper,0.0909090909090909,Their performance on emotion detection achieved competitive or even state-of-the-art results for some emotion labels on existing evaluation datasets.
+e40d4b02326a848a9fca110c36522853da4888d73be44a49,trec,0.0,"The question you provided is:
+
+**""Who was the first governor of Alaska?""**
+
+### Type of the Question:
+**Individual**
+
+### Explanation:
+This question is asking for the **name of a person** (the first governor of Alaska), which falls under the category of **""Individual""**. The answer will be"
+d2d972f84c899de8af8b25953a9c19a1728ec30243ec890f,passage_retrieval_zh,1.0,段落2
+f7c52845824592155b90b879209bfaf82e6a8598c9cb9db0,qasper,0.20512820512820512,"The authors present evidence that the model can detect biases in data annotation and collection through error analysis, showing misclassifications linked to dataset biases."
+e7cf53f84107ea1aeedbca65bba9b70350df8c2b9d1a949d,lcc,0.0,"Here's the continuation of the `countTunersHdhr` method, completing the logic for handling HDHR tuners:
+
+```java
+        for (String device : devices) {
+            // Check if the device is already in the tuner list
+            Tuner existingTuner = null;
+            for ("
+887be3f3f2080532b3c0f1dc4d26be4f8a06030bf2e68a1a,hotpotqa,1.0,No
+054c54050c80c29f3bbf1adf5fba865a2468928d4e19a1fe,repobench-p,0.0,"It looks like you're trying to define an `enum` called `TransformationCategory` that represents different categories of image transformations, and you're listing some of the available transformations. However, the code you've provided is incomplete and has a syntax error at the end (`Next line of code:`).
+
+Here's a corrected and"
+655c0c4e465b47d7fd829d3a487705991f4c059cee3c9aed,2wikimqa,0,The Year Of The Rabbit
+d81973d8c9154fb49d94dad8fce08c940cb9697c531c9030,trec,0.0,"The question you provided is:
+
+**""When was Ulysses S. Grant born?""**
+
+### Type of Question:
+**Date**
+
+---
+
+### Explanation:
+This question is asking for a **specific date** in history — the birth date of Ulysses S. Grant, a former U.S. President and"
+ee44eee68c97708e5ddb2287e50730dd9429868742476a24,dureader,0.272727269949495,"回答：以下是一些自创唯美又好听的书名：
+
+1. 墙外花火  
+2. 学园外的纸月亮  
+3. 游方书生  
+4. 题名可为河塘月色  
+5. 误惹无情冷总裁  
+6. 首席总裁的亲亲宝贝  
+7. 恶魔总裁吻上瘾  
+8. 总裁的温柔乖乖妻  
+9. 总裁的蜜糖宝贝  
+10. 小丫头,逃不出总裁的手  
+11. 冷酷总裁的迷糊"
+aa553d37bf5e68ec9f38976761e2c37ea3495ef11650ce0d,gov_report,0.33648392704228475,"**Summary of the Report**
+
+This report provides an overview of the U.S. nonimmigrant visa (NIV) adjudication process, including the roles of various government agencies, the key terms and categories of NIVs, and trends in visa applications and refusals from fiscal years 2012 through 2017. The Department of State (State) is primarily responsible for adjudicating NIV applications, managing the consular officer corps, and overseeing the visa application process at more than 220 U.S. embassies and consulates worldwide. The process involves multiple steps, including background checks by U.S. Citizenship and Immigration Services (USCIS) for certain visa types, security reviews, and interviews conducted by consular officers.
+
+NIVs are categorized into seven groups, with the majority of applications falling under tourist and business visitor visas, followed by student and exchange visitor visas, and temporary worker visas. The validity period and number of entries vary depending on the specific visa and reciprocity arrangements with the applicant’s country of nationality. The report highlights that the number of NIV adjudications peaked in fiscal year 2016 at about 13.4 million and declined slightly in 2017. The annual cycle of NIV applications typically peaks in the summer months, driven largely by international students applying for the upcoming academic year.
+
+The report also discusses the reasons behind changes in visa adjudication trends, such as the extension of visa validity periods for Chinese nationals, which initially increased demand but later stabilized. The refusal rate for NIVs increased from about 14% in 2012 to 22% in 2016, with the majority of refusals due to applicants being deemed ineligible nonimmigrants or failing to provide adequate documentation. Security-related refusals were relatively rare, accounting for less than 0.05% of all refusals in 2017.
+
+In response to executive actions taken in 2017, including Executive Orders 13769 and 13780, and Presidential Proclamation 9645, the U.S. government implemented enhanced screening and vetting protocols for visa applicants. These measures included the development of uniform screening standards, increased information sharing with foreign governments, and the establishment of a National Vetting Center to improve the coordination of vetting efforts across federal agencies. The Supreme Court upheld the legality of these restrictions in June 2018"
+55461388a87dc6b664b478eaff5d992177be5a4c9a63fd2f,passage_retrieval_en,1.0,Paragraph 11
+e6c2131a666e8ed6d9b737d223bf5599da56e4818e773044,lsht,0.0,"新闻内容：
+我国高清数字电视时代拉开帷幕
+新华社北京4月25日电（记者廖翊）从今年5月1日开始，中央电视台将开播高清综合频道。这意味着我国高清数字电视时代的来临。
+　　记者了解到，央视高清综合频道可通过3种方式落地入户"
+ea4db579b5224fe0fa413ee436a5f4f56777dfa3e25d99d7,qasper,0.22222222222222224,To utilize BERT's contextualized representations effectively by providing a more complete input sequence consistent with its pre-training process.
+953817f5c3c305e2c6fad14cdbec07a036e2303d03e6c7cb,passage_count,0.0,"To determine the number of unique paragraphs, we need to compare each paragraph and identify duplicates. After a thorough comparison, the following paragraphs are duplicates:
+
+- Paragraph "
+05b71aaf6c3df6cb4f09047fc44a4a88139b9f7a6028b9de,samsum,0.33333332888888895,Biwott asked Chloe if she watched the series he mentioned. Chloe said she hasn't yet but plans to watch it over the weekend.
+7ddd206e2015d772d5047e1d4088446d7a8edecee87d5828,passage_retrieval_en,1.0,The answer is: Paragraph 18
+c8ddf1d2e1192893ee5bf9e0ffdeb6762a7a2f719d299c28,qasper,0.22222222222222224,three convolutional layers and two pooling layers

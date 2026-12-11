@@ -1,0 +1,18 @@
+{
+  "pluspq_130": {
+    "bytes": 38972265,
+    "encode_prefill_s": 6.477080959986779,
+    "peak_allocated": 22043662848,
+    "peak_reserved": 22483566592,
+    "total_s": 9.394319889994222,
+    "answer": " The answer should be in the format of a single word, no punctuation, no capitalization.\nOkay, let's see. I need to find a city mentioned in these records. Let me go through the data again.\n\nLooking at the first part, there are entries like Albany, Basel, Vigo, Dover, Oslo"
+  },
+  "pluspq_115": {
+    "bytes": 34735977,
+    "encode_prefill_s": 6.165427802989143,
+    "peak_allocated": 22043039232,
+    "peak_reserved": 22521315328,
+    "total_s": 8.611317028990015,
+    "answer": " The city name should be in English, and it should be one of the cities mentioned in the records. The answer should be in the format of a JSON object with a key \"city\" and the value being the city name. If there are multiple cities, return any one of them.\n{\"city\": \"Alb"
+  }
+}

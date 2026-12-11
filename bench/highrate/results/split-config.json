@@ -1,0 +1,10 @@
+{
+  "stage": "dev",
+  "arms": [
+    "split20",
+    "split24",
+    "split30",
+    "reverse20",
+    "pluspq_235"
+  ]
+}

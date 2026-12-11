@@ -1,0 +1,11 @@
+{
+  "stage": "holdout",
+  "manifest": "audit-set.json",
+  "arms": [
+    "plus3_15",
+    "pluspq_235",
+    "plus3_fast"
+  ],
+  "new": "pluspq_235",
+  "control": "plus3_15"
+}
