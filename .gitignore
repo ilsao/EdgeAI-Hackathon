@@ -15,3 +15,8 @@ venv/
 # Slurm job output
 slurm-*.out
 slurm-*.err
+
+# Local eval data and outputs
+data/raw/
+data/*.jsonl
+results/
