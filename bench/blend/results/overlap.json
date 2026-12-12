@@ -1,0 +1,7 @@
+{
+  "distinct_full_texts": 2150,
+  "no_matching_samples": 920,
+  "at_most_ten_percent_original": 1230,
+  "at_most_ten_percent_including_previous_extended": 1186,
+  "task_count": 11
+}

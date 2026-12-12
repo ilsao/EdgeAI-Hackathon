@@ -1,0 +1,30 @@
+{
+  "job": "1019902",
+  "plan_sha256": "412d4cc48ca3219f5c2350bb5db8d67cbec145a1a517fbcc52e9c04b38cd9dfc",
+  "rows_sha256": "cd904a82c4363dd5f9df9441c70ea4639212c510483a9287d05c0ce05721cb46",
+  "verified_prefixes": 128,
+  "repeated_task_headers": 0,
+  "full_questions_in_prefix": 10,
+  "qa_count": 20,
+  "qa_unique_questions": 20,
+  "longbench_overlap": {
+    "dev": {
+      "n": 240,
+      "identical_contexts": 0,
+      "identical_prefixes": 0
+    },
+    "validation": {
+      "n": 640,
+      "identical_contexts": 0,
+      "identical_prefixes": 0
+    }
+  },
+  "score_totals": {
+    "base": "3641/30",
+    "pred": "119"
+  },
+  "raw": 198424166400,
+  "size": 1134376896,
+  "performance": 98.04998626750893,
+  "ratio": 174.91908297822033
+}

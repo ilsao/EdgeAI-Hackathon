@@ -1,0 +1,32 @@
+{
+  "job": "1019854",
+  "sha256": {
+    "compress.py": "4260a38274646e18ac88ab0bb902d42163a1d86a4538429b60e1571029544210",
+    "assets.pt": "aa911808b0b4f6dcd5b063cf8128b92fd802c26681f5f57a668cae1ec440d33c"
+  },
+  "dev": {
+    "n": 240,
+    "performance": 100.45761698356591,
+    "ratio": 174.7698286832886,
+    "contest_eligible_locally": true,
+    "local_96": true,
+    "above_screenshot_ratio": true,
+    "shard_hashes_sha256": "c2aebdde3189fb735736a21f0e960fdf6025294685de550d528a5f9ea401291a"
+  },
+  "validation": {
+    "n": 640,
+    "performance": 95.49587291104773,
+    "ratio": 174.75393282591844,
+    "contest_eligible_locally": true,
+    "local_96": false,
+    "above_screenshot_ratio": true,
+    "shard_hashes_sha256": "9bc8e9f122edab71116c66e5de6e972163ef8cc13a34d288ee64ee9829f25cef"
+  },
+  "validation_fragment_overlap_with_dev": {
+    "bytes_per_sample": 256,
+    "validation_articles": 640,
+    "any_match": 191,
+    "over_ten_percent": 41,
+    "over_half": 2
+  }
+}

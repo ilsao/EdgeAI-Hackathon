@@ -1,0 +1,27 @@
+{
+  "sha256": {
+    "compress.py": "4d67cec152c7f4c6df605ec46a9703beb7664b0bead667f5c948ba33073db2f7",
+    "assets.pt": "8a56fb32321e568de06001d053918560809e176c40e27123e1e3e5f473332eda"
+  },
+  "second_sha256": {
+    "compress.py": "9f8802676329ba4140649d8f8799660055cba7b4ca6cc4dc4f64d00058e08e98",
+    "assets.pt": "8a56fb32321e568de06001d053918560809e176c40e27123e1e3e5f473332eda"
+  },
+  "identical_rows": true,
+  "plan_sha256": "a642148f9d6ba8010c2a02af63667081da016ccb3523e621ebd695b13ffc5db6",
+  "plan_job": "1018896",
+  "n": 640,
+  "task_count": 12,
+  "historical_id_count": 1860,
+  "historical_id_overlap": 0,
+  "prior_holdout_context_count": 1360,
+  "prior_holdout_context_overlap": 0,
+  "prefix_range": [
+    4106,
+    16330
+  ],
+  "input_range": [
+    4136,
+    16376
+  ]
+}

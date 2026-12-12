@@ -1,0 +1,170 @@
+{
+  "config": {
+    "gain": [
+      1.0,
+      1.0
+    ],
+    "groups": [
+      8,
+      16
+    ],
+    "priority": 0.6,
+    "digits": 2.5,
+    "feature": "base"
+  },
+  "ranking": [
+    {
+      "name": "v4-12-0.6-1_1-2.5-base",
+      "job": "1017110",
+      "ratio": 180.53408271401926,
+      "correct": 108,
+      "prose": 86,
+      "dense": 22,
+      "agreement": 97
+    },
+    {
+      "name": "v4-12-0.6-1.3_1-2.5-base",
+      "job": "1017110",
+      "ratio": 180.53408271401926,
+      "correct": 107,
+      "prose": 84,
+      "dense": 23,
+      "agreement": 93
+    },
+    {
+      "name": "v4-12-0.6-1_0.75-2.5-surp_0.4",
+      "job": "1017110",
+      "ratio": 180.49675546457402,
+      "correct": 106,
+      "prose": 87,
+      "dense": 19,
+      "agreement": 95
+    },
+    {
+      "name": "v3-mix-0.6-surp_0.55",
+      "job": "1017090",
+      "ratio": 180.77021968813185,
+      "correct": 103,
+      "prose": 83,
+      "dense": 20,
+      "agreement": 98
+    },
+    {
+      "name": "v3-mix-0.6-blend_0.45",
+      "job": "1017090",
+      "ratio": 180.7672117533365,
+      "correct": 103,
+      "prose": 82,
+      "dense": 21,
+      "agreement": 96
+    },
+    {
+      "name": "v2-12-0.6-0.6d",
+      "job": "1017058",
+      "ratio": 180.53408271401926,
+      "correct": 101,
+      "prose": 82,
+      "dense": 19,
+      "agreement": 88
+    },
+    {
+      "name": "v2-11-0.6-0.6d",
+      "job": "1017058",
+      "ratio": 180.9287487422445,
+      "correct": 97,
+      "prose": 81,
+      "dense": 16,
+      "agreement": 91
+    },
+    {
+      "name": "v4-12-0.8-1_0.75-2.5-base",
+      "job": "1017110",
+      "ratio": 180.34112918529993,
+      "correct": 97,
+      "prose": 79,
+      "dense": 18,
+      "agreement": 84
+    },
+    {
+      "name": "v3-oldhead-0.6-base",
+      "job": "1017058",
+      "ratio": 180.9287487422445,
+      "correct": 96,
+      "prose": 77,
+      "dense": 19,
+      "agreement": 85
+    },
+    {
+      "name": "v3-mix-0.6-base",
+      "job": "1017058",
+      "ratio": 180.8305818363664,
+      "correct": 96,
+      "prose": 75,
+      "dense": 21,
+      "agreement": 84
+    },
+    {
+      "name": "v4-12-0.6-1_0.75-1-base",
+      "job": "1017110",
+      "ratio": 180.56284613155927,
+      "correct": 95,
+      "prose": 76,
+      "dense": 19,
+      "agreement": 83
+    },
+    {
+      "name": "v4-12-0.6-0.7_0.5-2.5-base",
+      "job": "1017110",
+      "ratio": 180.53408271401926,
+      "correct": 95,
+      "prose": 77,
+      "dense": 18,
+      "agreement": 79
+    },
+    {
+      "name": "v3-mix-0.6-vote",
+      "job": "1017090",
+      "ratio": 180.77383541900485,
+      "correct": 94,
+      "prose": 73,
+      "dense": 21,
+      "agreement": 83
+    },
+    {
+      "name": "v3-mix-0.6-rare_0.5",
+      "job": "1017090",
+      "ratio": 180.79772110663097,
+      "correct": 91,
+      "prose": 72,
+      "dense": 19,
+      "agreement": 81
+    },
+    {
+      "name": "v3-mix-0.6-pool",
+      "job": "1017090",
+      "ratio": 181.13104591868634,
+      "correct": 91,
+      "prose": 76,
+      "dense": 15,
+      "agreement": 80
+    },
+    {
+      "name": "v3-mix-0.85-base",
+      "job": "1017058",
+      "ratio": 180.54844812261297,
+      "correct": 89,
+      "prose": 69,
+      "dense": 20,
+      "agreement": 72
+    },
+    {
+      "name": "v3-new-0.6-base",
+      "job": "1017058",
+      "ratio": 180.73725940038568,
+      "correct": 86,
+      "prose": 66,
+      "dense": 20,
+      "agreement": 79
+    }
+  ]
+}

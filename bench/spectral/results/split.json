@@ -1,0 +1,22 @@
+{
+  "sha256": {
+    "compress.py": "ab3a3e8fa3c2f033f013ae16afd1a12b94389a2617c2a5c526d9b3bdd57c70b4",
+    "assets.pt": "95a7084ba4f7ef78cc280c5a23ebcc9a10ad20e128e14f5289bc90430cd6b585"
+  },
+  "plan_sha256": "e036337e06c719e3907b0391914f1edb602f892253d36ea01157ac74ba11f1f0",
+  "plan_job": "1018303",
+  "n": 480,
+  "task_count": 16,
+  "historical_id_count": 1380,
+  "historical_id_overlap": 0,
+  "prior_holdout_context_count": 880,
+  "prior_holdout_context_overlap": 0,
+  "prefix_range": [
+    4097,
+    16328
+  ],
+  "input_range": [
+    4130,
+    16352
+  ]
+}

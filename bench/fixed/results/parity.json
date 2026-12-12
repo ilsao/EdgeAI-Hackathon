@@ -1,0 +1,32 @@
+{
+  "job": "1019409",
+  "label": "refined",
+  "set": "dev",
+  "baseline_mismatches": 0,
+  "overall": {
+    "base": 116.87235872047982,
+    "pred": 116.59987233060951,
+    "raw": 321590329344,
+    "size": 1840079216,
+    "n": 240,
+    "ratio": 174.7698286832886,
+    "performance": 99.76685129584659,
+    "min_ratio": 174.51334627713993,
+    "seconds_max": 26.579848385008518,
+    "seconds_mean": 5.690507770437944,
+    "peak_GiB": 22.437270641326904,
+    "over_time": 0,
+    "bootstrap_95": [
+      94.76709132036152,
+      105.22885056776204
+    ]
+  },
+  "compare_job": "1019314",
+  "choice": "a1.6",
+  "hash": {
+    "compress.py": "95d1f978fe696bd0baec5f979a82ff5391640ac17b8c7094f7a442d096fbc6b6",
+    "assets.pt": "5720baa2450539a9e34bfa1eb541fb62438ca8328e5f1c89fb94da3ddd7650b4"
+  },
+  "size_mismatches": 0,
+  "score_mismatches": 0
+}

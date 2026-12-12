@@ -1,0 +1,30 @@
+{
+  "job": "1019548",
+  "label": "channelwise",
+  "set": "dev",
+  "baseline_mismatches": 0,
+  "overall": {
+    "base": 116.87235872047982,
+    "pred": 117.40718648307882,
+    "raw": 321590329344,
+    "size": 1840079216,
+    "n": 240,
+    "ratio": 174.7698286832886,
+    "performance": 100.45761698356591,
+    "min_ratio": 174.51334627713993,
+    "seconds_max": 26.68175002495991,
+    "seconds_mean": 5.7225462553552155,
+    "peak_GiB": 23.547260284423828,
+    "over_time": 0,
+    "bootstrap_95": [
+      95.62940843197866,
+      105.60047715636723
+    ]
+  },
+  "hash": {
+    "compress.py": "4260a38274646e18ac88ab0bb902d42163a1d86a4538429b60e1571029544210",
+    "assets.pt": "aa911808b0b4f6dcd5b063cf8128b92fd802c26681f5f57a668cae1ec440d33c"
+  },
+  "size_changes": 0,
+  "eligible": true
+}

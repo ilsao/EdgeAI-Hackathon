@@ -1,0 +1,44 @@
+{
+  "descriptive_subgroups": {
+    "excluding_niah": {
+      "n": 49,
+      "base": 40.86666666666667,
+      "pred": 38.5,
+      "performance": 94.20880913539968
+    },
+    "qa_and_aggregation": {
+      "n": 40,
+      "base": 32.46666666666667,
+      "pred": 30.5,
+      "performance": 93.94250513347022
+    }
+  },
+  "job": "1019993",
+  "plan_sha256": "e9555f057d0efc5c6895b5692a817ebec3fef34aace7c74f6a96d7f188988154",
+  "rows_sha256": "05f67fe5a89cd5718f1698e0b450e139a6d2ec74a759658057422b9ccada2e0c",
+  "verified_prefixes": 128,
+  "repeated_task_headers": 0,
+  "full_questions_in_prefix": 0,
+  "qa_count": 20,
+  "qa_unique_questions": 20,
+  "longbench_overlap": {
+    "dev": {
+      "n": 240,
+      "identical_contexts": 0,
+      "identical_prefixes": 0
+    },
+    "validation": {
+      "n": 640,
+      "identical_contexts": 0,
+      "identical_prefixes": 0
+    }
+  },
+  "score_totals": {
+    "base": "1798/15",
+    "pred": "235/2"
+  },
+  "raw": 196270571520,
+  "size": 1122006720,
+  "performance": 98.02558398220245,
+  "ratio": 174.9281604302691
+}

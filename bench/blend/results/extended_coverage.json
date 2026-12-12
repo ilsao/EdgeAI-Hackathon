@@ -1,0 +1,9 @@
+{
+  "prior_ids": 2500,
+  "prior_contexts": 2498,
+  "remaining_unique": 59,
+  "remaining_task_count": 1,
+  "original_task_pool": 21,
+  "extended_new_contexts": 2150,
+  "extended_task_count": 12
+}

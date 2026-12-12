@@ -1,0 +1,430 @@
+"""Qwen3-8B KV codec with a shared sketch and sparse product-coded residuals.
+
+One low-rank code per input position predicts all layers. The encoder replays
+the article to prioritize residuals under a single global byte budget.
+The decoder reconstructs every position using only packet data and the
+fixed statistics learned from synthetic text and Python source.
+"""
+
+import zlib
+from contextlib import ExitStack
+from pathlib import Path
+
+import numpy as np
+import torch
+from transformers import DynamicCache
+
+
+def rotary(x, positions, inverse=False):
+    freq = positions.float()[:, None] * 1000000 ** (
+        -torch.arange(0, 128, 2, device=x.device) / 128
+    )
+    co, si = freq.cos(), freq.sin()
+    if inverse:
+        si = -si
+    a, b = x.float().chunk(2, -1)
+    return torch.cat((a * co - b * si, b * co + a * si), -1)
+
+
+class KVCompressor:
+    query_window = 32
+    dim = 256
+    fill = 7
+    gain = (1.0, 1.0)
+    priority = 0.6
+    ratio = 101.0
+
+    def __init__(self, model, tokenizer):
+        self.model, self.tok = model, tokenizer
+        asset = torch.load(
+            Path(__file__).with_name("assets.pt"), map_location="cpu", weights_only=True
+        )
+        self.params = {k: tensor.cuda() for k, tensor in asset.items()}
+
+        # Eight key groups and six value groups. Invert a calibration
+        # matrix, independent of model weights or any per-document data.
+        self.groups = (16, 21)
+        self.params["inverse"] = torch.linalg.inv(self.params["basis"].float()).half()
+        axis, step = self.params.pop("axis"), self.params.pop("step")
+        self.params["map"] = (axis * step).view(36, -1, self.dim).bfloat16()
+
+    @torch.inference_mode()
+    def importance(self, kv, queries, info):
+        """Score each head-position by its peak contribution during reconstruction.
+
+        The model sees the original full cache plus a teacher-forced chunk.
+        Score only that chunk against sinks and the causal replay prefix.
+        """
+        n = kv[0][0].size(2)
+        scores = torch.empty(len(kv), 8, n, device="cuda")
+        ids = torch.as_tensor(info["input_ids"], device="cuda").reshape(1, -1)
+        assert ids.size(1) == n
+        inst = self.tok.encode(
+            "\n\nRepeat the preceding passage exactly, starting here:\n",
+            add_special_tokens=False,
+        )
+        suffix = self.tok.encode(
+            "<|im_end|>\n<|im_start|>assistant\n", add_special_tokens=False
+        )
+        grams = []
+        for layer in self.model.model.layers:
+            # Local compression-only temporaries. Output weights never enter assets or decompression.
+            w = (
+                layer.self_attn.o_proj.weight.reshape(-1, 32, 128)
+                .transpose(0, 1)
+                .float()
+            )
+            grams.append(w.transpose(1, 2) @ w)
+        for start in range(0, n, 1024):
+            stop = min(n, start + 1024)
+            replay = torch.cat(
+                (
+                    ids.new_tensor([inst]),
+                    ids[:, max(0, start - 8) : start],
+                    ids.new_tensor([suffix]),
+                    ids[:, start:stop],
+                ),
+                1,
+            )
+            cache = DynamicCache.from_legacy_cache(kv)
+
+            def score_hook(
+                module,
+                args,
+                kw,
+                output,
+                *,
+                cache=cache,
+                start=start,
+                stop=stop,
+                replay=replay,
+            ):
+                index = module.layer_idx
+                h = kw["hidden_states"]
+                q = module.q_norm(module.q_proj(h).view(1, -1, 32, 128)).transpose(1, 2)
+                co, si = kw["position_embeddings"]
+                a, b = q.chunk(2, -1)
+                q = q * co[:, None] + torch.cat((-b, a), -1) * si[:, None]
+                q = q[0].reshape(8, 4, -1, 128)
+                keys = cache.layers[index].keys[0]
+                local = torch.cat(
+                    (keys[:, : min(4, start)], keys[:, start:stop], keys[:, n:]), 1
+                )
+                skip = min(4, start)
+                end = skip + stop - start
+                value = kv[index][1][0, :, start:stop].float()[:, None]
+                gram = grams[index].reshape(8, 4, 128, 128)
+                influence = ((value @ gram) * value).sum(-1).clamp_min(0).sqrt()
+                residual_norm = h[0].float().norm(dim=-1).clamp_min(1e-6)
+                peak = scores.new_zeros(8, stop - start)
+                positions = torch.arange(replay.size(1), device="cuda")
+                for i in range(0, replay.size(1), 128):
+                    qq = q[:, :, i : i + 128]
+                    logits = (qq.flatten(1, 2) @ local.transpose(1, 2)).reshape(
+                        8, 4, qq.size(2), -1
+                    ).float() / 128**0.5
+                    logits[..., end:].masked_fill_(
+                        positions[None, :] > positions[i : i + 128, None], -torch.inf
+                    )
+                    prob = logits.softmax(-1)[..., skip:end]
+                    weighted = (
+                        prob
+                        * influence[:, :, None]
+                        / residual_norm[i : i + qq.size(2)][None, None, :, None]
+                    )
+                    peak = torch.maximum(peak, weighted.amax((1, 2)))
+                scores[index, :, start:stop] = peak
+
+            with ExitStack() as stack:
+                for layer in self.model.model.layers:
+                    handle = layer.self_attn.register_forward_hook(
+                        score_hook, with_kwargs=True
+                    )
+                    stack.callback(handle.remove)
+                self.model.model(
+                    input_ids=replay, past_key_values=cache, use_cache=True
+                )
+            del score_hook, cache
+        # Calibrate local token importance and compensate for head normalization.
+        adjust = gate(features(self, kv, scores), self.params["gate"])
+        new = scores * adjust.clamp(-4, 4).exp()
+        ratio = new[:, :, 4:-4].mean(-1, True) / scores[:, :, 4:-4].mean(
+            -1, True
+        ).clamp_min(1e-10)
+        return new * ratio.pow(1.5)
+
+    def select(self, scores, ratio):
+        scores = scores.clone()
+        n = scores.size(-1)
+        # Interpolate raw replay peaks and sensitivity-weighted relative peaks.
+        mean = scores[:, :, 4:-4].mean(-1, keepdim=True).clamp_min(1e-8)
+        scores *= self.params["sensitivity"][:, :, None].pow(self.priority) / mean.pow(
+            self.priority
+        )
+        scores *= self.params["delta"][:, :, None].exp()
+        scores[:, :, :4] = -1
+        scores[:, :, -4:] = -1
+        # The byte budget is global across all 36 layers and 8 KV heads.
+        # Each head gets 8 boundary rows of 2 * (128 INT8 + FP16 step)
+        # and one bitmap bit per input position, before lossless compression.
+        # The 4-bit shared vector and four FP16 steps cost 136 bytes per token.
+        ratio = 1 / (1 / ratio - 136 / 147456)
+        # Each retained row uses one more byte for the two norm corrections.
+        cost = 1 + sum(128 // group for group in self.groups)
+        budget = max(1, int((n * 512 / ratio - 2080 - n / 8) * 288 / cost))
+        mask = torch.zeros_like(scores.flatten(), dtype=torch.bool)
+        mask[scores.flatten().topk(budget, sorted=False).indices] = True
+        return mask.view_as(scores)
+
+    def coordinates(self, layer, head, group, code):
+        book = self.params["keys" if head < 8 else "values"][layer, head % 8]
+        idx = torch.arange(book.size(0), device=code.device)
+        z = book[idx[None], code.long()].transpose(1, 2).flatten(1)
+        pc = (
+            torch.nn.functional.pad(z.float(), (0, 128 - z.size(1)))
+            * self.params["scale"][layer, head]
+        )
+        return pc @ self.params["rotate"][layer, head].float().T
+
+    def quantize(self, x, layer, head, group, power):
+        x = x.float() - self.params["mean"][layer, head]
+        raw = x @ self.params["basis"][layer, head].float()
+        z = (raw @ self.params["rotate"][layer, head].float()) / self.params["scale"][
+            layer, head
+        ]
+        book = self.params["keys" if head < 8 else "values"][layer, head % 8].float()
+        bias = book.square().sum(-1)[:, None]
+        parts = []
+        groups, _, width = book.shape
+        for block in z.split(1024):
+            q = block[:, : groups * width].view(-1, width, groups).permute(2, 0, 1)
+            parts.append((2 * (q @ book.transpose(1, 2)) - bias).argmax(-1).T.byte())
+        code = torch.cat(parts)
+        approx = self.coordinates(layer, head, group, code)
+        gain = (raw.norm(dim=1) / approx.norm(dim=1).clamp_min(1.0e-6)).pow(power)
+        return code, (gain * 96).round().clamp(1, 255).byte()
+
+    @torch.inference_mode()
+    def compress(self, kv, queries, info):
+        scores = self.importance(kv, queries, info)
+        side = encode(self, kv)
+        residual = []
+        for i, (kp, vp) in enumerate(predicted(self, side)):
+            pair = []
+            for x, recon in zip(kv[i], (kp, vp)):
+                y = x.clone()
+                y[0, :, 4:-4] = (x[0, :, 4:-4].float() - recon[:, 4:-4]).bfloat16()
+                pair.append(y)
+            residual.append(pair)
+        counts, edge, step, mask, kc, vc, kg, vg = self.pack(
+            residual, scores, self.ratio
+        )
+
+        def shrink(g):
+            return (10 * (g.float() / 88).log2()).round().clamp(0, 15).byte()
+
+        return (counts, edge, step, mask, kc, vc, 16 * shrink(kg) + shrink(vg)), side
+
+    @torch.inference_mode()
+    def decompress(self, compressed):
+        blob, side = compressed
+        *fields, gains = blob
+
+        def expand(g):
+            return (88 * torch.exp2(g.float() * 0.1)).round().byte()
+
+        layers = self.restore((*fields, expand(gains // 16), expand(gains % 16)))
+        n = side[0].size(0)
+        bits = np.frombuffer(zlib.decompress(blob[3].numpy()), dtype=np.uint8)
+        mask = torch.from_numpy(np.unpackbits(bits).reshape(36, 8, n)).cuda().bool()
+        pos = torch.arange(n, device="cuda")
+        for i, (kp, vp) in enumerate(predicted(self, side)):
+            k, v, m = layers[i]
+            lengths = m[0].sum(-1)
+            sel = (pos[None, : k.size(2)] >= 4) & (
+                pos[None, : k.size(2)] < lengths[:, None] - 4
+            )
+            for x, recon in zip((k, v), (kp, vp)):
+                x[0, sel] = (x[0, sel].float() + recon[mask[i]]).bfloat16()
+            if self.fill:
+                row = mask[i]
+                row[:, :4] = row[:, -4:] = True
+                mean = self.params["mean"][i, :, None].float()
+                k2 = (self.fill * 0.1 * kp + rotary(mean[:8], pos)).bfloat16()
+                v2 = (0.85 * vp + mean[8:]).bfloat16()
+                k2[row] = k[m]
+                v2[row] = v[m]
+                layers[i] = (k2[None], v2[None], torch.ones_like(row[None]))
+        if "adjust" in self.params:
+            # The edge rows are skipped explicitly by adjust().
+            return adjust(layers, mask, self.params["adjust"])
+        return layers
+
+    def pack(self, kv, scores, ratio):
+        mask = self.select(scores, ratio)
+        counts = mask.sum(-1).tolist()
+        edges = []
+        fields = [[], [], [], []]
+        for layer, pair in enumerate(kv):
+            edges.append(
+                torch.stack([torch.cat((x[0, :, :4], x[0, :, -4:]), 1) for x in pair])
+            )
+            for h, count in enumerate(counts[layer]):
+                if not count:
+                    continue
+                pos = mask[layer, h].nonzero().flatten()
+                for j, stream in enumerate(pair):
+                    x = stream[0, h, pos]
+                    if j == 0:
+                        x = rotary(x, pos, True)
+                    code, gain = self.quantize(
+                        x, layer, h + 8 * j, self.groups[j], self.gain[j]
+                    )
+                    fields[j].append(code)
+                    fields[j + 2].append(gain)
+        edges = torch.stack(edges).float()
+        step = (edges.abs().amax(-1, keepdim=True).clamp_min(1e-5) / 127).half()
+        codes = (edges / step).round().clamp(-127, 127).to(torch.int8)
+        bits = np.packbits(mask.cpu().numpy())
+        packed = torch.frombuffer(bytearray(zlib.compress(bits, 1)), dtype=torch.uint8)
+        return (
+            counts,
+            codes.cpu(),
+            step.cpu(),
+            packed,
+            *(torch.cat(xs).cpu() for xs in fields),
+        )
+
+    def restore(self, compressed):
+        counts, codes, step, packed, *streams = compressed
+        edges = (codes.cuda().float() * step.cuda()).bfloat16()
+        bits = np.frombuffer(zlib.decompress(packed.cpu().numpy()), dtype=np.uint8)
+        mask = torch.from_numpy(np.unpackbits(bits).reshape(288, -1)).cuda()
+        positions = mask.nonzero()[:, 1]
+        kc, vc, kg, vg = [t.cuda() for t in streams]
+        offset = 0
+        result = []
+        for layer, sizes in enumerate(counts):
+            width = max(sizes) + 8
+            out = edges.new_zeros((2, 1, 8, width, 128))
+            out[:, 0, :, :4] = edges[layer, :, :, :4]
+            for h, n in enumerate(sizes):
+                out[:, 0, h, n + 4 : n + 8] = edges[layer, :, h, 4:]
+                if n == 0:
+                    continue
+                sl = slice(offset, offset + n)
+                for j, (codes, gains) in enumerate(((kc, kg), (vc, vg))):
+                    idx = h + 8 * j
+                    z = self.coordinates(layer, idx, self.groups[j], codes[sl])
+                    x = (z @ self.params["inverse"][layer, idx].float()) * (
+                        gains[sl, None].float() / 96
+                    )
+                    x += self.params["mean"][layer, idx]
+                    if j == 0:
+                        x = rotary(x, positions[sl])
+                    out[j, 0, h, 4 : 4 + n] = x.bfloat16()
+                offset += n
+            valid = (
+                torch.arange(width, device=out.device)[None]
+                < torch.tensor(sizes, device=out.device)[:, None] + 8
+            )
+            result.append((out[0], out[1], valid[None]))
+        assert offset == positions.numel()
+        return result
+
+
+def features(obj, kv, scores):
+    n = scores.size(-1)
+    pos = torch.arange(n, device="cuda")
+    log = scores.clamp_min(1e-10).log()
+    global_log = log.mean((0, 1))
+    support = (log > log.mean(-1, keepdim=True)).float().mean((0, 1))
+
+    def smooth(x):
+        return torch.nn.functional.avg_pool1d(x, 5, 1, 2, count_include_pad=False)
+
+    common = [global_log, smooth(global_log[None, None])[0, 0], support, pos / n]
+    chunks = []
+    for i, (k, v) in enumerate(kv):
+        x = (
+            torch.cat((rotary(k[0], pos, True), v[0].float()), 0)
+            - obj.params["mean"][i, :, None].float()
+        )
+        pc = x @ obj.params["basis"][i].float()
+        kn, vn = pc.norm(dim=-1).clamp_min(1e-8).log().chunk(2, 0)
+        a = log[i]
+        stats = torch.stack(
+            [
+                a,
+                smooth(a[None])[0],
+                torch.nn.functional.max_pool1d(a[None], 5, 1, 2)[0],
+                kn,
+                vn,
+                *[c.expand_as(a) for c in common],
+            ],
+            -1,
+        )
+        m = torch.cat((stats, pc[:8, :, :16], pc[8:, :, :16]), -1)
+        std, mean = torch.std_mean(m[:, 4:-4], 1, keepdim=True)
+        z = ((m - mean) / std.clamp_min(1e-7)).clamp(-3, 3)
+        z[:, :, :9] *= 2
+        chunks.append(z.half())
+    return torch.stack(chunks)
+
+
+def gate(feat, w):
+    return (
+        torch.bmm(feat.flatten(0, 1).float(), w.reshape(288, -1, 1)).reshape(
+            *feat.shape[:3]
+        )
+        * 0.15
+    )
+
+
+def encode(obj, kv):
+    n = kv[0][0].size(2)
+    pos = torch.arange(n, device="cuda")
+    reduced = torch.zeros(n, obj.dim, device="cuda")
+    for i, (k, v) in enumerate(kv):
+        x = (
+            torch.cat((rotary(k[0], pos, True), v[0].float()))
+            - obj.params["mean"][i, :, None]
+        )
+        y = (x @ obj.params["basis"][i].float()) / obj.params["rms"][i, :, None]
+        z = y.transpose(0, 1).reshape(n, -1)
+        reduced += (z.bfloat16() @ obj.params["map"][i]).float()
+    proj = (reduced / obj.params["sigma"]).view(n, -1, 64)
+    step = (proj.abs().amax(-1).clamp_min(1e-7) / 7).half()
+    code = (proj / step[:, :, None]).round().clamp(-7, 7).byte() + 7
+    code = code.flatten(1)
+    return (code[:, ::2] + 16 * code[:, 1::2]).cpu(), step.cpu()
+
+
+def predicted(obj, side):
+    code, step = side
+    code = code.cuda()
+    z = torch.stack([code % 16, code // 16], -1).view(*step.shape, 64)
+    z = ((z.float() - 7) * step.cuda()[:, :, None]).flatten(1)
+    y = (z * obj.params["sigma"]).bfloat16()
+    n = y.size(0)
+    pos = torch.arange(n, device="cuda")
+    for i in range(36):
+        z = (y @ obj.params["map"][i].T).view(n, 16, 128).transpose(0, 1)
+        x = (z.float() * obj.params["rms"][i, :, None]) @ obj.params["inverse"][
+            i
+        ].float()
+        yield rotary(x[:8], pos), x[8:]
+
+
+def adjust(layers, mask, scale):
+    results = []
+    for i, (k, v, m) in enumerate(layers):
+        pair = []
+        for j, x in enumerate((k, v)):
+            weights = torch.where(
+                mask[i, :, 4:-4], scale[i, j, 1, :, None], scale[i, j, 0, :, None]
+            )
+            middle = x[:, :, 4:-4] * weights[None, :, :, None]
+            pair.append(torch.cat((x[:, :, :4], middle.to(x.dtype), x[:, :, -4:]), 2))
+        results.append((*pair, m))
+    return results

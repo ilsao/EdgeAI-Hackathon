@@ -1,0 +1,18 @@
+{
+  "job": "1018300",
+  "n": 80,
+  "max_enc": 4.452297476003878,
+  "min_ratio": 175.3029703321851,
+  "correct": 203,
+  "baseline": 212,
+  "sha256": {
+    "compress.py": "ab3a3e8fa3c2f033f013ae16afd1a12b94389a2617c2a5c526d9b3bdd57c70b4",
+    "assets.pt": "95a7084ba4f7ef78cc280c5a23ebcc9a10ad20e128e14f5289bc90430cd6b585"
+  },
+  "size_mismatches": 0,
+  "raw_mismatches": 0,
+  "correct_mismatches": 0,
+  "base_mismatches": 0,
+  "kl_max_delta": 0.0,
+  "agree_max_delta": 0.0
+}

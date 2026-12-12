@@ -1,0 +1,84 @@
+{
+  "version": "channelwise",
+  "sha256": {
+    "compress.py": "4260a38274646e18ac88ab0bb902d42163a1d86a4538429b60e1571029544210",
+    "assets.pt": "aa911808b0b4f6dcd5b063cf8128b92fd802c26681f5f57a668cae1ec440d33c"
+  },
+  "bytes": {
+    "compress.py": 23405,
+    "assets.pt": 96546905
+  },
+  "dev": {
+    "base": 116.87235872047982,
+    "pred": 117.40718648307882,
+    "raw": 321590329344,
+    "size": 1840079216,
+    "n": 240,
+    "ratio": 174.7698286832886,
+    "performance": 100.45761698356591,
+    "min_ratio": 174.51334627713993,
+    "seconds_max": 26.68175002495991,
+    "seconds_mean": 5.7225462553552155,
+    "peak_GiB": 23.547260284423828,
+    "over_time": 0,
+    "bootstrap_95": [
+      95.62940843197866,
+      105.60047715636723
+    ]
+  },
+  "validation": {
+    "base": 362.1051468530431,
+    "pred": 345.7954708431448,
+    "raw": 880990765056,
+    "size": 5041321536,
+    "n": 640,
+    "ratio": 174.75393282591844,
+    "performance": 95.49587291104773,
+    "min_ratio": 174.5561719805463,
+    "seconds_max": 28.885996534023434,
+    "seconds_mean": 6.1697640694949545,
+    "peak_GiB": 23.548668384552002,
+    "over_time": 0,
+    "bootstrap_95": [
+      93.02320186606417,
+      97.97800496262387
+    ]
+  },
+  "dev_job": "1019548",
+  "validation_job": "1019603",
+  "cohorts": {
+    "dev": {
+      "n": 240,
+      "origin": "transfer/1017138",
+      "tasks": 19,
+      "sha256": "6f0166a409f9be025d2190d154c4ecac42d9fae963f73172d28855e4bb5329f5",
+      "prefix": [
+        4130,
+        16327
+      ],
+      "complete": [
+        4225,
+        16369
+      ]
+    },
+    "validation": {
+      "n": 640,
+      "origin": "blend/1018896",
+      "tasks": 12,
+      "sha256": "4eba47b44071e869a2b25afb7f4d623b7059dadd97440de957f049a7156daf31",
+      "prefix": [
+        4106,
+        16330
+      ],
+      "complete": [
+        4136,
+        16376
+      ]
+    },
+    "id_overlap": 0,
+    "document_overlap": 0
+  },
+  "stress_job": "1019547",
+  "local_only": true,
+  "performance_ge_96": false
+}
