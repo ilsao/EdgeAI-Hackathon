@@ -1,0 +1,31 @@
+{
+  "job": "1022272",
+  "lock": {
+    "compress.py": "2a2b701c0e6f6f780a53afec0f0401918034b67c62be4d419577386610536d60",
+    "assets.pt": "ae070b99e1df22648ecc7b55dc50eff9c12fe6e9071aec583c7d885007496a19"
+  },
+  "method": "uniform2",
+  "checks": [
+    {
+      "index": 0,
+      "prompt": false,
+      "length": 4501,
+      "weight": 0.0,
+      "equal": true
+    },
+    {
+      "index": 0,
+      "prompt": true,
+      "length": 4566,
+      "weight": 1.0,
+      "equal": true
+    },
+    {
+      "index": 32,
+      "prompt": false,
+      "length": 6970,
+      "weight": 0.0,
+      "equal": true
+    }
+  ]
+}

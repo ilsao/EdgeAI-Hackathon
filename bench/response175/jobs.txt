@@ -1,0 +1,50 @@
+1021510 0-15 dev 3 logs/slurm/slurm-1021510_%a.out
+1021526 0 dev report 1021510 logs/slurm/slurm-1021526_%a.out
+1021540 0 race logs/slurm/slurm-1021540_%a.out
+1021544 0-15 mc 0 6 head logs/slurm/slurm-1021544_%a.out
+1021561 0 mc report 1021544 logs/slurm/slurm-1021561_%a.out
+1021565 0-15 pilot 5 logs/slurm/slurm-1021565_%a.out
+1021566 0 pilot report 1021565 logs/slurm/slurm-1021566_%a.out
+1021591 0-15 mc 5 6 budget logs/slurm/slurm-1021591_%a.out
+1021607 0 mc report 1021591 logs/slurm/slurm-1021607_%a.out
+1021611 0-15 mc 5 6 budget logs/slurm/slurm-1021611_%a.out
+1021612 0 mc report 1021611 logs/slurm/slurm-1021612_%a.out
+1021638 0-15 train 12 logs/slurm/slurm-1021638_%a.out
+1021639 0 train report 1021638 logs/slurm/slurm-1021639_%a.out
+1021656 0-15 train 12 logs/slurm/slurm-1021656_%a.out
+1021657 0 train report 1021656 logs/slurm/slurm-1021657_%a.out
+1021673 0-15 screen 1021656 10 7 logs/slurm/slurm-1021673_%a.out
+1021674 0 screen report 1021673 logs/slurm/slurm-1021674_%a.out
+1021706 0 build response175 -1 0.6 1.8 logs/slurm/slurm-1021706_%a.out
+1021711 0 verify response175 logs/slurm/slurm-1021711_%a.out
+1021713 0-15 checkdev response175 15 logs/slurm/slurm-1021713_%a.out
+1021714 0 checkdev report 1021713 logs/slurm/slurm-1021714_%a.out
+1021737 0-15 long devfull response175 logs/slurm/slurm-1021737_%a.out
+1021738 0 long report 1021737 logs/slurm/slurm-1021738_%a.out
+1021766 0-15 kd 16 logs/slurm/slurm-1021766_%a.out
+1021767 0 kd report 1021766 logs/slurm/slurm-1021767_%a.out
+1021771 0-15 select175 logs/slurm/slurm-1021771_%a.out
+1021772 0 select175 report 1021771 logs/slurm/slurm-1021772_%a.out
+1021777 0 promote 1021771 logs/slurm/slurm-1021777_%a.out
+1021814 0-15 afftrain logs/slurm/slurm-1021814_%a.out
+1021815 0 afftrain report 1021814 logs/slurm/slurm-1021815_%a.out
+1021817 0-15 select175 run logs/slurm/slurm-1021817_%a.out
+1021818 0 select175 report 1021817 logs/slurm/slurm-1021818_%a.out
+1021834 0-15 afftrain run logs/slurm/slurm-1021834_%a.out
+1021835 0 afftrain report 1021834 logs/slurm/slurm-1021835_%a.out
+1021841 0-15 direct run logs/slurm/slurm-1021841_%a.out
+1021842 0 direct report 1021841 logs/slurm/slurm-1021842_%a.out
+1021864 0-15 afftrain run logs/slurm/slurm-1021864_%a.out
+1021880 0 afftrain report 1021864 logs/slurm/slurm-1021880_%a.out
+1021881 0-15 direct run logs/slurm/slurm-1021881_%a.out
+1021882 0 direct report 1021881 logs/slurm/slurm-1021882_%a.out
+1021907 0-15 direct run logs/slurm/slurm-1021907_%a.out
+1021908 0 direct report 1021907 logs/slurm/slurm-1021908_%a.out
+1021953 0 route build logs/slurm/slurm-1021953_%a.out
+1021956 0 verify route175 logs/slurm/slurm-1021956_%a.out
+1021962 0 route lock logs/slurm/slurm-1021962_%a.out
+1021964 0-15 validation logs/slurm/slurm-1021964_%a.out
+1021965 0 external report 1021964 logs/slurm/slurm-1021965_%a.out
+1021968 0-15 long valfull route175 logs/slurm/slurm-1021968_%a.out
+1021969 0 long report 1021968 logs/slurm/slurm-1021969_%a.out
+1022002 0 audit 1021964 1021968 logs/slurm/slurm-1022002_%a.out

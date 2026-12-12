@@ -1,0 +1,28 @@
+{
+  "selection_job": "1021817",
+  "direct": "1021907",
+  "affinity": "1021864",
+  "method": "response175",
+  "version": "route175",
+  "sha256": {
+    "compress.py": "e7a79b86ef62c7081cdf856cb6f5fcf54c3f3174df23003570d158f987abf9e7",
+    "assets.pt": "ae070b99e1df22648ecc7b55dc50eff9c12fe6e9071aec583c7d885007496a19"
+  },
+  "verification_job": "1021956",
+  "files": {
+    "select175.py": "64e126a95235477a2b730e52903217a73293bd4b9211683e4246ec2026a6b3ee",
+    "direct.py": "5aae876ec67d74be46bfaf70710ede93ee7abc56dd28e341b4fa1514293601ab",
+    "afftrain.py": "7831f64b2581ec63918ea1ee8a9b3e99c1d48d7711b98b16061f707115e0b377",
+    "policy.inc": "4819aa9cc33e29e8f0b52a42dcd8a471034643dfb720bfc5aee77887aedf065e",
+    "route.json": "407f460a41223677c1b247d523c6164aa1a16864a56c1811d5aa404b8f9894a7",
+    "route.py": "32d8d75137e39685f0098c3eaab0bd0f654ede1140e6d640d11476a8e7790cad",
+    "validation.py": "d8edcd7528e9f2af42eb37b6836ad75607854af15ecbdb3495c77ae1fed96cf6",
+    "external.py": "913027d676b96178eaea99326f2383271991358bc3e0e2e3ecd5bd2646a8cef5",
+    "../fresh174/trial.py": "192d6d2f73219f881f19c131220295078b425b0301566b0baacce0e30c177554",
+    "../fresh174/report.py": "dcc72ba47b8a80481ac70cc1df1b9e674e35df36c71e0394760fb5884829a631",
+    "long.py": "b15ff911a1d7ec77a572717227c401364db0ada13c72e5aabab6f72caf6578f5",
+    "results/1021817.json": "5c6fb423ca433b43ea17b83ee75c603cbfc50128b5750f0324618d448857fa96",
+    "results/1021864.json": "d8d26865cc0f77094c0304c440f8e2039b0ba7b56e14f65a650f02a99a82e92c",
+    "results/1021907.json": "9e2f2e948dd6d9799854b1bd09416e7fb1bf60f6e21e64eab6c944ad25455d12"
+  }
+}

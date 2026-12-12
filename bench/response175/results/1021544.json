@@ -1,0 +1,104 @@
+{
+  "job": "1021544",
+  "n": 480,
+  "race": {
+    "teacher": {
+      "first_kl": 0.0,
+      "agree": 1.0,
+      "correct": 390.0,
+      "invalid": 4.0,
+      "performance": 100.0
+    },
+    "control": {
+      "first_kl": 1.018598546955059,
+      "agree": 0.83125,
+      "correct": 358.0,
+      "invalid": 7.0,
+      "performance": 91.7948717948718
+    },
+    "controlK": {
+      "first_kl": 1.0196563587422558,
+      "agree": 0.8291666666666667,
+      "correct": 355.0,
+      "invalid": 11.0,
+      "performance": 91.02564102564102
+    },
+    "controlKV": {
+      "first_kl": 1.0010866190876089,
+      "agree": 0.8458333333333333,
+      "correct": 360.0,
+      "invalid": 8.0,
+      "performance": 92.3076923076923
+    },
+    "controlV": {
+      "first_kl": 0.9576517831676348,
+      "agree": 0.8395833333333333,
+      "correct": 360.0,
+      "invalid": 7.0,
+      "performance": 92.3076923076923
+    },
+    "light": {
+      "first_kl": 0.9172032899148493,
+      "agree": 0.84375,
+      "correct": 370.0,
+      "invalid": 4.0,
+      "performance": 94.87179487179488
+    },
+    "lightK": {
+      "first_kl": 0.8885816797995664,
+      "agree": 0.85,
+      "correct": 366.0,
+      "invalid": 8.0,
+      "performance": 93.84615384615384
+    },
+    "lightKV": {
+      "first_kl": 0.9199000405546871,
+      "agree": 0.8416666666666667,
+      "correct": 371.0,
+      "invalid": 5.0,
+      "performance": 95.12820512820512
+    },
+    "rms": {
+      "first_kl": 0.9307816944868438,
+      "agree": 0.8229166666666666,
+      "correct": 354.0,
+      "invalid": 5.0,
+      "performance": 90.76923076923077
+    },
+    "rmsK": {
+      "first_kl": 0.9529019042808142,
+      "agree": 0.8166666666666667,
+      "correct": 348.0,
+      "invalid": 10.0,
+      "performance": 89.23076923076923
+    },
+    "rmsKV": {
+      "first_kl": 0.9742277003194771,
+      "agree": 0.8333333333333334,
+      "correct": 359.0,
+      "invalid": 3.0,
+      "performance": 92.05128205128206
+    },
+    "std": {
+      "first_kl": 0.9133887907185707,
+      "agree": 0.8354166666666667,
+      "correct": 364.0,
+      "invalid": 3.0,
+      "performance": 93.33333333333333
+    },
+    "stdK": {
+      "first_kl": 0.9258232581302416,
+      "agree": 0.8354166666666667,
+      "correct": 356.0,
+      "invalid": 11.0,
+      "performance": 91.28205128205128
+    },
+    "stdKV": {
+      "first_kl": 0.9343010234046714,
+      "agree": 0.85,
+      "correct": 366.0,
+      "invalid": 3.0,
+      "performance": 93.84615384615384
+    }
+  }
+}

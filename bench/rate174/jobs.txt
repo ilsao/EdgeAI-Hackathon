@@ -1,0 +1,27 @@
+1020939 0-15 experiment dev probe174 sweep prompt,delayed logs/slurm/slurm-1020939_%a.out
+1020957 0 report 1020939 logs/slurm/slurm-1020957_%a.out
+1020963 0-15 experiment dev fit174 single prompt,delayed logs/slurm/slurm-1020963_%a.out
+1020979 0 report 1020963 logs/slurm/slurm-1020979_%a.out
+1020993 0-15 experiment validation adaptive174 single prompt,delayed logs/slurm/slurm-1020993_%a.out
+1021009 0 report 1020993 logs/slurm/slurm-1021009_%a.out
+1021010 0-15 ruler adaptive174 logs/slurm/slurm-1021010_%a.out
+1021011 0 rulereport 1021010 logs/slurm/slurm-1021011_%a.out
+1021028 0-15 experiment validation adaptive174 single plain,custom,front logs/slurm/slurm-1021028_%a.out
+1021029 0 report 1021028 logs/slurm/slurm-1021029_%a.out
+1021030 0 verify adaptive174 logs/slurm/slurm-1021030_%a.out
+1021049 0-15 experiment valfull adaptive174 single delayed,prompt logs/slurm/slurm-1021049_%a.out
+1021050 0 report 1021049 logs/slurm/slurm-1021050_%a.out
+1021056 0 audit 1021049 adaptive174 1020993 logs/slurm/slurm-1021056_%a.out
+1021153 0-15 drift logs/slurm/slurm-1021153_%a.out
+1021171 0-15 drift logs/slurm/slurm-1021171_%a.out
+1021187 0-15 drift measure logs/slurm/slurm-1021187_%a.out
+1021209 0 drift 1021187 logs/slurm/slurm-1021209_%a.out
+1021224 0-15 experiment valfull balanced174 paired delayed,prompt logs/slurm/slurm-1021224_%a.out
+1021243 0 report 1021224 logs/slurm/slurm-1021243_%a.out
+1021244 0 audit 1021224 balanced174 none logs/slurm/slurm-1021244_%a.out
+1021246 0 verify balanced174 logs/slurm/slurm-1021246_%a.out
+1021247 0-15 ruler balanced174 logs/slurm/slurm-1021247_%a.out
+1021248 0 rulereport 1021247 logs/slurm/slurm-1021248_%a.out
+1021249 0-15 experiment validation balanced174 paired plain,custom,front logs/slurm/slurm-1021249_%a.out
+1021250 0 report 1021249 logs/slurm/slurm-1021250_%a.out
+1021251 0 panel 1021224 1021249 1021247 balanced174 logs/slurm/slurm-1021251_%a.out

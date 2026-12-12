@@ -1,0 +1,59 @@
+{
+  "job": "1020838",
+  "sha256": {
+    "compress.py": "526818e15c2de8b02d9ea86a16a0bcc2026fc4fee3389326832c59caeb4217ae",
+    "assets.pt": "aa911808b0b4f6dcd5b063cf8128b92fd802c26681f5f57a668cae1ec440d33c"
+  },
+  "cases": [
+    {
+      "mode": "delayed",
+      "n": 4096,
+      "enc": 1.367328180000186,
+      "ratio": 174.67143925120126,
+      "peak": 19001399296,
+      "restore": 0.4714909879839979,
+      "total": 3.327541000995552,
+      "packet_and_tensors_identical": true
+    },
+    {
+      "mode": "prompt",
+      "n": 4096,
+      "enc": 1.0590173920209054,
+      "ratio": 110.90164329054724,
+      "peak": 19001361920,
+      "restore": 0.26428166299592704,
+      "total": 2.7057658780249767,
+      "packet_and_tensors_identical": true
+    },
+    {
+      "mode": "prompt",
+      "n": 8193,
+      "enc": 2.186779124021996,
+      "ratio": 110.47383021731149,
+      "peak": 21320072704,
+      "restore": 0.358711230015615,
+      "total": 4.427084989059949,
+      "packet_and_tensors_identical": true
+    },
+    {
+      "mode": "prompt",
+      "n": 16384,
+      "enc": 5.133503607008606,
+      "ratio": 118.09652260086776,
+      "peak": 25436903936,
+      "restore": 0.5319602790114004,
+      "total": 8.695765997021226,
+      "packet_and_tensors_identical": true
+    },
+    {
+      "mode": "delayed",
+      "n": 16384,
+      "enc": 5.129596718994435,
+      "ratio": 174.68486467651815,
+      "peak": 25437577216,
+      "restore": 0.526699951995397,
+      "total": 8.706232784985332,
+      "packet_and_tensors_identical": true
+    }
+  ]
+}

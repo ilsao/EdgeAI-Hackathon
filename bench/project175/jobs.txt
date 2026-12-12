@@ -1,0 +1,19 @@
+1022028 0-15 project_dev start 5 logs/slurm/slurm-1022028_%a.out
+1022029 0 project_dev report 1022028 logs/slurm/slurm-1022029_%a.out
+1022040 0-15 project_dev attention 5 logs/slurm/slurm-1022040_%a.out
+1022041 0 project_dev report 1022040 logs/slurm/slurm-1022041_%a.out
+1022146 0-15 project_dev scale 5 logs/slurm/slurm-1022146_%a.out
+1022147 0 project_dev report 1022146 logs/slurm/slurm-1022147_%a.out
+1022189 0-15 project_dev full 15 logs/slurm/slurm-1022189_%a.out
+1022190 0 project_dev report 1022189 logs/slurm/slurm-1022190_%a.out
+1022246 0 diagnose_dev 1022189 logs/slurm/slurm-1022246_%a.out
+1022248 0 export_project 1022189 logs/slurm/slurm-1022248_%a.out
+1022270 0 verify project175 logs/slurm/slurm-1022270_%a.out
+1022272 0 parity logs/slurm/slurm-1022272_%a.out
+1022275 0 seal 1022189 logs/slurm/slurm-1022275_%a.out
+1022276 0-15 validation logs/slurm/slurm-1022276_%a.out
+1022277 0 external report 1022276 logs/slurm/slurm-1022277_%a.out
+1022278 0-15 long valfull project175 logs/slurm/slurm-1022278_%a.out
+1022279 0 long report 1022278 logs/slurm/slurm-1022279_%a.out
+1022280 0 audit 1022276 1022278 logs/slurm/slurm-1022280_%a.out
+1022338 0 paired logs/slurm/slurm-1022338_%a.out

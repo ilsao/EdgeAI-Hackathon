@@ -1,0 +1,108 @@
+{
+  "quality_delayed": {
+    "bf16_to_balanced174": {
+      "correct": {
+        "correct": 198,
+        "wrong_letter": 26,
+        "invalid": 15
+      },
+      "wrong_letter": {
+        "correct": 7,
+        "wrong_letter": 78,
+        "invalid": 2
+      },
+      "invalid": {
+        "correct": 3,
+        "wrong_letter": 2,
+        "invalid": 9
+      }
+    },
+    "bf16_to_final": {
+      "correct": {
+        "correct": 210,
+        "wrong_letter": 23,
+        "invalid": 6
+      },
+      "wrong_letter": {
+        "correct": 13,
+        "wrong_letter": 74,
+        "invalid": 0
+      },
+      "invalid": {
+        "correct": 3,
+        "wrong_letter": 4,
+        "invalid": 7
+      }
+    },
+    "final_to_balanced174": {
+      "correct": {
+        "correct": 206,
+        "wrong_letter": 13,
+        "invalid": 7
+      },
+      "wrong_letter": {
+        "correct": 1,
+        "wrong_letter": 92,
+        "invalid": 8
+      },
+      "invalid": {
+        "correct": 1,
+        "wrong_letter": 1,
+        "invalid": 11
+      }
+    }
+  },
+  "quality_prompt": {
+    "bf16_to_balanced174": {
+      "correct": {
+        "correct": 202,
+        "wrong_letter": 8,
+        "invalid": 30
+      },
+      "wrong_letter": {
+        "correct": 6,
+        "wrong_letter": 72,
+        "invalid": 9
+      },
+      "invalid": {
+        "correct": 3,
+        "wrong_letter": 1,
+        "invalid": 9
+      }
+    },
+    "bf16_to_final": {
+      "correct": {
+        "correct": 68,
+        "wrong_letter": 46,
+        "invalid": 126
+      },
+      "wrong_letter": {
+        "correct": 4,
+        "wrong_letter": 43,
+        "invalid": 40
+      },
+      "invalid": {
+        "correct": 2,
+        "wrong_letter": 6,
+        "invalid": 5
+      }
+    },
+    "final_to_balanced174": {
+      "correct": {
+        "correct": 58,
+        "wrong_letter": 4,
+        "invalid": 12
+      },
+      "wrong_letter": {
+        "correct": 45,
+        "wrong_letter": 37,
+        "invalid": 13
+      },
+      "invalid": {
+        "correct": 108,
+        "wrong_letter": 40,
+        "invalid": 23
+      }
+    }
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "hashes": {
+    "compress.py": "46ecb13039d443060f569472f6a3c32b61f2f3a38debc71325abd0f3665ab8cd",
+    "assets.pt": "aa911808b0b4f6dcd5b063cf8128b92fd802c26681f5f57a668cae1ec440d33c"
+  },
+  "job": "1021224",
+  "audit": "1021244",
+  "tasks": {
+    "2wikimqa": 63,
+    "dureader": 81,
+    "gov_report": 44,
+    "hotpotqa": 20,
+    "lsht": 15,
+    "passage_retrieval_en": 91,
+    "passage_retrieval_zh": 52,
+    "repobench-p": 141,
+    "samsum": 44,
+    "trec": 47,
+    "triviaqa": 6,
+    "vcsum": 36
+  },
+  "delayed_lb": {
+    "lower": 170,
+    "higher": 131,
+    "same": 339
+  },
+  "delayed_contains": {
+    "lower": 24,
+    "higher": 9,
+    "same": 607
+  },
+  "delayed_exact": {
+    "lower": 4,
+    "higher": 16,
+    "same": 620
+  },
+  "delayed_timing": {
+    "mean": 0.38661,
+    "p50": 0.38541,
+    "p95": 0.50416,
+    "max": 0.73634,
+    "min": 0.23091
+  },
+  "change_from_original": {
+    "pred": 3.902618841394338,
+    "base": 362.10514685304315,
+    "performance": 1.077758456434804,
+    "interval": [
+      -0.7702926234432036,
+      2.941637178301283
+    ]
+  },
+  "old_restore": {
+    "mean": 0.38146,
+    "p50": 0.37795,
+    "p95": 0.49522,
+    "max": 0.72635,
+    "min": 0.24004
+  },
+  "prompt_lb": {
+    "lower": 152,
+    "higher": 124,
+    "same": 364
+  },
+  "prompt_contains": {
+    "lower": 13,
+    "higher": 5,
+    "same": 622
+  },
+  "prompt_exact": {
+    "lower": 1,
+    "higher": 5,
+    "same": 634
+  },
+  "prompt_timing": {
+    "mean": 0.38809,
+    "p50": 0.39002,
+    "p95": 0.50556,
+    "max": 0.54116,
+    "min": 0.2333
+  },
+  "mixtures": {
+    "lb0": {
+      "expected_ratio": 96.57363136748253,
+      "valid_draws": 20000,
+      "below95": 0.3714,
+      "interval": [
+        84.79238910075553,
+        108.10019200025368
+      ]
+    },
+    "lb5": {
+      "expected_ratio": 97.03807611506227,
+      "valid_draws": 20000,
+      "below95": 0.3345,
+      "interval": [
+        85.50939354776189,
+        108.33478003278914
+      ]
+    },
+    "lb15": {
+      "expected_ratio": 97.966539300314,
+      "valid_draws": 20000,
+      "below95": 0.26095,
+      "interval": [
+        86.99105509524192,
+        108.87232881407665
+      ]
+    },
+    "lb25": {
+      "expected_ratio": 98.89443450700718,
+      "valid_draws": 20000,
+      "below95": 0.18565,
+      "interval": [
+        89.23023704136061,
+        109.21392504576369
+      ]
+    },
+    "lb30": {
+      "expected_ratio": 99.3581692812392,
+      "valid_draws": 20000,
+      "below95": 0.1491,
+      "interval": [
+        90.30191876825015,
+        109.36447489981774
+      ]
+    },
+    "contains0": {
+      "expected_ratio": 94.44444444444444,
+      "valid_draws": 20000,
+      "below95": 0.5432,
+      "interval": [
+        75.0,
+        114.28571428571429
+      ]
+    },
+    "contains5": {
+      "expected_ratio": 94.88286066584463,
+      "valid_draws": 20000,
+      "below95": 0.52525,
+      "interval": [
+        75.0,
+        113.33333333333333
+      ]
+    },
+    "contains15": {
+      "expected_ratio": 95.75645756457564,
+      "valid_draws": 20000,
+      "below95": 0.47705,
+      "interval": [
+        77.77777777777777,
+        112.5
+      ]
+    },
+    "contains25": {
+      "expected_ratio": 96.62576687116564,
+      "valid_draws": 20000,
+      "below95": 0.4228,
+      "interval": [
+        80.0,
+        111.11111111111111
+      ]
+    },
+    "contains30": {
+      "expected_ratio": 97.05882352941177,
+      "valid_draws": 20000,
+      "below95": 0.38795,
+      "interval": [
+        81.81818181818181,
+        111.11111111111111
+      ]
+    },
+    "exact0": {
+      "expected_ratio": 107.01754385964912,
+      "valid_draws": 20000,
+      "below95": 0.08665,
+      "interval": [
+        85.71428571428571,
+        150.0
+      ]
+    },
+    "exact5": {
+      "expected_ratio": 106.23781676413256,
+      "valid_draws": 20000,
+      "below95": 0.0815,
+      "interval": [
+        85.71428571428571,
+        140.0
+      ]
+    },
+    "exact15": {
+      "expected_ratio": 104.67836257309942,
+      "valid_draws": 20000,
+      "below95": 0.07035,
+      "interval": [
+        87.5,
+        133.33333333333334
+      ]
+    },
+    "exact25": {
+      "expected_ratio": 103.11890838206628,
+      "valid_draws": 20000,
+      "below95": 0.0507,
+      "interval": [
+        88.88888888888889,
+        125.0
+      ]
+    },
+    "exact30": {
+      "expected_ratio": 102.3391812865497,
+      "valid_draws": 20000,
+      "below95": 0.03705,
+      "interval": [
+        90.0,
+        125.0
+      ]
+    }
+  }
+}
