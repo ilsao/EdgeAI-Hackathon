@@ -16,6 +16,7 @@ venv/
 # Slurm job output
 slurm-*.out
 slurm-*.err
+/logs/slurm/neural-*.log
 
 # Model weights, serialized KV caches and temporary calibration files
 *.safetensors

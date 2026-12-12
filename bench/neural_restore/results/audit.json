@@ -1,0 +1,76 @@
+{
+  "packages": {
+    "plus3_fast": {
+      "imports": [
+        "concurrent",
+        "contextlib",
+        "pathlib",
+        "torch",
+        "transformers",
+        "zlib"
+      ],
+      "utf8": true,
+      "source_bytes": 13167,
+      "assets_bytes": 1383
+    },
+    "k10-b3-r0": {
+      "imports": [
+        "concurrent",
+        "contextlib",
+        "pathlib",
+        "torch",
+        "transformers",
+        "zlib"
+      ],
+      "utf8": true,
+      "source_bytes": 19430,
+      "assets_bytes": 1383
+    },
+    "k10-b3-r16": {
+      "imports": [
+        "concurrent",
+        "contextlib",
+        "pathlib",
+        "torch",
+        "transformers",
+        "zlib"
+      ],
+      "utf8": true,
+      "source_bytes": 19430,
+      "assets_bytes": 43853646
+    },
+    "k10-b3-r4": {
+      "imports": [
+        "concurrent",
+        "contextlib",
+        "pathlib",
+        "torch",
+        "transformers",
+        "zlib"
+      ],
+      "utf8": true,
+      "source_bytes": 19430,
+      "assets_bytes": 43853646
+    }
+  },
+  "historical_baselines": {
+    "development": {
+      "n": 98,
+      "exact_historical_predictions": 98,
+      "historical_control": "plus3_15",
+      "job": "1012881"
+    },
+    "B": {
+      "n": 100,
+      "exact_historical_predictions": 100,
+      "historical_control": "plus3_fast",
+      "job": "1013376"
+    },
+    "C": {
+      "n": 100,
+      "exact_historical_predictions": 100,
+      "historical_control": "plus3_fast",
+      "job": "1013212"
+    }
+  }
+}

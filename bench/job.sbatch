@@ -45,6 +45,15 @@ case "$1" in
     highrate-split-freeze)
         "$PY" bench/highrate/report.py "$3" "$4" --stage confirmation
         "$PY" bench/highrate/split_pq.py freeze "$2" ;;
+    kvstack-distortion) "$PY" bench/kvzip_stack/distortion.py ;;
+    kvstack-split) "$PY" bench/kvzip_stack/new_split.py ;;
+    kvstack-eval|kvstack-smoke|kvstack-stress)
+        export AUDIT_TMP=$(mktemp -d "${TMPDIR:-/tmp}/kv-stack.XXXXXXXX")
+        for phase in prepare encode decode; do
+            "$PY" bench/kvzip_stack/evaluate_stack.py "$phase" "${@:2}"
+        done
+        rm -r -- "$AUDIT_TMP" ;;
+    kvstack-freeze) "$PY" bench/kvzip_stack/freeze.py "$2" ;;
     highrate-fast-check) "$PY" bench/highrate/fast.py check ;;
     highrate-audit-set) "$PY" bench/highrate/holdout.py audit ;;
     highrate-extension-freeze) "$PY" bench/highrate/extension.py freeze "$2" ;;

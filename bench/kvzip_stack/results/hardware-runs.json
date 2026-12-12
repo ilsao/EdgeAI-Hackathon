@@ -1,0 +1,157 @@
+{
+  "7": [
+    {
+      "role": "initial",
+      "task": "1013966_7",
+      "state": "TIMEOUT",
+      "elapsed": "00:25:03",
+      "node": "25a-hgpn006",
+      "exit_code": "0:0",
+      "encoded": 6,
+      "decoded": 2,
+      "log": "logs/slurm/slurm-1013966_7.out"
+    },
+    {
+      "role": "repeat",
+      "task": "1014039_7",
+      "state": "COMPLETED",
+      "elapsed": "00:03:55",
+      "node": "25a-hgpn046",
+      "exit_code": "0:0",
+      "encoded": 6,
+      "decoded": 6,
+      "log": "logs/slurm/slurm-1014039_7.out"
+    }
+  ],
+  "8": [
+    {
+      "role": "initial",
+      "task": "1013966_8",
+      "state": "TIMEOUT",
+      "elapsed": "00:25:03",
+      "node": "25a-hgpn006",
+      "exit_code": "0:0",
+      "encoded": 6,
+      "decoded": 2,
+      "log": "logs/slurm/slurm-1013966_8.out"
+    },
+    {
+      "role": "repeat",
+      "task": "1014039_8",
+      "state": "COMPLETED",
+      "elapsed": "00:03:51",
+      "node": "25a-hgpn124",
+      "exit_code": "0:0",
+      "encoded": 6,
+      "decoded": 6,
+      "log": "logs/slurm/slurm-1014039_8.out"
+    }
+  ],
+  "9": [
+    {
+      "role": "initial",
+      "task": "1013966_9",
+      "state": "TIMEOUT",
+      "elapsed": "00:25:03",
+      "node": "25a-hgpn006",
+      "exit_code": "0:0",
+      "encoded": 6,
+      "decoded": 4,
+      "log": "logs/slurm/slurm-1013966_9.out"
+    },
+    {
+      "role": "repeat",
+      "task": "1014039_9",
+      "state": "FAILED",
+      "elapsed": "00:00:23",
+      "node": "25a-hgpn124",
+      "exit_code": "1:0",
+      "encoded": 0,
+      "decoded": 0,
+      "log": "logs/slurm/slurm-1014039_9.out"
+    },
+    {
+      "role": "retry",
+      "task": "1014088_9",
+      "state": "COMPLETED",
+      "elapsed": "00:03:09",
+      "node": "25a-hgpn020",
+      "exit_code": "0:0",
+      "encoded": 6,
+      "decoded": 6,
+      "log": "logs/slurm/slurm-1014088_9.out"
+    }
+  ],
+  "10": [
+    {
+      "role": "initial",
+      "task": "1013966_10",
+      "state": "TIMEOUT",
+      "elapsed": "00:25:03",
+      "node": "25a-hgpn008",
+      "exit_code": "0:0",
+      "encoded": 6,
+      "decoded": 3,
+      "log": "logs/slurm/slurm-1013966_10.out"
+    },
+    {
+      "role": "repeat",
+      "task": "1014039_10",
+      "state": "COMPLETED",
+      "elapsed": "00:05:47",
+      "node": "25a-hgpn161",
+      "exit_code": "0:0",
+      "encoded": 6,
+      "decoded": 6,
+      "log": "logs/slurm/slurm-1014039_10.out"
+    }
+  ],
+  "11": [
+    {
+      "role": "initial",
+      "task": "1013966_11",
+      "state": "TIMEOUT",
+      "elapsed": "00:25:03",
+      "node": "25a-hgpn008",
+      "exit_code": "0:0",
+      "encoded": 6,
+      "decoded": 0,
+      "log": "logs/slurm/slurm-1013966_11.out"
+    },
+    {
+      "role": "repeat",
+      "task": "1014039_11",
+      "state": "COMPLETED",
+      "elapsed": "00:04:05",
+      "node": "25a-hgpn161",
+      "exit_code": "0:0",
+      "encoded": 6,
+      "decoded": 6,
+      "log": "logs/slurm/slurm-1014039_11.out"
+    }
+  ],
+  "12": [
+    {
+      "role": "initial",
+      "task": "1013966_12",
+      "state": "TIMEOUT",
+      "elapsed": "00:25:04",
+      "node": "25a-hgpn008",
+      "exit_code": "0:0",
+      "encoded": 6,
+      "decoded": 1,
+      "log": "logs/slurm/slurm-1013966_12.out"
+    },
+    {
+      "role": "repeat",
+      "task": "1014039_12",
+      "state": "COMPLETED",
+      "elapsed": "00:04:39",
+      "node": "25a-hgpn161",
+      "exit_code": "0:0",
+      "encoded": 6,
+      "decoded": 6,
+      "log": "logs/slurm/slurm-1014039_12.out"
+    }
+  ]
+}

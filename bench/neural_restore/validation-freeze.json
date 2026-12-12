@@ -1,0 +1,46 @@
+{
+  "primary": "k10-b3-r16",
+  "precision_control": "k10-b3-r4",
+  "controls": [
+    "plus3_fast",
+    "k10-b3-r0"
+  ],
+  "rows_B": 100,
+  "rows_C": 100,
+  "selection": "Higher 98-case development performance first, then ratio. Both representations locked before B/C. Secondary estimates are descriptive.",
+  "assets": {
+    "plus3_fast": {
+      "arm": "plus3_fast",
+      "path": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/highrate/submissions/conservative",
+      "assets.pt_bytes": "1383",
+      "assets.pt_sha256": "1dd61a28e67a3f53a0602c4c1b446e6ed0acb1cc8e8be59548d176448cc93815",
+      "compress.py_bytes": "13167",
+      "compress.py_sha256": "83cec7c023808f75fcfca6319f48826f9406b4fabb7fc29e1e9e85d659849948"
+    },
+    "k10-b3-r0": {
+      "arm": "k10-b3-r0",
+      "path": "/work/asciibase64/edgeai-kv/neural_restore/variants/k10-b3-r0",
+      "assets.pt_bytes": "1383",
+      "assets.pt_sha256": "17dddaa8320357433b13d33b04f91e907758e1198debd45f7947bf3c71be1cb1",
+      "compress.py_bytes": "19430",
+      "compress.py_sha256": "0a60d97ad079aed452becc783483ba7d23fb7f5bc2ddcede020732fc6801ba96"
+    },
+    "k10-b3-r16": {
+      "arm": "k10-b3-r16",
+      "path": "/work/asciibase64/edgeai-kv/neural_restore/variants/k10-b3-r16",
+      "assets.pt_bytes": "43853646",
+      "assets.pt_sha256": "4b6f1f120a14cf5288b762c1e47265b8ce06805f8c194ba659b52a4ca0794d4d",
+      "compress.py_bytes": "19430",
+      "compress.py_sha256": "0a60d97ad079aed452becc783483ba7d23fb7f5bc2ddcede020732fc6801ba96"
+    },
+    "k10-b3-r4": {
+      "arm": "k10-b3-r4",
+      "path": "/work/asciibase64/edgeai-kv/neural_restore/variants/k10-b3-r4",
+      "assets.pt_bytes": "43853646",
+      "assets.pt_sha256": "3010c4270170f8667dbc5fca913c7de2ab3baf8159e363fece4b3207f42d682a",
+      "compress.py_bytes": "19430",
+      "compress.py_sha256": "0a60d97ad079aed452becc783483ba7d23fb7f5bc2ddcede020732fc6801ba96"
+    }
+  },
+  "gpu_hours_before_final": 2.0580555555555557
+}

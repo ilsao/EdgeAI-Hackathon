@@ -1,0 +1,24 @@
+{
+  "winner": "g1",
+  "development_job": "1013755",
+  "perf": 97.66571363721815,
+  "files": {
+    "portable": {
+      "compress.py": "307b940251dfec1c9fd21ac635b9dac7e6a4e4dc258ee445daaaec788a6af045",
+      "assets.pt": "3253e06134541d20e33620082bab9299427b4ab4216b34df784b170d3de3702f"
+    },
+    "portable_single_deflate": {
+      "compress.py": "35b62f49de088ba09eee8e146ff83eb40aff14ba37e291e275d3d2ad8ff7c805",
+      "assets.pt": "6dc6b533cc4006e0bc5f7826c11e0e593e524f875f62b852068d4ed6115f4f68"
+    },
+    "research_zstd": {
+      "compress.py": "83b84eb19bb0822e8159b2f900839ab3f89c1a2a62fb3a0cb399f867fdabdb00",
+      "assets.pt": "7804d85567fd30cd7d6e9bb988b6806bb5f87db9335ca2f292b1cdb406645ec2"
+    },
+    "research_field_zstd": {
+      "compress.py": "83b84eb19bb0822e8159b2f900839ab3f89c1a2a62fb3a0cb399f867fdabdb00",
+      "assets.pt": "95650f71d4739ce826a94107e7874080d8215f9230bc69dc08deacc95e2fab8b"
+    }
+  },
+  "rule": "Sequential arm cleared 95% and maximum <60 s on the full development set; confirm alongside frozen G2"
+}

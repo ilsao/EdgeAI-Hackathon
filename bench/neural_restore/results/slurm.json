@@ -1,0 +1,770 @@
+{
+  "jobs": [
+    {
+      "job": "1014575_0",
+      "state": "FAILED",
+      "seconds": 19,
+      "gpus": 1,
+      "nodes": "25a-hgpn149",
+      "gpu_seconds": 19,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014575_0.log"
+    },
+    {
+      "job": "1014575_1",
+      "state": "FAILED",
+      "seconds": 25,
+      "gpus": 1,
+      "nodes": "25a-hgpn038",
+      "gpu_seconds": 25,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014575_1.log"
+    },
+    {
+      "job": "1014575_2",
+      "state": "FAILED",
+      "seconds": 28,
+      "gpus": 1,
+      "nodes": "25a-hgpn046",
+      "gpu_seconds": 28,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014575_2.log"
+    },
+    {
+      "job": "1014575_3",
+      "state": "FAILED",
+      "seconds": 22,
+      "gpus": 1,
+      "nodes": "25a-hgpn076",
+      "gpu_seconds": 22,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014575_3.log"
+    },
+    {
+      "job": "1014575_4",
+      "state": "FAILED",
+      "seconds": 26,
+      "gpus": 1,
+      "nodes": "25a-hgpn124",
+      "gpu_seconds": 26,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014575_4.log"
+    },
+    {
+      "job": "1014575_5",
+      "state": "FAILED",
+      "seconds": 23,
+      "gpus": 1,
+      "nodes": "25a-hgpn124",
+      "gpu_seconds": 23,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014575_5.log"
+    },
+    {
+      "job": "1014575_6",
+      "state": "FAILED",
+      "seconds": 21,
+      "gpus": 1,
+      "nodes": "25a-hgpn147",
+      "gpu_seconds": 21,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014575_6.log"
+    },
+    {
+      "job": "1014575_7",
+      "state": "FAILED",
+      "seconds": 29,
+      "gpus": 1,
+      "nodes": "25a-hgpn147",
+      "gpu_seconds": 29,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014575_7.log"
+    },
+    {
+      "job": "1014588_0",
+      "state": "COMPLETED",
+      "seconds": 198,
+      "gpus": 1,
+      "nodes": "25a-hgpn046",
+      "gpu_seconds": 198,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014588_0.log"
+    },
+    {
+      "job": "1014605_1",
+      "state": "CANCELLED by 44781",
+      "seconds": 290,
+      "gpus": 1,
+      "nodes": "25a-hgpn008",
+      "gpu_seconds": 290,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014605_1.log"
+    },
+    {
+      "job": "1014605_2",
+      "state": "COMPLETED",
+      "seconds": 252,
+      "gpus": 1,
+      "nodes": "25a-hgpn076",
+      "gpu_seconds": 252,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014605_2.log"
+    },
+    {
+      "job": "1014605_3",
+      "state": "COMPLETED",
+      "seconds": 423,
+      "gpus": 1,
+      "nodes": "25a-hgpn147",
+      "gpu_seconds": 423,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014605_3.log"
+    },
+    {
+      "job": "1014605_4",
+      "state": "COMPLETED",
+      "seconds": 389,
+      "gpus": 1,
+      "nodes": "25a-hgpn147",
+      "gpu_seconds": 389,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014605_4.log"
+    },
+    {
+      "job": "1014605_5",
+      "state": "COMPLETED",
+      "seconds": 324,
+      "gpus": 1,
+      "nodes": "25a-hgpn147",
+      "gpu_seconds": 324,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014605_5.log"
+    },
+    {
+      "job": "1014605_6",
+      "state": "COMPLETED",
+      "seconds": 295,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 295,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014605_6.log"
+    },
+    {
+      "job": "1014605_7",
+      "state": "COMPLETED",
+      "seconds": 272,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 272,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014605_7.log"
+    },
+    {
+      "job": "1014638_0",
+      "state": "COMPLETED",
+      "seconds": 12,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 12,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014638_0.log"
+    },
+    {
+      "job": "1014646_1",
+      "state": "COMPLETED",
+      "seconds": 178,
+      "gpus": 1,
+      "nodes": "25a-hgpn076",
+      "gpu_seconds": 178,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014646_1.log"
+    },
+    {
+      "job": "1014665_0",
+      "state": "COMPLETED",
+      "seconds": 112,
+      "gpus": 1,
+      "nodes": "25a-hgpn046",
+      "gpu_seconds": 112,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014665_0.log"
+    },
+    {
+      "job": "1014665_1",
+      "state": "COMPLETED",
+      "seconds": 93,
+      "gpus": 1,
+      "nodes": "25a-hgpn076",
+      "gpu_seconds": 93,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014665_1.log"
+    },
+    {
+      "job": "1014665_2",
+      "state": "COMPLETED",
+      "seconds": 150,
+      "gpus": 1,
+      "nodes": "25a-hgpn023",
+      "gpu_seconds": 150,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014665_2.log"
+    },
+    {
+      "job": "1014665_3",
+      "state": "COMPLETED",
+      "seconds": 259,
+      "gpus": 1,
+      "nodes": "25a-hgpn147",
+      "gpu_seconds": 259,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014665_3.log"
+    },
+    {
+      "job": "1014665_4",
+      "state": "COMPLETED",
+      "seconds": 118,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 118,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014665_4.log"
+    },
+    {
+      "job": "1014665_5",
+      "state": "COMPLETED",
+      "seconds": 95,
+      "gpus": 1,
+      "nodes": "25a-hgpn046",
+      "gpu_seconds": 95,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014665_5.log"
+    },
+    {
+      "job": "1014665_6",
+      "state": "COMPLETED",
+      "seconds": 202,
+      "gpus": 1,
+      "nodes": "25a-hgpn076",
+      "gpu_seconds": 202,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014665_6.log"
+    },
+    {
+      "job": "1014665_7",
+      "state": "COMPLETED",
+      "seconds": 169,
+      "gpus": 1,
+      "nodes": "25a-hgpn046",
+      "gpu_seconds": 169,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014665_7.log"
+    },
+    {
+      "job": "1014666_0",
+      "state": "COMPLETED",
+      "seconds": 569,
+      "gpus": 1,
+      "nodes": "25a-hgpn147",
+      "gpu_seconds": 569,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014666_0.log"
+    },
+    {
+      "job": "1014666_1",
+      "state": "COMPLETED",
+      "seconds": 560,
+      "gpus": 1,
+      "nodes": "25a-hgpn147",
+      "gpu_seconds": 560,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014666_1.log"
+    },
+    {
+      "job": "1014666_2",
+      "state": "COMPLETED",
+      "seconds": 273,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 273,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014666_2.log"
+    },
+    {
+      "job": "1014666_3",
+      "state": "COMPLETED",
+      "seconds": 168,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 168,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014666_3.log"
+    },
+    {
+      "job": "1014666_4",
+      "state": "COMPLETED",
+      "seconds": 139,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 139,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014666_4.log"
+    },
+    {
+      "job": "1014666_5",
+      "state": "COMPLETED",
+      "seconds": 181,
+      "gpus": 1,
+      "nodes": "25a-hgpn147",
+      "gpu_seconds": 181,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014666_5.log"
+    },
+    {
+      "job": "1014666_6",
+      "state": "COMPLETED",
+      "seconds": 297,
+      "gpus": 1,
+      "nodes": "25a-hgpn076",
+      "gpu_seconds": 297,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014666_6.log"
+    },
+    {
+      "job": "1014666_7",
+      "state": "COMPLETED",
+      "seconds": 282,
+      "gpus": 1,
+      "nodes": "25a-hgpn147",
+      "gpu_seconds": 282,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014666_7.log"
+    },
+    {
+      "job": "1014689_0",
+      "state": "COMPLETED",
+      "seconds": 67,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 67,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014689_0.log"
+    },
+    {
+      "job": "1014715_0",
+      "state": "COMPLETED",
+      "seconds": 113,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 113,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014715_0.log"
+    },
+    {
+      "job": "1014715_1",
+      "state": "COMPLETED",
+      "seconds": 110,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 110,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014715_1.log"
+    },
+    {
+      "job": "1014715_2",
+      "state": "COMPLETED",
+      "seconds": 124,
+      "gpus": 1,
+      "nodes": "25a-hgpn038",
+      "gpu_seconds": 124,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014715_2.log"
+    },
+    {
+      "job": "1014715_3",
+      "state": "COMPLETED",
+      "seconds": 90,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 90,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014715_3.log"
+    },
+    {
+      "job": "1014715_4",
+      "state": "COMPLETED",
+      "seconds": 80,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 80,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014715_4.log"
+    },
+    {
+      "job": "1014715_5",
+      "state": "COMPLETED",
+      "seconds": 86,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 86,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014715_5.log"
+    },
+    {
+      "job": "1014715_6",
+      "state": "COMPLETED",
+      "seconds": 125,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 125,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014715_6.log"
+    },
+    {
+      "job": "1014715_7",
+      "state": "COMPLETED",
+      "seconds": 121,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 121,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014715_7.log"
+    },
+    {
+      "job": "1014744_0",
+      "state": "COMPLETED",
+      "seconds": 252,
+      "gpus": 1,
+      "nodes": "25a-hgpn046",
+      "gpu_seconds": 252,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014744_0.log"
+    },
+    {
+      "job": "1014744_1",
+      "state": "COMPLETED",
+      "seconds": 299,
+      "gpus": 1,
+      "nodes": "25a-hgpn076",
+      "gpu_seconds": 299,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014744_1.log"
+    },
+    {
+      "job": "1014744_2",
+      "state": "COMPLETED",
+      "seconds": 160,
+      "gpus": 1,
+      "nodes": "25a-hgpn147",
+      "gpu_seconds": 160,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014744_2.log"
+    },
+    {
+      "job": "1014744_3",
+      "state": "COMPLETED",
+      "seconds": 516,
+      "gpus": 1,
+      "nodes": "25a-hgpn147",
+      "gpu_seconds": 516,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014744_3.log"
+    },
+    {
+      "job": "1014744_4",
+      "state": "COMPLETED",
+      "seconds": 208,
+      "gpus": 1,
+      "nodes": "25a-hgpn147",
+      "gpu_seconds": 208,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014744_4.log"
+    },
+    {
+      "job": "1014744_5",
+      "state": "CANCELLED by 44781",
+      "seconds": 590,
+      "gpus": 1,
+      "nodes": "25a-hgpn006",
+      "gpu_seconds": 590,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014744_5.log"
+    },
+    {
+      "job": "1014744_6",
+      "state": "COMPLETED",
+      "seconds": 324,
+      "gpus": 1,
+      "nodes": "25a-hgpn046",
+      "gpu_seconds": 324,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014744_6.log"
+    },
+    {
+      "job": "1014744_7",
+      "state": "COMPLETED",
+      "seconds": 210,
+      "gpus": 1,
+      "nodes": "25a-hgpn147",
+      "gpu_seconds": 210,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014744_7.log"
+    },
+    {
+      "job": "1014744_8",
+      "state": "COMPLETED",
+      "seconds": 404,
+      "gpus": 1,
+      "nodes": "25a-hgpn147",
+      "gpu_seconds": 404,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014744_8.log"
+    },
+    {
+      "job": "1014744_9",
+      "state": "COMPLETED",
+      "seconds": 335,
+      "gpus": 1,
+      "nodes": "25a-hgpn147",
+      "gpu_seconds": 335,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014744_9.log"
+    },
+    {
+      "job": "1014744_10",
+      "state": "COMPLETED",
+      "seconds": 365,
+      "gpus": 1,
+      "nodes": "25a-hgpn147",
+      "gpu_seconds": 365,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014744_10.log"
+    },
+    {
+      "job": "1014744_11",
+      "state": "CANCELLED by 44781",
+      "seconds": 516,
+      "gpus": 1,
+      "nodes": "25a-hgpn006",
+      "gpu_seconds": 516,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014744_11.log"
+    },
+    {
+      "job": "1014744_12",
+      "state": "COMPLETED",
+      "seconds": 440,
+      "gpus": 1,
+      "nodes": "25a-hgpn046",
+      "gpu_seconds": 440,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014744_12.log"
+    },
+    {
+      "job": "1014744_13",
+      "state": "COMPLETED",
+      "seconds": 377,
+      "gpus": 1,
+      "nodes": "25a-hgpn076",
+      "gpu_seconds": 377,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014744_13.log"
+    },
+    {
+      "job": "1014744_14",
+      "state": "COMPLETED",
+      "seconds": 240,
+      "gpus": 1,
+      "nodes": "25a-hgpn020",
+      "gpu_seconds": 240,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014744_14.log"
+    },
+    {
+      "job": "1014744_15",
+      "state": "COMPLETED",
+      "seconds": 215,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 215,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014744_15.log"
+    },
+    {
+      "job": "1014749_0",
+      "state": "CANCELLED by 44781",
+      "seconds": 630,
+      "gpus": 1,
+      "nodes": "25a-hgpn147",
+      "gpu_seconds": 630,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014749_0.log"
+    },
+    {
+      "job": "1014749_1",
+      "state": "COMPLETED",
+      "seconds": 228,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 228,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014749_1.log"
+    },
+    {
+      "job": "1014749_2",
+      "state": "COMPLETED",
+      "seconds": 310,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 310,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014749_2.log"
+    },
+    {
+      "job": "1014749_3",
+      "state": "COMPLETED",
+      "seconds": 236,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 236,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014749_3.log"
+    },
+    {
+      "job": "1014749_4",
+      "state": "COMPLETED",
+      "seconds": 219,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 219,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014749_4.log"
+    },
+    {
+      "job": "1014749_5",
+      "state": "COMPLETED",
+      "seconds": 224,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 224,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014749_5.log"
+    },
+    {
+      "job": "1014749_6",
+      "state": "COMPLETED",
+      "seconds": 260,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 260,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014749_6.log"
+    },
+    {
+      "job": "1014749_7",
+      "state": "COMPLETED",
+      "seconds": 179,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 179,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014749_7.log"
+    },
+    {
+      "job": "1014749_8",
+      "state": "COMPLETED",
+      "seconds": 262,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 262,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014749_8.log"
+    },
+    {
+      "job": "1014749_9",
+      "state": "COMPLETED",
+      "seconds": 314,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 314,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014749_9.log"
+    },
+    {
+      "job": "1014749_10",
+      "state": "COMPLETED",
+      "seconds": 236,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 236,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014749_10.log"
+    },
+    {
+      "job": "1014749_11",
+      "state": "COMPLETED",
+      "seconds": 206,
+      "gpus": 1,
+      "nodes": "25a-hgpn023",
+      "gpu_seconds": 206,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014749_11.log"
+    },
+    {
+      "job": "1014749_12",
+      "state": "COMPLETED",
+      "seconds": 282,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 282,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014749_12.log"
+    },
+    {
+      "job": "1014749_13",
+      "state": "COMPLETED",
+      "seconds": 316,
+      "gpus": 1,
+      "nodes": "25a-hgpn026",
+      "gpu_seconds": 316,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014749_13.log"
+    },
+    {
+      "job": "1014749_14",
+      "state": "COMPLETED",
+      "seconds": 325,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 325,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014749_14.log"
+    },
+    {
+      "job": "1014749_15",
+      "state": "COMPLETED",
+      "seconds": 202,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 202,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014749_15.log"
+    },
+    {
+      "job": "1014779_0",
+      "state": "COMPLETED",
+      "seconds": 316,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 316,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014779_0.log"
+    },
+    {
+      "job": "1014779_1",
+      "state": "COMPLETED",
+      "seconds": 380,
+      "gpus": 1,
+      "nodes": "25a-hgpn025",
+      "gpu_seconds": 380,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014779_1.log"
+    },
+    {
+      "job": "1014779_2",
+      "state": "COMPLETED",
+      "seconds": 239,
+      "gpus": 1,
+      "nodes": "25a-hgpn076",
+      "gpu_seconds": 239,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014779_2.log"
+    },
+    {
+      "job": "1014779_3",
+      "state": "COMPLETED",
+      "seconds": 593,
+      "gpus": 1,
+      "nodes": "25a-hgpn147",
+      "gpu_seconds": 593,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014779_3.log"
+    },
+    {
+      "job": "1014783_0",
+      "state": "COMPLETED",
+      "seconds": 462,
+      "gpus": 1,
+      "nodes": "25a-hgpn147",
+      "gpu_seconds": 462,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014783_0.log"
+    },
+    {
+      "job": "1014783_1",
+      "state": "COMPLETED",
+      "seconds": 306,
+      "gpus": 1,
+      "nodes": "25a-hgpn026",
+      "gpu_seconds": 306,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014783_1.log"
+    },
+    {
+      "job": "1014783_2",
+      "state": "COMPLETED",
+      "seconds": 382,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 382,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014783_2.log"
+    },
+    {
+      "job": "1014783_3",
+      "state": "COMPLETED",
+      "seconds": 300,
+      "gpus": 1,
+      "nodes": "25a-hgpn161",
+      "gpu_seconds": 300,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014783_3.log"
+    },
+    {
+      "job": "1014883_5",
+      "state": "COMPLETED",
+      "seconds": 501,
+      "gpus": 1,
+      "nodes": "25a-hgpn147",
+      "gpu_seconds": 501,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014883_5.log"
+    },
+    {
+      "job": "1014888_11",
+      "state": "COMPLETED",
+      "seconds": 275,
+      "gpus": 1,
+      "nodes": "25a-hgpn026",
+      "gpu_seconds": 275,
+      "log": "/home/asciibase64/EdgeAI/EdgeAI-Hackathon/logs/slurm/neural-1014888_11.log"
+    }
+  ],
+  "gpu_hours": 5.845277777777778
+}

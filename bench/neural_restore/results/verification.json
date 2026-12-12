@@ -1,0 +1,11 @@
+{
+  "job": "1014638",
+  "tokens": 4096,
+  "reference_kv_equal": true,
+  "synthetic_elements": 589824,
+  "native_top1": 315,
+  "contest_top1": 315,
+  "native_contest_kl": 0.00042903717258013785,
+  "max_logit_error": 0.125,
+  "hooks_left": 0
+}

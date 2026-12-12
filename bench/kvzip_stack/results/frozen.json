@@ -1,0 +1,40 @@
+{
+  "winner": "g2_50",
+  "development_job": "1013755",
+  "rule": "exploratory: highest Performance",
+  "development": {
+    "g2_20": {
+      "ratio": 31.810199688786806,
+      "perf": 63.8920000830065,
+      "worst": 43.72009920999699
+    },
+    "g2_30": {
+      "ratio": 22.486278199424046,
+      "perf": 71.12219587155393,
+      "worst": 46.62579823700071
+    },
+    "g2_50": {
+      "ratio": 14.501945907284094,
+      "perf": 94.54993040468678,
+      "worst": 39.30496645400126
+    }
+  },
+  "files": {
+    "portable": {
+      "assets.pt": "0c907ade7819adc1b6d9479e773992f4b54ec81a67fff01a96a655971095f557",
+      "compress.py": "307b940251dfec1c9fd21ac635b9dac7e6a4e4dc258ee445daaaec788a6af045"
+    },
+    "portable_single_deflate": {
+      "assets.pt": "ca3871a0f5616628b8a310e0e5c560c6b16786dc88a19acfa3156943a076977a",
+      "compress.py": "35b62f49de088ba09eee8e146ff83eb40aff14ba37e291e275d3d2ad8ff7c805"
+    },
+    "research_field_zstd": {
+      "assets.pt": "5ef279e6e7f2cefae9eb2277e146c40e8109eaf305742eef1337f8cd40825ea9",
+      "compress.py": "83b84eb19bb0822e8159b2f900839ab3f89c1a2a62fb3a0cb399f867fdabdb00"
+    },
+    "research_zstd": {
+      "assets.pt": "cfd95824f9b7306e333e2784677b3ceaf4bac1c954a10e110ac23e640c505000",
+      "compress.py": "83b84eb19bb0822e8159b2f900839ab3f89c1a2a62fb3a0cb399f867fdabdb00"
+    }
+  }
+}

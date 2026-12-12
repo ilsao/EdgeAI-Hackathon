@@ -1,0 +1,980 @@
+{
+  "packages": {
+    "agnostic100": {
+      "file_bytes": {
+        "compress.py": 10719,
+        "assets.pt": 56920275
+      },
+      "audit_job": "1016704",
+      "4096": {
+        "produce_s": 1.395566207007505,
+        "raw": 603979776,
+        "size": 5953941,
+        "peak": 18213081600,
+        "ratio": 101.44201563300678,
+        "total_s": 3.2907887939945795,
+        "restore_s": 0.25641368399374187
+      },
+      "8193": {
+        "produce_s": 2.072258450993104,
+        "raw": 1208107008,
+        "size": 11906133,
+        "peak": 19431912960,
+        "ratio": 101.46930224952132,
+        "total_s": 3.678864777000854,
+        "restore_s": 0.10868912801379338
+      },
+      "16384": {
+        "produce_s": 4.991321068984689,
+        "raw": 2415919104,
+        "size": 23805653,
+        "peak": 22043662848,
+        "ratio": 101.4851012068436,
+        "total_s": 7.210477169981459,
+        "restore_s": 0.12087224199785851
+      },
+      "sha256": {
+        "compress.py": "c1bc6266ed5f69afa80b869de578140ffb9c6f026b1ba2ff4068469764f5e71a",
+        "assets.pt": "82c7e609f9bdd1a472de153863f2bfd7566d7b0e92787522dc84d67d43720d23"
+      }
+    },
+    "records": {
+      "file_bytes": {
+        "compress.py": 14068,
+        "assets.pt": 56920275
+      },
+      "audit_job": "1016759",
+      "4096": {
+        "produce_s": 1.3677619289956056,
+        "raw": 603979776,
+        "size": 5953941,
+        "peak": 18213081600,
+        "ratio": 101.44201563300678,
+        "total_s": 3.3723613540059887,
+        "restore_s": 0.2638926520012319
+      },
+      "8193": {
+        "produce_s": 2.045850483002141,
+        "raw": 1208107008,
+        "size": 11906133,
+        "peak": 19431912960,
+        "ratio": 101.46930224952132,
+        "total_s": 3.760223263001535,
+        "restore_s": 0.11597328798961826
+      },
+      "16384": {
+        "produce_s": 4.947730971005512,
+        "raw": 2415919104,
+        "size": 23805653,
+        "peak": 22043662848,
+        "ratio": 101.4851012068436,
+        "total_s": 7.193639136006823,
+        "restore_s": 0.1268262339872308
+      },
+      "7647": {
+        "produce_s": 1.2156006169971079,
+        "raw": 1127596032,
+        "size": 11112789,
+        "peak": 19266075648,
+        "ratio": 101.4683201489743,
+        "total_s": 2.915580132015748,
+        "restore_s": 0.11758881699643098
+      },
+      "sha256": {
+        "compress.py": "3d18da6fee15a5adfc67371a36ea120d10f00a4cf4516b333bf7f121235fbb47",
+        "assets.pt": "82c7e609f9bdd1a472de153863f2bfd7566d7b0e92787522dc84d67d43720d23"
+      }
+    }
+  },
+  "log": "logs/slurm/slurm-<job>_<shard>.out",
+  "report_job": "1016763",
+  "jobs": {
+    "baseline": "1016598",
+    "pilot": "1016621",
+    "A": "1016642",
+    "dev": "1016660",
+    "B": "1016674",
+    "C": "1016691",
+    "agnostic100_verify": "1016704",
+    "records_dev": "1016718",
+    "records_ABCD": "1016737",
+    "records_verify": "1016759",
+    "finalize": "1016763"
+  },
+  "pilot": {
+    "1016598": {
+      "pq4": {
+        "n": 98,
+        "raw": 142177075200,
+        "size": 1374590206,
+        "ratio": 103.432,
+        "points": 23.92799,
+        "reference": 34.16911,
+        "performance": 70.028,
+        "avg": 7.99,
+        "max_s": 35.57,
+        "timeouts": 0,
+        "peak_GiB": 20.44
+      },
+      "pq8": {
+        "n": 98,
+        "raw": 142177075200,
+        "size": 1376681214,
+        "ratio": 103.275,
+        "points": 27.3882,
+        "reference": 34.16911,
+        "performance": 80.155,
+        "avg": 8.81,
+        "max_s": 41.99,
+        "timeouts": 0,
+        "peak_GiB": 20.44
+      }
+    },
+    "1016621": {
+      "scale84": {
+        "n": 98,
+        "raw": 142177075200,
+        "size": 1401096906,
+        "ratio": 101.476,
+        "points": 29.04659,
+        "reference": 34.16911,
+        "performance": 85.008,
+        "avg": 7.84,
+        "max_s": 36.42,
+        "timeouts": 0,
+        "peak_GiB": 21.08
+      },
+      "scale88d": {
+        "n": 98,
+        "raw": 142177075200,
+        "size": 1401099210,
+        "ratio": 101.475,
+        "points": 34.59344,
+        "reference": 34.16911,
+        "performance": 101.242,
+        "avg": 8.28,
+        "max_s": 40.11,
+        "timeouts": 0,
+        "peak_GiB": 20.59
+      },
+      "scale48d": {
+        "n": 98,
+        "raw": 142177075200,
+        "size": 1401097098,
+        "ratio": 101.476,
+        "points": 32.59422,
+        "reference": 34.16911,
+        "performance": 95.391,
+        "avg": 7.79,
+        "max_s": 36.37,
+        "timeouts": 0,
+        "peak_GiB": 20.59
+      }
+    }
+  },
+  "dev_reproduced": 98,
+  "agnostic100": {
+    "dev": {
+      "n": 98,
+      "raw": 142177075200,
+      "size": 1401099210,
+      "ratio": 101.47538031942791,
+      "points": 34.59344,
+      "reference": 34.16911,
+      "performance": 101.24185547208359,
+      "avg": 8.34,
+      "max_s": 40.4,
+      "timeouts": 0,
+      "peak_GiB": 20.37,
+      "distinct_prefixes": 96,
+      "min_ratio": 101.4415213688305,
+      "limits": [
+        4195,
+        15921
+      ],
+      "exact": [
+        14,
+        16
+      ],
+      "contains": [
+        23,
+        23
+      ]
+    },
+    "A": {
+      "n": 100,
+      "raw": 139361845248,
+      "size": 1373369652,
+      "ratio": 101.47438822829034,
+      "points": 34.60664,
+      "reference": 36.22465,
+      "performance": 95.53340446897178,
+      "avg": 8.8,
+      "max_s": 45.66,
+      "timeouts": 0,
+      "peak_GiB": 20.62,
+      "distinct_prefixes": 100,
+      "paired_ci95": [
+        82.92,
+        109.97
+      ],
+      "min_ratio": 101.44185535002029,
+      "limits": [
+        4125,
+        16256
+      ],
+      "exact": [
+        16,
+        15
+      ],
+      "contains": [
+        23,
+        28
+      ]
+    },
+    "B": {
+      "n": 100,
+      "raw": 136351236096,
+      "size": 1343709684,
+      "ratio": 101.47373180351359,
+      "points": 36.37556,
+      "reference": 42.29875,
+      "performance": 85.99676235614557,
+      "avg": 8.88,
+      "max_s": 57.18,
+      "timeouts": 0,
+      "peak_GiB": 20.46,
+      "distinct_prefixes": 100,
+      "paired_ci95": [
+        74.07,
+        98.77
+      ],
+      "min_ratio": 101.44120336687385,
+      "limits": [
+        4203,
+        16146
+      ],
+      "exact": [
+        17,
+        22
+      ],
+      "contains": [
+        26,
+        30
+      ]
+    },
+    "C": {
+      "n": 100,
+      "raw": 136765145088,
+      "size": 1347786484,
+      "ratio": 101.47389568865864,
+      "points": 39.84051,
+      "reference": 41.30238,
+      "performance": 96.46058130202334,
+      "avg": 8.84,
+      "max_s": 41.18,
+      "timeouts": 0,
+      "peak_GiB": 20.48,
+      "distinct_prefixes": 100,
+      "paired_ci95": [
+        87.39,
+        106.86
+      ],
+      "min_ratio": 101.44168082582341,
+      "limits": [
+        4191,
+        16257
+      ],
+      "exact": [
+        22,
+        18
+      ],
+      "contains": [
+        31,
+        30
+      ]
+    },
+    "ABC": {
+      "n": 300,
+      "raw": 412478226432,
+      "size": 4064865820,
+      "ratio": 101.47400792481756,
+      "points": 110.82271,
+      "reference": 119.82578,
+      "performance": 92.48653550453545,
+      "avg": 8.84,
+      "max_s": 57.18,
+      "timeouts": 0,
+      "peak_GiB": 20.62,
+      "distinct_prefixes": 300,
+      "paired_ci95": [
+        85.67,
+        99.43
+      ],
+      "min_ratio": 101.44120336687385,
+      "limits": [
+        4125,
+        16257
+      ],
+      "exact": [
+        55,
+        55
+      ],
+      "contains": [
+        80,
+        88
+      ]
+    },
+    "all": {
+      "n": 398,
+      "raw": 554655301632,
+      "size": 5465965030,
+      "ratio": 101.47435971283556,
+      "points": 145.41615,
+      "reference": 153.99489,
+      "performance": 94.42920703331885,
+      "avg": 8.71,
+      "max_s": 57.18,
+      "timeouts": 0,
+      "peak_GiB": 20.62,
+      "distinct_prefixes": 396,
+      "min_ratio": 101.44120336687385,
+      "limits": [
+        4125,
+        16257
+      ],
+      "exact": [
+        69,
+        71
+      ],
+      "contains": [
+        103,
+        111
+      ]
+    }
+  },
+  "records": {
+    "dev": {
+      "n": 98,
+      "raw": 142177075200,
+      "size": 1370089418,
+      "ratio": 103.77211394533958,
+      "points": 36.59344,
+      "reference": 34.16911,
+      "performance": 107.0950956598374,
+      "avg": 8.15,
+      "max_s": 40.63,
+      "timeouts": 0,
+      "peak_GiB": 20.37,
+      "distinct_prefixes": 96,
+      "min_ratio": 101.4415213688305,
+      "limits": [
+        4195,
+        15921
+      ],
+      "exact": [
+        14,
+        16
+      ],
+      "contains": [
+        25,
+        23
+      ]
+    },
+    "A": {
+      "n": 100,
+      "raw": 139361845248,
+      "size": 1325358196,
+      "ratio": 105.15032514877963,
+      "points": 35.60664,
+      "reference": 36.22465,
+      "performance": 98.29395573180729,
+      "avg": 8.36,
+      "max_s": 46.14,
+      "timeouts": 0,
+      "peak_GiB": 20.81,
+      "distinct_prefixes": 100,
+      "paired_ci95": [
+        84.5,
+        113.31
+      ],
+      "min_ratio": 101.44185535002029,
+      "limits": [
+        4125,
+        16256
+      ],
+      "exact": [
+        16,
+        15
+      ],
+      "contains": [
+        24,
+        28
+      ]
+    },
+    "B": {
+      "n": 100,
+      "raw": 136351236096,
+      "size": 1316313332,
+      "ratio": 103.58569861845021,
+      "points": 37.37556,
+      "reference": 42.29875,
+      "performance": 88.3608983722636,
+      "avg": 8.57,
+      "max_s": 56.85,
+      "timeouts": 0,
+      "peak_GiB": 20.57,
+      "distinct_prefixes": 100,
+      "paired_ci95": [
+        75.69,
+        102.25
+      ],
+      "min_ratio": 101.44120336687385,
+      "limits": [
+        4203,
+        16146
+      ],
+      "exact": [
+        17,
+        22
+      ],
+      "contains": [
+        27,
+        30
+      ]
+    },
+    "C": {
+      "n": 100,
+      "raw": 136765145088,
+      "size": 1298405172,
+      "ratio": 105.333179532344,
+      "points": 40.84051,
+      "reference": 41.30238,
+      "performance": 98.88174944919444,
+      "avg": 8.42,
+      "max_s": 41.49,
+      "timeouts": 0,
+      "peak_GiB": 20.96,
+      "distinct_prefixes": 100,
+      "paired_ci95": [
+        90.15,
+        108.29
+      ],
+      "min_ratio": 101.44168082582341,
+      "limits": [
+        4191,
+        16257
+      ],
+      "exact": [
+        22,
+        18
+      ],
+      "contains": [
+        30,
+        30
+      ]
+    },
+    "D": {
+      "n": 100,
+      "raw": 141577961472,
+      "size": 1356716660,
+      "ratio": 104.35337432356731,
+      "points": 37.55445,
+      "reference": 36.912,
+      "performance": 101.74046751830676,
+      "avg": 8.13,
+      "max_s": 36.26,
+      "timeouts": 0,
+      "peak_GiB": 20.51,
+      "distinct_prefixes": 100,
+      "paired_ci95": [
+        92.23,
+        112.29
+      ],
+      "min_ratio": 101.44137624870937,
+      "limits": [
+        4105,
+        16310
+      ],
+      "exact": [
+        16,
+        17
+      ],
+      "contains": [
+        24,
+        26
+      ]
+    },
+    "ABC": {
+      "n": 300,
+      "raw": 412478226432,
+      "size": 3940076700,
+      "ratio": 104.68786722654409,
+      "points": 113.82271,
+      "reference": 119.82578,
+      "performance": 94.99017043434742,
+      "avg": 8.45,
+      "max_s": 56.85,
+      "timeouts": 0,
+      "peak_GiB": 20.96,
+      "distinct_prefixes": 300,
+      "paired_ci95": [
+        88.15,
+        102.22
+      ],
+      "min_ratio": 101.44120336687385,
+      "limits": [
+        4125,
+        16257
+      ],
+      "exact": [
+        55,
+        55
+      ],
+      "contains": [
+        81,
+        88
+      ]
+    },
+    "ABCD": {
+      "n": 400,
+      "raw": 554056187904,
+      "size": 5296793360,
+      "ratio": 104.60219046642212,
+      "points": 151.37716,
+      "reference": 156.73778,
+      "performance": 96.5798764714789,
+      "avg": 8.37,
+      "max_s": 56.85,
+      "timeouts": 0,
+      "peak_GiB": 20.96,
+      "distinct_prefixes": 400,
+      "paired_ci95": [
+        90.56,
+        102.67
+      ],
+      "min_ratio": 101.44120336687385,
+      "limits": [
+        4105,
+        16310
+      ],
+      "exact": [
+        71,
+        72
+      ],
+      "contains": [
+        105,
+        114
+      ]
+    },
+    "all": {
+      "n": 498,
+      "raw": 696233263104,
+      "size": 6666882778,
+      "ratio": 104.43160413761815,
+      "points": 187.9706,
+      "reference": 190.90689,
+      "performance": 98.46192309169427,
+      "avg": 8.32,
+      "max_s": 56.85,
+      "timeouts": 0,
+      "peak_GiB": 20.96,
+      "distinct_prefixes": 496,
+      "min_ratio": 101.44120336687385,
+      "limits": [
+        4105,
+        16310
+      ],
+      "exact": [
+        85,
+        88
+      ],
+      "contains": [
+        130,
+        137
+      ]
+    }
+  },
+  "paired_difference": {
+    "gov_report": {
+      "n": 20,
+      "changed": 0,
+      "points": 0.0
+    },
+    "repobench-p": {
+      "n": 18,
+      "changed": 0,
+      "points": 0.0
+    },
+    "multifieldqa_en": {
+      "n": 19,
+      "changed": 0,
+      "points": 0.0
+    },
+    "musique": {
+      "n": 20,
+      "changed": 0,
+      "points": 0.0
+    },
+    "trec": {
+      "n": 20,
+      "changed": 0,
+      "points": 0.0
+    },
+    "samsum": {
+      "n": 19,
+      "changed": 0,
+      "points": 0.0
+    },
+    "triviaqa": {
+      "n": 20,
+      "changed": 0,
+      "points": 0.0
+    },
+    "passage_retrieval_en": {
+      "n": 20,
+      "changed": 0,
+      "points": 0.0
+    },
+    "qmsum": {
+      "n": 20,
+      "changed": 0,
+      "points": 0.0
+    },
+    "2wikimqa": {
+      "n": 19,
+      "changed": 0,
+      "points": 0.0
+    },
+    "vcsum": {
+      "n": 20,
+      "changed": 0,
+      "points": 0.0
+    },
+    "narrativeqa": {
+      "n": 8,
+      "changed": 0,
+      "points": 0.0
+    },
+    "dureader": {
+      "n": 20,
+      "changed": 0,
+      "points": 0.0
+    },
+    "hotpotqa": {
+      "n": 19,
+      "changed": 0,
+      "points": 0.0
+    },
+    "passage_retrieval_zh": {
+      "n": 19,
+      "changed": 0,
+      "points": 0.0
+    },
+    "lsht": {
+      "n": 20,
+      "changed": 17,
+      "points": 1.0
+    },
+    "passage_count": {
+      "n": 20,
+      "changed": 20,
+      "points": 4.0
+    },
+    "multifieldqa_zh": {
+      "n": 20,
+      "changed": 0,
+      "points": 0.0
+    },
+    "multi_news": {
+      "n": 18,
+      "changed": 0,
+      "points": 0.0
+    },
+    "lcc": {
+      "n": 19,
+      "changed": 0,
+      "points": 0.0
+    },
+    "qasper": {
+      "n": 20,
+      "changed": 0,
+      "points": 0.0
+    }
+  },
+  "records_heldout_tasks": {
+    "repobench-p": {
+      "n": 20,
+      "raw": 25310822400,
+      "size": 249436836,
+      "ratio": 101.472,
+      "points": 0.88,
+      "reference": 0.38,
+      "performance": 231.579,
+      "avg": 27.18,
+      "max_s": 46.14,
+      "timeouts": 0,
+      "peak_GiB": 20.02
+    },
+    "lsht": {
+      "n": 20,
+      "raw": 32794804224,
+      "size": 159893668,
+      "ratio": 205.104,
+      "points": 2.0,
+      "reference": 5.0,
+      "performance": 40.0,
+      "avg": 14.98,
+      "max_s": 56.85,
+      "timeouts": 0,
+      "peak_GiB": 20.28
+    },
+    "triviaqa": {
+      "n": 20,
+      "raw": 30118772736,
+      "size": 296805860,
+      "ratio": 101.476,
+      "points": 16.3,
+      "reference": 16.3,
+      "performance": 100.0,
+      "avg": 19.48,
+      "max_s": 37.59,
+      "timeouts": 0,
+      "peak_GiB": 20.1
+    },
+    "passage_retrieval_en": {
+      "n": 20,
+      "raw": 38500024320,
+      "size": 379379748,
+      "ratio": 101.481,
+      "points": 20.0,
+      "reference": 20.0,
+      "performance": 100.0,
+      "avg": 10.42,
+      "max_s": 12.8,
+      "timeouts": 0,
+      "peak_GiB": 19.93
+    },
+    "vcsum": {
+      "n": 20,
+      "raw": 23801905152,
+      "size": 234570020,
+      "ratio": 101.47,
+      "points": 3.02854,
+      "reference": 2.91046,
+      "performance": 104.057,
+      "avg": 13.72,
+      "max_s": 21.58,
+      "timeouts": 0,
+      "peak_GiB": 20.3
+    },
+    "multi_news": {
+      "n": 19,
+      "raw": 16577740800,
+      "size": 163393615,
+      "ratio": 101.459,
+      "points": 3.85304,
+      "reference": 4.23708,
+      "performance": 90.936,
+      "avg": 10.42,
+      "max_s": 13.1,
+      "timeouts": 0,
+      "peak_GiB": 18.59
+    },
+    "samsum": {
+      "n": 19,
+      "raw": 32257327104,
+      "size": 317871695,
+      "ratio": 101.479,
+      "points": 6.77576,
+      "reference": 7.66358,
+      "performance": 88.415,
+      "avg": 8.83,
+      "max_s": 14.73,
+      "timeouts": 0,
+      "peak_GiB": 20.11
+    },
+    "multifieldqa_en": {
+      "n": 20,
+      "raw": 25186074624,
+      "size": 248207652,
+      "ratio": 101.472,
+      "points": 8.45325,
+      "reference": 9.92745,
+      "performance": 85.15,
+      "avg": 3.81,
+      "max_s": 6.73,
+      "timeouts": 0,
+      "peak_GiB": 20.3
+    },
+    "musique": {
+      "n": 20,
+      "raw": 43713331200,
+      "size": 430742884,
+      "ratio": 101.484,
+      "points": 8.66667,
+      "reference": 10.0,
+      "performance": 86.667,
+      "avg": 6.17,
+      "max_s": 7.28,
+      "timeouts": 0,
+      "peak_GiB": 20.5
+    },
+    "passage_count": {
+      "n": 20,
+      "raw": 38219710464,
+      "size": 376620068,
+      "ratio": 101.481,
+      "points": 3.0,
+      "reference": 0.0,
+      "performance": null,
+      "avg": 3.69,
+      "max_s": 5.24,
+      "timeouts": 0,
+      "peak_GiB": 20.96
+    },
+    "dureader": {
+      "n": 20,
+      "raw": 28051144704,
+      "size": 276435428,
+      "ratio": 101.474,
+      "points": 4.61147,
+      "reference": 4.66603,
+      "performance": 98.831,
+      "avg": 5.36,
+      "max_s": 8.04,
+      "timeouts": 0,
+      "peak_GiB": 19.99
+    },
+    "qasper": {
+      "n": 20,
+      "raw": 18172919808,
+      "size": 179112676,
+      "ratio": 101.461,
+      "points": 5.04145,
+      "reference": 6.49025,
+      "performance": 77.677,
+      "avg": 3.95,
+      "max_s": 5.42,
+      "timeouts": 0,
+      "peak_GiB": 18.71
+    },
+    "passage_retrieval_zh": {
+      "n": 20,
+      "raw": 14182170624,
+      "size": 139794724,
+      "ratio": 101.45,
+      "points": 17.0,
+      "reference": 19.0,
+      "performance": 89.474,
+      "avg": 4.22,
+      "max_s": 7.8,
+      "timeouts": 0,
+      "peak_GiB": 17.47
+    },
+    "trec": {
+      "n": 20,
+      "raw": 23914561536,
+      "size": 235681444,
+      "ratio": 101.47,
+      "points": 11.0,
+      "reference": 2.0,
+      "performance": 550.0,
+      "avg": 2.96,
+      "max_s": 4.93,
+      "timeouts": 0,
+      "peak_GiB": 19.0
+    },
+    "hotpotqa": {
+      "n": 20,
+      "raw": 35105144832,
+      "size": 345932964,
+      "ratio": 101.48,
+      "points": 11.29167,
+      "reference": 14.96032,
+      "performance": 75.477,
+      "avg": 5.03,
+      "max_s": 7.16,
+      "timeouts": 0,
+      "peak_GiB": 20.47
+    },
+    "lcc": {
+      "n": 20,
+      "raw": 19796115456,
+      "size": 195105188,
+      "ratio": 101.464,
+      "points": 0.43,
+      "reference": 0.0,
+      "performance": null,
+      "avg": 3.52,
+      "max_s": 6.28,
+      "timeouts": 0,
+      "peak_GiB": 19.9
+    },
+    "multifieldqa_zh": {
+      "n": 20,
+      "raw": 19422609408,
+      "size": 191425380,
+      "ratio": 101.463,
+      "points": 11.0428,
+      "reference": 13.30369,
+      "performance": 83.006,
+      "avg": 2.77,
+      "max_s": 3.83,
+      "timeouts": 0,
+      "peak_GiB": 18.64
+    },
+    "gov_report": {
+      "n": 20,
+      "raw": 28242247680,
+      "size": 278318116,
+      "ratio": 101.475,
+      "points": 5.41848,
+      "reference": 6.68437,
+      "performance": 81.062,
+      "avg": 12.07,
+      "max_s": 16.64,
+      "timeouts": 0,
+      "peak_GiB": 20.5
+    },
+    "2wikimqa": {
+      "n": 19,
+      "raw": 22581411840,
+      "size": 222543119,
+      "ratio": 101.47,
+      "points": 8.08571,
+      "reference": 8.25,
+      "performance": 98.009,
+      "avg": 3.5,
+      "max_s": 6.7,
+      "timeouts": 0,
+      "peak_GiB": 20.51
+    },
+    "qmsum": {
+      "n": 20,
+      "raw": 33875066880,
+      "size": 333814500,
+      "ratio": 101.479,
+      "points": 3.9999,
+      "reference": 4.31455,
+      "performance": 92.707,
+      "avg": 5.79,
+      "max_s": 8.21,
+      "timeouts": 0,
+      "peak_GiB": 20.48
+    },
+    "narrativeqa": {
+      "n": 3,
+      "raw": 4232282112,
+      "size": 41707775,
+      "ratio": 101.475,
+      "points": 0.49841,
+      "reference": 0.65,
+      "performance": 76.679,
+      "avg": 4.01,
+      "max_s": 4.7,
+      "timeouts": 0,
+      "peak_GiB": 19.04
+    }
+  }
+}
