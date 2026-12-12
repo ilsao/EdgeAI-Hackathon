@@ -1,0 +1,41 @@
+{
+  "job": "1023160",
+  "lock": {
+    "compress.py": "37527785f4cc225ef0a0e8f05066cb0f6fcdd37fd2e16120824bb685d166a900",
+    "assets.pt": "ae070b99e1df22648ecc7b55dc50eff9c12fe6e9071aec583c7d885007496a19"
+  },
+  "checks": [
+    {
+      "mode": "race",
+      "index": 0,
+      "length": 4501,
+      "selected": "project175",
+      "corrected": false,
+      "equal": true
+    },
+    {
+      "mode": "prompt",
+      "index": 0,
+      "length": 4566,
+      "selected": "online",
+      "corrected": true,
+      "equal": true
+    },
+    {
+      "mode": "prompt",
+      "index": 1,
+      "length": 15397,
+      "selected": "online",
+      "corrected": true,
+      "equal": true
+    },
+    {
+      "mode": "prompt",
+      "index": 2,
+      "length": 4233,
+      "selected": "online",
+      "corrected": false,
+      "equal": true
+    }
+  ]
+}

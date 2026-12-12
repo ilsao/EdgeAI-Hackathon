@@ -1,0 +1,50 @@
+1022922 0-15 profile176 run logs/slurm/slurm-1022922_%a.out
+1022923 0 profile176 report 1022922 logs/slurm/slurm-1022923_%a.out
+1022975 0-15 trial176 direct 5 logs/slurm/slurm-1022975_%a.out
+1022980 0 trial176 report 1022975 logs/slurm/slurm-1022980_%a.out
+1023011 0-15 trial176 broad 4 logs/slurm/slurm-1023011_%a.out
+1023012 0 trial176 report 1023011 logs/slurm/slurm-1023012_%a.out
+1023032 0-15 trial176 pair 4 logs/slurm/slurm-1023032_%a.out
+1023033 0 trial176 report 1023032 logs/slurm/slurm-1023033_%a.out
+1023058 0-15 full176 run logs/slurm/slurm-1023058_%a.out
+1023059 0 full176 report 1023058 logs/slurm/slurm-1023059_%a.out
+1023071 0 export176 1023058 logs/slurm/slurm-1023071_%a.out
+1023158 0 prepare176 logs/slurm/slurm-1023158_%a.out
+1023159 0 verify fit176 logs/slurm/slurm-1023159_%a.out
+1023160 0 parity176 logs/slurm/slurm-1023160_%a.out
+1023161 0 seal176 logs/slurm/slurm-1023161_%a.out
+1023162 0-15 validation logs/slurm/slurm-1023162_%a.out
+1023163 0 external report 1023162 logs/slurm/slurm-1023163_%a.out
+1023164 0-15 long valfull fit176 logs/slurm/slurm-1023164_%a.out
+1023165 0 long report 1023164 logs/slurm/slurm-1023165_%a.out
+1023166 0 audit 1023162 1023164 logs/slurm/slurm-1023166_%a.out
+1023167 0 compare176 logs/slurm/slurm-1023167_%a.out
+1023421 0-15 long valfull fit176 logs/slurm/slurm-1023421_%a.out after failed/cancelled 1023164 time-min=00:25:00
+1023164 only pending tasks cancelled for backfill replacement 1023421
+1023423 0 long report 1023421 logs/slurm/slurm-1023423_%a.out
+1023424 0 audit 1023162 1023421 logs/slurm/slurm-1023424_%a.out
+1023425 0 compare176 logs/slurm/slurm-1023425_%a.out
+1023634 8gpus nodes=1 gpus-per-node=7 race 1023421 logs/slurm/fit176-race-1023634.out logs/slurm/slurm-1023634_%a.out
+1023635 16gpus nodes=2 gpus-per-node=7 race 1023421 logs/slurm/fit176-race-1023635.out logs/slurm/slurm-1023635_%a.out
+1023634 pending runner cancelled after 1023421 allocated
+Winner 1023421 at 2026-12-13T00:42:12+08:00
+1023699 16gpus nodes=2 gpus-per-node=7 race 1023421 logs/slurm/fit176-race-1023699.out logs/slurm/slurm-1023699_%a.out
+1023700 8gpus nodes=1 gpus-per-node=7 race 1023421 logs/slurm/fit176-race-1023700.out logs/slurm/slurm-1023700_%a.out
+1023699 16gpus withdrawn, only 8 remaining unstarted shards, below partition minimum of 9 GPUs
+1023700 8gpus slower runner withdrawn, 1023421 already started at least 14 shards
+1023888 h200_256gpu,8gpus nodes=1 gpus-per-node=2 mem=160G race 1023421 shards 14-15 logs/slurm/fit176-race-1023888.out logs/slurm/slurm-1023888_%a.out
+1023421 shards 0-13 completed, pending shards 14,15 cancelled, dependencies 1023423/4/5 cancelled. 1023888 released before inference when sacct failed to list individual cancellations.
+1023901 h200_256gpu,8gpus 14-15 long valfull fit176 mem=96G logs/slurm/slurm-1023901_%a.out reuse 1023421 shards 0-13
+1023902 h200_256gpu,8gpus 0 long report 1023901 mem=32G logs/slurm/slurm-1023902_%a.out
+1023904 h200_256gpu,8gpus 0 audit 1023162 1023901 mem=32G logs/slurm/slurm-1023904_%a.out
+1023905 h200_256gpu,8gpus 0 compare176 mem=32G logs/slurm/slurm-1023905_%a.out
+1023901_14 model load failed on 25a-hgpn149, 128 GiB held by a separate process before loading finished
+1023909 h200_256gpu,8gpus 14 long valfull fit176 mem=96G logs/slurm/slurm-1023909_%a.out retry 1023901_14 on another node
+1023915 merge.sbatch 1023162 LongBench 0-13=1023421 14=1023909 15=1023901, long report + audit + compare176 logs/slurm/slurm-1023915_0.out
+1023902 withdrawn as dependency includes failed 1023901_14
+Archived bench/fit176/race.sbatch to /work/asciibase64/edgeai-kv/fit176/queue-tools-1023421/race.sbatch
+Archived bench/fit176/race2.sbatch to /work/asciibase64/edgeai-kv/fit176/queue-tools-1023421/race2.sbatch
+Archived bench/fit176/race3.sbatch to /work/asciibase64/edgeai-kv/fit176/queue-tools-1023421/race3.sbatch
+Archived bench/fit176/worker.sh to /work/asciibase64/edgeai-kv/fit176/queue-tools-1023421/worker.sh
+Archived logs/slurm/fit176-race-1023635.out to /work/asciibase64/edgeai-kv/fit176/queue-tools-1023421/fit176-race-1023635.out
+Archived logs/slurm/fit176-race-1023888.out to /work/asciibase64/edgeai-kv/fit176/queue-tools-1023421/fit176-race-1023888.out

@@ -1,0 +1,195 @@
+{
+  "job": "1023915",
+  "plan": "a3c50bc53d168fe2eca7d28ee947e38bb9746cec2fb9ac53b2c80b5ac37691af",
+  "quality_delayed": {
+    "n": 340,
+    "base": 239.0,
+    "project175": 233.0,
+    "fit176": 233.0,
+    "performance_difference_pp": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "higher": 0,
+    "lower": 0
+  },
+  "ruler": {
+    "n": 128,
+    "base": 115.13333333333334,
+    "project175": 112.53333333333333,
+    "fit176": 112.53333333333333,
+    "performance_difference_pp": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "higher": 0,
+    "lower": 0
+  },
+  "quality_prompt": {
+    "n": 340,
+    "base": 240.0,
+    "project175": 237.0,
+    "fit176": 238.0,
+    "performance_difference_pp": {
+      "estimate": 0.4166666666666667,
+      "ci95": [
+        -2.5534642662302236,
+        3.3755274261603376
+      ]
+    },
+    "higher": 7,
+    "lower": 6
+  },
+  "longbench_delayed_lb": {
+    "n": 640,
+    "base": 362.1051468530431,
+    "project175": 348.46697616851424,
+    "fit176": 348.46697616851424,
+    "performance_difference_pp": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "higher": 0,
+    "lower": 0,
+    "local_30": {
+      "project175": {
+        "n": 20000,
+        "below95": 0.3964,
+        "p10": 88.77431471672908,
+        "p50": 96.53842194288397
+      },
+      "fit176": {
+        "n": 20000,
+        "below95": 0.3964,
+        "p10": 88.77431471672908,
+        "p50": 96.53842194288397
+      }
+    }
+  },
+  "longbench_delayed_contains": {
+    "n": 640,
+    "base": 270.0,
+    "project175": 257.0,
+    "fit176": 257.0,
+    "performance_difference_pp": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "higher": 0,
+    "lower": 0,
+    "local_30": {
+      "project175": {
+        "n": 20000,
+        "below95": 0.51235,
+        "p10": 81.81818181818181,
+        "p50": 94.11764705882354
+      },
+      "fit176": {
+        "n": 20000,
+        "below95": 0.51235,
+        "p10": 81.81818181818181,
+        "p50": 94.11764705882354
+      }
+    }
+  },
+  "longbench_delayed_exact": {
+    "n": 640,
+    "base": 171.0,
+    "project175": 178.0,
+    "fit176": 178.0,
+    "performance_difference_pp": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "higher": 0,
+    "lower": 0
+  },
+  "longbench_prompt_lb": {
+    "n": 640,
+    "base": 362.4376727176969,
+    "project175": 354.9491562142712,
+    "fit176": 361.6366769365618,
+    "performance_difference_pp": {
+      "estimate": 1.845150552961278,
+      "ci95": [
+        0.4582099602175742,
+        3.336477957901366
+      ]
+    },
+    "higher": 137,
+    "lower": 120,
+    "local_30": {
+      "project175": {
+        "n": 20000,
+        "below95": 0.19075,
+        "p10": 93.19486645049932,
+        "p50": 98.51655387598004
+      },
+      "fit176": {
+        "n": 20000,
+        "below95": 0.01205,
+        "p10": 97.46098066796544,
+        "p50": 99.73293150861633
+      }
+    }
+  },
+  "longbench_prompt_contains": {
+    "n": 640,
+    "base": 272.0,
+    "project175": 258.0,
+    "fit176": 266.0,
+    "performance_difference_pp": {
+      "estimate": 2.9411764705882355,
+      "ci95": [
+        0.0,
+        5.797101449275362
+      ]
+    },
+    "higher": 12,
+    "lower": 4,
+    "local_30": {
+      "project175": {
+        "n": 20000,
+        "below95": 0.5088,
+        "p10": 84.61538461538461,
+        "p50": 94.44444444444444
+      },
+      "fit176": {
+        "n": 20000,
+        "below95": 0.26935,
+        "p10": 91.66666666666667,
+        "p50": 100.0
+      }
+    }
+  },
+  "longbench_prompt_exact": {
+    "n": 640,
+    "base": 171.0,
+    "project175": 172.0,
+    "fit176": 171.0,
+    "performance_difference_pp": {
+      "estimate": -0.5847953216374269,
+      "ci95": [
+        -1.7964071856287425,
+        0.0
+      ]
+    },
+    "higher": 0,
+    "lower": 1
+  }
+}
