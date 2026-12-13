@@ -1,0 +1,27 @@
+{
+  "tag": "pooled4",
+  "kind": "stats",
+  "parts": 1,
+  "ranks": [
+    13
+  ],
+  "priority": 1,
+  "op": "pooled",
+  "lb": [
+    "classic",
+    "classic4"
+  ],
+  "reg": [
+    "guard",
+    "guard3",
+    "guard7"
+  ],
+  "names": [
+    "v13_r180",
+    "asp_d250",
+    "asp_estuary",
+    "asp_bay",
+    "asp_gulf",
+    "asp_drift"
+  ]
+}

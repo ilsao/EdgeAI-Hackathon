@@ -1,0 +1,695 @@
+{
+  "n": 40,
+  "failed": 0,
+  "retries": 0,
+  "min_slack": 127184,
+  "lock": {
+    "compress.py": "edb7492198b8744f37231d738601bad2c61a098602bc7015d93226d99e745fde",
+    "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+  },
+  "source": "f17ca3938ace4da58f8de907245c6ce1358cdf7460720fd9f1c81a5da6ab9164",
+  "shards": [
+    {
+      "sha": "289b6fc9cbf58413f541d52d4109df0cc49c5748525a0e3b7395ba0c7682b2c8",
+      "job": "1031660",
+      "part": 0
+    },
+    {
+      "sha": "f860d8cd95cb9f1d408528febea3b1b4e4e88447a1085a9c6dc2f1cee4c7bd71",
+      "job": "1031661",
+      "part": 1
+    },
+    {
+      "sha": "786cfe0f39ab81302836712969941be586cd7fa8988f9e91c1d25d4840de00d3",
+      "job": "1031662",
+      "part": 2
+    },
+    {
+      "sha": "9a61ebf3c7f0af44f68c7a1bc2d2e9a7929384d63fc28c680d8f5f8f10e68139",
+      "job": "1031663",
+      "part": 3
+    },
+    {
+      "sha": "a5e2fe4d7b730f7441b093ae2621a281a16bb43acb5965b8b4051f4b96e3f8c3",
+      "job": "1031664",
+      "part": 4
+    },
+    {
+      "sha": "8f147b45f87131d38f6153038710be766ac09011c1db89d38fca0d50bc1658aa",
+      "job": "1031665",
+      "part": 5
+    },
+    {
+      "sha": "abd1ed09bb465122d98d78390406eb4901d28a32e1370fd695ac6bcfda3563f5",
+      "job": "1031666",
+      "part": 6
+    },
+    {
+      "sha": "54c320526456868ca7b077889f1e067d89643d76e73248612a3b284d4ca95013",
+      "job": "1031667",
+      "part": 7
+    }
+  ],
+  "rows": [
+    {
+      "family": "bytes",
+      "n": 4096,
+      "limit": 3420044,
+      "passes": [
+        {
+          "tight": false,
+          "size": 3286588,
+          "slack": 133456,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 3137767,
+      "ratio": 192.48713368455975
+    },
+    {
+      "family": "bytes",
+      "n": 8193,
+      "limit": 6840923,
+      "passes": [
+        {
+          "tight": false,
+          "size": 6660028,
+          "slack": 180895,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 6354209,
+      "ratio": 190.12704933060905
+    },
+    {
+      "family": "bytes",
+      "n": 12288,
+      "limit": 10260132,
+      "passes": [
+        {
+          "tight": false,
+          "size": 10027516,
+          "slack": 232616,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 9547105,
+      "ratio": 189.78939982329723
+    },
+    {
+      "family": "bytes",
+      "n": 16383,
+      "limit": 13679341,
+      "passes": [
+        {
+          "tight": false,
+          "size": 13393148,
+          "slack": 286193,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 12736801,
+      "ratio": 189.66863406282314
+    },
+    {
+      "family": "bytes",
+      "n": 16384,
+      "limit": 13680176,
+      "passes": [
+        {
+          "tight": false,
+          "size": 13395004,
+          "slack": 285172,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 12734817,
+      "ratio": 189.7097621426362
+    },
+    {
+      "family": "digits",
+      "n": 4096,
+      "limit": 3420044,
+      "passes": [
+        {
+          "tight": false,
+          "size": 3265980,
+          "slack": 154064,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 3091175,
+      "ratio": 195.38841249686607
+    },
+    {
+      "family": "digits",
+      "n": 8193,
+      "limit": 6840923,
+      "passes": [
+        {
+          "tight": false,
+          "size": 6618876,
+          "slack": 222047,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 6258657,
+      "ratio": 193.02975191003438
+    },
+    {
+      "family": "digits",
+      "n": 12288,
+      "limit": 10260132,
+      "passes": [
+        {
+          "tight": false,
+          "size": 9972348,
+          "slack": 287784,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 9420513,
+      "ratio": 192.339772579264
+    },
+    {
+      "family": "digits",
+      "n": 16383,
+      "limit": 13679341,
+      "passes": [
+        {
+          "tight": false,
+          "size": 13321596,
+          "slack": 357745,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 12570977,
+      "ratio": 192.17055667192773
+    },
+    {
+      "family": "digits",
+      "n": 16384,
+      "limit": 13680176,
+      "passes": [
+        {
+          "tight": false,
+          "size": 13325308,
+          "slack": 354868,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 12572193,
+      "ratio": 192.16369840965694
+    },
+    {
+      "family": "reordered",
+      "n": 4096,
+      "limit": 3420044,
+      "passes": [
+        {
+          "tight": false,
+          "size": 3288508,
+          "slack": 131536,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 3069223,
+      "ratio": 196.7858888063852
+    },
+    {
+      "family": "reordered",
+      "n": 8193,
+      "limit": 6840923,
+      "passes": [
+        {
+          "tight": false,
+          "size": 6667004,
+          "slack": 173919,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 6214241,
+      "ratio": 194.40942312987218
+    },
+    {
+      "family": "reordered",
+      "n": 12288,
+      "limit": 10260132,
+      "passes": [
+        {
+          "tight": false,
+          "size": 10037372,
+          "slack": 222760,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 9344481,
+      "ratio": 193.90475811337194
+    },
+    {
+      "family": "reordered",
+      "n": 16383,
+      "limit": 13679341,
+      "passes": [
+        {
+          "tight": false,
+          "size": 13410556,
+          "slack": 268785,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 12493473,
+      "ratio": 193.36269810644325
+    },
+    {
+      "family": "reordered",
+      "n": 16384,
+      "limit": 13680176,
+      "passes": [
+        {
+          "tight": false,
+          "size": 13403772,
+          "slack": 276404,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 12464289,
+      "ratio": 193.8272695698888
+    },
+    {
+      "family": "constant",
+      "n": 4096,
+      "limit": 3420044,
+      "passes": [
+        {
+          "tight": false,
+          "size": 2886076,
+          "slack": 533968,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 2240743,
+      "ratio": 269.5444216494261
+    },
+    {
+      "family": "constant",
+      "n": 8193,
+      "limit": 6840923,
+      "passes": [
+        {
+          "tight": false,
+          "size": 5977148,
+          "slack": 863775,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 4879847,
+      "ratio": 247.57067342480204
+    },
+    {
+      "family": "constant",
+      "n": 12288,
+      "limit": 10260132,
+      "passes": [
+        {
+          "tight": false,
+          "size": 9064956,
+          "slack": 1195176,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 7515495,
+      "ratio": 241.09381058732657
+    },
+    {
+      "family": "constant",
+      "n": 16383,
+      "limit": 13679341,
+      "passes": [
+        {
+          "tight": false,
+          "size": 12148668,
+          "slack": 1530673,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 10155559,
+      "ratio": 237.87677743785449
+    },
+    {
+      "family": "constant",
+      "n": 16384,
+      "limit": 13680176,
+      "passes": [
+        {
+          "tight": false,
+          "size": 12148924,
+          "slack": 1531252,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 10155751,
+      "ratio": 237.88679970590061
+    },
+    {
+      "family": "ascii",
+      "n": 4096,
+      "limit": 3420044,
+      "passes": [
+        {
+          "tight": false,
+          "size": 3280188,
+          "slack": 139856,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 3145447,
+      "ratio": 192.01715241108815
+    },
+    {
+      "family": "ascii",
+      "n": 8193,
+      "limit": 6840923,
+      "passes": [
+        {
+          "tight": false,
+          "size": 6646844,
+          "slack": 194079,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 6374241,
+      "ratio": 189.5295468119263
+    },
+    {
+      "family": "ascii",
+      "n": 12288,
+      "limit": 10260132,
+      "passes": [
+        {
+          "tight": false,
+          "size": 10007228,
+          "slack": 252904,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 9573409,
+      "ratio": 189.26793245749764
+    },
+    {
+      "family": "ascii",
+      "n": 16383,
+      "limit": 13679341,
+      "passes": [
+        {
+          "tight": false,
+          "size": 13370364,
+          "slack": 308977,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 12760161,
+      "ratio": 189.32140809195118
+    },
+    {
+      "family": "ascii",
+      "n": 16384,
+      "limit": 13680176,
+      "passes": [
+        {
+          "tight": false,
+          "size": 13371964,
+          "slack": 308212,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 12776609,
+      "ratio": 189.08922578753095
+    },
+    {
+      "family": "unicode",
+      "n": 4096,
+      "limit": 3420044,
+      "passes": [
+        {
+          "tight": false,
+          "size": 3286908,
+          "slack": 133136,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 3144359,
+      "ratio": 192.08359350824762
+    },
+    {
+      "family": "unicode",
+      "n": 8193,
+      "limit": 6840923,
+      "passes": [
+        {
+          "tight": false,
+          "size": 6663164,
+          "slack": 177759,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 6357217,
+      "ratio": 190.03708824160006
+    },
+    {
+      "family": "unicode",
+      "n": 12288,
+      "limit": 10260132,
+      "passes": [
+        {
+          "tight": false,
+          "size": 10028860,
+          "slack": 231272,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 9551137,
+      "ratio": 189.70928047624068
+    },
+    {
+      "family": "unicode",
+      "n": 16383,
+      "limit": 13679341,
+      "passes": [
+        {
+          "tight": false,
+          "size": 13393404,
+          "slack": 285937,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 12730209,
+      "ratio": 189.76684891819136
+    },
+    {
+      "family": "unicode",
+      "n": 16384,
+      "limit": 13680176,
+      "passes": [
+        {
+          "tight": false,
+          "size": 13393852,
+          "slack": 286324,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 12724449,
+      "ratio": 189.86433943033603
+    },
+    {
+      "family": "uniform",
+      "n": 4096,
+      "limit": 3420044,
+      "passes": [
+        {
+          "tight": false,
+          "size": 3292092,
+          "slack": 127952,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 3193447,
+      "ratio": 189.1309847948001
+    },
+    {
+      "family": "uniform",
+      "n": 8193,
+      "limit": 6840923,
+      "passes": [
+        {
+          "tight": false,
+          "size": 6676604,
+          "slack": 164319,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 6479969,
+      "ratio": 186.43715857282652
+    },
+    {
+      "family": "uniform",
+      "n": 12288,
+      "limit": 10260132,
+      "passes": [
+        {
+          "tight": false,
+          "size": 10052412,
+          "slack": 207720,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 9747425,
+      "ratio": 185.8890248450232
+    },
+    {
+      "family": "uniform",
+      "n": 16383,
+      "limit": 13679341,
+      "passes": [
+        {
+          "tight": false,
+          "size": 13430268,
+          "slack": 249073,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 13007905,
+      "ratio": 185.71565890126044
+    },
+    {
+      "family": "uniform",
+      "n": 16384,
+      "limit": 13680176,
+      "passes": [
+        {
+          "tight": false,
+          "size": 13425148,
+          "slack": 255028,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 13007585,
+      "ratio": 185.73156385293657
+    },
+    {
+      "family": "ledger",
+      "n": 4096,
+      "limit": 3420044,
+      "passes": [
+        {
+          "tight": false,
+          "size": 3292860,
+          "slack": 127184,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 3122727,
+      "ratio": 193.41421007984368
+    },
+    {
+      "family": "ledger",
+      "n": 8193,
+      "limit": 6840923,
+      "passes": [
+        {
+          "tight": false,
+          "size": 6677884,
+          "slack": 163039,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 6324769,
+      "ratio": 191.0120366451328
+    },
+    {
+      "family": "ledger",
+      "n": 12288,
+      "limit": 10260132,
+      "passes": [
+        {
+          "tight": false,
+          "size": 10054076,
+          "slack": 206056,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 9504097,
+      "ratio": 190.64823601863492
+    },
+    {
+      "family": "ledger",
+      "n": 16383,
+      "limit": 13679341,
+      "passes": [
+        {
+          "tight": false,
+          "size": 13429244,
+          "slack": 250097,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 12672289,
+      "ratio": 190.6341978154065
+    },
+    {
+      "family": "ledger",
+      "n": 16384,
+      "limit": 13680176,
+      "passes": [
+        {
+          "tight": false,
+          "size": 13430972,
+          "slack": 249204,
+          "fit": false
+        }
+      ],
+      "passed": true,
+      "size": 12674529,
+      "ratio": 190.61214061682293
+    }
+  ]
+}

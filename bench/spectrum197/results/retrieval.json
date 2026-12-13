@@ -1,0 +1,113 @@
+{
+  "job": "1026605",
+  "race": {
+    "base": 993,
+    "n": 1200,
+    "arms": {
+      "prior": {
+        "total": 995,
+        "perf": 100.20140986908359,
+        "affected": 0,
+        "improved": 0,
+        "worse": 0,
+        "delta": 0
+      },
+      "retrieve": {
+        "total": 990,
+        "perf": 99.69788519637463,
+        "affected": 20,
+        "improved": 0,
+        "worse": 5,
+        "delta": -5
+      },
+      "difference": {
+        "total": 990,
+        "perf": 99.69788519637463,
+        "affected": 13,
+        "improved": 0,
+        "worse": 5,
+        "delta": -5
+      },
+      "paired": {
+        "total": 989,
+        "perf": 99.59718026183283,
+        "affected": 22,
+        "improved": 0,
+        "worse": 6,
+        "delta": -6
+      },
+      "reread": {
+        "total": 992,
+        "perf": 99.8992950654582,
+        "affected": 18,
+        "improved": 1,
+        "worse": 4,
+        "delta": -3
+      },
+      "vote": {
+        "total": 993,
+        "perf": 100.0,
+        "affected": 12,
+        "improved": 0,
+        "worse": 2,
+        "delta": -2
+      }
+    },
+    "drift": 0
+  },
+  "prompt": {
+    "base": 117.10844334934445,
+    "n": 240,
+    "arms": {
+      "prior": {
+        "total": 117.49102430875253,
+        "perf": 100.32668947555456,
+        "affected": 0,
+        "improved": 0,
+        "worse": 0,
+        "delta": 0.0
+      },
+      "retrieve": {
+        "total": 117.48591314096906,
+        "perf": 100.32232500136526,
+        "affected": 11,
+        "improved": 0,
+        "worse": 1,
+        "delta": -0.005111167783476339
+      },
+      "difference": {
+        "total": 117.46525496183087,
+        "perf": 100.3046847881173,
+        "affected": 5,
+        "improved": 0,
+        "worse": 2,
+        "delta": -0.025769346921670044
+      },
+      "paired": {
+        "total": 117.42673345603113,
+        "perf": 100.27179091240858,
+        "affected": 13,
+        "improved": 0,
+        "worse": 2,
+        "delta": -0.06429085272140603
+      },
+      "reread": {
+        "total": 117.34819115616469,
+        "perf": 100.20472290465432,
+        "affected": 12,
+        "improved": 1,
+        "worse": 2,
+        "delta": -0.14283315258785248
+      },
+      "vote": {
+        "total": 117.49102430875253,
+        "perf": 100.32668947555456,
+        "affected": 10,
+        "improved": 0,
+        "worse": 0,
+        "delta": 0.0
+      }
+    },
+    "drift": 0
+  }
+}

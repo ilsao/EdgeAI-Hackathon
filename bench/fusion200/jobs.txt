@@ -1,0 +1,21 @@
+1027456 0 narrative logs/slurm/slurm-1027456_%a.out
+1027471 reading test logs/slurm/slurm-1027471.out logs/slurm/slurm-1027471-rank%t.{out,err}
+1027472 0 reading report 1027471 logs/slurm/slurm-1027472_%a.out
+1027482 0 overlap logs/slurm/slurm-1027482_%a.out
+1027483 paired test fold,offset,scope logs/slurm/slurm-1027483.out logs/slurm/slurm-1027483-rank%t.{out,err}
+1027484 0 paired report 1027483 logs/slurm/slurm-1027484_%a.out
+1027487 0 screen200 logs/slurm/slurm-1027487_%a.out
+1027504 formats test 1027471 logs/slurm/slurm-1027504.out logs/slurm/slurm-1027504-rank%t.{out,err}
+1027505 0 formats report 1027504 logs/slurm/slurm-1027505_%a.out
+1027628 0 verify fusion200 logs/slurm/slurm-1027628_%a.out
+1027629 0 parity logs/slurm/slurm-1027629_%a.out
+1027630 0 seal logs/slurm/slurm-1027630_%a.out
+1027631 eval logs/slurm/slurm-1027631.out logs/slurm/slurm-1027631-rank%t.{out,err}
+1027632 0 gather185 1027631 1027631 logs/slurm/slurm-1027632_%a.out
+1027633 0 paired_best logs/slurm/slurm-1027633_%a.out
+1027634 0 compare192 logs/slurm/slurm-1027634_%a.out
+1027635 0 transitions logs/slurm/slurm-1027635_%a.out
+1027636 0 compare_reference logs/slurm/slurm-1027636_%a.out
+Initial criteria submission on 25a-lgn02 failed with QOSMaxSubmitJobPerUserLimit; dependency 1027636 confirmed, no job ID returned.
+1027631 step 001 audit logs/slurm/slurm-1027631-001-audit-rank%t.out
+1027632–1027636 pending duplicate postprocessors cancelled after 1027631 step 001 completed all reports and criteria.

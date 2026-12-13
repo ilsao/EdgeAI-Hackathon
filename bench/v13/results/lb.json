@@ -1,0 +1,7016 @@
+{
+  "job": "1029528",
+  "report_job": "1029726",
+  "n": 156,
+  "shards": [
+    {
+      "job": "1029528",
+      "rank": 0,
+      "sha256": "095cdf97722d40afba609a77ad5a8388f1bd1de2c15914b03a2ac1fd1b699582"
+    },
+    {
+      "job": "1029528",
+      "rank": 1,
+      "sha256": "21e5c39aa2073c28de5fce1b846d3176239488cb73fb80845e6cdc7b1210b60c"
+    },
+    {
+      "job": "1029528",
+      "rank": 2,
+      "sha256": "98a3be658224a933649e7fbad7e0ee0f0f1015c7e20c5ee85277187ebd4553a1"
+    },
+    {
+      "job": "1029528",
+      "rank": 3,
+      "sha256": "b9eeb4d78c60d45fdacc9ff893e678d3995e8c6cfc426f9aa4763de101eca9ee"
+    },
+    {
+      "job": "1029528",
+      "rank": 4,
+      "sha256": "2a4bc9b1c801ae3f491b3404983dbefa724256c8a693e24cf391a79373775b8d"
+    },
+    {
+      "job": "1029528",
+      "rank": 5,
+      "sha256": "bb8651ae693f6f0c4921cc4a58d86fc8a77a7cde4d1cbe678a27c3f2796f9b8c"
+    },
+    {
+      "job": "1029528",
+      "rank": 6,
+      "sha256": "3a881433529e7429329efeacfca84bf7ce4ccd301b55fd3383de14abdc6e5906"
+    },
+    {
+      "job": "1029528",
+      "rank": 7,
+      "sha256": "4746355eed2dd0e5c15ec5fa1fcecb826c51122365b622202a3ee6ce1149d09d"
+    },
+    {
+      "job": "1029528",
+      "rank": 8,
+      "sha256": "f1ee66dfaffa2b63668b8809dbd8cc9f963f26ce0906204f248d1c30894486ee"
+    },
+    {
+      "job": "1029528",
+      "rank": 9,
+      "sha256": "5a978fb7021174fb34778cc4017e38a259b99442ab99b486cd285c49df30792a"
+    },
+    {
+      "job": "1029528",
+      "rank": 10,
+      "sha256": "473a7b31194e347c794366467438ea5003476efb7cd7c9295caf1c2ec4b08ada"
+    },
+    {
+      "job": "1029528",
+      "rank": 11,
+      "sha256": "a0537ff25e123255eb46f27c3a2636084ab1f2153c0cd57b28bb71c985e1aec4"
+    },
+    {
+      "job": "1029528",
+      "rank": 12,
+      "sha256": "47903653836191344b8f8567c403641d0018b5148fdb420bc841730f138a3a54"
+    },
+    {
+      "job": "1029528",
+      "rank": 13,
+      "sha256": "6eaeb9c1e914399164b3fe4be6fc18810ccb4c832aef938210000187c0ddc91f"
+    },
+    {
+      "job": "1029528",
+      "rank": 14,
+      "sha256": "6b9f046d09028cf6920fd1d2b9b0a164d5f54ba2c0c7a77fe313a83449b4b1f8"
+    },
+    {
+      "job": "1029528",
+      "rank": 15,
+      "sha256": "f383cd614e66080e1cbea3ed27ff6549b09964fa5b0d6d7a8c289c25037d9789"
+    }
+  ],
+  "source": "1adc5e0794e2adfe798dd6f5061bdc3cd9adcad3fc617110bb610a44f7838284",
+  "plan": "1ebefc12e6d24c6b5aa0054ad4ccf50c6be9d5ec754d3c947a9f953a084ef2f3",
+  "submission": {
+    "v13_r180": {
+      "compress.py": "fd57ddd76e689ad2fda6238c79c529c29a5c906d03afff80f0bce02ea03415a6",
+      "assets.pt": "ae070b99e1df22648ecc7b55dc50eff9c12fe6e9071aec583c7d885007496a19"
+    },
+    "v13_exact": {
+      "compress.py": "303d9f82243699b68384b59d5b76aafc62e304a90dd908feda980ead39cc0150",
+      "assets.pt": "73b92cf184354be055280a8af7b0b9ebbc91e6e15999260a2e2f6ec4666f1e26"
+    },
+    "v13_joint": {
+      "compress.py": "73b44d978d3c545ed714658f7a5a3f2746d44a25291d09b799c395742e799d8a",
+      "assets.pt": "73b92cf184354be055280a8af7b0b9ebbc91e6e15999260a2e2f6ec4666f1e26"
+    }
+  },
+  "overall": {
+    "full": {
+      "v13_r180": {
+        "agreement": 0.28205128205128205,
+        "lb": {
+          "bf16": 51.33836467914253,
+          "score": 53.40551562549191,
+          "performance": 104.02652277545025,
+          "bf16_correct": 27,
+          "correct": 28,
+          "retained": 22,
+          "retention": 81.48148148148148,
+          "losses": 38,
+          "gains": 33
+        },
+        "contains": {
+          "bf16": 36.0,
+          "score": 33.0,
+          "performance": 91.66666666666667,
+          "bf16_correct": 36,
+          "correct": 33,
+          "retained": 30,
+          "retention": 83.33333333333333,
+          "losses": 6,
+          "gains": 3
+        },
+        "exact": {
+          "bf16": 24.0,
+          "score": 22.0,
+          "performance": 91.66666666666667,
+          "bf16_correct": 24,
+          "correct": 22,
+          "retained": 18,
+          "retention": 75.0,
+          "losses": 6,
+          "gains": 4
+        },
+        "f1": {
+          "bf16": 58.486025005460604,
+          "score": 58.52789722108962,
+          "performance": 100.07159353986718,
+          "bf16_correct": 25,
+          "correct": 23,
+          "retained": 19,
+          "retention": 76.0,
+          "losses": 46,
+          "gains": 34
+        }
+      },
+      "v13_exact": {
+        "agreement": 0.28205128205128205,
+        "lb": {
+          "bf16": 51.33836467914253,
+          "score": 53.40551562549191,
+          "performance": 104.02652277545025,
+          "bf16_correct": 27,
+          "correct": 28,
+          "retained": 22,
+          "retention": 81.48148148148148,
+          "losses": 38,
+          "gains": 33
+        },
+        "contains": {
+          "bf16": 36.0,
+          "score": 33.0,
+          "performance": 91.66666666666667,
+          "bf16_correct": 36,
+          "correct": 33,
+          "retained": 30,
+          "retention": 83.33333333333333,
+          "losses": 6,
+          "gains": 3
+        },
+        "exact": {
+          "bf16": 24.0,
+          "score": 22.0,
+          "performance": 91.66666666666667,
+          "bf16_correct": 24,
+          "correct": 22,
+          "retained": 18,
+          "retention": 75.0,
+          "losses": 6,
+          "gains": 4
+        },
+        "f1": {
+          "bf16": 58.486025005460604,
+          "score": 58.52789722108962,
+          "performance": 100.07159353986718,
+          "bf16_correct": 25,
+          "correct": 23,
+          "retained": 19,
+          "retention": 76.0,
+          "losses": 46,
+          "gains": 34
+        }
+      },
+      "v13_joint": {
+        "agreement": 0.27564102564102566,
+        "lb": {
+          "bf16": 51.33836467914253,
+          "score": 52.95878881679497,
+          "performance": 103.15636103288419,
+          "bf16_correct": 27,
+          "correct": 28,
+          "retained": 21,
+          "retention": 77.77777777777777,
+          "losses": 37,
+          "gains": 39
+        },
+        "contains": {
+          "bf16": 36.0,
+          "score": 32.0,
+          "performance": 88.88888888888889,
+          "bf16_correct": 36,
+          "correct": 32,
+          "retained": 28,
+          "retention": 77.77777777777777,
+          "losses": 8,
+          "gains": 4
+        },
+        "exact": {
+          "bf16": 24.0,
+          "score": 22.0,
+          "performance": 91.66666666666667,
+          "bf16_correct": 24,
+          "correct": 22,
+          "retained": 18,
+          "retention": 75.0,
+          "losses": 6,
+          "gains": 4
+        },
+        "f1": {
+          "bf16": 58.486025005460604,
+          "score": 57.57801480299084,
+          "performance": 98.44747492689923,
+          "bf16_correct": 25,
+          "correct": 23,
+          "retained": 19,
+          "retention": 76.0,
+          "losses": 46,
+          "gains": 40
+        }
+      },
+      "matched": {
+        "agreement": 0.6858974358974359,
+        "lb": {
+          "bf16": 51.33836467914253,
+          "score": 51.637757580435505,
+          "performance": 100.58317576565622,
+          "bf16_correct": 27,
+          "correct": 28,
+          "retained": 27,
+          "retention": 100.0,
+          "losses": 8,
+          "gains": 21
+        },
+        "contains": {
+          "bf16": 36.0,
+          "score": 35.0,
+          "performance": 97.22222222222223,
+          "bf16_correct": 36,
+          "correct": 35,
+          "retained": 35,
+          "retention": 97.22222222222223,
+          "losses": 1,
+          "gains": 0
+        },
+        "exact": {
+          "bf16": 24.0,
+          "score": 26.0,
+          "performance": 108.33333333333333,
+          "bf16_correct": 24,
+          "correct": 26,
+          "retained": 24,
+          "retention": 100.0,
+          "losses": 0,
+          "gains": 2
+        },
+        "f1": {
+          "bf16": 58.486025005460604,
+          "score": 58.815585067035435,
+          "performance": 100.56348514289364,
+          "bf16_correct": 25,
+          "correct": 27,
+          "retained": 25,
+          "retention": 100.0,
+          "losses": 17,
+          "gains": 17
+        }
+      }
+    },
+    "matched": {
+      "v13_r180": {
+        "agreement": 0.28846153846153844,
+        "lb": {
+          "bf16": 51.637757580435505,
+          "score": 53.40551562549191,
+          "performance": 103.42338267168707,
+          "bf16_correct": 28,
+          "correct": 28,
+          "retained": 22,
+          "retention": 78.57142857142857,
+          "losses": 42,
+          "gains": 30
+        },
+        "contains": {
+          "bf16": 35.0,
+          "score": 33.0,
+          "performance": 94.28571428571429,
+          "bf16_correct": 35,
+          "correct": 33,
+          "retained": 29,
+          "retention": 82.85714285714286,
+          "losses": 6,
+          "gains": 4
+        },
+        "exact": {
+          "bf16": 26.0,
+          "score": 22.0,
+          "performance": 84.61538461538461,
+          "bf16_correct": 26,
+          "correct": 22,
+          "retained": 19,
+          "retention": 73.07692307692308,
+          "losses": 7,
+          "gains": 3
+        },
+        "f1": {
+          "bf16": 58.815585067035435,
+          "score": 58.52789722108962,
+          "performance": 99.51086460226838,
+          "bf16_correct": 27,
+          "correct": 23,
+          "retained": 20,
+          "retention": 74.07407407407408,
+          "losses": 44,
+          "gains": 35
+        }
+      },
+      "v13_exact": {
+        "agreement": 0.28846153846153844,
+        "lb": {
+          "bf16": 51.637757580435505,
+          "score": 53.40551562549191,
+          "performance": 103.42338267168707,
+          "bf16_correct": 28,
+          "correct": 28,
+          "retained": 22,
+          "retention": 78.57142857142857,
+          "losses": 42,
+          "gains": 30
+        },
+        "contains": {
+          "bf16": 35.0,
+          "score": 33.0,
+          "performance": 94.28571428571429,
+          "bf16_correct": 35,
+          "correct": 33,
+          "retained": 29,
+          "retention": 82.85714285714286,
+          "losses": 6,
+          "gains": 4
+        },
+        "exact": {
+          "bf16": 26.0,
+          "score": 22.0,
+          "performance": 84.61538461538461,
+          "bf16_correct": 26,
+          "correct": 22,
+          "retained": 19,
+          "retention": 73.07692307692308,
+          "losses": 7,
+          "gains": 3
+        },
+        "f1": {
+          "bf16": 58.815585067035435,
+          "score": 58.52789722108962,
+          "performance": 99.51086460226838,
+          "bf16_correct": 27,
+          "correct": 23,
+          "retained": 20,
+          "retention": 74.07407407407408,
+          "losses": 44,
+          "gains": 35
+        }
+      },
+      "v13_joint": {
+        "agreement": 0.28205128205128205,
+        "lb": {
+          "bf16": 51.637757580435505,
+          "score": 52.95878881679497,
+          "performance": 102.55826607943172,
+          "bf16_correct": 28,
+          "correct": 28,
+          "retained": 21,
+          "retention": 75.0,
+          "losses": 40,
+          "gains": 36
+        },
+        "contains": {
+          "bf16": 35.0,
+          "score": 32.0,
+          "performance": 91.42857142857143,
+          "bf16_correct": 35,
+          "correct": 32,
+          "retained": 28,
+          "retention": 80.0,
+          "losses": 7,
+          "gains": 4
+        },
+        "exact": {
+          "bf16": 26.0,
+          "score": 22.0,
+          "performance": 84.61538461538461,
+          "bf16_correct": 26,
+          "correct": 22,
+          "retained": 19,
+          "retention": 73.07692307692308,
+          "losses": 7,
+          "gains": 3
+        },
+        "f1": {
+          "bf16": 58.815585067035435,
+          "score": 57.57801480299084,
+          "performance": 97.89584637705455,
+          "bf16_correct": 27,
+          "correct": 23,
+          "retained": 20,
+          "retention": 74.07407407407408,
+          "losses": 43,
+          "gains": 41
+        }
+      },
+      "full": {
+        "agreement": 0.6858974358974359,
+        "lb": {
+          "bf16": 51.637757580435505,
+          "score": 51.33836467914253,
+          "performance": 99.42020545561722,
+          "bf16_correct": 28,
+          "correct": 27,
+          "retained": 27,
+          "retention": 96.42857142857143,
+          "losses": 21,
+          "gains": 8
+        },
+        "contains": {
+          "bf16": 35.0,
+          "score": 36.0,
+          "performance": 102.85714285714286,
+          "bf16_correct": 35,
+          "correct": 36,
+          "retained": 35,
+          "retention": 100.0,
+          "losses": 0,
+          "gains": 1
+        },
+        "exact": {
+          "bf16": 26.0,
+          "score": 24.0,
+          "performance": 92.3076923076923,
+          "bf16_correct": 26,
+          "correct": 24,
+          "retained": 24,
+          "retention": 92.3076923076923,
+          "losses": 2,
+          "gains": 0
+        },
+        "f1": {
+          "bf16": 58.815585067035435,
+          "score": 58.486025005460604,
+          "performance": 99.43967222089313,
+          "bf16_correct": 27,
+          "correct": 25,
+          "retained": 25,
+          "retention": 92.5925925925926,
+          "losses": 17,
+          "gains": 17
+        }
+      }
+    }
+  },
+  "by_task": {
+    "2wikimqa": {
+      "full": {
+        "v13_r180": {
+          "agreement": 0.7,
+          "lb": {
+            "bf16": 3.4166666666666665,
+            "score": 2.9166666666666665,
+            "performance": 85.36585365853658,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 3.0,
+            "score": 2.0,
+            "performance": 66.66666666666667,
+            "bf16_correct": 3,
+            "correct": 2,
+            "retained": 2,
+            "retention": 66.66666666666667,
+            "losses": 1,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 2.0,
+            "score": 1.0,
+            "performance": 50.0,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.4166666666666665,
+            "score": 2.9166666666666665,
+            "performance": 85.36585365853658,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 0
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.7,
+          "lb": {
+            "bf16": 3.4166666666666665,
+            "score": 2.9166666666666665,
+            "performance": 85.36585365853658,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 3.0,
+            "score": 2.0,
+            "performance": 66.66666666666667,
+            "bf16_correct": 3,
+            "correct": 2,
+            "retained": 2,
+            "retention": 66.66666666666667,
+            "losses": 1,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 2.0,
+            "score": 1.0,
+            "performance": 50.0,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.4166666666666665,
+            "score": 2.9166666666666665,
+            "performance": 85.36585365853658,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 0
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.7,
+          "lb": {
+            "bf16": 3.4166666666666665,
+            "score": 2.4166666666666665,
+            "performance": 70.73170731707317,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 3.0,
+            "score": 2.0,
+            "performance": 66.66666666666667,
+            "bf16_correct": 3,
+            "correct": 2,
+            "retained": 2,
+            "retention": 66.66666666666667,
+            "losses": 1,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 2.0,
+            "score": 1.0,
+            "performance": 50.0,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.4166666666666665,
+            "score": 2.4166666666666665,
+            "performance": 70.73170731707317,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 0
+          }
+        },
+        "matched": {
+          "agreement": 1.0,
+          "lb": {
+            "bf16": 3.4166666666666665,
+            "score": 3.4166666666666665,
+            "performance": 100.0,
+            "bf16_correct": 2,
+            "correct": 2,
+            "retained": 2,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 3.0,
+            "score": 3.0,
+            "performance": 100.0,
+            "bf16_correct": 3,
+            "correct": 3,
+            "retained": 3,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 2.0,
+            "score": 2.0,
+            "performance": 100.0,
+            "bf16_correct": 2,
+            "correct": 2,
+            "retained": 2,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.4166666666666665,
+            "score": 3.4166666666666665,
+            "performance": 100.0,
+            "bf16_correct": 2,
+            "correct": 2,
+            "retained": 2,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          }
+        }
+      },
+      "matched": {
+        "v13_r180": {
+          "agreement": 0.7,
+          "lb": {
+            "bf16": 3.4166666666666665,
+            "score": 2.9166666666666665,
+            "performance": 85.36585365853658,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 3.0,
+            "score": 2.0,
+            "performance": 66.66666666666667,
+            "bf16_correct": 3,
+            "correct": 2,
+            "retained": 2,
+            "retention": 66.66666666666667,
+            "losses": 1,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 2.0,
+            "score": 1.0,
+            "performance": 50.0,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.4166666666666665,
+            "score": 2.9166666666666665,
+            "performance": 85.36585365853658,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 0
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.7,
+          "lb": {
+            "bf16": 3.4166666666666665,
+            "score": 2.9166666666666665,
+            "performance": 85.36585365853658,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 3.0,
+            "score": 2.0,
+            "performance": 66.66666666666667,
+            "bf16_correct": 3,
+            "correct": 2,
+            "retained": 2,
+            "retention": 66.66666666666667,
+            "losses": 1,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 2.0,
+            "score": 1.0,
+            "performance": 50.0,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.4166666666666665,
+            "score": 2.9166666666666665,
+            "performance": 85.36585365853658,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 0
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.7,
+          "lb": {
+            "bf16": 3.4166666666666665,
+            "score": 2.4166666666666665,
+            "performance": 70.73170731707317,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 3.0,
+            "score": 2.0,
+            "performance": 66.66666666666667,
+            "bf16_correct": 3,
+            "correct": 2,
+            "retained": 2,
+            "retention": 66.66666666666667,
+            "losses": 1,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 2.0,
+            "score": 1.0,
+            "performance": 50.0,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.4166666666666665,
+            "score": 2.4166666666666665,
+            "performance": 70.73170731707317,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 0
+          }
+        },
+        "full": {
+          "agreement": 1.0,
+          "lb": {
+            "bf16": 3.4166666666666665,
+            "score": 3.4166666666666665,
+            "performance": 100.0,
+            "bf16_correct": 2,
+            "correct": 2,
+            "retained": 2,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 3.0,
+            "score": 3.0,
+            "performance": 100.0,
+            "bf16_correct": 3,
+            "correct": 3,
+            "retained": 3,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 2.0,
+            "score": 2.0,
+            "performance": 100.0,
+            "bf16_correct": 2,
+            "correct": 2,
+            "retained": 2,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.4166666666666665,
+            "score": 3.4166666666666665,
+            "performance": 100.0,
+            "bf16_correct": 2,
+            "correct": 2,
+            "retained": 2,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          }
+        }
+      }
+    },
+    "gov_report": {
+      "full": {
+        "v13_r180": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 1.882137902420786,
+            "score": 1.9101158889760759,
+            "performance": 101.48650035256742,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 3,
+            "gains": 7
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 4.51402537800492,
+            "score": 4.64289831151488,
+            "performance": 102.85494481572718,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 3,
+            "gains": 7
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 1.882137902420786,
+            "score": 1.9101158889760759,
+            "performance": 101.48650035256742,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 3,
+            "gains": 7
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 4.51402537800492,
+            "score": 4.64289831151488,
+            "performance": 102.85494481572718,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 3,
+            "gains": 7
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 1.882137902420786,
+            "score": 1.9495640293123306,
+            "performance": 103.58242224466241,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 3,
+            "gains": 7
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 4.51402537800492,
+            "score": 4.565672574410146,
+            "performance": 101.14414944711838,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 5,
+            "gains": 5
+          }
+        },
+        "matched": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 1.882137902420786,
+            "score": 1.9214550114524387,
+            "performance": 102.08896005872276,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 8
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 4.51402537800492,
+            "score": 4.559294264666543,
+            "performance": 101.00284962690287,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 4,
+            "gains": 4
+          }
+        }
+      },
+      "matched": {
+        "v13_r180": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 1.9214550114524387,
+            "score": 1.9101158889760759,
+            "performance": 99.40986791734503,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 6,
+            "gains": 4
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 4.559294264666543,
+            "score": 4.64289831151488,
+            "performance": 101.83370587628548,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 3,
+            "gains": 7
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 1.9214550114524387,
+            "score": 1.9101158889760759,
+            "performance": 99.40986791734503,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 6,
+            "gains": 4
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 4.559294264666543,
+            "score": 4.64289831151488,
+            "performance": 101.83370587628548,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 3,
+            "gains": 7
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 1.9214550114524387,
+            "score": 1.9495640293123306,
+            "performance": 101.46290273216671,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 6,
+            "gains": 4
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 4.559294264666543,
+            "score": 4.565672574410146,
+            "performance": 100.13989686502654,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 4,
+            "gains": 6
+          }
+        },
+        "full": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 1.9214550114524387,
+            "score": 1.882137902420786,
+            "performance": 97.95378456444148,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 8,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 4.559294264666543,
+            "score": 4.51402537800492,
+            "performance": 99.00710759091716,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 4,
+            "gains": 4
+          }
+        }
+      }
+    },
+    "hotpotqa": {
+      "full": {
+        "v13_r180": {
+          "agreement": 0.5,
+          "lb": {
+            "bf16": 5.583730158730159,
+            "score": 3.5964285714285715,
+            "performance": 64.40906829649634,
+            "bf16_correct": 3,
+            "correct": 2,
+            "retained": 2,
+            "retention": 66.66666666666667,
+            "losses": 4,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 4.0,
+            "score": 2.0,
+            "performance": 50.0,
+            "bf16_correct": 4,
+            "correct": 2,
+            "retained": 2,
+            "retention": 50.0,
+            "losses": 2,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 3.0,
+            "score": 2.0,
+            "performance": 66.66666666666667,
+            "bf16_correct": 3,
+            "correct": 2,
+            "retained": 2,
+            "retention": 66.66666666666667,
+            "losses": 1,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 5.583730158730159,
+            "score": 3.5964285714285715,
+            "performance": 64.40906829649634,
+            "bf16_correct": 3,
+            "correct": 2,
+            "retained": 2,
+            "retention": 66.66666666666667,
+            "losses": 4,
+            "gains": 0
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.5,
+          "lb": {
+            "bf16": 5.583730158730159,
+            "score": 3.5964285714285715,
+            "performance": 64.40906829649634,
+            "bf16_correct": 3,
+            "correct": 2,
+            "retained": 2,
+            "retention": 66.66666666666667,
+            "losses": 4,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 4.0,
+            "score": 2.0,
+            "performance": 50.0,
+            "bf16_correct": 4,
+            "correct": 2,
+            "retained": 2,
+            "retention": 50.0,
+            "losses": 2,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 3.0,
+            "score": 2.0,
+            "performance": 66.66666666666667,
+            "bf16_correct": 3,
+            "correct": 2,
+            "retained": 2,
+            "retention": 66.66666666666667,
+            "losses": 1,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 5.583730158730159,
+            "score": 3.5964285714285715,
+            "performance": 64.40906829649634,
+            "bf16_correct": 3,
+            "correct": 2,
+            "retained": 2,
+            "retention": 66.66666666666667,
+            "losses": 4,
+            "gains": 0
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.5,
+          "lb": {
+            "bf16": 5.583730158730159,
+            "score": 3.5964285714285715,
+            "performance": 64.40906829649634,
+            "bf16_correct": 3,
+            "correct": 2,
+            "retained": 2,
+            "retention": 66.66666666666667,
+            "losses": 4,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 4.0,
+            "score": 2.0,
+            "performance": 50.0,
+            "bf16_correct": 4,
+            "correct": 2,
+            "retained": 2,
+            "retention": 50.0,
+            "losses": 2,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 3.0,
+            "score": 2.0,
+            "performance": 66.66666666666667,
+            "bf16_correct": 3,
+            "correct": 2,
+            "retained": 2,
+            "retention": 66.66666666666667,
+            "losses": 1,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 5.583730158730159,
+            "score": 3.5964285714285715,
+            "performance": 64.40906829649634,
+            "bf16_correct": 3,
+            "correct": 2,
+            "retained": 2,
+            "retention": 66.66666666666667,
+            "losses": 4,
+            "gains": 0
+          }
+        },
+        "matched": {
+          "agreement": 0.9,
+          "lb": {
+            "bf16": 5.583730158730159,
+            "score": 5.783730158730159,
+            "performance": 103.58183497974558,
+            "bf16_correct": 3,
+            "correct": 4,
+            "retained": 3,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 1
+          },
+          "contains": {
+            "bf16": 4.0,
+            "score": 4.0,
+            "performance": 100.0,
+            "bf16_correct": 4,
+            "correct": 4,
+            "retained": 4,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 3.0,
+            "score": 4.0,
+            "performance": 133.33333333333334,
+            "bf16_correct": 3,
+            "correct": 4,
+            "retained": 3,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 1
+          },
+          "f1": {
+            "bf16": 5.583730158730159,
+            "score": 5.783730158730159,
+            "performance": 103.58183497974558,
+            "bf16_correct": 3,
+            "correct": 4,
+            "retained": 3,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 1
+          }
+        }
+      },
+      "matched": {
+        "v13_r180": {
+          "agreement": 0.5,
+          "lb": {
+            "bf16": 5.783730158730159,
+            "score": 3.5964285714285715,
+            "performance": 62.18181818181818,
+            "bf16_correct": 4,
+            "correct": 2,
+            "retained": 2,
+            "retention": 50.0,
+            "losses": 4,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 4.0,
+            "score": 2.0,
+            "performance": 50.0,
+            "bf16_correct": 4,
+            "correct": 2,
+            "retained": 2,
+            "retention": 50.0,
+            "losses": 2,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 4.0,
+            "score": 2.0,
+            "performance": 50.0,
+            "bf16_correct": 4,
+            "correct": 2,
+            "retained": 2,
+            "retention": 50.0,
+            "losses": 2,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 5.783730158730159,
+            "score": 3.5964285714285715,
+            "performance": 62.18181818181818,
+            "bf16_correct": 4,
+            "correct": 2,
+            "retained": 2,
+            "retention": 50.0,
+            "losses": 4,
+            "gains": 0
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.5,
+          "lb": {
+            "bf16": 5.783730158730159,
+            "score": 3.5964285714285715,
+            "performance": 62.18181818181818,
+            "bf16_correct": 4,
+            "correct": 2,
+            "retained": 2,
+            "retention": 50.0,
+            "losses": 4,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 4.0,
+            "score": 2.0,
+            "performance": 50.0,
+            "bf16_correct": 4,
+            "correct": 2,
+            "retained": 2,
+            "retention": 50.0,
+            "losses": 2,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 4.0,
+            "score": 2.0,
+            "performance": 50.0,
+            "bf16_correct": 4,
+            "correct": 2,
+            "retained": 2,
+            "retention": 50.0,
+            "losses": 2,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 5.783730158730159,
+            "score": 3.5964285714285715,
+            "performance": 62.18181818181818,
+            "bf16_correct": 4,
+            "correct": 2,
+            "retained": 2,
+            "retention": 50.0,
+            "losses": 4,
+            "gains": 0
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.5,
+          "lb": {
+            "bf16": 5.783730158730159,
+            "score": 3.5964285714285715,
+            "performance": 62.18181818181818,
+            "bf16_correct": 4,
+            "correct": 2,
+            "retained": 2,
+            "retention": 50.0,
+            "losses": 4,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 4.0,
+            "score": 2.0,
+            "performance": 50.0,
+            "bf16_correct": 4,
+            "correct": 2,
+            "retained": 2,
+            "retention": 50.0,
+            "losses": 2,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 4.0,
+            "score": 2.0,
+            "performance": 50.0,
+            "bf16_correct": 4,
+            "correct": 2,
+            "retained": 2,
+            "retention": 50.0,
+            "losses": 2,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 5.783730158730159,
+            "score": 3.5964285714285715,
+            "performance": 62.18181818181818,
+            "bf16_correct": 4,
+            "correct": 2,
+            "retained": 2,
+            "retention": 50.0,
+            "losses": 4,
+            "gains": 0
+          }
+        },
+        "full": {
+          "agreement": 0.9,
+          "lb": {
+            "bf16": 5.783730158730159,
+            "score": 5.583730158730159,
+            "performance": 96.54202401372213,
+            "bf16_correct": 4,
+            "correct": 3,
+            "retained": 3,
+            "retention": 75.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 4.0,
+            "score": 4.0,
+            "performance": 100.0,
+            "bf16_correct": 4,
+            "correct": 4,
+            "retained": 4,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 4.0,
+            "score": 3.0,
+            "performance": 75.0,
+            "bf16_correct": 4,
+            "correct": 3,
+            "retained": 3,
+            "retention": 75.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 5.783730158730159,
+            "score": 5.583730158730159,
+            "performance": 96.54202401372213,
+            "bf16_correct": 4,
+            "correct": 3,
+            "retained": 3,
+            "retention": 75.0,
+            "losses": 1,
+            "gains": 0
+          }
+        }
+      }
+    },
+    "lcc": {
+      "full": {
+        "v13_r180": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 0.5151584574264987,
+            "score": 0.19135802469135801,
+            "performance": 37.145468919853734,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 2,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 1.0,
+            "score": 1.0,
+            "performance": 100.0,
+            "bf16_correct": 1,
+            "correct": 1,
+            "retained": 1,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 0.759074074074074,
+            "score": 0.37954351980233775,
+            "performance": 50.00085403592642,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 2,
+            "gains": 3
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 0.5151584574264987,
+            "score": 0.19135802469135801,
+            "performance": 37.145468919853734,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 2,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 1.0,
+            "score": 1.0,
+            "performance": 100.0,
+            "bf16_correct": 1,
+            "correct": 1,
+            "retained": 1,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 0.759074074074074,
+            "score": 0.37954351980233775,
+            "performance": 50.00085403592642,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 2,
+            "gains": 3
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 0.5151584574264987,
+            "score": 0.17525773195876287,
+            "performance": 34.02016009487103,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 2,
+            "gains": 1
+          },
+          "contains": {
+            "bf16": 1.0,
+            "score": 0.0,
+            "performance": 0.0,
+            "bf16_correct": 1,
+            "correct": 0,
+            "retained": 0,
+            "retention": 0.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 0.759074074074074,
+            "score": 0.37800502442858686,
+            "performance": 49.798173503644044,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 4,
+            "gains": 2
+          }
+        },
+        "matched": {
+          "agreement": 0.6,
+          "lb": {
+            "bf16": 0.5151584574264987,
+            "score": 0.5067374541777272,
+            "performance": 98.36535669222262,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 1,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 1.0,
+            "score": 0.0,
+            "performance": 0.0,
+            "bf16_correct": 1,
+            "correct": 0,
+            "retained": 0,
+            "retention": 0.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 0.759074074074074,
+            "score": 0.634074074074074,
+            "performance": 83.5325689192486,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 1,
+            "gains": 0
+          }
+        }
+      },
+      "matched": {
+        "v13_r180": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 0.5067374541777272,
+            "score": 0.19135802469135801,
+            "performance": 37.762755271735514,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 2,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 1.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 1
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 0.634074074074074,
+            "score": 0.37954351980233775,
+            "performance": 59.85791492209766,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 2,
+            "gains": 3
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 0.5067374541777272,
+            "score": 0.19135802469135801,
+            "performance": 37.762755271735514,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 2,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 1.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 1
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 0.634074074074074,
+            "score": 0.37954351980233775,
+            "performance": 59.85791492209766,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 2,
+            "gains": 3
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 0.5067374541777272,
+            "score": 0.17525773195876287,
+            "performance": 34.58550981654792,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 2,
+            "gains": 1
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 0.634074074074074,
+            "score": 0.37800502442858686,
+            "performance": 59.61527838534957,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 3,
+            "gains": 2
+          }
+        },
+        "full": {
+          "agreement": 0.6,
+          "lb": {
+            "bf16": 0.5067374541777272,
+            "score": 0.5151584574264987,
+            "performance": 101.66180794005764,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 1
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 1.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 1
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 0.634074074074074,
+            "score": 0.759074074074074,
+            "performance": 119.71378504672899,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 1
+          }
+        }
+      }
+    },
+    "multi_news": {
+      "full": {
+        "v13_r180": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 1.553056861686031,
+            "score": 1.5400380513065801,
+            "performance": 99.16172995975708,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 5,
+            "gains": 5
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.544053233464486,
+            "score": 3.357636098342604,
+            "performance": 94.74000183288302,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 8,
+            "gains": 2
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 1.553056861686031,
+            "score": 1.5400380513065801,
+            "performance": 99.16172995975708,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 5,
+            "gains": 5
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.544053233464486,
+            "score": 3.357636098342604,
+            "performance": 94.74000183288302,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 8,
+            "gains": 2
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 1.553056861686031,
+            "score": 1.585321480667882,
+            "performance": 102.07749115810375,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 4,
+            "gains": 6
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.544053233464486,
+            "score": 3.397314475074612,
+            "performance": 95.85957803894412,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 5,
+            "gains": 5
+          }
+        },
+        "matched": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 1.553056861686031,
+            "score": 1.580089111366094,
+            "performance": 101.74058338409556,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 3,
+            "gains": 7
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.544053233464486,
+            "score": 3.4528656261496953,
+            "performance": 97.42702489754505,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 5,
+            "gains": 5
+          }
+        }
+      },
+      "matched": {
+        "v13_r180": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 1.580089111366094,
+            "score": 1.5400380513065801,
+            "performance": 97.46526573903878,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 6,
+            "gains": 4
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.4528656261496953,
+            "score": 3.357636098342604,
+            "performance": 97.24201465918956,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 7,
+            "gains": 3
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 1.580089111366094,
+            "score": 1.5400380513065801,
+            "performance": 97.46526573903878,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 6,
+            "gains": 4
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.4528656261496953,
+            "score": 3.357636098342604,
+            "performance": 97.24201465918956,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 7,
+            "gains": 3
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 1.580089111366094,
+            "score": 1.585321480667882,
+            "performance": 100.33114393765197,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 5,
+            "gains": 5
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.4528656261496953,
+            "score": 3.397314475074612,
+            "performance": 98.39115803828633,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 5,
+            "gains": 5
+          }
+        },
+        "full": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 1.580089111366094,
+            "score": 1.553056861686031,
+            "performance": 98.2891946102526,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 7,
+            "gains": 3
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.4528656261496953,
+            "score": 3.544053233464486,
+            "performance": 102.64092545693632,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 5,
+            "gains": 5
+          }
+        }
+      }
+    },
+    "multifieldqa_en": {
+      "full": {
+        "v13_r180": {
+          "agreement": 0.4,
+          "lb": {
+            "bf16": 5.8057387057387055,
+            "score": 4.541418751408609,
+            "performance": 78.22292703113948,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 5,
+            "gains": 1
+          },
+          "contains": {
+            "bf16": 1.0,
+            "score": 0.0,
+            "performance": 0.0,
+            "bf16_correct": 1,
+            "correct": 0,
+            "retained": 0,
+            "retention": 0.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 1.0,
+            "score": 0.0,
+            "performance": 0.0,
+            "bf16_correct": 1,
+            "correct": 0,
+            "retained": 0,
+            "retention": 0.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 5.8057387057387055,
+            "score": 4.541418751408609,
+            "performance": 78.22292703113948,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 5,
+            "gains": 1
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.4,
+          "lb": {
+            "bf16": 5.8057387057387055,
+            "score": 4.541418751408609,
+            "performance": 78.22292703113948,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 5,
+            "gains": 1
+          },
+          "contains": {
+            "bf16": 1.0,
+            "score": 0.0,
+            "performance": 0.0,
+            "bf16_correct": 1,
+            "correct": 0,
+            "retained": 0,
+            "retention": 0.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 1.0,
+            "score": 0.0,
+            "performance": 0.0,
+            "bf16_correct": 1,
+            "correct": 0,
+            "retained": 0,
+            "retention": 0.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 5.8057387057387055,
+            "score": 4.541418751408609,
+            "performance": 78.22292703113948,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 5,
+            "gains": 1
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.5,
+          "lb": {
+            "bf16": 5.8057387057387055,
+            "score": 4.572401657391516,
+            "performance": 78.7565870450199,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 4,
+            "gains": 1
+          },
+          "contains": {
+            "bf16": 1.0,
+            "score": 0.0,
+            "performance": 0.0,
+            "bf16_correct": 1,
+            "correct": 0,
+            "retained": 0,
+            "retention": 0.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 1.0,
+            "score": 0.0,
+            "performance": 0.0,
+            "bf16_correct": 1,
+            "correct": 0,
+            "retained": 0,
+            "retention": 0.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 5.8057387057387055,
+            "score": 4.572401657391516,
+            "performance": 78.7565870450199,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 4,
+            "gains": 1
+          }
+        },
+        "matched": {
+          "agreement": 1.0,
+          "lb": {
+            "bf16": 5.8057387057387055,
+            "score": 5.8057387057387055,
+            "performance": 100.0,
+            "bf16_correct": 2,
+            "correct": 2,
+            "retained": 2,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 1.0,
+            "score": 1.0,
+            "performance": 100.0,
+            "bf16_correct": 1,
+            "correct": 1,
+            "retained": 1,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 1.0,
+            "score": 1.0,
+            "performance": 100.0,
+            "bf16_correct": 1,
+            "correct": 1,
+            "retained": 1,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 5.8057387057387055,
+            "score": 5.8057387057387055,
+            "performance": 100.0,
+            "bf16_correct": 2,
+            "correct": 2,
+            "retained": 2,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          }
+        }
+      },
+      "matched": {
+        "v13_r180": {
+          "agreement": 0.4,
+          "lb": {
+            "bf16": 5.8057387057387055,
+            "score": 4.541418751408609,
+            "performance": 78.22292703113948,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 5,
+            "gains": 1
+          },
+          "contains": {
+            "bf16": 1.0,
+            "score": 0.0,
+            "performance": 0.0,
+            "bf16_correct": 1,
+            "correct": 0,
+            "retained": 0,
+            "retention": 0.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 1.0,
+            "score": 0.0,
+            "performance": 0.0,
+            "bf16_correct": 1,
+            "correct": 0,
+            "retained": 0,
+            "retention": 0.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 5.8057387057387055,
+            "score": 4.541418751408609,
+            "performance": 78.22292703113948,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 5,
+            "gains": 1
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.4,
+          "lb": {
+            "bf16": 5.8057387057387055,
+            "score": 4.541418751408609,
+            "performance": 78.22292703113948,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 5,
+            "gains": 1
+          },
+          "contains": {
+            "bf16": 1.0,
+            "score": 0.0,
+            "performance": 0.0,
+            "bf16_correct": 1,
+            "correct": 0,
+            "retained": 0,
+            "retention": 0.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 1.0,
+            "score": 0.0,
+            "performance": 0.0,
+            "bf16_correct": 1,
+            "correct": 0,
+            "retained": 0,
+            "retention": 0.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 5.8057387057387055,
+            "score": 4.541418751408609,
+            "performance": 78.22292703113948,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 5,
+            "gains": 1
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.5,
+          "lb": {
+            "bf16": 5.8057387057387055,
+            "score": 4.572401657391516,
+            "performance": 78.7565870450199,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 4,
+            "gains": 1
+          },
+          "contains": {
+            "bf16": 1.0,
+            "score": 0.0,
+            "performance": 0.0,
+            "bf16_correct": 1,
+            "correct": 0,
+            "retained": 0,
+            "retention": 0.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 1.0,
+            "score": 0.0,
+            "performance": 0.0,
+            "bf16_correct": 1,
+            "correct": 0,
+            "retained": 0,
+            "retention": 0.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 5.8057387057387055,
+            "score": 4.572401657391516,
+            "performance": 78.7565870450199,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 4,
+            "gains": 1
+          }
+        },
+        "full": {
+          "agreement": 1.0,
+          "lb": {
+            "bf16": 5.8057387057387055,
+            "score": 5.8057387057387055,
+            "performance": 100.0,
+            "bf16_correct": 2,
+            "correct": 2,
+            "retained": 2,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 1.0,
+            "score": 1.0,
+            "performance": 100.0,
+            "bf16_correct": 1,
+            "correct": 1,
+            "retained": 1,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 1.0,
+            "score": 1.0,
+            "performance": 100.0,
+            "bf16_correct": 1,
+            "correct": 1,
+            "retained": 1,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 5.8057387057387055,
+            "score": 5.8057387057387055,
+            "performance": 100.0,
+            "bf16_correct": 2,
+            "correct": 2,
+            "retained": 2,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          }
+        }
+      }
+    },
+    "musique": {
+      "full": {
+        "v13_r180": {
+          "agreement": 0.6,
+          "lb": {
+            "bf16": 4.055555555555555,
+            "score": 3.9305555555555554,
+            "performance": 96.91780821917808,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 1
+          },
+          "contains": {
+            "bf16": 2.0,
+            "score": 3.0,
+            "performance": 150.0,
+            "bf16_correct": 2,
+            "correct": 3,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 2
+          },
+          "exact": {
+            "bf16": 2.0,
+            "score": 1.0,
+            "performance": 50.0,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 4.055555555555555,
+            "score": 3.9305555555555554,
+            "performance": 96.91780821917808,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 1
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.6,
+          "lb": {
+            "bf16": 4.055555555555555,
+            "score": 3.9305555555555554,
+            "performance": 96.91780821917808,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 1
+          },
+          "contains": {
+            "bf16": 2.0,
+            "score": 3.0,
+            "performance": 150.0,
+            "bf16_correct": 2,
+            "correct": 3,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 2
+          },
+          "exact": {
+            "bf16": 2.0,
+            "score": 1.0,
+            "performance": 50.0,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 4.055555555555555,
+            "score": 3.9305555555555554,
+            "performance": 96.91780821917808,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 1
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.7,
+          "lb": {
+            "bf16": 4.055555555555555,
+            "score": 3.9305555555555554,
+            "performance": 96.91780821917808,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 1
+          },
+          "contains": {
+            "bf16": 2.0,
+            "score": 2.0,
+            "performance": 100.0,
+            "bf16_correct": 2,
+            "correct": 2,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 1
+          },
+          "exact": {
+            "bf16": 2.0,
+            "score": 1.0,
+            "performance": 50.0,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 4.055555555555555,
+            "score": 3.9305555555555554,
+            "performance": 96.91780821917808,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 1
+          }
+        },
+        "matched": {
+          "agreement": 1.0,
+          "lb": {
+            "bf16": 4.055555555555555,
+            "score": 4.055555555555555,
+            "performance": 100.0,
+            "bf16_correct": 2,
+            "correct": 2,
+            "retained": 2,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 2.0,
+            "score": 2.0,
+            "performance": 100.0,
+            "bf16_correct": 2,
+            "correct": 2,
+            "retained": 2,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 2.0,
+            "score": 2.0,
+            "performance": 100.0,
+            "bf16_correct": 2,
+            "correct": 2,
+            "retained": 2,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 4.055555555555555,
+            "score": 4.055555555555555,
+            "performance": 100.0,
+            "bf16_correct": 2,
+            "correct": 2,
+            "retained": 2,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          }
+        }
+      },
+      "matched": {
+        "v13_r180": {
+          "agreement": 0.6,
+          "lb": {
+            "bf16": 4.055555555555555,
+            "score": 3.9305555555555554,
+            "performance": 96.91780821917808,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 1
+          },
+          "contains": {
+            "bf16": 2.0,
+            "score": 3.0,
+            "performance": 150.0,
+            "bf16_correct": 2,
+            "correct": 3,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 2
+          },
+          "exact": {
+            "bf16": 2.0,
+            "score": 1.0,
+            "performance": 50.0,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 4.055555555555555,
+            "score": 3.9305555555555554,
+            "performance": 96.91780821917808,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 1
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.6,
+          "lb": {
+            "bf16": 4.055555555555555,
+            "score": 3.9305555555555554,
+            "performance": 96.91780821917808,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 1
+          },
+          "contains": {
+            "bf16": 2.0,
+            "score": 3.0,
+            "performance": 150.0,
+            "bf16_correct": 2,
+            "correct": 3,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 2
+          },
+          "exact": {
+            "bf16": 2.0,
+            "score": 1.0,
+            "performance": 50.0,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 4.055555555555555,
+            "score": 3.9305555555555554,
+            "performance": 96.91780821917808,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 1
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.7,
+          "lb": {
+            "bf16": 4.055555555555555,
+            "score": 3.9305555555555554,
+            "performance": 96.91780821917808,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 1
+          },
+          "contains": {
+            "bf16": 2.0,
+            "score": 2.0,
+            "performance": 100.0,
+            "bf16_correct": 2,
+            "correct": 2,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 1
+          },
+          "exact": {
+            "bf16": 2.0,
+            "score": 1.0,
+            "performance": 50.0,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 4.055555555555555,
+            "score": 3.9305555555555554,
+            "performance": 96.91780821917808,
+            "bf16_correct": 2,
+            "correct": 1,
+            "retained": 1,
+            "retention": 50.0,
+            "losses": 1,
+            "gains": 1
+          }
+        },
+        "full": {
+          "agreement": 1.0,
+          "lb": {
+            "bf16": 4.055555555555555,
+            "score": 4.055555555555555,
+            "performance": 100.0,
+            "bf16_correct": 2,
+            "correct": 2,
+            "retained": 2,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 2.0,
+            "score": 2.0,
+            "performance": 100.0,
+            "bf16_correct": 2,
+            "correct": 2,
+            "retained": 2,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 2.0,
+            "score": 2.0,
+            "performance": 100.0,
+            "bf16_correct": 2,
+            "correct": 2,
+            "retained": 2,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 4.055555555555555,
+            "score": 4.055555555555555,
+            "performance": 100.0,
+            "bf16_correct": 2,
+            "correct": 2,
+            "retained": 2,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          }
+        }
+      }
+    },
+    "narrativeqa": {
+      "full": {
+        "v13_r180": {
+          "agreement": 0.3333333333333333,
+          "lb": {
+            "bf16": 2.057142857142857,
+            "score": 2.1427572427572428,
+            "performance": 104.16181041181042,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 1,
+            "gains": 2
+          },
+          "contains": {
+            "bf16": 1.0,
+            "score": 1.0,
+            "performance": 100.0,
+            "bf16_correct": 1,
+            "correct": 1,
+            "retained": 1,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 2.057142857142857,
+            "score": 2.1427572427572428,
+            "performance": 104.16181041181042,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 1,
+            "gains": 2
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.3333333333333333,
+          "lb": {
+            "bf16": 2.057142857142857,
+            "score": 2.1427572427572428,
+            "performance": 104.16181041181042,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 1,
+            "gains": 2
+          },
+          "contains": {
+            "bf16": 1.0,
+            "score": 1.0,
+            "performance": 100.0,
+            "bf16_correct": 1,
+            "correct": 1,
+            "retained": 1,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 2.057142857142857,
+            "score": 2.1427572427572428,
+            "performance": 104.16181041181042,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 1,
+            "gains": 2
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.3333333333333333,
+          "lb": {
+            "bf16": 2.057142857142857,
+            "score": 2.4094239094239094,
+            "performance": 117.12477337477338,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 1,
+            "gains": 3
+          },
+          "contains": {
+            "bf16": 1.0,
+            "score": 1.0,
+            "performance": 100.0,
+            "bf16_correct": 1,
+            "correct": 1,
+            "retained": 1,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 2.057142857142857,
+            "score": 2.4094239094239094,
+            "performance": 117.12477337477338,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 1,
+            "gains": 3
+          }
+        },
+        "matched": {
+          "agreement": 1.0,
+          "lb": {
+            "bf16": 2.057142857142857,
+            "score": 2.057142857142857,
+            "performance": 100.0,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 1.0,
+            "score": 1.0,
+            "performance": 100.0,
+            "bf16_correct": 1,
+            "correct": 1,
+            "retained": 1,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 2.057142857142857,
+            "score": 2.057142857142857,
+            "performance": 100.0,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          }
+        }
+      },
+      "matched": {
+        "v13_r180": {
+          "agreement": 0.3333333333333333,
+          "lb": {
+            "bf16": 2.057142857142857,
+            "score": 2.1427572427572428,
+            "performance": 104.16181041181042,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 1,
+            "gains": 2
+          },
+          "contains": {
+            "bf16": 1.0,
+            "score": 1.0,
+            "performance": 100.0,
+            "bf16_correct": 1,
+            "correct": 1,
+            "retained": 1,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 2.057142857142857,
+            "score": 2.1427572427572428,
+            "performance": 104.16181041181042,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 1,
+            "gains": 2
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.3333333333333333,
+          "lb": {
+            "bf16": 2.057142857142857,
+            "score": 2.1427572427572428,
+            "performance": 104.16181041181042,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 1,
+            "gains": 2
+          },
+          "contains": {
+            "bf16": 1.0,
+            "score": 1.0,
+            "performance": 100.0,
+            "bf16_correct": 1,
+            "correct": 1,
+            "retained": 1,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 2.057142857142857,
+            "score": 2.1427572427572428,
+            "performance": 104.16181041181042,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 1,
+            "gains": 2
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.3333333333333333,
+          "lb": {
+            "bf16": 2.057142857142857,
+            "score": 2.4094239094239094,
+            "performance": 117.12477337477338,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 1,
+            "gains": 3
+          },
+          "contains": {
+            "bf16": 1.0,
+            "score": 1.0,
+            "performance": 100.0,
+            "bf16_correct": 1,
+            "correct": 1,
+            "retained": 1,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 2.057142857142857,
+            "score": 2.4094239094239094,
+            "performance": 117.12477337477338,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 1,
+            "gains": 3
+          }
+        },
+        "full": {
+          "agreement": 1.0,
+          "lb": {
+            "bf16": 2.057142857142857,
+            "score": 2.057142857142857,
+            "performance": 100.0,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 1.0,
+            "score": 1.0,
+            "performance": 100.0,
+            "bf16_correct": 1,
+            "correct": 1,
+            "retained": 1,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 2.057142857142857,
+            "score": 2.057142857142857,
+            "performance": 100.0,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          }
+        }
+      }
+    },
+    "passage_count": {
+      "full": {
+        "v13_r180": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 0.0,
+            "score": 1.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 1
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 1.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 1
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 0.0,
+            "score": 0.4,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 1
+          }
+        },
+        "matched": {
+          "agreement": 0.7,
+          "lb": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          }
+        }
+      },
+      "matched": {
+        "v13_r180": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 0.0,
+            "score": 1.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 1
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 1.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 1
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 0.0,
+            "score": 0.4,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 1
+          }
+        },
+        "full": {
+          "agreement": 0.7,
+          "lb": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          }
+        }
+      }
+    },
+    "passage_retrieval_en": {
+      "full": {
+        "v13_r180": {
+          "agreement": 0.7,
+          "lb": {
+            "bf16": 10.0,
+            "score": 10.0,
+            "performance": 100.0,
+            "bf16_correct": 10,
+            "correct": 10,
+            "retained": 10,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 10.0,
+            "score": 10.0,
+            "performance": 100.0,
+            "bf16_correct": 10,
+            "correct": 10,
+            "retained": 10,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 8.0,
+            "score": 9.0,
+            "performance": 112.5,
+            "bf16_correct": 8,
+            "correct": 9,
+            "retained": 7,
+            "retention": 87.5,
+            "losses": 1,
+            "gains": 2
+          },
+          "f1": {
+            "bf16": 9.333333333333334,
+            "score": 9.666666666666666,
+            "performance": 103.57142857142856,
+            "bf16_correct": 8,
+            "correct": 9,
+            "retained": 7,
+            "retention": 87.5,
+            "losses": 1,
+            "gains": 2
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.7,
+          "lb": {
+            "bf16": 10.0,
+            "score": 10.0,
+            "performance": 100.0,
+            "bf16_correct": 10,
+            "correct": 10,
+            "retained": 10,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 10.0,
+            "score": 10.0,
+            "performance": 100.0,
+            "bf16_correct": 10,
+            "correct": 10,
+            "retained": 10,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 8.0,
+            "score": 9.0,
+            "performance": 112.5,
+            "bf16_correct": 8,
+            "correct": 9,
+            "retained": 7,
+            "retention": 87.5,
+            "losses": 1,
+            "gains": 2
+          },
+          "f1": {
+            "bf16": 9.333333333333334,
+            "score": 9.666666666666666,
+            "performance": 103.57142857142856,
+            "bf16_correct": 8,
+            "correct": 9,
+            "retained": 7,
+            "retention": 87.5,
+            "losses": 1,
+            "gains": 2
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.8,
+          "lb": {
+            "bf16": 10.0,
+            "score": 10.0,
+            "performance": 100.0,
+            "bf16_correct": 10,
+            "correct": 10,
+            "retained": 10,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 10.0,
+            "score": 10.0,
+            "performance": 100.0,
+            "bf16_correct": 10,
+            "correct": 10,
+            "retained": 10,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 8.0,
+            "score": 10.0,
+            "performance": 125.0,
+            "bf16_correct": 8,
+            "correct": 10,
+            "retained": 8,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 2
+          },
+          "f1": {
+            "bf16": 9.333333333333334,
+            "score": 10.0,
+            "performance": 107.14285714285714,
+            "bf16_correct": 8,
+            "correct": 10,
+            "retained": 8,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 2
+          }
+        },
+        "matched": {
+          "agreement": 0.9,
+          "lb": {
+            "bf16": 10.0,
+            "score": 10.0,
+            "performance": 100.0,
+            "bf16_correct": 10,
+            "correct": 10,
+            "retained": 10,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 10.0,
+            "score": 10.0,
+            "performance": 100.0,
+            "bf16_correct": 10,
+            "correct": 10,
+            "retained": 10,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 8.0,
+            "score": 9.0,
+            "performance": 112.5,
+            "bf16_correct": 8,
+            "correct": 9,
+            "retained": 8,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 1
+          },
+          "f1": {
+            "bf16": 9.333333333333334,
+            "score": 9.666666666666666,
+            "performance": 103.57142857142856,
+            "bf16_correct": 8,
+            "correct": 9,
+            "retained": 8,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 1
+          }
+        }
+      },
+      "matched": {
+        "v13_r180": {
+          "agreement": 0.8,
+          "lb": {
+            "bf16": 10.0,
+            "score": 10.0,
+            "performance": 100.0,
+            "bf16_correct": 10,
+            "correct": 10,
+            "retained": 10,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 10.0,
+            "score": 10.0,
+            "performance": 100.0,
+            "bf16_correct": 10,
+            "correct": 10,
+            "retained": 10,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 9.0,
+            "score": 9.0,
+            "performance": 100.0,
+            "bf16_correct": 9,
+            "correct": 9,
+            "retained": 8,
+            "retention": 88.88888888888889,
+            "losses": 1,
+            "gains": 1
+          },
+          "f1": {
+            "bf16": 9.666666666666666,
+            "score": 9.666666666666666,
+            "performance": 100.0,
+            "bf16_correct": 9,
+            "correct": 9,
+            "retained": 8,
+            "retention": 88.88888888888889,
+            "losses": 1,
+            "gains": 1
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.8,
+          "lb": {
+            "bf16": 10.0,
+            "score": 10.0,
+            "performance": 100.0,
+            "bf16_correct": 10,
+            "correct": 10,
+            "retained": 10,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 10.0,
+            "score": 10.0,
+            "performance": 100.0,
+            "bf16_correct": 10,
+            "correct": 10,
+            "retained": 10,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 9.0,
+            "score": 9.0,
+            "performance": 100.0,
+            "bf16_correct": 9,
+            "correct": 9,
+            "retained": 8,
+            "retention": 88.88888888888889,
+            "losses": 1,
+            "gains": 1
+          },
+          "f1": {
+            "bf16": 9.666666666666666,
+            "score": 9.666666666666666,
+            "performance": 100.0,
+            "bf16_correct": 9,
+            "correct": 9,
+            "retained": 8,
+            "retention": 88.88888888888889,
+            "losses": 1,
+            "gains": 1
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.9,
+          "lb": {
+            "bf16": 10.0,
+            "score": 10.0,
+            "performance": 100.0,
+            "bf16_correct": 10,
+            "correct": 10,
+            "retained": 10,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 10.0,
+            "score": 10.0,
+            "performance": 100.0,
+            "bf16_correct": 10,
+            "correct": 10,
+            "retained": 10,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 9.0,
+            "score": 10.0,
+            "performance": 111.11111111111111,
+            "bf16_correct": 9,
+            "correct": 10,
+            "retained": 9,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 1
+          },
+          "f1": {
+            "bf16": 9.666666666666666,
+            "score": 10.0,
+            "performance": 103.44827586206897,
+            "bf16_correct": 9,
+            "correct": 10,
+            "retained": 9,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 1
+          }
+        },
+        "full": {
+          "agreement": 0.9,
+          "lb": {
+            "bf16": 10.0,
+            "score": 10.0,
+            "performance": 100.0,
+            "bf16_correct": 10,
+            "correct": 10,
+            "retained": 10,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 10.0,
+            "score": 10.0,
+            "performance": 100.0,
+            "bf16_correct": 10,
+            "correct": 10,
+            "retained": 10,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 9.0,
+            "score": 8.0,
+            "performance": 88.88888888888889,
+            "bf16_correct": 9,
+            "correct": 8,
+            "retained": 8,
+            "retention": 88.88888888888889,
+            "losses": 1,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 9.666666666666666,
+            "score": 9.333333333333334,
+            "performance": 96.55172413793105,
+            "bf16_correct": 9,
+            "correct": 8,
+            "retained": 8,
+            "retention": 88.88888888888889,
+            "losses": 1,
+            "gains": 0
+          }
+        }
+      }
+    },
+    "qasper": {
+      "full": {
+        "v13_r180": {
+          "agreement": 0.4,
+          "lb": {
+            "bf16": 3.9091377384922947,
+            "score": 4.793903397735419,
+            "performance": 122.63326898234,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 2,
+            "gains": 3
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 1.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 1
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 1.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 1
+          },
+          "f1": {
+            "bf16": 3.9091377384922947,
+            "score": 4.793903397735419,
+            "performance": 122.63326898234,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 2,
+            "gains": 3
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.4,
+          "lb": {
+            "bf16": 3.9091377384922947,
+            "score": 4.793903397735419,
+            "performance": 122.63326898234,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 2,
+            "gains": 3
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 1.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 1
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 1.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 1
+          },
+          "f1": {
+            "bf16": 3.9091377384922947,
+            "score": 4.793903397735419,
+            "performance": 122.63326898234,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 2,
+            "gains": 3
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.2,
+          "lb": {
+            "bf16": 3.9091377384922947,
+            "score": 4.747636024106613,
+            "performance": 121.44969918449884,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 3,
+            "gains": 4
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 1.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 1
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 1.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 1
+          },
+          "f1": {
+            "bf16": 3.9091377384922947,
+            "score": 4.747636024106613,
+            "performance": 121.44969918449884,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 3,
+            "gains": 4
+          }
+        },
+        "matched": {
+          "agreement": 1.0,
+          "lb": {
+            "bf16": 3.9091377384922947,
+            "score": 3.9091377384922947,
+            "performance": 100.0,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.9091377384922947,
+            "score": 3.9091377384922947,
+            "performance": 100.0,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          }
+        }
+      },
+      "matched": {
+        "v13_r180": {
+          "agreement": 0.4,
+          "lb": {
+            "bf16": 3.9091377384922947,
+            "score": 4.793903397735419,
+            "performance": 122.63326898234,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 2,
+            "gains": 3
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 1.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 1
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 1.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 1
+          },
+          "f1": {
+            "bf16": 3.9091377384922947,
+            "score": 4.793903397735419,
+            "performance": 122.63326898234,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 2,
+            "gains": 3
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.4,
+          "lb": {
+            "bf16": 3.9091377384922947,
+            "score": 4.793903397735419,
+            "performance": 122.63326898234,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 2,
+            "gains": 3
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 1.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 1
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 1.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 1
+          },
+          "f1": {
+            "bf16": 3.9091377384922947,
+            "score": 4.793903397735419,
+            "performance": 122.63326898234,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 2,
+            "gains": 3
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.2,
+          "lb": {
+            "bf16": 3.9091377384922947,
+            "score": 4.747636024106613,
+            "performance": 121.44969918449884,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 3,
+            "gains": 4
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 1.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 1
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 1.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 1
+          },
+          "f1": {
+            "bf16": 3.9091377384922947,
+            "score": 4.747636024106613,
+            "performance": 121.44969918449884,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 3,
+            "gains": 4
+          }
+        },
+        "full": {
+          "agreement": 1.0,
+          "lb": {
+            "bf16": 3.9091377384922947,
+            "score": 3.9091377384922947,
+            "performance": 100.0,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.9091377384922947,
+            "score": 3.9091377384922947,
+            "performance": 100.0,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          }
+        }
+      }
+    },
+    "qmsum": {
+      "full": {
+        "v13_r180": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 1.9052066321919419,
+            "score": 1.8566389670124557,
+            "performance": 97.45079277182606,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 5,
+            "gains": 4
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.1156520042676727,
+            "score": 2.9807157141672276,
+            "performance": 95.66908339199577,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 7,
+            "gains": 3
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 1.9052066321919419,
+            "score": 1.8566389670124557,
+            "performance": 97.45079277182606,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 5,
+            "gains": 4
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.1156520042676727,
+            "score": 2.9807157141672276,
+            "performance": 95.66908339199577,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 7,
+            "gains": 3
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 1.9052066321919419,
+            "score": 1.896963874697892,
+            "performance": 99.56735624604842,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 4,
+            "gains": 6
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.1156520042676727,
+            "score": 2.9544964831334193,
+            "performance": 94.8275506727481,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 6,
+            "gains": 4
+          }
+        },
+        "matched": {
+          "agreement": 0.3,
+          "lb": {
+            "bf16": 1.9052066321919419,
+            "score": 1.9384595154706814,
+            "performance": 101.74536886009483,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 2,
+            "gains": 4
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.1156520042676727,
+            "score": 3.069533301940488,
+            "performance": 98.5197736376202,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 5,
+            "gains": 2
+          }
+        }
+      },
+      "matched": {
+        "v13_r180": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 1.9384595154706814,
+            "score": 1.8566389670124557,
+            "performance": 95.77909428568289,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 5,
+            "gains": 5
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.069533301940488,
+            "score": 2.9807157141672276,
+            "performance": 97.10647909514087,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 6,
+            "gains": 4
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 1.9384595154706814,
+            "score": 1.8566389670124557,
+            "performance": 95.77909428568289,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 5,
+            "gains": 5
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.069533301940488,
+            "score": 2.9807157141672276,
+            "performance": 97.10647909514087,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 6,
+            "gains": 4
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 1.9384595154706814,
+            "score": 1.896963874697892,
+            "performance": 97.85934963089937,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 4,
+            "gains": 6
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.069533301940488,
+            "score": 2.9544964831334193,
+            "performance": 96.2523026306851,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 5,
+            "gains": 5
+          }
+        },
+        "full": {
+          "agreement": 0.3,
+          "lb": {
+            "bf16": 1.9384595154706814,
+            "score": 1.9052066321919419,
+            "performance": 98.28457169142037,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 4,
+            "gains": 2
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.069533301940488,
+            "score": 3.1156520042676727,
+            "performance": 101.50246626410697,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 2,
+            "gains": 5
+          }
+        }
+      }
+    },
+    "repobench-p": {
+      "full": {
+        "v13_r180": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 0.08376963350785341,
+            "score": 1.0014367816091954,
+            "performance": 1195.465158045977,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 1,
+            "gains": 2
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 0.15476190476190477,
+            "score": 0.39387755102040817,
+            "performance": 254.50549450549448,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 3
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 0.08376963350785341,
+            "score": 1.0014367816091954,
+            "performance": 1195.465158045977,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 1,
+            "gains": 2
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 0.15476190476190477,
+            "score": 0.39387755102040817,
+            "performance": 254.50549450549448,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 3
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 0.08376963350785341,
+            "score": 0.7931034482758621,
+            "performance": 946.7672413793102,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 1,
+            "gains": 1
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 0.15476190476190477,
+            "score": 0.3990740740740741,
+            "performance": 257.86324786324786,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 3
+          }
+        },
+        "matched": {
+          "agreement": 0.7,
+          "lb": {
+            "bf16": 0.08376963350785341,
+            "score": 0.08376963350785341,
+            "performance": 100.0,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 0.15476190476190477,
+            "score": 0.15476190476190477,
+            "performance": 100.0,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          }
+        }
+      },
+      "matched": {
+        "v13_r180": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 0.08376963350785341,
+            "score": 1.0014367816091954,
+            "performance": 1195.465158045977,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 1,
+            "gains": 2
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 0.15476190476190477,
+            "score": 0.39387755102040817,
+            "performance": 254.50549450549448,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 3
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 0.08376963350785341,
+            "score": 1.0014367816091954,
+            "performance": 1195.465158045977,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 1,
+            "gains": 2
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 0.15476190476190477,
+            "score": 0.39387755102040817,
+            "performance": 254.50549450549448,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 3
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 0.08376963350785341,
+            "score": 0.7931034482758621,
+            "performance": 946.7672413793102,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 1,
+            "gains": 1
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 0.15476190476190477,
+            "score": 0.3990740740740741,
+            "performance": 257.86324786324786,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 3
+          }
+        },
+        "full": {
+          "agreement": 0.7,
+          "lb": {
+            "bf16": 0.08376963350785341,
+            "score": 0.08376963350785341,
+            "performance": 100.0,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 0.15476190476190477,
+            "score": 0.15476190476190477,
+            "performance": 100.0,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          }
+        }
+      }
+    },
+    "samsum": {
+      "full": {
+        "v13_r180": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 2.5710635095831833,
+            "score": 2.18419772634418,
+            "performance": 84.95308335258815,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 7,
+            "gains": 3
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.60782973958853,
+            "score": 3.261019650213905,
+            "performance": 90.38729334787904,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 8,
+            "gains": 2
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 2.5710635095831833,
+            "score": 2.18419772634418,
+            "performance": 84.95308335258815,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 7,
+            "gains": 3
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.60782973958853,
+            "score": 3.261019650213905,
+            "performance": 90.38729334787904,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 8,
+            "gains": 2
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 2.5710635095831833,
+            "score": 2.085465867309414,
+            "performance": 81.11296588109201,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 7,
+            "gains": 3
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.60782973958853,
+            "score": 3.2388281593901955,
+            "performance": 89.77220082895545,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 8,
+            "gains": 2
+          }
+        },
+        "matched": {
+          "agreement": 0.4,
+          "lb": {
+            "bf16": 2.5710635095831833,
+            "score": 2.5792751721344684,
+            "performance": 100.31938777555193,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 2,
+            "gains": 1
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.60782973958853,
+            "score": 3.6151109848274716,
+            "performance": 100.20181787291803,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 1,
+            "gains": 2
+          }
+        }
+      },
+      "matched": {
+        "v13_r180": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 2.5792751721344684,
+            "score": 2.18419772634418,
+            "performance": 84.68261742451683,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 7,
+            "gains": 3
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.6151109848274716,
+            "score": 3.261019650213905,
+            "performance": 90.20524304510488,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 8,
+            "gains": 2
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 2.5792751721344684,
+            "score": 2.18419772634418,
+            "performance": 84.68261742451683,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 7,
+            "gains": 3
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.6151109848274716,
+            "score": 3.261019650213905,
+            "performance": 90.20524304510488,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 8,
+            "gains": 2
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 2.5792751721344684,
+            "score": 2.085465867309414,
+            "performance": 80.85472577102333,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 6,
+            "gains": 4
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.6151109848274716,
+            "score": 3.2388281593901955,
+            "performance": 89.59138939256567,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 8,
+            "gains": 2
+          }
+        },
+        "full": {
+          "agreement": 0.4,
+          "lb": {
+            "bf16": 2.5792751721344684,
+            "score": 2.5710635095831833,
+            "performance": 99.68162906230398,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 1,
+            "gains": 2
+          },
+          "contains": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 3.6151109848274716,
+            "score": 3.60782973958853,
+            "performance": 99.79858861126253,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 2,
+            "gains": 1
+          }
+        }
+      }
+    },
+    "trec": {
+      "full": {
+        "v13_r180": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 0.0,
+            "score": 5.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 5,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 5
+          },
+          "contains": {
+            "bf16": 6.0,
+            "score": 5.0,
+            "performance": 83.33333333333333,
+            "bf16_correct": 6,
+            "correct": 5,
+            "retained": 5,
+            "retention": 83.33333333333333,
+            "losses": 1,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 1.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 1
+          },
+          "f1": {
+            "bf16": 0.6293236556394451,
+            "score": 4.123809523809523,
+            "performance": 655.276420464346,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 2,
+            "gains": 5
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 0.0,
+            "score": 5.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 5,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 5
+          },
+          "contains": {
+            "bf16": 6.0,
+            "score": 5.0,
+            "performance": 83.33333333333333,
+            "bf16_correct": 6,
+            "correct": 5,
+            "retained": 5,
+            "retention": 83.33333333333333,
+            "losses": 1,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 1.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 1
+          },
+          "f1": {
+            "bf16": 0.6293236556394451,
+            "score": 4.123809523809523,
+            "performance": 655.276420464346,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 2,
+            "gains": 5
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 0.0,
+            "score": 4.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 4,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 4
+          },
+          "contains": {
+            "bf16": 6.0,
+            "score": 5.0,
+            "performance": 83.33333333333333,
+            "bf16_correct": 6,
+            "correct": 5,
+            "retained": 5,
+            "retention": 83.33333333333333,
+            "losses": 1,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 0.6293236556394451,
+            "score": 2.771511627906977,
+            "performance": 440.3952724597474,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 2,
+            "gains": 6
+          }
+        },
+        "matched": {
+          "agreement": 0.6,
+          "lb": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 6.0,
+            "score": 6.0,
+            "performance": 100.0,
+            "bf16_correct": 6,
+            "correct": 6,
+            "retained": 6,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 0.6293236556394451,
+            "score": 0.6353065616223511,
+            "performance": 100.95068823955566,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 1,
+            "gains": 2
+          }
+        }
+      },
+      "matched": {
+        "v13_r180": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 0.0,
+            "score": 5.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 5,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 5
+          },
+          "contains": {
+            "bf16": 6.0,
+            "score": 5.0,
+            "performance": 83.33333333333333,
+            "bf16_correct": 6,
+            "correct": 5,
+            "retained": 5,
+            "retention": 83.33333333333333,
+            "losses": 1,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 1.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 1
+          },
+          "f1": {
+            "bf16": 0.6353065616223511,
+            "score": 4.123809523809523,
+            "performance": 649.1054512767433,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 2,
+            "gains": 5
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 0.0,
+            "score": 5.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 5,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 5
+          },
+          "contains": {
+            "bf16": 6.0,
+            "score": 5.0,
+            "performance": 83.33333333333333,
+            "bf16_correct": 6,
+            "correct": 5,
+            "retained": 5,
+            "retention": 83.33333333333333,
+            "losses": 1,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 1.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 1
+          },
+          "f1": {
+            "bf16": 0.6353065616223511,
+            "score": 4.123809523809523,
+            "performance": 649.1054512767433,
+            "bf16_correct": 0,
+            "correct": 1,
+            "retained": 0,
+            "retention": null,
+            "losses": 2,
+            "gains": 5
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.0,
+          "lb": {
+            "bf16": 0.0,
+            "score": 4.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 4,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 4
+          },
+          "contains": {
+            "bf16": 6.0,
+            "score": 5.0,
+            "performance": 83.33333333333333,
+            "bf16_correct": 6,
+            "correct": 5,
+            "retained": 5,
+            "retention": 83.33333333333333,
+            "losses": 1,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 0.6353065616223511,
+            "score": 2.771511627906977,
+            "performance": 436.247914838075,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 2,
+            "gains": 6
+          }
+        },
+        "full": {
+          "agreement": 0.6,
+          "lb": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 6.0,
+            "score": 6.0,
+            "performance": 100.0,
+            "bf16_correct": 6,
+            "correct": 6,
+            "retained": 6,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 0.0,
+            "score": 0.0,
+            "performance": null,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 0.6353065616223511,
+            "score": 0.6293236556394451,
+            "performance": 99.05826472693313,
+            "bf16_correct": 0,
+            "correct": 0,
+            "retained": 0,
+            "retention": null,
+            "losses": 2,
+            "gains": 1
+          }
+        }
+      }
+    },
+    "triviaqa": {
+      "full": {
+        "v13_r180": {
+          "agreement": 0.9,
+          "lb": {
+            "bf16": 8.0,
+            "score": 7.8,
+            "performance": 97.5,
+            "bf16_correct": 8,
+            "correct": 7,
+            "retained": 7,
+            "retention": 87.5,
+            "losses": 1,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 8.0,
+            "score": 8.0,
+            "performance": 100.0,
+            "bf16_correct": 8,
+            "correct": 8,
+            "retained": 8,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 8.0,
+            "score": 7.0,
+            "performance": 87.5,
+            "bf16_correct": 8,
+            "correct": 7,
+            "retained": 7,
+            "retention": 87.5,
+            "losses": 1,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 8.0,
+            "score": 7.8,
+            "performance": 97.5,
+            "bf16_correct": 8,
+            "correct": 7,
+            "retained": 7,
+            "retention": 87.5,
+            "losses": 1,
+            "gains": 0
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.9,
+          "lb": {
+            "bf16": 8.0,
+            "score": 7.8,
+            "performance": 97.5,
+            "bf16_correct": 8,
+            "correct": 7,
+            "retained": 7,
+            "retention": 87.5,
+            "losses": 1,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 8.0,
+            "score": 8.0,
+            "performance": 100.0,
+            "bf16_correct": 8,
+            "correct": 8,
+            "retained": 8,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 8.0,
+            "score": 7.0,
+            "performance": 87.5,
+            "bf16_correct": 8,
+            "correct": 7,
+            "retained": 7,
+            "retention": 87.5,
+            "losses": 1,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 8.0,
+            "score": 7.8,
+            "performance": 97.5,
+            "bf16_correct": 8,
+            "correct": 7,
+            "retained": 7,
+            "retention": 87.5,
+            "losses": 1,
+            "gains": 0
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.7,
+          "lb": {
+            "bf16": 8.0,
+            "score": 7.8,
+            "performance": 97.5,
+            "bf16_correct": 8,
+            "correct": 7,
+            "retained": 6,
+            "retention": 75.0,
+            "losses": 2,
+            "gains": 1
+          },
+          "contains": {
+            "bf16": 8.0,
+            "score": 8.0,
+            "performance": 100.0,
+            "bf16_correct": 8,
+            "correct": 8,
+            "retained": 7,
+            "retention": 87.5,
+            "losses": 1,
+            "gains": 1
+          },
+          "exact": {
+            "bf16": 8.0,
+            "score": 7.0,
+            "performance": 87.5,
+            "bf16_correct": 8,
+            "correct": 7,
+            "retained": 6,
+            "retention": 75.0,
+            "losses": 2,
+            "gains": 1
+          },
+          "f1": {
+            "bf16": 8.0,
+            "score": 7.8,
+            "performance": 97.5,
+            "bf16_correct": 8,
+            "correct": 7,
+            "retained": 6,
+            "retention": 75.0,
+            "losses": 2,
+            "gains": 1
+          }
+        },
+        "matched": {
+          "agreement": 1.0,
+          "lb": {
+            "bf16": 8.0,
+            "score": 8.0,
+            "performance": 100.0,
+            "bf16_correct": 8,
+            "correct": 8,
+            "retained": 8,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 8.0,
+            "score": 8.0,
+            "performance": 100.0,
+            "bf16_correct": 8,
+            "correct": 8,
+            "retained": 8,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 8.0,
+            "score": 8.0,
+            "performance": 100.0,
+            "bf16_correct": 8,
+            "correct": 8,
+            "retained": 8,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 8.0,
+            "score": 8.0,
+            "performance": 100.0,
+            "bf16_correct": 8,
+            "correct": 8,
+            "retained": 8,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          }
+        }
+      },
+      "matched": {
+        "v13_r180": {
+          "agreement": 0.9,
+          "lb": {
+            "bf16": 8.0,
+            "score": 7.8,
+            "performance": 97.5,
+            "bf16_correct": 8,
+            "correct": 7,
+            "retained": 7,
+            "retention": 87.5,
+            "losses": 1,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 8.0,
+            "score": 8.0,
+            "performance": 100.0,
+            "bf16_correct": 8,
+            "correct": 8,
+            "retained": 8,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 8.0,
+            "score": 7.0,
+            "performance": 87.5,
+            "bf16_correct": 8,
+            "correct": 7,
+            "retained": 7,
+            "retention": 87.5,
+            "losses": 1,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 8.0,
+            "score": 7.8,
+            "performance": 97.5,
+            "bf16_correct": 8,
+            "correct": 7,
+            "retained": 7,
+            "retention": 87.5,
+            "losses": 1,
+            "gains": 0
+          }
+        },
+        "v13_exact": {
+          "agreement": 0.9,
+          "lb": {
+            "bf16": 8.0,
+            "score": 7.8,
+            "performance": 97.5,
+            "bf16_correct": 8,
+            "correct": 7,
+            "retained": 7,
+            "retention": 87.5,
+            "losses": 1,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 8.0,
+            "score": 8.0,
+            "performance": 100.0,
+            "bf16_correct": 8,
+            "correct": 8,
+            "retained": 8,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 8.0,
+            "score": 7.0,
+            "performance": 87.5,
+            "bf16_correct": 8,
+            "correct": 7,
+            "retained": 7,
+            "retention": 87.5,
+            "losses": 1,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 8.0,
+            "score": 7.8,
+            "performance": 97.5,
+            "bf16_correct": 8,
+            "correct": 7,
+            "retained": 7,
+            "retention": 87.5,
+            "losses": 1,
+            "gains": 0
+          }
+        },
+        "v13_joint": {
+          "agreement": 0.7,
+          "lb": {
+            "bf16": 8.0,
+            "score": 7.8,
+            "performance": 97.5,
+            "bf16_correct": 8,
+            "correct": 7,
+            "retained": 6,
+            "retention": 75.0,
+            "losses": 2,
+            "gains": 1
+          },
+          "contains": {
+            "bf16": 8.0,
+            "score": 8.0,
+            "performance": 100.0,
+            "bf16_correct": 8,
+            "correct": 8,
+            "retained": 7,
+            "retention": 87.5,
+            "losses": 1,
+            "gains": 1
+          },
+          "exact": {
+            "bf16": 8.0,
+            "score": 7.0,
+            "performance": 87.5,
+            "bf16_correct": 8,
+            "correct": 7,
+            "retained": 6,
+            "retention": 75.0,
+            "losses": 2,
+            "gains": 1
+          },
+          "f1": {
+            "bf16": 8.0,
+            "score": 7.8,
+            "performance": 97.5,
+            "bf16_correct": 8,
+            "correct": 7,
+            "retained": 6,
+            "retention": 75.0,
+            "losses": 2,
+            "gains": 1
+          }
+        },
+        "full": {
+          "agreement": 1.0,
+          "lb": {
+            "bf16": 8.0,
+            "score": 8.0,
+            "performance": 100.0,
+            "bf16_correct": 8,
+            "correct": 8,
+            "retained": 8,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "contains": {
+            "bf16": 8.0,
+            "score": 8.0,
+            "performance": 100.0,
+            "bf16_correct": 8,
+            "correct": 8,
+            "retained": 8,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "exact": {
+            "bf16": 8.0,
+            "score": 8.0,
+            "performance": 100.0,
+            "bf16_correct": 8,
+            "correct": 8,
+            "retained": 8,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          },
+          "f1": {
+            "bf16": 8.0,
+            "score": 8.0,
+            "performance": 100.0,
+            "bf16_correct": 8,
+            "correct": 8,
+            "retained": 8,
+            "retention": 100.0,
+            "losses": 0,
+            "gains": 0
+          }
+        }
+      }
+    }
+  },
+  "leave_one_task_out": {
+    "2wikimqa": {
+      "remaining": 146,
+      "full": {
+        "v13_r180": 105.35696991722007,
+        "v13_exact": 105.35696991722007,
+        "v13_joint": 105.46813707846964
+      },
+      "matched": {
+        "v13_r180": 104.70283438653787,
+        "v13_exact": 104.70283438653787,
+        "v13_joint": 104.81331133820686
+      }
+    },
+    "gov_report": {
+      "remaining": 146,
+      "full": {
+        "v13_r180": 104.12318749871531,
+        "v13_exact": 104.12318749871531,
+        "v13_joint": 103.14014657400404
+      },
+      "matched": {
+        "v13_r180": 103.5784985519875,
+        "v13_exact": 103.5784985519875,
+        "v13_joint": 102.60060010839625
+      }
+    },
+    "hotpotqa": {
+      "remaining": 146,
+      "full": {
+        "v13_r180": 108.8612936725397,
+        "v13_exact": 108.8612936725397,
+        "v13_joint": 107.88494053721382
+      },
+      "matched": {
+        "v13_r180": 108.62532661740816,
+        "v13_exact": 108.62532661740816,
+        "v13_joint": 107.65108981899452
+      }
+    },
+    "lcc": {
+      "remaining": 146,
+      "full": {
+        "v13_r180": 104.70444813862,
+        "v13_exact": 104.70444813862,
+        "v13_joint": 103.8571452075815
+      },
+      "matched": {
+        "v13_r180": 104.07411678741964,
+        "v13_exact": 104.07411678741964,
+        "v13_joint": 103.23191470558947
+      }
+    },
+    "multi_news": {
+      "remaining": 146,
+      "full": {
+        "v13_r180": 104.17828039620846,
+        "v13_exact": 104.17828039620846,
+        "v13_joint": 103.19001646930408
+      },
+      "matched": {
+        "v13_r180": 103.61145287106802,
+        "v13_exact": 103.61145287106802,
+        "v13_joint": 102.62856602654341
+      }
+    },
+    "multifieldqa_en": {
+      "remaining": 146,
+      "full": {
+        "v13_r180": 107.31666761900671,
+        "v13_exact": 107.31666761900671,
+        "v13_joint": 106.2675084623201
+      },
+      "matched": {
+        "v13_r180": 106.61563263812599,
+        "v13_exact": 106.61563263812599,
+        "v13_joint": 105.57332700462145
+      }
+    },
+    "musique": {
+      "remaining": 146,
+      "full": {
+        "v13_r180": 104.63625361306171,
+        "v13_exact": 104.63625361306171,
+        "v13_joint": 103.6914560915581
+      },
+      "matched": {
+        "v13_r180": 103.97786980112167,
+        "v13_exact": 103.97786980112167,
+        "v13_joint": 103.03901705852824
+      }
+    },
+    "narrativeqa": {
+      "remaining": 150,
+      "full": {
+        "v13_r180": 104.0208754723902,
+        "v13_exact": 104.0208754723902,
+        "v13_joint": 102.57327849936804
+      },
+      "matched": {
+        "v13_r180": 103.39274466206196,
+        "v13_exact": 103.39274466206196,
+        "v13_joint": 101.95388901385142
+      }
+    },
+    "passage_count": {
+      "remaining": 146,
+      "full": {
+        "v13_r180": 104.02652277545025,
+        "v13_exact": 104.02652277545025,
+        "v13_joint": 101.20850000098368
+      },
+      "matched": {
+        "v13_r180": 103.42338267168707,
+        "v13_exact": 103.42338267168707,
+        "v13_joint": 100.62169863952631
+      }
+    },
+    "passage_retrieval_en": {
+      "remaining": 146,
+      "full": {
+        "v13_r180": 105.00056294532708,
+        "v13_exact": 105.00056294532708,
+        "v13_joint": 103.91990382355408
+      },
+      "matched": {
+        "v13_r180": 104.24556495781854,
+        "v13_exact": 104.24556495781854,
+        "v13_joint": 103.17267622735808
+      }
+    },
+    "qasper": {
+      "remaining": 146,
+      "full": {
+        "v13_r180": 102.49294657192243,
+        "v13_exact": 102.49294657192243,
+        "v13_joint": 101.64861605907382
+      },
+      "matched": {
+        "v13_r180": 101.85002706706662,
+        "v13_exact": 101.85002706706662,
+        "v13_joint": 101.0109928850721
+      }
+    },
+    "qmsum": {
+      "remaining": 146,
+      "full": {
+        "v13_r180": 104.2799584228857,
+        "v13_exact": 104.2799584228857,
+        "v13_joint": 103.29468510508599
+      },
+      "matched": {
+        "v13_r180": 103.72153866458423,
+        "v13_exact": 103.72153866458423,
+        "v13_joint": 102.74154149089033
+      }
+    },
+    "repobench-p": {
+      "remaining": 146,
+      "full": {
+        "v13_r180": 102.24269413742239,
+        "v13_exact": 102.24269413742239,
+        "v13_joint": 101.77757783877377
+      },
+      "matched": {
+        "v13_r180": 101.64893334310082,
+        "v13_exact": 101.64893334310082,
+        "v13_joint": 101.18651814525228
+      }
+    },
+    "samsum": {
+      "remaining": 146,
+      "full": {
+        "v13_r180": 105.03209460178242,
+        "v13_exact": 105.03209460178242,
+        "v13_joint": 104.3185120550423
+      },
+      "matched": {
+        "v13_r180": 104.40868813031348,
+        "v13_exact": 104.40868813031348,
+        "v13_joint": 103.69934097447224
+      }
+    },
+    "trec": {
+      "remaining": 146,
+      "full": {
+        "v13_r180": 94.28721761594763,
+        "v13_exact": 94.28721761594763,
+        "v13_joint": 95.3649169052821
+      },
+      "matched": {
+        "v13_r180": 93.74054547216004,
+        "v13_exact": 93.74054547216004,
+        "v13_joint": 94.81199631981009
+      }
+    },
+    "triviaqa": {
+      "remaining": 146,
+      "full": {
+        "v13_r180": 105.23127940598204,
+        "v13_exact": 105.23127940598204,
+        "v13_joint": 104.20049106866408
+      },
+      "matched": {
+        "v13_r180": 104.50930147230714,
+        "v13_exact": 104.50930147230714,
+        "v13_joint": 103.48558523786613
+      }
+    }
+  },
+  "summary_source": "d43d93ef5ce734d5a8e7bb71fbfb3a6aa7601eae99e215c52843303cb4dcb7ac",
+  "smaller": 156,
+  "equal_kv": 156,
+  "equal_text": 156,
+  "lb_ci95": {
+    "full": {
+      "v13_r180": {
+        "performance": [
+          94.15230890113943,
+          114.49843813757703
+        ],
+        "vs_v13_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "v13_exact": {
+        "performance": [
+          94.15230890113943,
+          114.49843813757703
+        ],
+        "vs_v13_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "v13_joint": {
+        "performance": [
+          91.27330585837656,
+          116.18826798998843
+        ],
+        "vs_v13_pp": [
+          -8.747569185398266,
+          7.111387420265325
+        ]
+      }
+    },
+    "matched": {
+      "v13_r180": {
+        "performance": [
+          93.52005414359084,
+          113.94839633578552
+        ],
+        "vs_v13_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "v13_exact": {
+        "performance": [
+          93.52005414359084,
+          113.94839633578552
+        ],
+        "vs_v13_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "v13_joint": {
+        "performance": [
+          90.60125835858358,
+          115.68917671075239
+        ],
+        "vs_v13_pp": [
+          -8.686607135450297,
+          7.060660258013384
+        ]
+      }
+    }
+  },
+  "cost": {
+    "v13_r180": {
+      "n": 156,
+      "tokens": 1538991,
+      "raw": 226933456896,
+      "size": 1259436944,
+      "ratio": 180.1864380564018,
+      "minimum": 179.34088110644683,
+      "max_size": 12990140,
+      "visible": 443229408,
+      "masked_packets": 0,
+      "visible_fraction": 1.0,
+      "encode_peak": 27844838400,
+      "decode_peak": 25438196736,
+      "peak_gib": 25.93252658843994,
+      "total_s": 1732.2811216133705,
+      "mean_time": 11.104366164188272,
+      "p95_time": 32.57122864925623,
+      "max_time": 50.73309883498587,
+      "margin_s": 9.266901165014133,
+      "timeouts": 0,
+      "stage_sum_s": {
+        "pre": 73.5506994612224,
+        "compress": 648.7165785951947,
+        "dump": 0.48910754395183176,
+        "load": 0.6679525930958334,
+        "restore": 68.2636378146708,
+        "decode": 940.5931456052349
+      },
+      "stage_max_s": {
+        "pre": 0.797775257989997,
+        "compress": 6.455875462997938,
+        "dump": 0.005268973996862769,
+        "load": 0.009892073983792216,
+        "restore": 0.6425311340135522,
+        "decode": 44.54179926798679
+      },
+      "slowest_stages_s": {
+        "pre": 0.5917005259834696,
+        "compress": 5.082408913003746,
+        "dump": 0.003604229015763849,
+        "load": 0.00694645699695684,
+        "restore": 0.5066394419991411,
+        "decode": 44.54179926798679
+      }
+    },
+    "v13_exact": {
+      "n": 156,
+      "tokens": 1538991,
+      "raw": 226933456896,
+      "size": 1145484006,
+      "ratio": 198.1114146573252,
+      "minimum": 190.59452324110026,
+      "max_size": 11746413,
+      "visible": 443229408,
+      "masked_packets": 0,
+      "visible_fraction": 1.0,
+      "encode_peak": 27844963840,
+      "decode_peak": 25438196736,
+      "peak_gib": 25.9326434135437,
+      "total_s": 1907.0157474673179,
+      "mean_time": 12.224459919662294,
+      "p95_time": 33.267041777238774,
+      "max_time": 51.61015748599311,
+      "margin_s": 8.389842514006887,
+      "timeouts": 0,
+      "stage_sum_s": {
+        "pre": 73.5506994612224,
+        "compress": 743.3736581413832,
+        "dump": 0.5272314279573038,
+        "load": 0.6581259821541607,
+        "restore": 148.49185582375503,
+        "decode": 940.4141766308458
+      },
+      "stage_max_s": {
+        "pre": 0.797775257989997,
+        "compress": 7.467431142984424,
+        "dump": 0.009590301022399217,
+        "load": 0.008328989992151037,
+        "restore": 1.6116674700169824,
+        "decode": 44.431061976007186
+      },
+      "slowest_stages_s": {
+        "pre": 0.5917005259834696,
+        "compress": 5.7363274980161805,
+        "dump": 0.0037430059746839106,
+        "load": 0.005373846011934802,
+        "restore": 0.8419506339996587,
+        "decode": 44.431061976007186
+      }
+    },
+    "v13_joint": {
+      "n": 156,
+      "tokens": 1538991,
+      "raw": 226933456896,
+      "size": 1089049475,
+      "ratio": 208.37754583739184,
+      "minimum": 194.2747380031171,
+      "max_size": 11136877,
+      "visible": 443229408,
+      "masked_packets": 0,
+      "visible_fraction": 1.0,
+      "encode_peak": 27844967936,
+      "decode_peak": 25438200832,
+      "peak_gib": 25.932647228240967,
+      "total_s": 1901.6994652019348,
+      "mean_time": 12.190381187191889,
+      "p95_time": 33.242645012476714,
+      "max_time": 51.64116115999059,
+      "margin_s": 8.358838840009412,
+      "timeouts": 0,
+      "stage_sum_s": {
+        "pre": 73.5506994612224,
+        "compress": 745.9760338329361,
+        "dump": 0.4987789179140236,
+        "load": 0.6394488590303808,
+        "restore": 143.31143060597242,
+        "decode": 937.7230735248595
+      },
+      "stage_max_s": {
+        "pre": 0.797775257989997,
+        "compress": 7.438858031004202,
+        "dump": 0.005824099003802985,
+        "load": 0.009319863980636,
+        "restore": 1.3670282520179171,
+        "decode": 44.450747680006316
+      },
+      "slowest_stages_s": {
+        "pre": 0.5917005259834696,
+        "compress": 5.7798368530056905,
+        "dump": 0.003576359973521903,
+        "load": 0.004610378004144877,
+        "restore": 0.8106893630174454,
+        "decode": 44.450747680006316
+      }
+    }
+  }
+}

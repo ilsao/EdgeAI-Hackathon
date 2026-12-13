@@ -1,0 +1,51 @@
+1025083 0-7 chain peer peer 4 logs/slurm/slurm-1025083_%a.out
+1025084 8-15 chain peer peer 4 logs/slurm/slurm-1025084_%a.out
+1025083 stage 1 pooldev peer 1025083,1025084 logs/slurm/slurm-1025083_%a.out
+1025084 stage 1 pooldev peer 1025083,1025084 logs/slurm/slurm-1025084_%a.out
+1025083 stage 2 latent latent 5 logs/slurm/slurm-1025083_%a.out
+1025084 stage 2 latent latent 5 logs/slurm/slurm-1025084_%a.out
+1025083 stage 3 book book 5 logs/slurm/slurm-1025083_%a.out
+1025084 stage 3 book book 5 logs/slurm/slurm-1025084_%a.out
+1025083 stage 4 pooldev latent 1025083,1025084 logs/slurm/slurm-1025083_%a.out
+1025084 stage 4 pooldev latent 1025083,1025084 logs/slurm/slurm-1025084_%a.out
+1025083 stage 5 book book 5 logs/slurm/slurm-1025083_%a.out
+1025084 stage 5 book book 5 logs/slurm/slurm-1025084_%a.out
+1025083 stage 6 wide prefix 15 logs/slurm/slurm-1025083_%a.out
+1025084 stage 6 wide prefix 15 logs/slurm/slurm-1025084_%a.out
+1025083 stage 7 pooldev book 1025083,1025084 logs/slurm/slurm-1025083_%a.out
+1025084 stage 7 pooldev book 1025083,1025084 logs/slurm/slurm-1025084_%a.out
+1025083 stage 8 ranking ranking 5 logs/slurm/slurm-1025083_%a.out
+1025084 stage 8 ranking ranking 5 logs/slurm/slurm-1025084_%a.out
+1025083 stage 9 score 1025083,1025084 run logs/slurm/slurm-1025083_%a.out
+1025083 stage 10 score 1025083,1025084 report ranking split logs/slurm/slurm-1025083_%a.out
+1025084 stage 9 score 1025083,1025084 run logs/slurm/slurm-1025084_%a.out
+1025084 stage 10 score 1025083,1025084 report ranking split logs/slurm/slurm-1025084_%a.out
+1025184 0-7 chain output short 15 logs/slurm/slurm-1025184_%a.out
+1025185 8-15 chain output short 15 logs/slurm/slurm-1025185_%a.out
+1025185 (8-15) cancelled while pending on QOSMinGRES, scontrol update failed: Unspecified error
+1025202 8-15 chain output short 15 logs/slurm/slurm-1025202_%a.out
+1025184 stage 1 validate actual logs/slurm/slurm-1025184_%a.out
+1025202 stage 1 validate actual logs/slurm/slurm-1025202_%a.out
+1025213 dev12 logs/slurm/slurm-1025213.out logs/slurm/slurm-1025213-rank%t.{out,err}
+cancelled pending 1025202 and 1025184_0-3, replaced by 1025213
+1025213 held group, release failed Unspecified error, cancelled
+1025214 dev12 logs/slurm/slurm-1025214.out logs/slurm/slurm-1025214-rank%t.{out,err}
+1025214 stage 1 validate actual logs/slurm/slurm-1025214-rank%t.{out,err}
+1025214 stage 2 prepare 1025214 1025184 logs/slurm/slurm-1025214-rank%t.{out,err}
+1025214 stage 3 covar logs/slurm/slurm-1025214-rank%t.{out,err}
+1025214 WaitTime=5 ended step before actual-10/13 and report, other files preserved
+1025264 10,13 validate actual logs/slurm/slurm-1025264_%a.out
+1025267 0 repair 1025214 1025184 1025264 logs/slurm/slurm-1025267_%a.out
+1025268 0 package logs/slurm/slurm-1025268_%a.out
+1025269 0 parity logs/slurm/slurm-1025269_%a.out
+1025270 0 seal logs/slurm/slurm-1025270_%a.out
+1025271 eval logs/slurm/slurm-1025271.out logs/slurm/slurm-1025271-rank%t.{out,err}
+1025272 0 gather185 1025271 1025271 logs/slurm/slurm-1025272_%a.out
+1025278 0 repair 1025214 1025184 1025264 logs/slurm/slurm-1025278_%a.out
+1025279 0 package logs/slurm/slurm-1025279_%a.out
+1025280 0 parity logs/slurm/slurm-1025280_%a.out
+1025281 0 seal logs/slurm/slurm-1025281_%a.out
+1025282 eval logs/slurm/slurm-1025282.out logs/slurm/slurm-1025282-rank%t.{out,err}
+1025283 0 gather185 1025282 1025282 logs/slurm/slurm-1025283_%a.out
+1025286 0 history logs/slurm/slurm-1025286_%a.out
+1025267 missing argv[3] in repair.py; dependent 1025268-1025272 cancelled before start. Corrected merge 1025278.

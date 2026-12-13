@@ -1,0 +1,30 @@
+{
+  "tag": "pooled5",
+  "kind": "stats",
+  "parts": 1,
+  "ranks": [
+    14
+  ],
+  "priority": 1,
+  "op": "pooled",
+  "lb": [
+    "classic",
+    "classic3",
+    "classic5"
+  ],
+  "reg": [
+    "guard",
+    "guard3",
+    "guard6",
+    "guard8"
+  ],
+  "names": [
+    "v13_r180",
+    "asp_d250",
+    "asp_reef",
+    "asp_sail",
+    "asp_coral",
+    "asp_delta",
+    "asp_sand"
+  ]
+}

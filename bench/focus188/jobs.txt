@@ -1,0 +1,36 @@
+1025625 subspace pilot 6 logs/slurm/slurm-1025625.out logs/slurm/slurm-1025625-rank%t.{out,err}
+1025626 0 fd pilot 1025625 logs/slurm/slurm-1025626_%a.out
+1025628 ridge response 7 logs/slurm/slurm-1025628.out logs/slurm/slurm-1025628-rank%t.{out,err}
+1025629 0 fd response 1025628 logs/slurm/slurm-1025629_%a.out
+1025634 full widths 15 logs/slurm/slurm-1025634.out logs/slurm/slurm-1025634-rank%t.{out,err}
+1025635 0 fd widths 1025634 logs/slurm/slurm-1025635_%a.out
+1025636 posterior train 6 logs/slurm/slurm-1025636.out logs/slurm/slurm-1025636-rank%t.{out,err}
+1025638 0 posterior fit 1025636 logs/slurm/slurm-1025638_%a.out
+1025641 posterior test 1025636 6 layout logs/slurm/slurm-1025641.out logs/slurm/slurm-1025641-rank%t.{out,err}
+1025643 0 fd layout 1025641 logs/slurm/slurm-1025643_%a.out
+1025645 actual answers logs/slurm/slurm-1025645.out logs/slurm/slurm-1025645-rank%t.{out,err}
+1025646 0 actual answers 1025645 logs/slurm/slurm-1025646_%a.out
+1025657 directdev refine 15 logs/slurm/slurm-1025657.out logs/slurm/slurm-1025657-rank%t.{out,err}
+1025658 0 directdev refine 1025657 logs/slurm/slurm-1025658_%a.out
+1025661 cross align 15 logs/slurm/slurm-1025661.out logs/slurm/slurm-1025661-rank%t.{out,err}
+1025662 0 fd align 1025661 logs/slurm/slurm-1025662_%a.out
+1025670 0 recheck logs/slurm/slurm-1025670_%a.out
+1025678 0 select_dev logs/slurm/slurm-1025678_%a.out
+1025680 upper extended 15 logs/slurm/slurm-1025680.out logs/slurm/slurm-1025680-rank%t.{out,err}
+1025681 0 upper extended 1025680 logs/slurm/slurm-1025681_%a.out
+1025683 0 assemble logs/slurm/slurm-1025683_%a.out
+1025684 0 verify focus188 logs/slurm/slurm-1025684_%a.out
+1025685 0 parity logs/slurm/slurm-1025685_%a.out
+1025686 0 seal logs/slurm/slurm-1025686_%a.out
+1025687 eval logs/slurm/slurm-1025687.out logs/slurm/slurm-1025687-rank%t.{out,err}
+1025688 0 gather185 1025687 1025687 logs/slurm/slurm-1025688_%a.out
+1025695 0 repeat logs/slurm/slurm-1025695_%a.out
+1025697 0 verify focus188 logs/slurm/slurm-1025697_%a.out
+1025698 0 parity logs/slurm/slurm-1025698_%a.out
+1025699 0 repeat logs/slurm/slurm-1025699_%a.out
+1025702 stable logs/slurm/slurm-1025702.out logs/slurm/slurm-1025702-rank%t.{out,err}
+1025703 0 stable 1025702 logs/slurm/slurm-1025703_%a.out
+1025704 0 seal logs/slurm/slurm-1025704_%a.out
+1025705 eval logs/slurm/slurm-1025705.out logs/slurm/slurm-1025705-rank%t.{out,err}
+1025706 0 gather185 1025705 1025705 logs/slurm/slurm-1025706_%a.out
+1025709 0 paired_best logs/slurm/slurm-1025709_%a.out

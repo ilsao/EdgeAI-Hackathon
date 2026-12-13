@@ -1,5 +1,19 @@
 # Qwen3-8B KV Cache 壓縮黑客松
 
+## 聯合量化與淘汰 · v13_r180 對照
+
+**未知提問時機時，優先考慮 [asp_keel](highrate/submissions/asp_keel/)**。624 題延後提問與 v13 全部逐字相同，壓縮率由 180.41× 增至 197.79×。[asp_zephyr](highrate/submissions/asp_zephyr/) 依預先規則在這組以 264.64×、97.9453% 勝出，較 v13 低 0.0136 個百分點，但其後的 422 題新文章與新列僅 94.57%，v13 和 Keel 為 95.18%。200 題代理盲測的精確命中也從 84 降至 75。
+
+若壓縮前能看到完整提問，且解碼前裁掉末列再重播，Keel 和 Zephyr 在英文 LongBench 156 題均為 **424.37×、100.0037%**。同一解碼條件的短答代理 600 題為 **1,524.29×、EM Performance 100%**，BF16 和候選各命中 306 題。延後提問時 Keel 和 v13 的 EM Performance 均為 87.17%。[改為沿用 prefill 預測](bench/astra/results/compatibility/report.md)時，英文 LongBench 上兩版為 97.10%，落後 v13 的 98.54%，超出容差。尚未提交 OJ，也未在 RTX 5090 上實測。
+
+[交付說明與比較](bench/astra/README.md) · [完整數字](bench/astra/results/overview/report.md) · [離線互動圖表](bench/astra/results/panels/index.html) · [原作者評測](bench/astra/compare.md) · [數學推導](bench/astra/method.md) · [十版組合上界](bench/astra/bounds.html) · [作業與重現](bench/astra/jobs.md)
+
+## OJ 代理評測與壓縮器比較
+
+主要對照改為已通過 OJ 的 [v13_r180](bench/v13/README.md)。[同題比較](bench/oj_proxy/README.md)檢查提問時機、評分方式與 BF16 答對題的保留率。[先前的量化與淘汰實驗](bench/tradeoff/README.md)保留為歷史對照。
+
+[v13_exact 提交檔](highrate/submissions/v13_exact/)在 956 題實測中全部保留 v13_r180 的 KV、遮罩與回答，每題封包均較小。600 題代理複驗由 180.26× 提高到 198.54×。原版和新版在這套代理的 EM Performance 都是 87.17%，英文 LongBench 156 題用相同提問流程時為 103.42%。[實驗限制及時間](bench/v13/README.md) · [離線互動圖表](bench/oj_proxy/results/index.html)
+
 ## 固定 LongBench v1 開發集與驗證集
 
 [最終程式](highrate/submissions/final/compress.py)和[固定參數](highrate/submissions/final/assets.pt)取自封存版 `channelwise`。固定 640 題 LongBench v1 在還原後才提供指令和問題，測得 **174.75×、Performance 95.4959%**，0 題逾時。通過 95% 的競賽分數門檻，距離 96% 的本地目標仍差 0.5041 個百分點。僅做本地評測，沒有提交 OJ。

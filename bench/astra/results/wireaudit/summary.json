@@ -1,0 +1,349 @@
+{
+  "wirechk": {
+    "groups": {
+      "all": {
+        "count": 16,
+        "tokens": 148848,
+        "asp_sail": {
+          "bytes": 88100304,
+          "invalid_parents": 17821903,
+          "eligible_parents": 17838372,
+          "key_errors": 0,
+          "value_errors": 0,
+          "packets_with_errors": 0
+        },
+        "asp_tideway": {
+          "bytes": 87006544,
+          "invalid_parents": 0,
+          "eligible_parents": 17925291,
+          "key_errors": 0,
+          "value_errors": 0,
+          "packets_with_errors": 0
+        },
+        "saving": 0.012414940134599317
+      }
+    },
+    "hashes": [
+      "cccf40a8b0ac450796cdb9a5edd28fea6a70a655867c30c93fb6a419ca6ceccf",
+      "9d4501a1f4e1e8a333e8169fb94d8d2abfdb20eeaeca115f18343ca083a435af",
+      "9a0a6ee615b7d4ac87232efcbfd916ff332b15cbed32d26770c070e30e17cc91",
+      "8d23583b3f184860ea55c0f46c1fae7f9ba4523b1bbed6320eccaa1f0ca72037"
+    ]
+  },
+  "wire128": {
+    "groups": {
+      "all": {
+        "count": 128,
+        "tokens": 1307816,
+        "asp_sail": {
+          "bytes": 760703424,
+          "invalid_parents": 158172085,
+          "eligible_parents": 158304492,
+          "key_errors": 5775160,
+          "value_errors": 8317746,
+          "packets_with_errors": 66
+        },
+        "asp_tideway": {
+          "bytes": 688358336,
+          "invalid_parents": 0,
+          "eligible_parents": 157815306,
+          "key_errors": 0,
+          "value_errors": 0,
+          "packets_with_errors": 0
+        },
+        "saving": 0.09510288203987372
+      },
+      "cwe": {
+        "count": 16,
+        "tokens": 150668,
+        "asp_sail": {
+          "bytes": 88491152,
+          "invalid_parents": 17889890,
+          "eligible_parents": 17903026,
+          "key_errors": 119955,
+          "value_errors": 441559,
+          "packets_with_errors": 16
+        },
+        "asp_tideway": {
+          "bytes": 81373840,
+          "invalid_parents": 0,
+          "eligible_parents": 18182673,
+          "key_errors": 0,
+          "value_errors": 0,
+          "packets_with_errors": 0
+        },
+        "saving": 0.08042964566672162
+      },
+      "fwe": {
+        "count": 16,
+        "tokens": 137613,
+        "asp_sail": {
+          "bytes": 78774160,
+          "invalid_parents": 15851448,
+          "eligible_parents": 15866382,
+          "key_errors": 799957,
+          "value_errors": 2004324,
+          "packets_with_errors": 16
+        },
+        "asp_tideway": {
+          "bytes": 67294416,
+          "invalid_parents": 0,
+          "eligible_parents": 16262638,
+          "key_errors": 0,
+          "value_errors": 0,
+          "packets_with_errors": 0
+        },
+        "saving": 0.14572981800123286
+      },
+      "niah_multikey_1": {
+        "count": 6,
+        "tokens": 70285,
+        "asp_sail": {
+          "bytes": 41812942,
+          "invalid_parents": 8718979,
+          "eligible_parents": 8725292,
+          "key_errors": 0,
+          "value_errors": 0,
+          "packets_with_errors": 0
+        },
+        "asp_tideway": {
+          "bytes": 41202254,
+          "invalid_parents": 0,
+          "eligible_parents": 8589528,
+          "key_errors": 0,
+          "value_errors": 0,
+          "packets_with_errors": 0
+        },
+        "saving": 0.014605238732065318
+      },
+      "niah_multikey_3": {
+        "count": 6,
+        "tokens": 57341,
+        "asp_sail": {
+          "bytes": 33602830,
+          "invalid_parents": 6947862,
+          "eligible_parents": 6952134,
+          "key_errors": 18510,
+          "value_errors": 599783,
+          "packets_with_errors": 6
+        },
+        "asp_tideway": {
+          "bytes": 30658190,
+          "invalid_parents": 0,
+          "eligible_parents": 6928207,
+          "key_errors": 0,
+          "value_errors": 0,
+          "packets_with_errors": 0
+        },
+        "saving": 0.08763071443684955
+      },
+      "niah_single_1": {
+        "count": 6,
+        "tokens": 70351,
+        "asp_sail": {
+          "bytes": 38014158,
+          "invalid_parents": 8649292,
+          "eligible_parents": 8657364,
+          "key_errors": 1534809,
+          "value_errors": 1614454,
+          "packets_with_errors": 6
+        },
+        "asp_tideway": {
+          "bytes": 25130574,
+          "invalid_parents": 0,
+          "eligible_parents": 8514397,
+          "key_errors": 0,
+          "value_errors": 0,
+          "packets_with_errors": 0
+        },
+        "saving": 0.3389154114632764
+      },
+      "qa_1": {
+        "count": 16,
+        "tokens": 159977,
+        "asp_sail": {
+          "bytes": 95355088,
+          "invalid_parents": 19534582,
+          "eligible_parents": 19551793,
+          "key_errors": 0,
+          "value_errors": 0,
+          "packets_with_errors": 0
+        },
+        "asp_tideway": {
+          "bytes": 93666320,
+          "invalid_parents": 0,
+          "eligible_parents": 19353828,
+          "key_errors": 0,
+          "value_errors": 0,
+          "packets_with_errors": 0
+        },
+        "saving": 0.017710308232320005
+      },
+      "qa_2": {
+        "count": 16,
+        "tokens": 149332,
+        "asp_sail": {
+          "bytes": 88876304,
+          "invalid_parents": 17899848,
+          "eligible_parents": 17916666,
+          "key_errors": 0,
+          "value_errors": 0,
+          "packets_with_errors": 0
+        },
+        "asp_tideway": {
+          "bytes": 87078800,
+          "invalid_parents": 0,
+          "eligible_parents": 17937792,
+          "key_errors": 0,
+          "value_errors": 0,
+          "packets_with_errors": 0
+        },
+        "saving": 0.020224783424837245
+      },
+      "vt": {
+        "count": 16,
+        "tokens": 187134,
+        "asp_sail": {
+          "bytes": 102748048,
+          "invalid_parents": 22564974,
+          "eligible_parents": 22585243,
+          "key_errors": 3301929,
+          "value_errors": 3554808,
+          "packets_with_errors": 16
+        },
+        "asp_tideway": {
+          "bytes": 72721488,
+          "invalid_parents": 0,
+          "eligible_parents": 22528190,
+          "key_errors": 0,
+          "value_errors": 0,
+          "packets_with_errors": 0
+        },
+        "saving": 0.2922348461549362
+      },
+      "niah_multiquery": {
+        "count": 6,
+        "tokens": 70292,
+        "asp_sail": {
+          "bytes": 41814350,
+          "invalid_parents": 8712936,
+          "eligible_parents": 8719194,
+          "key_errors": 0,
+          "value_errors": 0,
+          "packets_with_errors": 0
+        },
+        "asp_tideway": {
+          "bytes": 41202190,
+          "invalid_parents": 0,
+          "eligible_parents": 8591996,
+          "key_errors": 0,
+          "value_errors": 0,
+          "packets_with_errors": 0
+        },
+        "saving": 0.014639950160650561
+      },
+      "niah_single_2": {
+        "count": 6,
+        "tokens": 71666,
+        "asp_sail": {
+          "bytes": 42705422,
+          "invalid_parents": 8925627,
+          "eligible_parents": 8932298,
+          "key_errors": 0,
+          "value_errors": 0,
+          "packets_with_errors": 0
+        },
+        "asp_tideway": {
+          "bytes": 42087694,
+          "invalid_parents": 0,
+          "eligible_parents": 8776593,
+          "key_errors": 0,
+          "value_errors": 0,
+          "packets_with_errors": 0
+        },
+        "saving": 0.014464861159784292
+      },
+      "niah_multikey_2": {
+        "count": 6,
+        "tokens": 41052,
+        "asp_sail": {
+          "bytes": 23928398,
+          "invalid_parents": 4830689,
+          "eligible_parents": 4836373,
+          "key_errors": 0,
+          "value_errors": 102818,
+          "packets_with_errors": 6
+        },
+        "asp_tideway": {
+          "bytes": 22596430,
+          "invalid_parents": 0,
+          "eligible_parents": 4758154,
+          "key_errors": 0,
+          "value_errors": 0,
+          "packets_with_errors": 0
+        },
+        "saving": 0.05566473777308456
+      },
+      "niah_multivalue": {
+        "count": 6,
+        "tokens": 70285,
+        "asp_sail": {
+          "bytes": 41812302,
+          "invalid_parents": 8711746,
+          "eligible_parents": 8718016,
+          "key_errors": 0,
+          "value_errors": 0,
+          "packets_with_errors": 0
+        },
+        "asp_tideway": {
+          "bytes": 41198862,
+          "invalid_parents": 0,
+          "eligible_parents": 8593503,
+          "key_errors": 0,
+          "value_errors": 0,
+          "packets_with_errors": 0
+        },
+        "saving": 0.014671280237093853
+      },
+      "niah_single_3": {
+        "count": 6,
+        "tokens": 71820,
+        "asp_sail": {
+          "bytes": 42768270,
+          "invalid_parents": 8934212,
+          "eligible_parents": 8940711,
+          "key_errors": 0,
+          "value_errors": 0,
+          "packets_with_errors": 0
+        },
+        "asp_tideway": {
+          "bytes": 42147278,
+          "invalid_parents": 0,
+          "eligible_parents": 8797807,
+          "key_errors": 0,
+          "value_errors": 0,
+          "packets_with_errors": 0
+        },
+        "saving": 0.014519923298277004
+      }
+    },
+    "hashes": [
+      "be93e84127daa261907756ae9244ede81025345723580090d12ab318593ea09c",
+      "5d772db5d599abb1c51a001a8e8955d066618305ce5af0a72849458a813a5876",
+      "080e7de52cb6c169f7b4ff12cca2fac535cf1064dc52fb7549f8fa95446805d3",
+      "be8d7a18879697da566add0d80945d7d15e6cb6f12bb7a840acefd5127d7dd5d",
+      "3993ff552058ed3d4880ff59c8e1232a544433872e8051187a3a4cc970d91cae",
+      "635fee546bcfcfdff3d2cad96494c07937a975762189fb41a80130d7c5f4a564",
+      "ac8072ede38c209031ba2d2ead553d8c02871a518eeb66d75874ee52624b14d7",
+      "c71a1293d33e1dc4beb8272c30bd20aa18cc1d42d6a696a235d43467997fbd71",
+      "e2a09bf5562c85872e696e045a9d67d875a9ca049e4607f66486e74d99b286f0",
+      "021b720b75ef193267ce4c5d024507b4f6d6f4f2488b22dc6b55bcb0eb66a2c0",
+      "5b8533e03174e62f2a608e0dcd352daadb8fb0f8f3d1fe9d7b3f233c628348aa",
+      "55dcb75f6865cc5214271897ac0049ee98022db829ef55c28b6de1d235c06641",
+      "3934aa768f3ef102ddf9d92e0fd57dcd1a4304a92bdd2af5d99cd82215cd99bd",
+      "29b95701fd6b61fa8b88ba7dbddc7f5700a6a6410b21fcc68aedfd36f9d2825f",
+      "4d0a93556ee5e4f98d1bdffe3cacca5799207064ac35a93c8b43c4ae7bf8bbc9",
+      "30c270b4b5cf7e54f5fa207aa033fb47861db56e052abe99cb5d36e7b26181d5"
+    ]
+  }
+}

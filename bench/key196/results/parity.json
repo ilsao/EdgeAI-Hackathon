@@ -1,0 +1,63 @@
+{
+  "job": "1026413",
+  "lock": {
+    "compress.py": "260f7ede6ddb32cf70f84b46fb7a7d7593b6f4386e1e4b2c62f3caf87a84b664",
+    "assets.pt": "73b92cf184354be055280a8af7b0b9ebbc91e6e15999260a2e2f6ec4666f1e26"
+  },
+  "cases": [
+    {
+      "tag": "race",
+      "n": 4501,
+      "equal": true,
+      "direct": false,
+      "extra": false,
+      "saved": 31875,
+      "ratio": 191.71742382641946
+    },
+    {
+      "tag": "delayed",
+      "n": 5177,
+      "equal": true,
+      "direct": false,
+      "extra": false,
+      "saved": 41923,
+      "ratio": 190.76676131954932
+    },
+    {
+      "tag": "prompt",
+      "n": 5286,
+      "equal": true,
+      "direct": true,
+      "extra": false,
+      "saved": 34243,
+      "ratio": 225.05775227641263
+    },
+    {
+      "tag": "prompt",
+      "n": 15397,
+      "equal": true,
+      "direct": true,
+      "extra": false,
+      "saved": 151555,
+      "ratio": 205.79518612327823
+    },
+    {
+      "tag": "choice",
+      "n": 4930,
+      "equal": true,
+      "direct": true,
+      "extra": false,
+      "saved": 29187,
+      "ratio": 209.877902913025
+    },
+    {
+      "tag": "prompt",
+      "n": 8841,
+      "equal": true,
+      "direct": true,
+      "extra": true,
+      "saved": 117763,
+      "ratio": 197.0740288462556
+    }
+  ]
+}

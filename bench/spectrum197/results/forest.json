@@ -1,0 +1,663 @@
+{
+  "job": "1026575",
+  "bytes": [
+    848029.0483167566,
+    177261.96946353817,
+    68819.03864586099,
+    33288.07367385639,
+    17727.125441309632,
+    10532.953763661062,
+    6190.323295838421,
+    4084.8877045859194
+  ],
+  "cases": [
+    {
+      "tag": "race",
+      "n": 4501,
+      "estimates": [
+        {
+          "rank": 1,
+          "copied": 76715,
+          "bytes": 23447.006410263275,
+          "active": 78
+        },
+        {
+          "rank": 2,
+          "copied": 20754,
+          "bytes": 3712.855132836215,
+          "active": 66
+        },
+        {
+          "rank": 3,
+          "copied": 9062,
+          "bytes": 1204.1014511762771,
+          "active": 54
+        },
+        {
+          "rank": 4,
+          "copied": 3754,
+          "bytes": 487.2320973380928,
+          "active": 42
+        },
+        {
+          "rank": 5,
+          "copied": 2105,
+          "bytes": 208.20048045775246,
+          "active": 43
+        },
+        {
+          "rank": 6,
+          "copied": 955,
+          "bytes": 103.29426730325189,
+          "active": 31
+        },
+        {
+          "rank": 7,
+          "copied": 472,
+          "bytes": 36.798796152071134,
+          "active": 20
+        },
+        {
+          "rank": 8,
+          "copied": 305,
+          "bytes": 20.025610698794104,
+          "active": 11
+        }
+      ]
+    },
+    {
+      "tag": "race",
+      "n": 5766,
+      "estimates": [
+        {
+          "rank": 1,
+          "copied": 95120,
+          "bytes": 26729.473289431193,
+          "active": 75
+        },
+        {
+          "rank": 2,
+          "copied": 29365,
+          "bytes": 4923.199404139978,
+          "active": 63
+        },
+        {
+          "rank": 3,
+          "copied": 11576,
+          "bytes": 1622.099211224036,
+          "active": 50
+        },
+        {
+          "rank": 4,
+          "copied": 5774,
+          "bytes": 661.0744113760827,
+          "active": 41
+        },
+        {
+          "rank": 5,
+          "copied": 2540,
+          "bytes": 307.8182767293592,
+          "active": 36
+        },
+        {
+          "rank": 6,
+          "copied": 2045,
+          "bytes": 174.29450459651872,
+          "active": 32
+        },
+        {
+          "rank": 7,
+          "copied": 934,
+          "bytes": 70.67789149252246,
+          "active": 22
+        },
+        {
+          "rank": 8,
+          "copied": 570,
+          "bytes": 45.06408128840621,
+          "active": 19
+        }
+      ]
+    },
+    {
+      "tag": "race",
+      "n": 6970,
+      "estimates": [
+        {
+          "rank": 1,
+          "copied": 120242,
+          "bytes": 34418.97475488612,
+          "active": 73
+        },
+        {
+          "rank": 2,
+          "copied": 37821,
+          "bytes": 6828.595090374424,
+          "active": 64
+        },
+        {
+          "rank": 3,
+          "copied": 14759,
+          "bytes": 2367.67477270599,
+          "active": 52
+        },
+        {
+          "rank": 4,
+          "copied": 9168,
+          "bytes": 1172.6013351755828,
+          "active": 47
+        },
+        {
+          "rank": 5,
+          "copied": 4465,
+          "bytes": 533.5519868777803,
+          "active": 39
+        },
+        {
+          "rank": 6,
+          "copied": 3020,
+          "bytes": 311.18110189586156,
+          "active": 40
+        },
+        {
+          "rank": 7,
+          "copied": 2038,
+          "bytes": 181.8810935309129,
+          "active": 33
+        },
+        {
+          "rank": 8,
+          "copied": 1017,
+          "bytes": 109.88335011098185,
+          "active": 26
+        }
+      ]
+    },
+    {
+      "tag": "race",
+      "n": 8711,
+      "estimates": [
+        {
+          "rank": 1,
+          "copied": 170416,
+          "bytes": 49761.92211887502,
+          "active": 76
+        },
+        {
+          "rank": 2,
+          "copied": 56500,
+          "bytes": 9945.051922599318,
+          "active": 67
+        },
+        {
+          "rank": 3,
+          "copied": 23626,
+          "bytes": 3543.040173819216,
+          "active": 60
+        },
+        {
+          "rank": 4,
+          "copied": 10585,
+          "bytes": 1625.3662414884957,
+          "active": 52
+        },
+        {
+          "rank": 5,
+          "copied": 7066,
+          "bytes": 847.9142084385443,
+          "active": 50
+        },
+        {
+          "rank": 6,
+          "copied": 4411,
+          "bytes": 444.0551943064372,
+          "active": 41
+        },
+        {
+          "rank": 7,
+          "copied": 2717,
+          "bytes": 272.2626223652144,
+          "active": 38
+        },
+        {
+          "rank": 8,
+          "copied": 1828,
+          "bytes": 162.41262532553048,
+          "active": 35
+        }
+      ]
+    },
+    {
+      "tag": "delayed",
+      "n": 5177,
+      "estimates": [
+        {
+          "rank": 1,
+          "copied": 95085,
+          "bytes": 32856.97440230069,
+          "active": 77
+        },
+        {
+          "rank": 2,
+          "copied": 30894,
+          "bytes": 6609.747948862478,
+          "active": 71
+        },
+        {
+          "rank": 3,
+          "copied": 14023,
+          "bytes": 2408.4362960288104,
+          "active": 63
+        },
+        {
+          "rank": 4,
+          "copied": 6637,
+          "bytes": 1026.064001600786,
+          "active": 56
+        },
+        {
+          "rank": 5,
+          "copied": 2990,
+          "bytes": 539.048289947046,
+          "active": 50
+        },
+        {
+          "rank": 6,
+          "copied": 2469,
+          "bytes": 325.93454160073884,
+          "active": 47
+        },
+        {
+          "rank": 7,
+          "copied": 1009,
+          "bytes": 154.60924930679607,
+          "active": 39
+        },
+        {
+          "rank": 8,
+          "copied": 774,
+          "bytes": 112.35881840243805,
+          "active": 33
+        }
+      ]
+    },
+    {
+      "tag": "delayed",
+      "n": 15358,
+      "estimates": [
+        {
+          "rank": 1,
+          "copied": 476926,
+          "bytes": 178061.0402349026,
+          "active": 79
+        },
+        {
+          "rank": 2,
+          "copied": 165346,
+          "bytes": 38286.55646685297,
+          "active": 71
+        },
+        {
+          "rank": 3,
+          "copied": 85084,
+          "bytes": 15237.542259622496,
+          "active": 66
+        },
+        {
+          "rank": 4,
+          "copied": 45030,
+          "bytes": 7255.053872665947,
+          "active": 59
+        },
+        {
+          "rank": 5,
+          "copied": 25429,
+          "bytes": 3814.3381442765653,
+          "active": 48
+        },
+        {
+          "rank": 6,
+          "copied": 14847,
+          "bytes": 2228.7784600967952,
+          "active": 42
+        },
+        {
+          "rank": 7,
+          "copied": 10111,
+          "bytes": 1348.1520068198083,
+          "active": 39
+        },
+        {
+          "rank": 8,
+          "copied": 7348,
+          "bytes": 873.1377363361235,
+          "active": 37
+        }
+      ]
+    },
+    {
+      "tag": "delayed",
+      "n": 4130,
+      "estimates": [
+        {
+          "rank": 1,
+          "copied": 68923,
+          "bytes": 23391.605288434628,
+          "active": 79
+        },
+        {
+          "rank": 2,
+          "copied": 20687,
+          "bytes": 4462.497445492261,
+          "active": 68
+        },
+        {
+          "rank": 3,
+          "copied": 8142,
+          "bytes": 1550.355059491032,
+          "active": 59
+        },
+        {
+          "rank": 4,
+          "copied": 4208,
+          "bytes": 707.934677343553,
+          "active": 58
+        },
+        {
+          "rank": 5,
+          "copied": 2602,
+          "bytes": 387.8888441333207,
+          "active": 51
+        },
+        {
+          "rank": 6,
+          "copied": 1798,
+          "bytes": 227.21333084972662,
+          "active": 43
+        },
+        {
+          "rank": 7,
+          "copied": 1004,
+          "bytes": 140.93250782531777,
+          "active": 36
+        },
+        {
+          "rank": 8,
+          "copied": 750,
+          "bytes": 100.00638840768458,
+          "active": 29
+        }
+      ]
+    },
+    {
+      "tag": "delayed",
+      "n": 8821,
+      "estimates": [
+        {
+          "rank": 1,
+          "copied": 325323,
+          "bytes": 133824.62983620763,
+          "active": 82
+        },
+        {
+          "rank": 2,
+          "copied": 117318,
+          "bytes": 31805.671626755033,
+          "active": 72
+        },
+        {
+          "rank": 3,
+          "copied": 64910,
+          "bytes": 13524.750814804882,
+          "active": 66
+        },
+        {
+          "rank": 4,
+          "copied": 34171,
+          "bytes": 6713.839036441221,
+          "active": 51
+        },
+        {
+          "rank": 5,
+          "copied": 22213,
+          "bytes": 3973.671153582335,
+          "active": 47
+        },
+        {
+          "rank": 6,
+          "copied": 15141,
+          "bytes": 2447.516475051471,
+          "active": 44
+        },
+        {
+          "rank": 7,
+          "copied": 9318,
+          "bytes": 1463.5117958869819,
+          "active": 40
+        },
+        {
+          "rank": 8,
+          "copied": 6467,
+          "bytes": 1003.349433799054,
+          "active": 35
+        }
+      ]
+    },
+    {
+      "tag": "prompt",
+      "n": 5286,
+      "estimates": [
+        {
+          "rank": 1,
+          "copied": 87361,
+          "bytes": 31265.780763837953,
+          "active": 80
+        },
+        {
+          "rank": 2,
+          "copied": 25292,
+          "bytes": 5384.77257978358,
+          "active": 71
+        },
+        {
+          "rank": 3,
+          "copied": 11531,
+          "bytes": 1894.788152983701,
+          "active": 60
+        },
+        {
+          "rank": 4,
+          "copied": 5320,
+          "bytes": 778.840135510984,
+          "active": 54
+        },
+        {
+          "rank": 5,
+          "copied": 2581,
+          "bytes": 401.5594333665373,
+          "active": 49
+        },
+        {
+          "rank": 6,
+          "copied": 1177,
+          "bytes": 160.48054365209316,
+          "active": 35
+        },
+        {
+          "rank": 7,
+          "copied": 617,
+          "bytes": 86.49048414899468,
+          "active": 29
+        },
+        {
+          "rank": 8,
+          "copied": 483,
+          "bytes": 66.75949945566586,
+          "active": 29
+        }
+      ]
+    },
+    {
+      "tag": "prompt",
+      "n": 15397,
+      "estimates": [
+        {
+          "rank": 1,
+          "copied": 425131,
+          "bytes": 165563.6780155428,
+          "active": 79
+        },
+        {
+          "rank": 2,
+          "copied": 140224,
+          "bytes": 33233.102287853406,
+          "active": 73
+        },
+        {
+          "rank": 3,
+          "copied": 67620,
+          "bytes": 12599.464905923387,
+          "active": 65
+        },
+        {
+          "rank": 4,
+          "copied": 42391,
+          "bytes": 6431.627580509417,
+          "active": 61
+        },
+        {
+          "rank": 5,
+          "copied": 18293,
+          "bytes": 3027.908982684008,
+          "active": 47
+        },
+        {
+          "rank": 6,
+          "copied": 13349,
+          "bytes": 1935.4917794755024,
+          "active": 44
+        },
+        {
+          "rank": 7,
+          "copied": 8152,
+          "bytes": 1084.823793789948,
+          "active": 40
+        },
+        {
+          "rank": 8,
+          "copied": 4753,
+          "bytes": 638.3867272073998,
+          "active": 35
+        }
+      ]
+    },
+    {
+      "tag": "prompt",
+      "n": 4233,
+      "estimates": [
+        {
+          "rank": 1,
+          "copied": 59555,
+          "bytes": 20963.82153260758,
+          "active": 79
+        },
+        {
+          "rank": 2,
+          "copied": 16755,
+          "bytes": 3615.085492456318,
+          "active": 69
+        },
+        {
+          "rank": 3,
+          "copied": 7620,
+          "bytes": 1231.2514031418361,
+          "active": 64
+        },
+        {
+          "rank": 4,
+          "copied": 3127,
+          "bytes": 479.3953661885638,
+          "active": 50
+        },
+        {
+          "rank": 5,
+          "copied": 2184,
+          "bytes": 264.4961820233841,
+          "active": 40
+        },
+        {
+          "rank": 6,
+          "copied": 839,
+          "bytes": 115.50347342931845,
+          "active": 32
+        },
+        {
+          "rank": 7,
+          "copied": 392,
+          "bytes": 60.21492984216049,
+          "active": 22
+        },
+        {
+          "rank": 8,
+          "copied": 510,
+          "bytes": 60.32554353731571,
+          "active": 22
+        }
+      ]
+    },
+    {
+      "tag": "prompt",
+      "n": 8841,
+      "estimates": [
+        {
+          "rank": 1,
+          "copied": 297144,
+          "bytes": 127744.14166946712,
+          "active": 84
+        },
+        {
+          "rank": 2,
+          "copied": 100200,
+          "bytes": 28454.83406553219,
+          "active": 71
+        },
+        {
+          "rank": 3,
+          "copied": 52504,
+          "bytes": 11635.534144939325,
+          "active": 64
+        },
+        {
+          "rank": 4,
+          "copied": 29461,
+          "bytes": 5949.044918217662,
+          "active": 51
+        },
+        {
+          "rank": 5,
+          "copied": 18848,
+          "bytes": 3420.729458793001,
+          "active": 47
+        },
+        {
+          "rank": 6,
+          "copied": 11226,
+          "bytes": 2059.2100914033476,
+          "active": 41
+        },
+        {
+          "rank": 7,
+          "copied": 7876,
+          "bytes": 1289.9681246776927,
+          "active": 38
+        },
+        {
+          "rank": 8,
+          "copied": 5730,
+          "bytes": 893.1778900165255,
+          "active": 39
+        }
+      ]
+    }
+  ]
+}

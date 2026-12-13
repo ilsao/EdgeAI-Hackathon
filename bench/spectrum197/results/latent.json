@@ -1,0 +1,137 @@
+{
+  "job": "1026696",
+  "cases": [
+    {
+      "tag": "race",
+      "n": 4501,
+      "before": 3216179,
+      "after": 3186928,
+      "differential": true,
+      "saved": 29251,
+      "copy": true,
+      "encode": 0.21391538399620913,
+      "decode": 0.3322618259990122
+    },
+    {
+      "tag": "race",
+      "n": 5766,
+      "before": 4189683,
+      "after": 4159664,
+      "differential": true,
+      "saved": 30019,
+      "copy": true,
+      "encode": 0.2394770359969698,
+      "decode": 0.41461154801072553
+    },
+    {
+      "tag": "race",
+      "n": 6970,
+      "before": 5122611,
+      "after": 5081840,
+      "differential": true,
+      "saved": 40771,
+      "copy": true,
+      "encode": 0.28414590601460077,
+      "decode": 0.49761431899969466
+    },
+    {
+      "tag": "race",
+      "n": 8711,
+      "before": 6472371,
+      "after": 6419504,
+      "differential": true,
+      "saved": 52867,
+      "copy": true,
+      "encode": 0.29713956400519237,
+      "decode": 0.4295615169976372
+    },
+    {
+      "tag": "delayed",
+      "n": 5177,
+      "before": 3821939,
+      "after": 3778672,
+      "differential": true,
+      "saved": 43267,
+      "copy": true,
+      "encode": 0.22022911798558198,
+      "decode": 0.37645217901444994
+    },
+    {
+      "tag": "delayed",
+      "n": 15358,
+      "before": 11730803,
+      "after": 11540464,
+      "differential": true,
+      "saved": 190339,
+      "copy": true,
+      "encode": 0.5121518209925853,
+      "decode": 0.7291485290043056
+    },
+    {
+      "tag": "delayed",
+      "n": 4130,
+      "before": 2997875,
+      "after": 2968496,
+      "differential": true,
+      "saved": 29379,
+      "copy": true,
+      "encode": 0.1832117610028945,
+      "decode": 0.3054301889787894
+    },
+    {
+      "tag": "delayed",
+      "n": 8821,
+      "before": 6591923,
+      "after": 6441712,
+      "differential": true,
+      "saved": 150211,
+      "copy": true,
+      "encode": 0.30221066100057214,
+      "decode": 0.4334193659888115
+    },
+    {
+      "tag": "prompt",
+      "n": 5286,
+      "before": 3861040,
+      "after": 3818157,
+      "differential": true,
+      "saved": 42883,
+      "copy": true,
+      "encode": 0.23197239701403305,
+      "decode": 0.38541376701323316
+    },
+    {
+      "tag": "prompt",
+      "n": 15397,
+      "before": 11559984,
+      "after": 11378029,
+      "differential": true,
+      "saved": 181955,
+      "copy": true,
+      "encode": 0.5560518619895447,
+      "decode": 0.7805434739857446
+    },
+    {
+      "tag": "prompt",
+      "n": 4233,
+      "before": 3045872,
+      "after": 3017517,
+      "differential": true,
+      "saved": 28355,
+      "copy": true,
+      "encode": 0.19365437698434107,
+      "decode": 0.31186765199527144
+    },
+    {
+      "tag": "prompt",
+      "n": 8841,
+      "before": 6505008,
+      "after": 6360813,
+      "differential": true,
+      "saved": 144195,
+      "copy": true,
+      "encode": 0.324547652999172,
+      "decode": 0.4583630630222615
+    }
+  ]
+}

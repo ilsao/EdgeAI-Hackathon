@@ -1,0 +1,9 @@
+1027631 step 009 screen202 logs/slurm/slurm-1027631-009-screen202-rank%t.out
+1027631 step 010 panel202 logs/slurm/slurm-1027631-010-panel202-rank%t.out
+1027631 step 011 novels202 logs/slurm/slurm-1027631-011-novels202-rank%t.out
+1027631 step 012 blocks202 logs/slurm/slurm-1027631-012-blocks202-rank%t.out
+1027631 step 013 review202 logs/slurm/slurm-1027631-013-review202-rank%t.out
+1027631 step 016 prepare202 logs/slurm/slurm-1027631-016-prepare202-rank%t.out
+1027631 step 017 validate202 logs/slurm/slurm-1027631-017-validate202-rank%t.out
+1027631 step 018 report202 logs/slurm/slurm-1027631-018-report202-rank%t.out
+1027631 step 024 report202 (recheck202) logs/slurm/slurm-1027631-024-report202-rank%t.out

@@ -1,0 +1,14 @@
+{
+  "tag": "bid2make",
+  "kind": "train",
+  "parts": 1,
+  "ranks": [
+    9
+  ],
+  "priority": 1,
+  "bid_train": true,
+  "source": "bid2",
+  "merge": {
+    "asp_bid2": "asp_dynamic"
+  }
+}

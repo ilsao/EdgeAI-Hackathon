@@ -1,0 +1,326 @@
+{
+  "job": "1026718",
+  "locks": {
+    "fit176": {
+      "compress.py": "37527785f4cc225ef0a0e8f05066cb0f6fcdd37fd2e16120824bb685d166a900",
+      "assets.pt": "ae070b99e1df22648ecc7b55dc50eff9c12fe6e9071aec583c7d885007496a19"
+    },
+    "key196": {
+      "compress.py": "260f7ede6ddb32cf70f84b46fb7a7d7593b6f4386e1e4b2c62f3caf87a84b664",
+      "assets.pt": "73b92cf184354be055280a8af7b0b9ebbc91e6e15999260a2e2f6ec4666f1e26"
+    },
+    "spectrum197": {
+      "compress.py": "b2c4df3c70161f2d18656fbf1bc43c83e130bf61593576b57715b5b92ddda338",
+      "assets.pt": "73b92cf184354be055280a8af7b0b9ebbc91e6e15999260a2e2f6ec4666f1e26"
+    }
+  },
+  "n": 20000,
+  "metrics": {
+    "lb": {
+      "0": {
+        "valid": 20000,
+        "below95": {
+          "fit176": 0.01205,
+          "key196": 0.0009,
+          "spectrum197": 0.0009
+        },
+        "fit176": {
+          "fail_to_pass": 0.012,
+          "pass_to_fail": 0.00085,
+          "net_pass_pp": 1.115,
+          "both_fail": 5e-05
+        },
+        "key196": {
+          "fail_to_pass": 0.0,
+          "pass_to_fail": 0.0,
+          "net_pass_pp": 0.0,
+          "both_fail": 0.0009
+        }
+      },
+      "8": {
+        "valid": 20000,
+        "below95": {
+          "fit176": 0.1337,
+          "key196": 0.10265,
+          "spectrum197": 0.10265
+        },
+        "fit176": {
+          "fail_to_pass": 0.0691,
+          "pass_to_fail": 0.03805,
+          "net_pass_pp": 3.1049999999999995,
+          "both_fail": 0.0646
+        },
+        "key196": {
+          "fail_to_pass": 0.0,
+          "pass_to_fail": 0.0,
+          "net_pass_pp": 0.0,
+          "both_fail": 0.10265
+        }
+      },
+      "15": {
+        "valid": 20000,
+        "below95": {
+          "fit176": 0.2297,
+          "key196": 0.18525,
+          "spectrum197": 0.18525
+        },
+        "fit176": {
+          "fail_to_pass": 0.10195,
+          "pass_to_fail": 0.0575,
+          "net_pass_pp": 4.444999999999999,
+          "both_fail": 0.12775
+        },
+        "key196": {
+          "fail_to_pass": 0.0,
+          "pass_to_fail": 0.0,
+          "net_pass_pp": 0.0,
+          "both_fail": 0.18525
+        }
+      },
+      "22": {
+        "valid": 20000,
+        "below95": {
+          "fit176": 0.31505,
+          "key196": 0.25765,
+          "spectrum197": 0.25765
+        },
+        "fit176": {
+          "fail_to_pass": 0.1255,
+          "pass_to_fail": 0.0681,
+          "net_pass_pp": 5.74,
+          "both_fail": 0.18955
+        },
+        "key196": {
+          "fail_to_pass": 0.0,
+          "pass_to_fail": 0.0,
+          "net_pass_pp": 0.0,
+          "both_fail": 0.25765
+        }
+      },
+      "30": {
+        "valid": 20000,
+        "below95": {
+          "fit176": 0.3964,
+          "key196": 0.3363,
+          "spectrum197": 0.3363
+        },
+        "fit176": {
+          "fail_to_pass": 0.1363,
+          "pass_to_fail": 0.0762,
+          "net_pass_pp": 6.01,
+          "both_fail": 0.2601
+        },
+        "key196": {
+          "fail_to_pass": 0.0,
+          "pass_to_fail": 0.0,
+          "net_pass_pp": 0.0,
+          "both_fail": 0.3363
+        }
+      }
+    },
+    "contains": {
+      "0": {
+        "valid": 20000,
+        "below95": {
+          "fit176": 0.26935,
+          "key196": 0.0881,
+          "spectrum197": 0.0881
+        },
+        "fit176": {
+          "fail_to_pass": 0.24545,
+          "pass_to_fail": 0.0642,
+          "net_pass_pp": 18.125000000000004,
+          "both_fail": 0.0239
+        },
+        "key196": {
+          "fail_to_pass": 0.0,
+          "pass_to_fail": 0.0,
+          "net_pass_pp": 0.0,
+          "both_fail": 0.0881
+        }
+      },
+      "8": {
+        "valid": 20000,
+        "below95": {
+          "fit176": 0.3739,
+          "key196": 0.2878,
+          "spectrum197": 0.2878
+        },
+        "fit176": {
+          "fail_to_pass": 0.16905,
+          "pass_to_fail": 0.08295,
+          "net_pass_pp": 8.610000000000001,
+          "both_fail": 0.20485
+        },
+        "key196": {
+          "fail_to_pass": 0.0,
+          "pass_to_fail": 0.0,
+          "net_pass_pp": 0.0,
+          "both_fail": 0.2878
+        }
+      },
+      "15": {
+        "valid": 20000,
+        "below95": {
+          "fit176": 0.43595,
+          "key196": 0.402,
+          "spectrum197": 0.402
+        },
+        "fit176": {
+          "fail_to_pass": 0.1296,
+          "pass_to_fail": 0.09565,
+          "net_pass_pp": 3.3949999999999996,
+          "both_fail": 0.30635
+        },
+        "key196": {
+          "fail_to_pass": 0.0,
+          "pass_to_fail": 0.0,
+          "net_pass_pp": 0.0,
+          "both_fail": 0.402
+        }
+      },
+      "22": {
+        "valid": 20000,
+        "below95": {
+          "fit176": 0.4766,
+          "key196": 0.485,
+          "spectrum197": 0.485
+        },
+        "fit176": {
+          "fail_to_pass": 0.10045,
+          "pass_to_fail": 0.10885,
+          "net_pass_pp": -0.8400000000000005,
+          "both_fail": 0.37615
+        },
+        "key196": {
+          "fail_to_pass": 0.0,
+          "pass_to_fail": 0.0,
+          "net_pass_pp": 0.0,
+          "both_fail": 0.485
+        }
+      },
+      "30": {
+        "valid": 20000,
+        "below95": {
+          "fit176": 0.51235,
+          "key196": 0.555,
+          "spectrum197": 0.555
+        },
+        "fit176": {
+          "fail_to_pass": 0.08135,
+          "pass_to_fail": 0.124,
+          "net_pass_pp": -4.265,
+          "both_fail": 0.431
+        },
+        "key196": {
+          "fail_to_pass": 0.0,
+          "pass_to_fail": 0.0,
+          "net_pass_pp": 0.0,
+          "both_fail": 0.555
+        }
+      }
+    },
+    "exact": {
+      "0": {
+        "valid": 19998,
+        "below95": {
+          "fit176": 0.0,
+          "key196": 0.0,
+          "spectrum197": 0.0
+        },
+        "fit176": {
+          "fail_to_pass": 0.0,
+          "pass_to_fail": 0.0,
+          "net_pass_pp": 0.0,
+          "both_fail": 0.0
+        },
+        "key196": {
+          "fail_to_pass": 0.0,
+          "pass_to_fail": 0.0,
+          "net_pass_pp": 0.0,
+          "both_fail": 0.0
+        }
+      },
+      "8": {
+        "valid": 19998,
+        "below95": {
+          "fit176": 0.034403440344034406,
+          "key196": 0.03365336533653365,
+          "spectrum197": 0.03365336533653365
+        },
+        "fit176": {
+          "fail_to_pass": 0.011801180118011801,
+          "pass_to_fail": 0.01105110511051105,
+          "net_pass_pp": 0.07500750075007512,
+          "both_fail": 0.022602260226022602
+        },
+        "key196": {
+          "fail_to_pass": 0.0,
+          "pass_to_fail": 0.0,
+          "net_pass_pp": 0.0,
+          "both_fail": 0.03365336533653365
+        }
+      },
+      "15": {
+        "valid": 19998,
+        "below95": {
+          "fit176": 0.056255625562556255,
+          "key196": 0.0558055805580558,
+          "spectrum197": 0.0558055805580558
+        },
+        "fit176": {
+          "fail_to_pass": 0.01935193519351935,
+          "pass_to_fail": 0.018901890189018902,
+          "net_pass_pp": 0.045004500450044824,
+          "both_fail": 0.0369036903690369
+        },
+        "key196": {
+          "fail_to_pass": 0.0,
+          "pass_to_fail": 0.0,
+          "net_pass_pp": 0.0,
+          "both_fail": 0.0558055805580558
+        }
+      },
+      "22": {
+        "valid": 19998,
+        "below95": {
+          "fit176": 0.0706070607060706,
+          "key196": 0.06975697569756975,
+          "spectrum197": 0.06975697569756975
+        },
+        "fit176": {
+          "fail_to_pass": 0.024752475247524754,
+          "pass_to_fail": 0.023902390239023904,
+          "net_pass_pp": 0.08500850085008498,
+          "both_fail": 0.04585458545854586
+        },
+        "key196": {
+          "fail_to_pass": 0.0,
+          "pass_to_fail": 0.0,
+          "net_pass_pp": 0.0,
+          "both_fail": 0.06975697569756975
+        }
+      },
+      "30": {
+        "valid": 19998,
+        "below95": {
+          "fit176": 0.08455845584558457,
+          "key196": 0.08310831083108311,
+          "spectrum197": 0.08310831083108311
+        },
+        "fit176": {
+          "fail_to_pass": 0.029552955295529554,
+          "pass_to_fail": 0.028102810281028102,
+          "net_pass_pp": 0.14501450145014522,
+          "both_fail": 0.05500550055005501
+        },
+        "key196": {
+          "fail_to_pass": 0.0,
+          "pass_to_fail": 0.0,
+          "net_pass_pp": 0.0,
+          "both_fail": 0.08310831083108311
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "job": "1025964",
+  "n": 1200,
+  "low": 64,
+  "possible": 27,
+  "bf16": 995,
+  "valid": 1200,
+  "policies": {
+    "consensus": {
+      "changed": 5,
+      "improved": 1,
+      "worse": 3,
+      "first": 993
+    },
+    "context": {
+      "changed": 6,
+      "improved": 3,
+      "worse": 1,
+      "first": 997
+    },
+    "replicate": {
+      "changed": 12,
+      "improved": 2,
+      "worse": 6,
+      "first": 991
+    },
+    "robust": {
+      "changed": 13,
+      "improved": 2,
+      "worse": 7,
+      "first": 990
+    },
+    "grounded": {
+      "changed": 11,
+      "improved": 2,
+      "worse": 7,
+      "first": 990
+    }
+  }
+}

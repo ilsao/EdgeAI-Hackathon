@@ -1,0 +1,26 @@
+{
+  "job": "1024571",
+  "error": {
+    "fit176": 1.0,
+    "peak": 0.9921350814959974,
+    "balanced": 0.9842241001932833,
+    "value": 1.0120685470105328,
+    "peak_two": 1.0128192960323084,
+    "balanced_two": 0.965317033619117,
+    "broad": 0.99240300072819,
+    "teacher": 1.0143765791773973
+  },
+  "eligible": [
+    "peak",
+    "balanced_two",
+    "broad"
+  ],
+  "config": {
+    "reserve": 16,
+    "bonus": 0,
+    "bonus_cap": 0,
+    "credit": 78,
+    "width": 32,
+    "delayed": "balanced_two"
+  }
+}

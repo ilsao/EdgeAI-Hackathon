@@ -1,0 +1,52 @@
+{
+  "ratio": 199.32508835559474,
+  "prior_ratio": 199.10880444878572,
+  "packets": 1833,
+  "bytes_changed": 1833,
+  "raw": 2407354122240,
+  "serialized": 12077526929,
+  "same_or_higher_rate": true,
+  "validation": {
+    "quality_delayed": {
+      "difference_pp": -3.76569037656904,
+      "vs_best_pp": -4.18410041841004,
+      "higher": 5,
+      "lower": 14,
+      "n": 340
+    },
+    "ruler": {
+      "difference_pp": -0.43427909669948406,
+      "vs_best_pp": -0.607990735379289,
+      "higher": 4,
+      "lower": 4,
+      "n": 128
+    },
+    "longbench_delayed": {
+      "difference_pp": -0.6437395813063773,
+      "vs_best_pp": -1.15193682013944,
+      "higher": 113,
+      "lower": 114,
+      "n": 640
+    },
+    "quality_prompt": {
+      "difference_pp": 0.0,
+      "vs_best_pp": -0.8333333333333428,
+      "higher": 0,
+      "lower": 0,
+      "n": 340
+    },
+    "longbench_prompt": {
+      "difference_pp": 0.0,
+      "vs_best_pp": -0.06801495834491789,
+      "higher": 0,
+      "lower": 0,
+      "n": 640
+    }
+  },
+  "agnostic_improved": false,
+  "agnostic_beats_historical": false,
+  "aware_preserved": true,
+  "aware_scores_identical": true,
+  "all_beat_historical": false,
+  "local_promotion": false
+}

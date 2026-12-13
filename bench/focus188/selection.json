@@ -1,0 +1,17 @@
+{
+  "delayed": "wide",
+  "direct": "extended",
+  "more": [],
+  "cost": {
+    "weak": -0.7951781245410166,
+    "wide": -0.8245845552786051,
+    "lean": -0.5940565864856366
+  },
+  "cross": "1025661",
+  "dev_direct": "1025680",
+  "dev_delayed": "1025634",
+  "direct_scores": {
+    "refine": 99.45019851375399,
+    "extended": 99.57495172216063
+  }
+}

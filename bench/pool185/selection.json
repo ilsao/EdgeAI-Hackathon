@@ -1,0 +1,43 @@
+{
+  "direct": "prefix",
+  "delayed": "keys",
+  "prompt_order": {
+    "prefix": [
+      -0.0,
+      98.84362010933498,
+      0.6708333333333333
+    ],
+    "short": [
+      -0.0,
+      98.83129189584402,
+      0.6
+    ]
+  },
+  "delayed_order": {
+    "peak": [
+      0,
+      96.28084814726866
+    ],
+    "single": [
+      0,
+      96.29014881007663
+    ],
+    "keys": [
+      1,
+      95.71234485026103
+    ],
+    "high": [
+      0,
+      95.81576010963492
+    ]
+  },
+  "digests": {
+    "split": "dde7fccf0017feb8fc513d38d1ca4f5de9d5d2c4fab1712bfdee9a216c6355d6",
+    "actual-risk": "f849cebeafc29e25f9778d82d5b099b60f7ab442bd1bb2a7c17e09cd223cc923",
+    "prefix": "ee11f87102502869945fc3d48c65a8636cbe8b7c1843a51a4a515916dba3c76a",
+    "prefix-risk": "461ad896a00b8d20afb2ba286a2d557ba3d61df61b3f150c0825fd54a9ab96e8",
+    "short": "33cb70aad7506ef93eaf83404661f6a621e610a846c2ae505b796ace754f8430",
+    "short-risk": "8e763daf579247d064ca6b8513250e0b9ff8622ee4f6704609b828fed98efc1c",
+    "dev-shards": "45681bc60e7251ed34a8a3bfcb8d7fbce4d447ce127bfd4d90add832518f2deb"
+  }
+}

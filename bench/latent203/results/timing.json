@@ -1,0 +1,122 @@
+{
+  "job": "1027631",
+  "version": "latent203",
+  "first": 19,
+  "performance_scope": "development only",
+  "residual202": {
+    "screen": {
+      "seconds": 53,
+      "rank_seconds": {
+        "min": 46,
+        "median": 49.0,
+        "max": 51,
+        "spread": 5,
+        "utilization": 0.9656862745098039
+      },
+      "last_minus_first_finish": 7
+    },
+    "panel": {
+      "seconds": 6
+    },
+    "screen_with_report": 62,
+    "novels": {
+      "seconds": 116,
+      "rank_seconds": {
+        "min": 107,
+        "median": 110.0,
+        "max": 115,
+        "spread": 8,
+        "utilization": 0.9538043478260869
+      },
+      "last_minus_first_finish": 9
+    },
+    "blocks": {
+      "seconds": 378,
+      "rank_seconds": {
+        "min": 176,
+        "median": 286.5,
+        "max": 376,
+        "spread": 200,
+        "utilization": 0.7666223404255319
+      },
+      "last_minus_first_finish": 199,
+      "prefix_seconds": {
+        "min": 160.87,
+        "median": 271.805,
+        "max": 361.99,
+        "spread": 201.12,
+        "utilization": 0.7529714218624824
+      },
+      "bf16_bytes": 584547139584
+    },
+    "review": {
+      "seconds": 15
+    },
+    "blocks_novels_report": 511,
+    "dev_wall": 574
+  },
+  "delayed_validation_202": {
+    "seconds": 558,
+    "rank_seconds": {
+      "min": 543,
+      "median": 549.0,
+      "max": 558,
+      "spread": 15,
+      "utilization": 0.9847670250896058
+    },
+    "last_minus_first_finish": 15,
+    "with_report": 568
+  },
+  "latent203": {
+    "screen": {
+      "seconds": 56,
+      "rank_seconds": {
+        "min": 47,
+        "median": 51.0,
+        "max": 55,
+        "spread": 8,
+        "utilization": 0.928409090909091
+      },
+      "last_minus_first_finish": 7
+    },
+    "panel": {
+      "seconds": 6
+    },
+    "screen_with_report": 125,
+    "novels": {
+      "seconds": 165,
+      "rank_seconds": {
+        "min": 104,
+        "median": 107.0,
+        "max": 113,
+        "spread": 9,
+        "utilization": 0.9457964601769911
+      },
+      "last_minus_first_finish": 60
+    },
+    "blocks": {
+      "seconds": 266,
+      "rank_seconds": {
+        "min": 256,
+        "median": 259.0,
+        "max": 266,
+        "spread": 10,
+        "utilization": 0.9760338345864662
+      },
+      "last_minus_first_finish": 8,
+      "prefix_seconds": {
+        "min": 240.91,
+        "median": 243.745,
+        "max": 247.54,
+        "spread": 6.6299999999999955,
+        "utilization": 0.9840152096630848
+      },
+      "bf16_bytes": 584547139584
+    },
+    "review": {
+      "seconds": 14
+    },
+    "blocks_novels_report": 447,
+    "dev_wall": 572
+  }
+}

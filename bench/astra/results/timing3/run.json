@@ -1,0 +1,56 @@
+{
+  "tag": "timing3",
+  "kind": "stress",
+  "parts": 1,
+  "ranks": [
+    9
+  ],
+  "priority": 175,
+  "names": [
+    "asp_voyage"
+  ],
+  "locks": {
+    "asp_voyage": {
+      "compress.py": "9685b6819e349b1e416072cb5357f7d8856ac9fcb350354fcf8b770af9e1e730",
+      "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+    }
+  },
+  "check_remap": true,
+  "cases": [
+    [
+      4096,
+      "delayed",
+      32
+    ],
+    [
+      4097,
+      "short",
+      16
+    ],
+    [
+      8193,
+      "constant",
+      16
+    ],
+    [
+      16384,
+      "random",
+      32
+    ],
+    [
+      16384,
+      "short",
+      32
+    ],
+    [
+      16384,
+      "delayed",
+      512
+    ],
+    [
+      16384,
+      "prompt",
+      512
+    ]
+  ]
+}

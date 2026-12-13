@@ -1,0 +1,38 @@
+{
+  "tag": "k2",
+  "kind": "screen",
+  "parts": 16,
+  "ranks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "priority": 50,
+  "stop": 96,
+  "variants": {
+    "asp_kv2": {
+      "mixed": {
+        "kv2_rate": 301,
+        "reserve": 12
+      },
+      "keys": {
+        "kv2_rate": 301,
+        "kv2_mix": 1,
+        "reserve": 12
+      }
+    }
+  }
+}

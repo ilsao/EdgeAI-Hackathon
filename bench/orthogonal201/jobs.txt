@@ -1,0 +1,7 @@
+1027631 step 002 projection logs/slurm/slurm-1027631-002-projection-rank%t.out
+1027631 step 003 projection-report logs/slurm/slurm-1027631-003-projection-report-rank%t.out
+1027631 step 004 novels logs/slurm/slurm-1027631-004-novels-rank%t.out
+1027631 step 005 novels-report logs/slurm/slurm-1027631-005-novels-report-rank%t.out
+1027631 step 006 blocks logs/slurm/slurm-1027631-006-blocks-rank%t.out
+1027631 step 007 blocks-report logs/slurm/slurm-1027631-007-blocks-report-rank%t.out
+1027631 step 008 compare-report logs/slurm/slurm-1027631-008-compare-report-rank%t.out

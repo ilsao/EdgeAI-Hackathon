@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Qwen3-8B · KV 壓縮驗收</title>
+<style>
+:root{--ink:#172e34;--muted:#536669;--rule:#d7dfdb;--accent:#006858;--mint:#dcf1e8;
+ --gold:#825219;--sand:#faedd7;--paper:#fffefa;--bg:#f3f5f1;--radius:17px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 system-ui,"PingFang TC","Microsoft JhengHei",sans-serif;
+ font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+main,header,footer{max-width:1160px;width:92%;margin:auto}
+header,.line,nav,.meterline,.tools,.smallhead{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.line,.meterline,.smallhead{justify-content:space-between}
+header{padding:20px 0;border-bottom:1px solid var(--rule);font-weight:650}
+header b{display:inline-flex;align-items:center;gap:11px}
+header b:before{content:"";width:26px;height:6px;background:#006858;border-radius:2px;
+ box-shadow:0 -8px #409684,0 8px #113d42}
+nav{gap:22px}a{color:var(--accent);font-size:14px;text-underline-offset:5px}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+section{margin-top:32px;scroll-margin-top:20px}
+small,.note,footer{font-size:13px;color:var(--muted)}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,4vw,36px);line-height:1.25}h2{font-size:22px}
+h3{font-size:16px}p{margin:5px 0 15px;color:var(--muted)}.note{margin:10px 0 0}
+.tag{display:inline-block;letter-spacing:.1em;font-size:12px;color:var(--accent);font-weight:750;margin-bottom:5px}
+.grid{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(302px,1fr);gap:14px}
+.box,.hero,details{border-radius:var(--radius);padding:22px;border:1px solid var(--rule);min-width:0;background:var(--paper)}
+.hero{background:var(--ink);color:#fff;border-color:var(--ink);display:flex;flex-direction:column;justify-content:space-between}
+.hero small,.hero .note{color:#c7d7d4}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);margin:26px 0 18px;gap:8px}
+.tile strong{font-size:clamp(24px,3.2vw,40px);display:block;letter-spacing:-.04em;line-height:1.45;white-space:nowrap}
+.tile strong span{font-size:.57em;letter-spacing:0;margin-left:2px}
+.stamp{display:inline-block;padding:3px 8px;border-radius:6px;font-size:12px;font-weight:700}
+.good{color:var(--accent);background:var(--mint)}
+.watch{color:var(--gold);background:var(--sand)}
+.none{color:var(--muted);background:#ebefec}
+.hero .good{color:#a4f3d5;background:#1d4f4c}.hero .watch{color:#ffdaa3;background:#544532}
+.totals{border-top:1px solid #446064;padding-top:12px;display:flex;gap:5px 24px;flex-wrap:wrap;font-size:14px}
+.totals small{display:block}
+select,button,input{font:inherit;accent-color:var(--accent);cursor:pointer;max-width:100%}
+button,select{border:1px solid #b4c6c2;border-radius:9px;background:var(--paper);color:var(--ink);
+ padding:6px 10px;font-size:14px;min-height:36px}
+select{font-weight:600}.hero select{border-color:#6c928e;background:#27484c;color:white}
+button:hover{background:var(--mint)}:focus-visible{outline:3px solid #b67d32;outline-offset:3px}
+.meterline{gap:4px;margin-top:10px;font-weight:650;font-size:14px}
+.meterline small{font-weight:400;margin-left:5px}
+output{color:var(--accent)}input[type=range]{display:block;width:100%;margin:1px 0 0;height:23px}
+.mix{height:8px;display:flex;overflow:hidden;border-radius:8px;margin-top:15px;background:#e4eae8}
+.mix i:nth-child(1){background:#347c72}.mix i:nth-child(2){background:#dfa94b}.mix i:nth-child(3){background:#5174a2}
+.legend{display:flex;justify-content:space-between;gap:6px;margin-top:7px;flex-wrap:wrap}
+.legend span{font-size:12px;font-weight:650}
+.legend span:nth-child(1){color:#23675f}.legend span:nth-child(2){color:#855a12}.legend span:nth-child(3){color:#41628c}
+.tables{border:1px solid var(--rule);border-radius:var(--radius);background:var(--paper);overflow:hidden}
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.45}
+th,td{padding:13px 12px;text-align:right;border-bottom:1px solid #e2e7e4;vertical-align:middle}
+th{color:var(--muted);font-size:13px;font-weight:600;background:#e9efeb}
+th:first-child,td:first-child{text-align:left;padding-left:18px}td:last-child,th:last-child{padding-right:18px}
+tr:last-child td{border-bottom:0}td:first-child{font-weight:650;max-width:208px}
+td small{display:block;font-size:12px;margin-top:3px}tr.active td{background:#ecf6f1}
+.pick{color:var(--accent);font-weight:650;padding:0;border:0;background:transparent;text-align:left;min-height:30px;
+ text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+td .stamp{font-size:13px;white-space:nowrap}
+.tools{gap:10px}.tools label{color:var(--muted);font-size:14px;max-width:100%}
+.tools select{display:block;margin-top:2px}
+details{margin-top:20px;padding:13px 18px}summary{font-weight:650;cursor:pointer}details h3{margin:16px 0 8px}
+footer{border-top:1px solid var(--rule);margin-top:30px;padding:18px 0 35px}
+@media(max-width:980px){.grid{grid-template-columns:1fr}.sliders{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+ .tile strong{font-size:36px}th,td{padding:11px 8px}}
+@media(max-width:880px){
+ section{margin-top:26px}.sliders{display:block}.box,.hero{padding:17px}header{gap:10px}nav{gap:14px}
+ .tile strong{font-size:clamp(20px,5.85vw,33px)}.tile small{font-size:12px}.tile .stamp{padding:3px 5px;font-size:11px}
+ .tables{background:transparent;border:0;border-radius:0}table,tbody{display:block}
+ thead{position:absolute;height:1px;width:1px;clip-path:inset(50%);overflow:hidden}
+ tbody tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));background:var(--paper);padding:12px;
+  border:1px solid var(--rule);border-radius:12px;gap:10px;margin-bottom:8px}
+ tbody tr.active{background:#ecf6f1;border-color:#74aa9a}
+ td,td:first-child,td:last-child{display:block;text-align:left;padding:0;border:0;max-width:none}
+ td:first-child{grid-column:1/-1;padding-bottom:5px;border-bottom:1px solid var(--rule)}
+ td:not(:first-child):before{content:attr(data-title);display:block;font-size:12px;color:var(--muted);margin-bottom:2px}
+ td small{font-size:11px}details{padding:12px}.totals{font-size:13px}
+}
+@media(max-width:520px){.tiles{display:block;margin:14px 0}.tile{display:flex;align-items:center;gap:6px;
+ justify-content:space-between;padding:5px 0}.tile small{width:65px}.tile .stamp{min-width:89px;text-align:center}
+ .tile strong{font-size:23px}.hero select{width:100%}.tools{display:block;width:100%}.tools select{margin-bottom:6px;width:100%}}
+@media(max-width:375px){.tile strong{font-size:20px}.tile small{width:66px;font-size:11px}
+ .tile .stamp{min-width:80px;font-size:10px}.hero{padding:13px}}
+@media print{header nav,button#reset,input{display:none}.hero,.stamp{print-color-adjust:exact}
+ tr,.hero,.box{break-inside:avoid}section{margin-top:18px}}
+</style>
+</head>
+<body>
+<header>
+  <b>Qwen3-8B · KV 壓縮驗收</b>
+  <nav aria-label="頁面導覽"><a href="#delayed">延後提問</a><a href="#stress">敏感度</a>
+    <a href="#full">完整提問</a><a href="#cost">耗時與顯存</a></nav>
+</header>
+<main>
+<noscript>請啟用 JavaScript 以在本機計算加權結果。頁面不需要連線。</noscript>
+<section id="delayed">
+  <span class="tag" id="scope"></span>
+  <h1>延後提問</h1>
+  <p>先壓縮文章，還原後才輸入問題。以相同切點與解碼流程的 BF16 計分，對照版本為 v13_r180。</p>
+  <div class="grid">
+    <div class="hero">
+      <div class="line"><label for="candidate">目前版本</label><select id="candidate"></select></div>
+      <div id="result" aria-live="polite" aria-atomic="true"></div>
+      <p class="note" id="hint"></p>
+    </div>
+    <div class="box">
+      <div class="smallhead"><h3>資料集倍率</h3><button type="button" id="reset">恢復原權重</button></div>
+      <div class="sliders" id="sliders"></div>
+      <div class="mix" id="mix" aria-hidden="true"></div>
+      <div class="legend" id="legend"></div>
+      <p class="note">色帶為 BF16 得分占比。每篇 QuALITY 文章的四題共用一份封包。</p>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="line"><h2>同一組權重下的版本比較</h2><small id="mode"></small></div>
+  <p>點選版本可查看分組結果。三項門檻分別為 Performance ≥ 95%、較 v13 的降幅同時不超過 0.2 個百分點與相對 0.2%、壓縮率取至小數點後兩位再比較 &gt; 387.68×。</p>
+  <div class="tables" id="comparison"></div>
+  <p class="note">每組的得分與封包位元組分別乘上倍率後加總。Performance 為版本總分除以 BF16 總分，壓縮率為原始總位元組除以序列化總位元組。滿分保留率僅考慮 BF16 得滿分的題目。pp 表示百分點。</p>
+  <p class="note">開啟時優先顯示原始權重下達兩項品質門檻且壓縮率最高的候選。若皆未達，則顯示 Performance 最高的候選。調整倍率會保留選定版本。</p>
+</section>
+<section id="stress">
+  <div class="line"><div><span class="tag">延後提問 · 原始權重</span><h2>分組敏感度</h2></div>
+    <div class="tools"><label>版本<select id="stressName"></select></label>
+      <label>查看分組<select id="tab"></select></label></div></div>
+  <p id="explain"></p>
+  <div class="tables" id="sensitivity"></div>
+  <p class="note" id="interval"></p>
+</section>
+<section id="full">
+  <div class="line"><div><span class="tag" id="fullScope"></span><h2>完整提問</h2></div>
+    <div class="tools"><label>回答長度分組<select id="window"></select></label>
+      <label>評分方式<select id="metric"></select></label></div></div>
+  <p>壓縮前已讀取完整問題。BF16 與各版本都裁去最後一個位置的 KV 與遮罩，再於原位置重播最後一個 token，產生首個答案 token。此處使用獨立分母，不併入延後提問。</p>
+  <div class="tables" id="complete"></div>
+  <p class="note">回答長度依 BF16 解碼步數分組。達 16 步仍未結束的截斷回答也列入長答組。切換評分方式會重算相對表現和滿分保留率。</p>
+</section>
+<section id="cost">
+  <h2>耗時與顯存</h2>
+  <p>H200 的整組實測包含每題的完整流程。多個壓縮器同時載入，單題時間不含初始化。RTX 5090 的單題 60 秒與總時限仍須另行驗證。</p>
+  <details>
+    <summary>查看兩種提問流程的 H200 實測</summary>
+    <h3>延後提問</h3><div id="costDelay" class="tables"></div>
+    <h3>完整提問</h3><div id="costFull" class="tables"></div>
+  </details>
+</section>
+</main>
+<footer>本地固定回歸資料曾反覆用於挑選版本。差距依未捨入的分數同時檢查兩種容差，387.68× 是指定對照倍率。上述點估計無法確認官方題型分布、解碼流程或通過率。
+  <div id="sources"></div>
+</footer>
+<script id="summary" type="application/json">{"tag":"accept","names":["v13_r180","asp_zephyr","asp_sound","asp_keel"],"selected":1,"total":{"label":"全部","n":624,"packets":369,"bf16":405.77109091376883,"rows":[{"score":397.48884895882526,"raw":503533633536,"size":2791049852,"kept":326,"correct":365,"ci":[0.0,0.0]},{"score":397.4335261248636,"raw":503533633536,"size":1902686493,"kept":327,"correct":365,"ci":[-2.606824300615989,2.579937892984905]},{"score":388.02000668294477,"raw":503533633536,"size":1600308701,"kept":317,"correct":365,"ci":[-5.246591942315993,0.5413755892216949]},{"score":397.48884895882526,"raw":503533633536,"size":2545843608,"kept":326,"correct":365,"ci":[0.0,0.0]}]},"parts":[{"label":"LongBench","n":156,"packets":156,"bf16":51.637757580435505,"rows":[{"score":53.40551562549191,"raw":226933456896,"size":1259436944,"kept":22,"correct":28,"ci":[0.0,0.0]},{"score":51.10019279153026,"raw":226933456896,"size":886057644,"kept":21,"correct":28,"ci":[-13.50890630290771,4.509575610921713]},{"score":48.320006682944765,"raw":226933456896,"size":727954924,"kept":20,"correct":28,"ci":[-20.454933628073345,0.7581858465687473]},{"score":53.40551562549191,"raw":226933456896,"size":1145488934,"kept":22,"correct":28,"ci":[0.0,0.0]}]},{"label":"QuALITY","n":340,"packets":85,"bf16":239.0,"rows":[{"score":232.0,"raw":83754860544,"size":462773100,"kept":215,"correct":239,"ci":[0.0,0.0]},{"score":232.0,"raw":83754860544,"size":328493745,"kept":215,"correct":239,"ci":[-3.982743362831868,3.862660944206013]},{"score":230.0,"raw":83754860544,"size":330664753,"kept":211,"correct":239,"ci":[-5.000523012552301,3.017241379310335]},{"score":232.0,"raw":83754860544,"size":423620017,"kept":215,"correct":239,"ci":[0.0,0.0]}]},{"label":"RULER","n":128,"packets":128,"bf16":115.13333333333334,"rows":[{"score":112.08333333333333,"raw":192845316096,"size":1068839808,"kept":89,"correct":98,"ci":[0.0,0.0]},{"score":114.33333333333333,"raw":192845316096,"size":688135104,"kept":91,"correct":98,"ci":[0.1767708689220278,4.169033918084559]},{"score":109.7,"raw":192845316096,"size":541689024,"kept":86,"correct":98,"ci":[-5.027467035100853,0.9024110809776038]},{"score":112.08333333333333,"raw":192845316096,"size":976734657,"kept":89,"correct":98,"ci":[0.0,0.0]}]}],"tabs":{"排除題型":[{"label":"全部","n":624,"packets":369,"bf16":405.77109091376883,"rows":[{"score":397.48884895882526,"raw":503533633536,"size":2791049852,"kept":326,"correct":365,"ci":[0.0,0.0]},{"score":397.4335261248636,"raw":503533633536,"size":1902686493,"kept":327,"correct":365,"ci":[-2.606824300615989,2.579937892984905]},{"score":388.02000668294477,"raw":503533633536,"size":1600308701,"kept":317,"correct":365,"ci":[-5.246591942315993,0.5413755892216949]},{"score":397.48884895882526,"raw":503533633536,"size":2545843608,"kept":326,"correct":365,"ci":[0.0,0.0]}]},{"label":"排除 TREC","n":614,"packets":359,"bf16":405.77109091376883,"rows":[{"score":392.48884895882526,"raw":490678861824,"size":2719772004,"kept":326,"correct":365,"ci":[0.0,0.0]},{"score":394.4335261248636,"raw":490678861824,"size":1853620571,"kept":327,"correct":365,"ci":[-2.0360226227080913,2.952116678245161]},{"score":388.02000668294477,"raw":490678861824,"size":1571113563,"kept":317,"correct":365,"ci":[-3.820221705021789,1.639757652486431]},{"score":392.48884895882526,"raw":490678861824,"size":2482927638,"kept":326,"correct":365,"ci":[0.0,0.0]}]},{"label":"排除段落檢索","n":614,"packets":359,"bf16":395.77109091376883,"rows":[{"score":387.48884895882526,"raw":484993695744,"size":2687974820,"kept":316,"correct":355,"ci":[0.0,0.0]},{"score":388.4335261248636,"raw":484993695744,"size":1828400155,"kept":318,"correct":355,"ci":[-2.375906852772633,2.7990554118395865]},{"score":379.02000668294477,"raw":484993695744,"size":1526022491,"kept":308,"correct":355,"ci":[-4.996619315431165,0.7189491980284535]},{"score":387.48884895882526,"raw":484993695744,"size":2450337174,"kept":316,"correct":355,"ci":[0.0,0.0]}]},{"label":"排除 NIAH","n":576,"packets":321,"bf16":357.77109091376883,"rows":[{"score":350.73884895882526,"raw":426400579584,"size":2363176124,"kept":280,"correct":317,"ci":[0.0,0.0]},{"score":349.4335261248636,"raw":426400579584,"size":1616686701,"kept":279,"correct":317,"ci":[-3.2889250681762134,2.5406943384377807]},{"score":342.52000668294477,"raw":426400579584,"size":1340125677,"kept":273,"correct":317,"ci":[-5.500196859018658,0.8798723803767378]},{"score":350.73884895882526,"raw":426400579584,"size":2153403978,"kept":280,"correct":317,"ci":[0.0,0.0]}]},{"label":"排除簡易檢索","n":566,"packets":311,"bf16":347.77109091376883,"rows":[{"score":340.73884895882526,"raw":407860641792,"size":2260101092,"kept":270,"correct":307,"ci":[0.0,0.0]},{"score":340.4335261248636,"raw":407860641792,"size":1542400363,"kept":270,"correct":307,"ci":[-3.0078933974622015,2.7779848006064047]},{"score":333.52000668294477,"raw":407860641792,"size":1265839467,"kept":264,"correct":307,"ci":[-5.268505238714777,1.0623085159234917]},{"score":340.73884895882526,"raw":407860641792,"size":2057897544,"kept":270,"correct":307,"ci":[0.0,0.0]}]},{"label":"排除 TREC 及簡易檢索","n":556,"packets":301,"bf16":347.77109091376883,"rows":[{"score":335.73884895882526,"raw":395005870080,"size":2188823244,"kept":270,"correct":307,"ci":[0.0,0.0]},{"score":337.4335261248636,"raw":395005870080,"size":1493334441,"kept":270,"correct":307,"ci":[-2.4430336054414665,3.349647450627236]},{"score":333.52000668294477,"raw":395005870080,"size":1236644329,"kept":264,"correct":307,"ci":[-3.7381610225213215,2.353433557753325]},{"score":335.73884895882526,"raw":395005870080,"size":1994981574,"kept":270,"correct":307,"ci":[0.0,0.0]}]}],"資料集":[{"label":"LongBench","n":156,"packets":156,"bf16":51.637757580435505,"rows":[{"score":53.40551562549191,"raw":226933456896,"size":1259436944,"kept":22,"correct":28,"ci":[0.0,0.0]},{"score":51.10019279153026,"raw":226933456896,"size":886057644,"kept":21,"correct":28,"ci":[-13.50890630290771,4.509575610921713]},{"score":48.320006682944765,"raw":226933456896,"size":727954924,"kept":20,"correct":28,"ci":[-20.454933628073345,0.7581858465687473]},{"score":53.40551562549191,"raw":226933456896,"size":1145488934,"kept":22,"correct":28,"ci":[0.0,0.0]}]},{"label":"QuALITY","n":340,"packets":85,"bf16":239.0,"rows":[{"score":232.0,"raw":83754860544,"size":462773100,"kept":215,"correct":239,"ci":[0.0,0.0]},{"score":232.0,"raw":83754860544,"size":328493745,"kept":215,"correct":239,"ci":[-3.982743362831868,3.862660944206013]},{"score":230.0,"raw":83754860544,"size":330664753,"kept":211,"correct":239,"ci":[-5.000523012552301,3.017241379310335]},{"score":232.0,"raw":83754860544,"size":423620017,"kept":215,"correct":239,"ci":[0.0,0.0]}]},{"label":"RULER","n":128,"packets":128,"bf16":115.13333333333334,"rows":[{"score":112.08333333333333,"raw":192845316096,"size":1068839808,"kept":89,"correct":98,"ci":[0.0,0.0]},{"score":114.33333333333333,"raw":192845316096,"size":688135104,"kept":91,"correct":98,"ci":[0.1767708689220278,4.169033918084559]},{"score":109.7,"raw":192845316096,"size":541689024,"kept":86,"correct":98,"ci":[-5.027467035100853,0.9024110809776038]},{"score":112.08333333333333,"raw":192845316096,"size":976734657,"kept":89,"correct":98,"ci":[0.0,0.0]}]},{"label":"QuALITY 及 RULER","n":468,"packets":213,"bf16":354.1333333333333,"rows":[{"score":344.0833333333333,"raw":276600176640,"size":1531612908,"kept":304,"correct":337,"ci":[0.0,0.0]},{"score":346.3333333333333,"raw":276600176640,"size":1016628849,"kept":306,"correct":337,"ci":[-2.0853318980650344,3.3280503052870896]},{"score":339.7,"raw":276600176640,"size":872353777,"kept":297,"correct":337,"ci":[-4.238935201681137,1.603140048797338]},{"score":344.0833333333333,"raw":276600176640,"size":1400354674,"kept":304,"correct":337,"ci":[0.0,0.0]}]},{"label":"LongBench 除 TREC","n":146,"packets":146,"bf16":51.637757580435505,"rows":[{"score":48.40551562549191,"raw":214078685184,"size":1188159096,"kept":22,"correct":28,"ci":[0.0,0.0]},{"score":48.10019279153026,"raw":214078685184,"size":836991722,"kept":21,"correct":28,"ci":[-8.368485729595,6.949299293723057]},{"score":48.320006682944765,"raw":214078685184,"size":698759786,"kept":20,"correct":28,"ci":[-9.01433375489056,8.59930921544609]},{"score":48.40551562549191,"raw":214078685184,"size":1082572964,"kept":22,"correct":28,"ci":[0.0,0.0]}]},{"label":"QuALITY 困難題","n":188,"packets":78,"bf16":128.0,"rows":[{"score":119.0,"raw":76852740096,"size":424638280,"kept":112,"correct":128,"ci":[0.0,0.0]},{"score":118.0,"raw":76852740096,"size":301453430,"kept":111,"correct":128,"ci":[-5.97014925373135,4.412090057261847]},{"score":120.0,"raw":76852740096,"size":303960630,"kept":110,"correct":128,"ci":[-4.310499875961299,5.882352941176464]},{"score":119.0,"raw":76852740096,"size":388773942,"kept":112,"correct":128,"ci":[0.0,0.0]}]},{"label":"RULER 除 NIAH","n":80,"packets":80,"bf16":67.13333333333334,"rows":[{"score":65.33333333333333,"raw":115712262144,"size":640966080,"kept":43,"correct":50,"ci":[0.0,0.0]},{"score":66.33333333333333,"raw":115712262144,"size":402135312,"kept":43,"correct":50,"ci":[-0.46134937993185254,3.6108758211808083]},{"score":64.2,"raw":115712262144,"size":281506000,"kept":42,"correct":50,"ci":[-4.28416759236583,0.8643264035058669]},{"score":65.33333333333333,"raw":115712262144,"size":584295027,"kept":43,"correct":50,"ci":[0.0,0.0]}]}],"前綴長度":[{"label":"4-8k","n":445,"packets":196,"bf16":303.4872704345185,"rows":[{"score":295.0340522559409,"raw":185769492480,"size":1024966320,"kept":260,"correct":291,"ci":[0.0,0.0]},{"score":295.80966898525844,"raw":185769492480,"size":706160244,"kept":260,"correct":291,"ci":[-2.741495461624167,3.29267073639574]},{"score":291.3065422696754,"raw":185769492480,"size":635411700,"kept":254,"correct":291,"ci":[-4.648205269704971,2.1301338562486065]},{"score":295.0340522559409,"raw":185769492480,"size":931400505,"kept":260,"correct":291,"ci":[0.0,0.0]}]},{"label":"8-12k","n":88,"packets":82,"bf16":43.34735790597628,"rows":[{"score":43.375111743689246,"raw":120856559616,"size":670523704,"kept":21,"correct":25,"ci":[0.0,0.0]},{"score":42.18473139634519,"raw":120856559616,"size":463184938,"kept":21,"correct":25,"ci":[-12.213290873790301,6.5768535815777325]},{"score":38.79436792937792,"raw":120856559616,"size":344668522,"kept":21,"correct":25,"ci":[-20.61757803207622,-0.11362165707087528]},{"score":43.375111743689246,"raw":120856559616,"size":613114998,"kept":21,"correct":25,"ci":[0.0,0.0]}]},{"label":"12-16k","n":91,"packets":91,"bf16":58.93646257327408,"rows":[{"score":59.07968495919511,"raw":196907581440,"size":1095559828,"kept":45,"correct":49,"ci":[0.0,0.0]},{"score":59.439125743259964,"raw":196907581440,"size":733341311,"kept":46,"correct":49,"ci":[-3.5262425312219863,4.223223368561336]},{"score":57.91909648389144,"raw":196907581440,"size":620228479,"kept":42,"correct":49,"ci":[-5.713018442299639,0.8730107602953782]},{"score":59.07968495919511,"raw":196907581440,"size":1001328105,"kept":45,"correct":49,"ci":[0.0,0.0]}]}],"各項任務":[{"label":"2wikimqa","n":10,"packets":10,"bf16":3.4166666666666665,"rows":[{"score":2.9166666666666665,"raw":12805668864,"size":70979416,"kept":1,"correct":2,"ci":[0.0,0.0]},{"score":2.4166666666666665,"raw":12805668864,"size":50612866,"kept":1,"correct":2,"ci":[-42.10526315789473,0.0]},{"score":2.4166666666666665,"raw":12805668864,"size":50612738,"kept":1,"correct":2,"ci":[-42.10526315789473,0.0]},{"score":2.9166666666666665,"raw":12805668864,"size":64949122,"kept":1,"correct":2,"ci":[0.0,0.0]}]},{"label":"cwe","n":16,"packets":16,"bf16":13.4,"rows":[{"score":12.200000000000001,"raw":22216900608,"size":123154880,"kept":0,"correct":2,"ci":[0.0,0.0]},{"score":12.4,"raw":22216900608,"size":81373904,"kept":0,"correct":2,"ci":[-5.147058823529406,7.874015748031496]},{"score":10.6,"raw":22216900608,"size":36625424,"kept":0,"correct":2,"ci":[-21.212121212121232,-3.52112676056339]},{"score":12.200000000000001,"raw":22216900608,"size":114259030,"kept":0,"correct":2,"ci":[0.0,0.0]}]},{"label":"fwe","n":16,"packets":16,"bf16":15.333333333333334,"rows":[{"score":15.333333333333334,"raw":20291862528,"size":112073664,"kept":13,"correct":14,"ci":[0.0,0.0]},{"score":15.333333333333334,"raw":20291862528,"size":67294800,"kept":13,"correct":14,"ci":[0.0,0.0]},{"score":15.0,"raw":20291862528,"size":30312848,"kept":12,"correct":14,"ci":[-6.666666666666657,0.0]},{"score":15.333333333333334,"raw":20291862528,"size":101862187,"kept":13,"correct":14,"ci":[0.0,0.0]}]},{"label":"gov_report","n":10,"packets":10,"bf16":1.9214550114524387,"rows":[{"score":1.9101158889760759,"raw":14812987392,"size":82167640,"kept":0,"correct":0,"ci":[0.0,0.0]},{"score":1.8576391239667023,"raw":14812987392,"size":57782978,"kept":0,"correct":0,"ci":[-5.535962242611774,-0.08560297481159003]},{"score":1.8512930132489704,"raw":14812987392,"size":47783810,"kept":0,"correct":0,"ci":[-4.475300068826755,-1.6180764563207188]},{"score":1.9101158889760759,"raw":14812987392,"size":74621954,"kept":0,"correct":0,"ci":[0.0,0.0]}]},{"label":"hotpotqa","n":10,"packets":10,"bf16":5.783730158730159,"rows":[{"score":3.5964285714285715,"raw":15244148736,"size":84657176,"kept":2,"correct":4,"ci":[0.0,0.0]},{"score":3.560064935064935,"raw":15244148736,"size":60019522,"kept":2,"correct":4,"ci":[-2.3346844238564017,0.0]},{"score":4.560064935064935,"raw":15244148736,"size":54947074,"kept":3,"correct":4,"ci":[-2.0184221065278365,51.143501503508155]},{"score":3.5964285714285715,"raw":15244148736,"size":77158850,"kept":2,"correct":4,"ci":[0.0,0.0]}]},{"label":"lcc","n":10,"packets":10,"bf16":0.5067374541777272,"rows":[{"score":0.19135802469135801,"raw":8102412288,"size":44619672,"kept":0,"correct":0,"ci":[0.0,0.0]},{"score":0.918770516602375,"raw":8102412288,"size":30930818,"kept":0,"correct":0,"ci":[39.28014290600329,433.475558601419]},{"score":0.7027655762594748,"raw":8102412288,"size":17298178,"kept":0,"correct":0,"ci":[-32.49352283453911,352.1235351835403]},{"score":0.19135802469135801,"raw":8102412288,"size":41041338,"kept":0,"correct":0,"ci":[0.0,0.0]}]},{"label":"multi_news","n":10,"packets":10,"bf16":1.580089111366094,"rows":[{"score":1.5400380513065801,"raw":10102505472,"size":55821400,"kept":0,"correct":0,"ci":[0.0,0.0]},{"score":1.5821910798133791,"raw":10102505472,"size":39393026,"kept":0,"correct":0,"ci":[-0.03372172332398938,5.333714812687933]},{"score":1.566704118230899,"raw":10102505472,"size":37140866,"kept":0,"correct":0,"ci":[-1.531075959080553,4.868929186697972]},{"score":1.5400380513065801,"raw":10102505472,"size":50476226,"kept":0,"correct":0,"ci":[0.0,0.0]}]},{"label":"multifieldqa_en","n":10,"packets":10,"bf16":5.8057387057387055,"rows":[{"score":4.541418751408609,"raw":13249216512,"size":73427288,"kept":1,"correct":2,"ci":[0.0,0.0]},{"score":5.713000618882972,"raw":13249216512,"size":51548546,"kept":2,"correct":2,"ci":[-4.372662637473391,52.537886984236415]},{"score":4.424536333231986,"raw":13249216512,"size":41547714,"kept":0,"correct":2,"ci":[-18.747778105854927,24.790408986024232]},{"score":4.541418751408609,"raw":13249216512,"size":66424508,"kept":1,"correct":2,"ci":[0.0,0.0]}]},{"label":"musique","n":10,"packets":10,"bf16":4.055555555555555,"rows":[{"score":3.9305555555555554,"raw":19416416256,"size":108056600,"kept":1,"correct":2,"ci":[0.0,0.0]},{"score":4.208333333333333,"raw":19416416256,"size":76604290,"kept":1,"correct":2,"ci":[0.0,31.250000000000014]},{"score":4.208333333333333,"raw":19416416256,"size":68706690,"kept":1,"correct":2,"ci":[0.0,31.250000000000014]},{"score":3.9305555555555554,"raw":19416416256,"size":98579138,"kept":1,"correct":2,"ci":[0.0,0.0]}]},{"label":"narrativeqa","n":6,"packets":6,"bf16":2.057142857142857,"rows":[{"score":2.1427572427572428,"raw":9650405376,"size":53629096,"kept":0,"correct":0,"ci":[0.0,0.0]},{"score":1.5,"raw":9650405376,"size":38160654,"kept":0,"correct":0,"ci":[-132.2314049586777,42.55306097411362]},{"score":3.0455912508544087,"raw":9650405376,"size":38459022,"kept":0,"correct":0,"ci":[0.0,110.32388663967612]},{"score":2.1427572427572428,"raw":9650405376,"size":49396302,"kept":0,"correct":0,"ci":[0.0,0.0]}]},{"label":"niah_multikey_1","n":6,"packets":6,"bf16":6.0,"rows":[{"score":6.0,"raw":10363944960,"size":57625832,"kept":6,"correct":6,"ci":[0.0,0.0]},{"score":6.0,"raw":10363944960,"size":41173966,"kept":6,"correct":6,"ci":[0.0,0.0]},{"score":6.0,"raw":10363944960,"size":41202254,"kept":6,"correct":6,"ci":[0.0,0.0]},{"score":6.0,"raw":10363944960,"size":53086734,"kept":6,"correct":6,"ci":[0.0,0.0]}]},{"label":"niah_multikey_2","n":6,"packets":6,"bf16":6.0,"rows":[{"score":6.0,"raw":6053363712,"size":33329576,"kept":6,"correct":6,"ci":[0.0,0.0]},{"score":6.0,"raw":6053363712,"size":22596430,"kept":6,"correct":6,"ci":[0.0,0.0]},{"score":4.0,"raw":6053363712,"size":9909134,"kept":4,"correct":6,"ci":[-66.66666666666666,0.0]},{"score":6.0,"raw":6053363712,"size":30683928,"kept":6,"correct":6,"ci":[0.0,0.0]}]},{"label":"niah_multikey_3","n":6,"packets":6,"bf16":6.0,"rows":[{"score":5.0,"raw":8455274496,"size":46651560,"kept":5,"correct":6,"ci":[0.0,0.0]},{"score":6.0,"raw":8455274496,"size":30658190,"kept":6,"correct":6,"ci":[0.0,50.0]},{"score":6.0,"raw":8455274496,"size":30658190,"kept":6,"correct":6,"ci":[0.0,50.0]},{"score":5.0,"raw":8455274496,"size":43357190,"kept":5,"correct":6,"ci":[0.0,0.0]}]},{"label":"niah_multiquery","n":6,"packets":6,"bf16":6.0,"rows":[{"score":6.0,"raw":10364977152,"size":57633064,"kept":6,"correct":6,"ci":[0.0,0.0]},{"score":6.0,"raw":10364977152,"size":41174286,"kept":6,"correct":6,"ci":[0.0,0.0]},{"score":6.0,"raw":10364977152,"size":41202190,"kept":6,"correct":6,"ci":[0.0,0.0]},{"score":6.0,"raw":10364977152,"size":53089294,"kept":6,"correct":6,"ci":[0.0,0.0]}]},{"label":"niah_multivalue","n":6,"packets":6,"bf16":6.0,"rows":[{"score":5.75,"raw":10363944960,"size":57625000,"kept":5,"correct":6,"ci":[0.0,0.0]},{"score":6.0,"raw":10363944960,"size":41170190,"kept":6,"correct":6,"ci":[0.0,12.5]},{"score":5.5,"raw":10363944960,"size":41198862,"kept":4,"correct":6,"ci":[-12.5,0.0]},{"score":5.75,"raw":10363944960,"size":53081614,"kept":5,"correct":6,"ci":[0.0,0.0]}]},{"label":"niah_single_1","n":6,"packets":6,"bf16":6.0,"rows":[{"score":6.0,"raw":10373677056,"size":57357480,"kept":6,"correct":6,"ci":[0.0,0.0]},{"score":6.0,"raw":10373677056,"size":25130574,"kept":6,"correct":6,"ci":[0.0,0.0]},{"score":6.0,"raw":10373677056,"size":11777422,"kept":6,"correct":6,"ci":[0.0,0.0]},{"score":6.0,"raw":10373677056,"size":50721258,"kept":6,"correct":6,"ci":[0.0,0.0]}]},{"label":"niah_single_2","n":6,"packets":6,"bf16":6.0,"rows":[{"score":6.0,"raw":10567581696,"size":58766504,"kept":6,"correct":6,"ci":[0.0,0.0]},{"score":6.0,"raw":10567581696,"size":41998862,"kept":6,"correct":6,"ci":[0.0,0.0]},{"score":6.0,"raw":10567581696,"size":42087694,"kept":6,"correct":6,"ci":[0.0,0.0]},{"score":6.0,"raw":10567581696,"size":54150734,"kept":6,"correct":6,"ci":[0.0,0.0]}]},{"label":"niah_single_3","n":6,"packets":6,"bf16":6.0,"rows":[{"score":6.0,"raw":10590289920,"size":58884712,"kept":6,"correct":6,"ci":[0.0,0.0]},{"score":6.0,"raw":10590289920,"size":42097294,"kept":6,"correct":6,"ci":[0.0,0.0]},{"score":6.0,"raw":10590289920,"size":42147278,"kept":6,"correct":6,"ci":[0.0,0.0]},{"score":6.0,"raw":10590289920,"size":54268878,"kept":6,"correct":6,"ci":[0.0,0.0]}]},{"label":"passage_count","n":10,"packets":10,"bf16":0.0,"rows":[{"score":0.0,"raw":16760881152,"size":93149784,"kept":0,"correct":0,"ci":null},{"score":0.0,"raw":16760881152,"size":64905474,"kept":0,"correct":0,"ci":null},{"score":0.0,"raw":16760881152,"size":33655874,"kept":0,"correct":0,"ci":null},{"score":0.0,"raw":16760881152,"size":82606402,"kept":0,"correct":0,"ci":null}]},{"label":"passage_retrieval_en","n":10,"packets":10,"bf16":10.0,"rows":[{"score":10.0,"raw":18539937792,"size":103075032,"kept":10,"correct":10,"ci":[0.0,0.0]},{"score":9.0,"raw":18539937792,"size":74286338,"kept":9,"correct":10,"ci":[-30.0,0.0]},{"score":9.0,"raw":18539937792,"size":74286210,"kept":9,"correct":10,"ci":[-30.0,0.0]},{"score":10.0,"raw":18539937792,"size":95506434,"kept":10,"correct":10,"ci":[0.0,0.0]}]},{"label":"qa_1","n":16,"packets":16,"bf16":13.0,"rows":[{"score":13.0,"raw":23589568512,"size":130926208,"kept":12,"correct":13,"ci":[0.0,0.0]},{"score":13.0,"raw":23589568512,"size":93666320,"kept":12,"correct":13,"ci":[0.0,0.0]},{"score":13.0,"raw":23589568512,"size":93518352,"kept":12,"correct":13,"ci":[0.0,0.0]},{"score":13.0,"raw":23589568512,"size":120261072,"kept":12,"correct":13,"ci":[0.0,0.0]}]},{"label":"qa_2","n":16,"packets":16,"bf16":11.0,"rows":[{"score":11.0,"raw":22019899392,"size":122103168,"kept":10,"correct":11,"ci":[0.0,0.0]},{"score":11.0,"raw":22019899392,"size":87078800,"kept":10,"correct":11,"ci":[0.0,0.0]},{"score":11.0,"raw":22019899392,"size":86999696,"kept":10,"correct":11,"ci":[0.0,0.0]},{"score":11.0,"raw":22019899392,"size":111655696,"kept":10,"correct":11,"ci":[0.0,0.0]}]},{"label":"qasper","n":10,"packets":10,"bf16":3.9091377384922947,"rows":[{"score":4.793903397735419,"raw":9430990848,"size":52012824,"kept":0,"correct":0,"ci":[0.0,0.0]},{"score":4.6608984334474535,"raw":9430990848,"size":36619074,"kept":0,"correct":0,"ci":[-10.927995629921988,4.545264516919437]},{"score":4.691599395427833,"raw":9430990848,"size":33868418,"kept":0,"correct":0,"ci":[-9.451842424278237,5.018663286484936]},{"score":4.793903397735419,"raw":9430990848,"size":47004226,"kept":0,"correct":0,"ci":[0.0,0.0]}]},{"label":"qmsum","n":10,"packets":10,"bf16":1.9384595154706814,"rows":[{"score":1.8566389670124557,"raw":17334337536,"size":96310616,"kept":0,"correct":0,"ci":[0.0,0.0]},{"score":1.9871813068208821,"raw":17334337536,"size":66385090,"kept":0,"correct":0,"ci":[-6.536090707051556,19.166613536330992]},{"score":1.8102815412626296,"raw":17334337536,"size":40484546,"kept":0,"correct":0,"ci":[-11.694200616870544,8.414598161301932]},{"score":1.8566389670124557,"raw":17334337536,"size":85691714,"kept":0,"correct":0,"ci":[0.0,0.0]}]},{"label":"quality","n":340,"packets":85,"bf16":239.0,"rows":[{"score":232.0,"raw":83754860544,"size":462773100,"kept":215,"correct":239,"ci":[0.0,0.0]},{"score":232.0,"raw":83754860544,"size":328493745,"kept":215,"correct":239,"ci":[-3.982743362831868,3.862660944206013]},{"score":230.0,"raw":83754860544,"size":330664753,"kept":211,"correct":239,"ci":[-5.000523012552301,3.017241379310335]},{"score":232.0,"raw":83754860544,"size":423620017,"kept":215,"correct":239,"ci":[0.0,0.0]}]},{"label":"repobench-p","n":10,"packets":10,"bf16":0.08376963350785341,"rows":[{"score":1.0014367816091954,"raw":15468724224,"size":86025688,"kept":0,"correct":0,"ci":[0.0,0.0]},{"score":1.1230942028452384,"raw":15468724224,"size":59136450,"kept":0,"correct":0,"ci":[-497.3958333333335,787.8529265343859]},{"score":0.4897450589969088,"raw":15468724224,"size":29798018,"kept":0,"correct":0,"ci":[-2465.302706301835,794.2673105190231]},{"score":1.0014367816091954,"raw":15468724224,"size":80443466,"kept":0,"correct":0,"ci":[0.0,0.0]}]},{"label":"samsum","n":10,"packets":10,"bf16":2.5792751721344684,"rows":[{"score":2.18419772634418,"raw":18382159872,"size":102207128,"kept":0,"correct":0,"ci":[0.0,0.0]},{"score":2.1056859074196574,"raw":18382159872,"size":71714434,"kept":0,"correct":0,"ci":[-10.814426216067488,5.982015180537638]},{"score":2.085758793700055,"raw":18382159872,"size":71278658,"kept":0,"correct":0,"ci":[-13.656483377878246,5.760831005312101]},{"score":2.18419772634418,"raw":18382159872,"size":93072450,"kept":0,"correct":0,"ci":[0.0,0.0]}]},{"label":"trec","n":10,"packets":10,"bf16":0.0,"rows":[{"score":5.0,"raw":12854771712,"size":71277848,"kept":0,"correct":0,"ci":null},{"score":3.0,"raw":12854771712,"size":49065922,"kept":0,"correct":0,"ci":null},{"score":0.0,"raw":12854771712,"size":29195138,"kept":0,"correct":0,"ci":null},{"score":5.0,"raw":12854771712,"size":62915970,"kept":0,"correct":0,"ci":null}]},{"label":"triviaqa","n":10,"packets":10,"bf16":8.0,"rows":[{"score":7.8,"raw":14777892864,"size":82019736,"kept":7,"correct":8,"ci":[0.0,0.0]},{"score":7.466666666666667,"raw":14777892864,"size":58892162,"kept":6,"correct":8,"ci":[-33.33333333333333,33.333333333333314]},{"score":7.466666666666667,"raw":14777892864,"size":58891970,"kept":6,"correct":8,"ci":[-33.33333333333333,33.333333333333314]},{"score":7.8,"raw":14777892864,"size":75600834,"kept":7,"correct":8,"ci":[0.0,0.0]}]},{"label":"vt","n":16,"packets":16,"bf16":14.4,"rows":[{"score":13.8,"raw":27594031104,"size":152708160,"kept":8,"correct":10,"ci":[0.0,0.0]},{"score":14.6,"raw":27594031104,"size":72721488,"kept":8,"correct":10,"ci":[-1.3333333333333286,14.285714285714292]},{"score":14.6,"raw":27594031104,"size":34049680,"kept":8,"correct":10,"ci":[-1.3513513513513544,13.432835820895534]},{"score":13.8,"raw":27594031104,"size":136257042,"kept":8,"correct":10,"ci":[0.0,0.0]}]}]},"draws":10000,"cost":[[14.72610488301143,48.949949864065275,0,26.494300365447998],[12.480231202032883,47.383870964928064,0,22.623923301696777],[12.336706719943322,47.103925426024944,0,23.119136333465576],[15.593099451973103,49.93627825099975,0,25.974886417388916]],"full":{"tag":"certfull","split":"lb","primary":"lb","names":["v13_r180","asp_zephyr","asp_sound","asp_keel"],"groups":[{"label":"全部","n":156,"rows":[{"raw":231090536448,"size":1303706349,"scores":{"lb":{"score":51.39244061585881,"bf16":51.59808246040814,"retained":28,"bf16_correct":28},"exact":{"score":24.0,"bf16":25.0,"retained":24,"bf16_correct":25},"contains":{"score":36.0,"bf16":36.0,"retained":36,"bf16_correct":36},"f1":{"score":57.40808747831066,"bf16":58.84082301741608,"retained":25,"bf16_correct":26}}},{"raw":231090536448,"size":544550849,"scores":{"lb":{"score":51.59999167301092,"bf16":51.59808246040814,"retained":28,"bf16_correct":28},"exact":{"score":25.0,"bf16":25.0,"retained":25,"bf16_correct":25},"contains":{"score":35.0,"bf16":36.0,"retained":34,"bf16_correct":36},"f1":{"score":58.46230807680213,"bf16":58.84082301741608,"retained":26,"bf16_correct":26}}},{"raw":231090536448,"size":544550081,"scores":{"lb":{"score":51.59999167301092,"bf16":51.59808246040814,"retained":28,"bf16_correct":28},"exact":{"score":25.0,"bf16":25.0,"retained":25,"bf16_correct":25},"contains":{"score":35.0,"bf16":36.0,"retained":34,"bf16_correct":36},"f1":{"score":58.46230807680213,"bf16":58.84082301741608,"retained":26,"bf16_correct":26}}},{"raw":231090536448,"size":544550081,"scores":{"lb":{"score":51.59999167301092,"bf16":51.59808246040814,"retained":28,"bf16_correct":28},"exact":{"score":25.0,"bf16":25.0,"retained":25,"bf16_correct":25},"contains":{"score":35.0,"bf16":36.0,"retained":34,"bf16_correct":36},"f1":{"score":58.46230807680213,"bf16":58.84082301741608,"retained":26,"bf16_correct":26}}}]},{"label":"BF16 16 步內結束","n":64,"rows":[{"raw":100638130176,"size":568001206,"scores":{"lb":{"score":37.123961083636004,"bf16":37.25527421494914,"retained":28,"bf16_correct":28},"exact":{"score":24.0,"bf16":25.0,"retained":24,"bf16_correct":25},"contains":{"score":29.0,"bf16":29.0,"retained":29,"bf16_correct":29},"f1":{"score":36.123961083636004,"bf16":36.58860754828247,"retained":25,"bf16_correct":26}}},{"raw":100638130176,"size":64160382,"scores":{"lb":{"score":37.25527421494914,"bf16":37.25527421494914,"retained":28,"bf16_correct":28},"exact":{"score":25.0,"bf16":25.0,"retained":25,"bf16_correct":25},"contains":{"score":29.0,"bf16":29.0,"retained":29,"bf16_correct":29},"f1":{"score":36.58860754828247,"bf16":36.58860754828247,"retained":26,"bf16_correct":26}}},{"raw":100638130176,"size":64160382,"scores":{"lb":{"score":37.25527421494914,"bf16":37.25527421494914,"retained":28,"bf16_correct":28},"exact":{"score":25.0,"bf16":25.0,"retained":25,"bf16_correct":25},"contains":{"score":29.0,"bf16":29.0,"retained":29,"bf16_correct":29},"f1":{"score":36.58860754828247,"bf16":36.58860754828247,"retained":26,"bf16_correct":26}}},{"raw":100638130176,"size":64160382,"scores":{"lb":{"score":37.25527421494914,"bf16":37.25527421494914,"retained":28,"bf16_correct":28},"exact":{"score":25.0,"bf16":25.0,"retained":25,"bf16_correct":25},"contains":{"score":29.0,"bf16":29.0,"retained":29,"bf16_correct":29},"f1":{"score":36.58860754828247,"bf16":36.58860754828247,"retained":26,"bf16_correct":26}}}]},{"label":"BF16 超過 16 步或達步數上限","n":92,"rows":[{"raw":130452406272,"size":735705143,"scores":{"lb":{"score":14.268479532222806,"bf16":14.342808245459008,"retained":0,"bf16_correct":0},"exact":{"score":0.0,"bf16":0.0,"retained":0,"bf16_correct":0},"contains":{"score":7.0,"bf16":7.0,"retained":7,"bf16_correct":7},"f1":{"score":21.284126394674658,"bf16":22.252215469133606,"retained":0,"bf16_correct":0}}},{"raw":130452406272,"size":480390467,"scores":{"lb":{"score":14.34471745806178,"bf16":14.342808245459008,"retained":0,"bf16_correct":0},"exact":{"score":0.0,"bf16":0.0,"retained":0,"bf16_correct":0},"contains":{"score":6.0,"bf16":7.0,"retained":5,"bf16_correct":7},"f1":{"score":21.873700528519663,"bf16":22.252215469133606,"retained":0,"bf16_correct":0}}},{"raw":130452406272,"size":480389699,"scores":{"lb":{"score":14.34471745806178,"bf16":14.342808245459008,"retained":0,"bf16_correct":0},"exact":{"score":0.0,"bf16":0.0,"retained":0,"bf16_correct":0},"contains":{"score":6.0,"bf16":7.0,"retained":5,"bf16_correct":7},"f1":{"score":21.873700528519663,"bf16":22.252215469133606,"retained":0,"bf16_correct":0}}},{"raw":130452406272,"size":480389699,"scores":{"lb":{"score":14.34471745806178,"bf16":14.342808245459008,"retained":0,"bf16_correct":0},"exact":{"score":0.0,"bf16":0.0,"retained":0,"bf16_correct":0},"contains":{"score":6.0,"bf16":7.0,"retained":5,"bf16_correct":7},"f1":{"score":21.873700528519663,"bf16":22.252215469133606,"retained":0,"bf16_correct":0}}}]}],"metrics":{"lb":"LongBench 原評分","exact":"精確匹配","contains":"字串包含","f1":"Token F1"},"cost":[[19.706146024051122,30.478795628936496,0,26.22287607192993],[21.814572288945783,31.81512385100359,0,22.85286569595337],[21.819512343034148,31.8020497749676,0,22.85286569595337],[21.826114278985187,31.80414798296988,0,22.85286569595337]]}}</script>
+<script>
+"use strict";
+const el = id => document.getElementById(id);
+const data = JSON.parse(el("summary").textContent);
+const full = data.full;
+const escapeText = text => String(text).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;");
+const fmt = (v, digits=2) => Number.isFinite(v) ? v.toFixed(digits) : "無分母";
+const pct = v => Number.isFinite(v) ? fmt(v) + "%" : "無分母";
+const rate = v => Number.isFinite(v) ? fmt(v) + "×" : "無分母";
+const signed = v => Number.isFinite(v) ? (v>0 ? "+" : "") + fmt(v,3) : "無分母";
+const amount = v => v.toLocaleString("en-US",{maximumFractionDigits:1});
+const share = (v,total) => total ? v * 100 / total : null;
+const gates = [v => v>=95, (v,p) => v>=-0.2 && v>=-0.002*(p-v), v => Number(v.toFixed(2))>387.68];
+const markers = ["≥ 95%","兩種容差","&gt; 387.68×"];
+const displays = [pct,signed,rate];
+function flag(value,i,hero=false,perf=null){
+  const defined = Number.isFinite(value);
+  const pass = defined && gates[i](value,perf);
+  const state = !defined ? "無法判定" : pass ? "達標" : "未達";
+  const fill = !defined ? "none" : pass ? "good" : "watch";
+  const label = hero ? state+" "+markers[i] : displays[i](value);
+  return '<span class="stamp '+fill+'" title="'+state+' '+markers[i]+'">'+label+'</span>';
+}
+function metrics(group,i){
+  const row=group.rows[i];
+  return [share(row.score,group.bf16), share(row.score-group.rows[0].score,group.bf16),
+          row.size ? row.raw / row.size : null];
+}
+function weighted(weights){
+  if(weights.every(w=>w===1)) return data.total;
+  const sum = get => data.parts.reduce((s,p,j)=>s+get(p)*weights[j],0);
+  const rows = data.names.map((_,i)=>{
+    const row={};
+    for(const key of ["score","raw","size","kept","correct"]) row[key]=sum(p=>p.rows[i][key]);
+    return row;
+  });
+  return {bf16:sum(p=>p.bf16),rows};
+}
+function options(id,labels){
+  el(id).innerHTML=labels.map((label,i)=>'<option value="'+i+'">'+escapeText(label)+'</option>').join("");
+}
+function table(id,title,head,rows){
+  const columns=head.map(label=>'<th scope="col">'+label+'</th>').join("");
+  const body=rows.map(({cells,active})=>'<tr'+(active?' class="active"':'')+'>'+
+    cells.map((cell,i)=>'<td data-title="'+head[i]+'">'+cell+'</td>').join("")+'</tr>').join("");
+  el(id).innerHTML='<table aria-label="'+title+'"><thead><tr>'+columns+'</tr></thead><tbody>'+body+'</tbody></table>';
+}
+function comparison(){
+  const weights=data.parts.map((p,i)=>Number(el("w"+i).value)/10);
+  const g=weighted(weights);
+  const i=Number(el("candidate").value);
+  const row=g.rows[i];
+  const original=g===data.total;
+  const active=weights.some(w=>w!==0);
+  const values=metrics(g,i);
+  const labels=["Performance","與 v13 差距","壓縮率"];
+  const units=["%","pp","×"];
+  const tiles=values.map((v,k)=>{
+    const text=Number.isFinite(v) ? (k===1?signed(v):fmt(v))+'<span>'+units[k]+'</span>' : "無分母";
+    return '<div class="tile"><small>'+labels[k]+'</small><strong>'+text+'</strong>'+flag(v,k,true,values[0])+'</div>';
+  });
+  el("result").innerHTML='<div class="tiles">'+tiles.join("")+'</div><div class="totals">'+
+    '<div><small>得分 ／ BF16</small>'+fmt(row.score,4)+' / '+fmt(g.bf16,4)+'</div>'+
+    '<div><small>原始 ／ 序列化位元組</small>'+amount(row.raw)+' / '+amount(row.size)+'</div></div>';
+  el("hint").textContent=active ? "v13_r180 同權重下為 "+pct(metrics(g,0)[0])+"，壓縮率 "+rate(metrics(g,0)[2])+"。" :
+    "請將至少一組的倍率調高，或恢復原權重。";
+  el("mode").textContent=original ? "原始合計" : "自訂倍率試算";
+  const fractions=data.parts.map((p,j)=>share(p.bf16*weights[j],g.bf16));
+  el("mix").innerHTML=fractions.map(v=>'<i style="width:'+(v||0)+'%"></i>').join("");
+  el("legend").innerHTML=fractions.map((v,j)=>'<span>'+["LB","QuALITY","RULER"][j]+' '+pct(v)+'</span>').join("");
+  weights.forEach((w,j)=>{
+    el("val"+j).textContent=fmt(w,1)+"×";
+    el("w"+j).setAttribute("aria-valuetext",fmt(w,1)+" 倍");
+  });
+  table("comparison","延後提問版本比較",["版本","得分","Performance","與 v13 差距 (pp)","壓縮率","滿分保留率","三項門檻"],
+    data.names.map((name,j)=>{
+      const m=metrics(g,j), r=g.rows[j];
+      const passed=m.filter((v,k)=>Number.isFinite(v)&&gates[k](v,m[0])).length;
+      const btn='<button type="button" class="pick" data-row="'+j+'" aria-pressed="'+(i===j)+'">'+escapeText(name)+'</button>';
+      return {active:i===j,cells:[btn,fmt(r.score,3),...m.map((v,k)=>flag(v,k,false,m[0])),pct(share(r.kept,r.correct)),
+        m.every(Number.isFinite)?passed+" / 3":"無法判定"]};
+    }));
+}
+function sensitivity(){
+  const i=Number(el("candidate").value);
+  const label=Object.keys(data.tabs)[Number(el("tab").value)];
+  const notes={
+    "排除題型":"每列從全部題目獨立排除，再重算 BF16 分母。簡易檢索涵蓋英文段落檢索和 RULER 的所有 NIAH 任務。",
+    "資料集":"LongBench 依任務計分，QuALITY 要求單一正確選項字母，RULER 可部分給分。部分分組互相重疊。",
+    "前綴長度":"依壓縮時的前綴 token 數分組。各組題型組成不同，無法單獨歸因於長度。",
+    "各項任務":"BF16 得分為零時，僅能比較原始得分及壓縮率。各任務的樣本量不同。"
+  };
+  el("explain").textContent=notes[label];
+  table("sensitivity","原始權重下的分組敏感度",["範圍","題數 ／ 封包","得分 ／ BF16","Performance","與 v13 差距 (pp)","壓縮率","滿分保留"],
+    data.tabs[label].map(g=>{
+      const r=g.rows[i], m=metrics(g,i);
+      const ci=g.bf16 && r.ci && r.ci.every(Number.isFinite) ? '<small>['+r.ci.map(v=>fmt(v)).join(", ")+']</small>' : "";
+      const score=fmt(r.score,3)+" / "+fmt(g.bf16,3)+"<small>較 v13 "+signed(r.score-g.rows[0].score)+" 分</small>";
+      return {cells:[escapeText(g.label),g.n+" / "+g.packets,score,
+        flag(m[0],0),flag(m[1],1,false,m[0])+ci,flag(m[2],2),r.kept+" / "+r.correct]};
+    }));
+}
+function complete(){
+  const metric=Object.keys(full.metrics)[Number(el("metric").value)];
+  const group=full.groups[Number(el("window").value)];
+  const g={bf16:group.rows[0].scores[metric].bf16,
+           rows:group.rows.map(row=>({...row,...row.scores[metric]}))};
+  table("complete","完整提問獨立結果",["版本","題數","得分 ／ BF16","Performance","與 v13 差距 (pp)","壓縮率","滿分保留率"],
+    full.names.map((name,i)=>{
+      const r=g.rows[i];
+      return {cells:[escapeText(name),group.n,fmt(r.score,3)+" / "+fmt(g.bf16,3),
+        ...metrics(g,i).map((v,k,m)=>flag(v,k,false,m[0])),pct(share(r.retained,r.bf16_correct))]};
+    }));
+}
+function costs(id,label,source){
+  table(id,label,["版本","P95 秒","最長秒數","超過 60 秒題數","峰值 GiB"],
+    source.names.map((name,i)=>{
+      const [p95,max,over,peak]=source.cost[i];
+      return {cells:[escapeText(name),fmt(p95),fmt(max),over,fmt(peak)]};
+    }));
+}
+function selectCandidate(i){
+  el("candidate").value=el("stressName").value=String(i);
+  comparison();
+  sensitivity();
+}
+el("scope").textContent="本地回歸 · "+data.total.n+" 題 · "+data.total.packets+" 份封包";
+el("fullScope").textContent=(full.split==="lb" ? "英文 LongBench" : full.split)+" · "+full.groups[0].n+" 題 · 獨立計分";
+el("sources").textContent="彙總來源　延後提問 "+data.tag+"　／　完整提問 "+full.tag;
+el("interval").textContent=data.draws ? "方括號為與 v13 差值的 95% 區間。按資料集與任務分層，配對重抽文章 "+
+  amount(data.draws)+" 次。區間未校正反覆選型或多重比較，僅適用於原始權重。" : "";
+el("sliders").innerHTML=data.parts.map((p,i)=>
+  '<div><div class="meterline"><label for="w'+i+'">'+escapeText(p.label)+'<small>'+p.n+' 題</small></label>'+
+  '<output id="val'+i+'" for="w'+i+'"></output></div>'+
+  '<input type="range" min="0" max="30" step="1" value="10" id="w'+i+'"></div>').join("");
+options("candidate",data.names);
+options("stressName",data.names);
+options("tab",Object.keys(data.tabs));
+options("metric",Object.values(full.metrics));
+options("window",full.groups.map(g=>g.label+" · "+g.n+" 題"));
+el("metric").value=String(Object.keys(full.metrics).indexOf(full.primary));
+el("sliders").addEventListener("input",comparison);
+el("reset").onclick=()=>{data.parts.forEach((p,j)=>el("w"+j).value="10");comparison()};
+el("candidate").onchange=el("stressName").onchange=e=>selectCandidate(e.target.value);
+el("tab").onchange=sensitivity;
+el("window").onchange=el("metric").onchange=complete;
+el("comparison").onclick=e=>{
+  const btn=e.target.closest("button[data-row]");
+  if(btn){
+    selectCandidate(btn.dataset.row);
+    el("comparison").querySelectorAll("button")[Number(btn.dataset.row)].focus({preventScroll:true});
+  }
+};
+selectCandidate(data.selected);
+complete();
+costs("costDelay","延後提問 H200 實測",data);
+costs("costFull","完整提問 H200 實測",full);
+</script>
+</body>
+</html>

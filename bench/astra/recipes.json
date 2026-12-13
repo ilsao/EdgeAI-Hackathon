@@ -1,0 +1,595 @@
+{
+  "fixed": {
+    "asp_d250": {
+      "parent": "asp_dynamic",
+      "opts": {
+        "spread": 1.1,
+        "tail": 0.55,
+        "field_floor": 0,
+        "field_gain": 0,
+        "knee": 0.6,
+        "edge_q": 15,
+        "overhead": 420000,
+        "residual_budget": 510,
+        "plain": 0,
+        "dynamic_gain": 0.8
+      }
+    },
+    "asp_d300": {
+      "parent": "asp_dynamic",
+      "opts": {
+        "spread": 1.1,
+        "tail": 0.55,
+        "field_floor": 0,
+        "field_gain": 0,
+        "knee": 0.6,
+        "edge_q": 15,
+        "overhead": 420000,
+        "residual_budget": 410,
+        "plain": 0,
+        "dynamic_gain": 1.45
+      }
+    },
+    "asp_d395": {
+      "parent": "asp_dynamic",
+      "opts": {
+        "spread": 1.1,
+        "tail": 0.55,
+        "field_floor": 0,
+        "field_gain": 0,
+        "knee": 0.6,
+        "edge_q": 15,
+        "overhead": 420000,
+        "residual_budget": 290,
+        "plain": 0,
+        "dynamic_gain": 1.65
+      }
+    }
+  },
+  "adaptive": {
+    "asp_still": {
+      "parent": "asp_dynamic",
+      "opts": {
+        "spread": 1.1,
+        "tail": 0.55,
+        "field_floor": 0,
+        "field_gain": 0,
+        "knee": 0.6,
+        "edge_q": 15,
+        "overhead": 420000,
+        "residual_budget": 510,
+        "plain": 0,
+        "dynamic_gain": 0.8
+      },
+      "adaptive": false
+    },
+    "asp_level": {
+      "parent": "asp_dynamic",
+      "opts": {
+        "spread": 1.1,
+        "tail": 0.55,
+        "field_floor": 0,
+        "field_gain": 1,
+        "knee": 0.6,
+        "edge_q": 15,
+        "overhead": 420000,
+        "residual_budget": 525,
+        "plain": 0,
+        "dynamic_gain": 0.25,
+        "prose_change": 0.8,
+        "extra_route": 22,
+        "structure_change": -0.25
+      }
+    },
+    "asp_arbor": {
+      "parent": "asp_dynamic",
+      "opts": {
+        "spread": 1.1,
+        "tail": 0.55,
+        "field_floor": 0,
+        "field_gain": 1,
+        "knee": 0.6,
+        "edge_q": 15,
+        "overhead": 420000,
+        "residual_budget": 238,
+        "plain": 0,
+        "mode": 2,
+        "damp_digits": 30,
+        "rate_rich": 292,
+        "rate_struct": -105,
+        "dense_reserve": 230,
+        "dynamic_gain": 0.6,
+        "prose_change": 0.5,
+        "structure_change": -0.5,
+        "extra_route": 12,
+        "rare_guard": 1.2
+      }
+    },
+    "asp_alloy": {
+      "parent": "asp_tale",
+      "opts": {
+        "spread": 1.1,
+        "tail": 0.55,
+        "field_floor": 0,
+        "field_gain": 1,
+        "knee": 0.6,
+        "edge_q": 15,
+        "overhead": 420000,
+        "residual_budget": 262,
+        "plain": 0,
+        "mode": 3,
+        "damp_digits": 32,
+        "rate_rich": 248,
+        "rate_struct": -115,
+        "dense_reserve": 228,
+        "dynamic_gain": 0.5,
+        "prose_change": 0.6,
+        "structure_change": -0.45,
+        "extra_route": 16,
+        "rare_guard": 1.4
+      }
+    },
+    "asp_text": {
+      "parent": "asp_tale",
+      "opts": {
+        "spread": 1.1,
+        "tail": 0.55,
+        "field_floor": 0,
+        "field_gain": 0,
+        "knee": 0.6,
+        "edge_q": 15,
+        "overhead": 420000,
+        "residual_budget": 510,
+        "plain": 0,
+        "dynamic_gain": 1.3
+      },
+      "adaptive": false
+    },
+    "asp_stock": {
+      "parent": "asp_dynamic",
+      "opts": {
+        "spread": 1.1,
+        "tail": 0.55,
+        "field_floor": 0,
+        "field_gain": 0,
+        "knee": 0.6,
+        "edge_q": 15,
+        "overhead": 420000,
+        "residual_budget": 543,
+        "plain": 0,
+        "dynamic_gain": 0.8
+      },
+      "adaptive": false
+    }
+  },
+  "expand": {
+    "asp_expand": {
+      "parent": "asp_extended",
+      "opts": {
+        "direct_steps": 28,
+        "direct_demand": 0,
+        "extended_rows": 32,
+        "extended_budget": 62,
+        "extended_drop": 0.19,
+        "extended_holdout": 6
+      }
+    }
+  },
+  "wave": {
+    "asp_reef": {
+      "opts": {
+        "spread": 1.1,
+        "tail": 0.55,
+        "field_floor": 0,
+        "field_gain": 0.9,
+        "knee": 0.6,
+        "edge_q": 15,
+        "overhead": 420000,
+        "residual_budget": 232,
+        "plain": 0,
+        "dynamic_gain": 0.3,
+        "direct_steps": 28,
+        "direct_demand": 0,
+        "extended_rows": 32,
+        "extended_budget": 62,
+        "extended_drop": 0.19,
+        "extended_holdout": 6,
+        "prose_change": 0.5,
+        "rate_rich": 278,
+        "rate_struct": -121,
+        "lexical": 1,
+        "lexical_knee": 0.009,
+        "log_low": -2.215,
+        "log_high": -2.1,
+        "min_rate": 123,
+        "extra_route": 16
+      }
+    },
+    "asp_swell": {
+      "opts": {
+        "spread": 1.1,
+        "tail": 0.55,
+        "field_floor": 0,
+        "field_gain": 0,
+        "knee": 0.6,
+        "edge_q": 15,
+        "overhead": 420000,
+        "residual_budget": 217,
+        "plain": 0,
+        "dynamic_gain": 1.6,
+        "direct_steps": 28,
+        "direct_demand": 0,
+        "extended_rows": 32,
+        "extended_budget": 62,
+        "extended_drop": 0.19,
+        "extended_holdout": 6,
+        "prose_change": -0.8,
+        "rate_rich": 293,
+        "rate_struct": -100,
+        "lexical": 0.8,
+        "lexical_knee": 0.009,
+        "log_low": -2.165,
+        "log_high": -2.08,
+        "min_rate": 120,
+        "cut_literal": 0.18
+      }
+    },
+    "asp_harbor": {
+      "opts": {
+        "spread": 1.1,
+        "tail": 0.55,
+        "field_floor": 0,
+        "field_gain": 1,
+        "knee": 0.6,
+        "edge_q": 15,
+        "overhead": 420000,
+        "residual_budget": 499,
+        "plain": 0,
+        "dynamic_gain": 0.1,
+        "direct_steps": 28,
+        "direct_demand": 0,
+        "extended_rows": 32,
+        "extended_budget": 62,
+        "extended_drop": 0.19,
+        "extended_holdout": 6,
+        "prose_change": 0.7,
+        "rate_rich": 11,
+        "rate_struct": -226,
+        "lexical": 1,
+        "lexical_knee": 0.012,
+        "log_low": -2.205,
+        "log_high": -2.07,
+        "min_rate": 220,
+        "extra_route": 27
+      }
+    }
+  },
+  "shore": {
+    "asp_sail": {
+      "parent": "asp_extended",
+      "opts": {
+        "direct_steps": 32,
+        "direct_demand": 0,
+        "finished_growth": 0.06
+      }
+    },
+    "asp_port": {
+      "parent": "asp_extended",
+      "opts": {},
+      "both": false
+    },
+    "asp_ocean": {
+      "parent": "asp_extended",
+      "opts": {
+        "direct_steps": 32,
+        "direct_demand": 0,
+        "finished_growth": 0.1,
+        "direct_floor": 296,
+        "direct_rank": 0.72,
+        "extended_budget": 60,
+        "extended_drop": 0.2,
+        "extended_rows": 32,
+        "extended_holdout": 3,
+        "transfer_steps": 23,
+        "finished_rank": 38
+      }
+    }
+  },
+  "flux": {
+    "asp_estuary": {
+      "parent": "asp_dynamic",
+      "opts": {
+        "spread": 1.1,
+        "tail": 0.55,
+        "field_floor": 0,
+        "field_gain": 0.8,
+        "knee": 0.6,
+        "edge_q": 15,
+        "overhead": 420000,
+        "residual_budget": 306,
+        "plain": 0,
+        "dynamic_gain": 0.08,
+        "direct_steps": 32,
+        "direct_demand": 0,
+        "finished_growth": 0.06,
+        "rate_struct": -182,
+        "min_rate": 122,
+        "lexical": 1,
+        "lexical_knee": 0.01,
+        "log_low": -2.18,
+        "log_high": -2.075,
+        "rate_rich": 204,
+        "rich_guard": 1,
+        "extra_route": 18,
+        "prose_change": 0.72,
+        "dense_knee": 0.43,
+        "latent_ceiling": 510
+      }
+    },
+    "asp_bay": {
+      "parent": "asp_bid2",
+      "opts": {
+        "spread": 1.1,
+        "tail": 0.55,
+        "field_floor": 0,
+        "field_gain": 0,
+        "knee": 0.6,
+        "edge_q": 15,
+        "overhead": 420000,
+        "residual_budget": 379,
+        "plain": 0,
+        "dynamic_gain": 0.7,
+        "direct_steps": 32,
+        "direct_demand": 0,
+        "finished_growth": 0.06,
+        "rate_struct": -180,
+        "min_rate": 122,
+        "lexical": 1,
+        "lexical_knee": 0.01,
+        "log_low": -2.18,
+        "log_high": -2.075,
+        "rate_rich": 126,
+        "bid_strength": 0.36,
+        "rank_strength": 0.3,
+        "prose_change": 0.17,
+        "dense_knee": 0.4,
+        "rich_guard": 0.45,
+        "extra_route": 10
+      }
+    },
+    "asp_gulf": {
+      "parent": "asp_dynamic",
+      "opts": {
+        "spread": 1.1,
+        "tail": 0.55,
+        "field_floor": 0,
+        "field_gain": 0,
+        "knee": 0.6,
+        "edge_q": 15,
+        "overhead": 420000,
+        "residual_budget": 166,
+        "plain": 0,
+        "dynamic_gain": 0.65,
+        "direct_steps": 32,
+        "direct_demand": 0,
+        "finished_growth": 0.06,
+        "rate_struct": -74,
+        "min_rate": 122,
+        "lexical": 1,
+        "lexical_knee": 0.006,
+        "log_low": -2.16,
+        "log_high": -2.085,
+        "rate_rich": 344,
+        "rich_guard": 0.33,
+        "power_broad": 1.38,
+        "pure_override": 0.45,
+        "prose_change": 0.15
+      }
+    },
+    "asp_drift": {
+      "parent": "asp_bid2",
+      "opts": {
+        "spread": 1.1,
+        "tail": 0.55,
+        "field_floor": 0,
+        "field_gain": 0.45,
+        "knee": 0.6,
+        "edge_q": 15,
+        "overhead": 420000,
+        "residual_budget": 212,
+        "plain": 0,
+        "dynamic_gain": 0.38,
+        "direct_steps": 32,
+        "direct_demand": 0,
+        "finished_growth": 0.06,
+        "rate_struct": -79,
+        "min_rate": 122,
+        "lexical": 1,
+        "lexical_knee": 0.012,
+        "log_low": -2.16,
+        "log_high": -2.06,
+        "rate_rich": 156,
+        "bid_strength": 0.32,
+        "rank_strength": 0.52,
+        "prose_change": 0.7,
+        "extra_route": 16,
+        "dense_reserve": 50,
+        "decay_exponent": 0.07
+      }
+    }
+  },
+  "coast": {
+    "asp_coral": {
+      "opts": {
+        "copy_rebate": 237
+      }
+    },
+    "asp_delta": {
+      "opts": {
+        "copy_start": 0.07,
+        "copy_span": 0.5,
+        "copy_rebate": 324,
+        "prior_rebate": 199,
+        "opaque_bonus": 92,
+        "min_lex": 1,
+        "degree_power": 1.33
+      }
+    },
+    "asp_sand": {
+      "opts": {
+        "copy_start": 0.06,
+        "copy_rebate": 367,
+        "prior_rebate": 340,
+        "opaque_bonus": 111,
+        "min_lex": 1,
+        "residual_floor": 115,
+        "degree_power": 0.54
+      }
+    }
+  },
+  "stretch": {
+    "asp_stretch": {
+      "parent": "asp_extended",
+      "opts": {
+        "direct_steps": 32,
+        "direct_demand": 0.0,
+        "extended_rows": 32,
+        "extended_budget": 62.0,
+        "extended_drop": 0.19,
+        "extended_holdout": 6
+      }
+    }
+  },
+  "causal": {
+    "asp_tideway": "asp_sail",
+    "asp_safe": "asp_coral"
+  },
+  "budget": {
+    "asp_horizon_base": {
+      "opts": {
+        "free_rate": 355,
+        "regular_rate": 208,
+        "copy_rate": 124
+      }
+    },
+    "asp_pelagic_base": {
+      "opts": {
+        "free_rate": 510,
+        "regular_rate": 278,
+        "copy_rate": 147,
+        "coverage": 0.42
+      }
+    },
+    "asp_sound_base": {
+      "opts": {
+        "free_rate": 510,
+        "regular_rate": 510,
+        "copy_rate": 178
+      }
+    }
+  },
+  "release": {
+    "asp_voyage": {
+      "parent": "asp_passage",
+      "description": "Shared INT4 prediction with sparse PQ and conditional attention fitting."
+    },
+    "asp_horizon": {
+      "parent": "asp_horizon_base",
+      "description": "Adaptive prefix rate with sparse PQ and conditional attention fitting."
+    },
+    "asp_pelagic": {
+      "parent": "asp_pelagic_base",
+      "description": "Variable-rate residuals with a prior for literal values."
+    },
+    "asp_sound": {
+      "parent": "asp_sound_base",
+      "description": "Reserve semantic detail and economize on recurrent phrases."
+    },
+    "asp_wake": {
+      "parent": "asp_wake_base",
+      "description": "Sparse KV with a self-consistent terminal cache for prompt handoff."
+    },
+    "asp_wake8": {
+      "parent": "asp_wake8_base",
+      "description": "Sparse KV with quantized terminal state for prompt handoff."
+    },
+    "asp_glide": {
+      "parent": "asp_glide_base",
+      "description": "Entropy-adaptive PQ allocation with a gated continuation prior."
+    },
+    "asp_flight": {
+      "parent": "asp_flight_base",
+      "description": "Gated continuation prior with higher coverage of rare words."
+    },
+    "asp_wind": {
+      "parent": "asp_wind_base",
+      "description": "Gated prior with a high residual floor on repeated text."
+    },
+    "asp_zephyr": {
+      "parent": "asp_zephyr_base",
+      "description": "Shared KV with a reading prior and an unmodified budget on repetitive text."
+    }
+  },
+  "wake": {
+    "asp_wake_base": {
+      "parent": "asp_passage"
+    },
+    "asp_wake8_base": {
+      "parent": "asp_passage",
+      "opts": {
+        "replay_bf16": false
+      }
+    }
+  },
+  "stream": {
+    "asp_glide_base": {
+      "parent": "asp_passage",
+      "opts": {
+        "narrative_rate": 505,
+        "bid_strength": 0.66,
+        "free_rate": 374,
+        "regular_rate": 209,
+        "copy_rate": 125,
+        "rare_knee": 0.165,
+        "digit_scale": 0.009
+      }
+    },
+    "asp_flight_base": {
+      "parent": "asp_passage",
+      "opts": {
+        "narrative_rate": 505,
+        "bid_strength": 0.66,
+        "free_rate": 510,
+        "regular_rate": 313,
+        "copy_rate": 135,
+        "rare_knee": 0.17,
+        "digit_scale": 0.009
+      }
+    },
+    "asp_wind_base": {
+      "parent": "asp_passage",
+      "opts": {
+        "narrative_rate": 505,
+        "bid_strength": 0.66,
+        "free_rate": 510,
+        "regular_rate": 510,
+        "copy_rate": 260,
+        "digit_scale": 0.009
+      }
+    },
+    "asp_zephyr_base": {
+      "parent": "asp_passage",
+      "opts": {
+        "narrative_rate": 505,
+        "bid_strength": 0.66,
+        "free_rate": 510,
+        "regular_rate": 510,
+        "copy_rate": 510,
+        "digit_scale": 0.009
+      }
+    }
+  },
+  "keel": {
+    "asp_keel": "asp_voyage"
+  }
+}

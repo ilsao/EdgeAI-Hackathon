@@ -1,0 +1,17 @@
+{
+  "tag": "keelguard",
+  "kind": "stats",
+  "parts": 8,
+  "ranks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "priority": 40,
+  "op": "keel_margin"
+}

@@ -1,0 +1,86 @@
+{
+  "v13_r180": {
+    "files": {
+      "compress.py": {
+        "bytes": 49110,
+        "sha256": "fd57ddd76e689ad2fda6238c79c529c29a5c906d03afff80f0bce02ea03415a6"
+      },
+      "assets.pt": {
+        "bytes": 97150993,
+        "sha256": "ae070b99e1df22648ecc7b55dc50eff9c12fe6e9071aec583c7d885007496a19"
+      }
+    },
+    "imports": [
+      "contextlib",
+      "io",
+      "numpy",
+      "pathlib",
+      "torch",
+      "transformers",
+      "zlib"
+    ]
+  },
+  "asp_zephyr": {
+    "files": {
+      "compress.py": {
+        "bytes": 161520,
+        "sha256": "91f0473530774b16e3f6fc4fcf4cef7aa12afdc62e8da0f058dbc4ab9ee06323"
+      },
+      "assets.pt": {
+        "bytes": 101666553,
+        "sha256": "da5ea84cdc3feb4881dbfbc00c24bde8e34e56eeab0a7ab680a92ea37e550263"
+      }
+    },
+    "imports": [
+      "contextlib",
+      "io",
+      "numpy",
+      "pathlib",
+      "torch",
+      "transformers",
+      "zlib"
+    ]
+  },
+  "asp_sound": {
+    "files": {
+      "compress.py": {
+        "bytes": 158028,
+        "sha256": "f514c2c4a0e613d9aca4c8e4796398ce74103c60590cb2ab5a7745fc924f41af"
+      },
+      "assets.pt": {
+        "bytes": 101650834,
+        "sha256": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+      }
+    },
+    "imports": [
+      "contextlib",
+      "io",
+      "numpy",
+      "pathlib",
+      "torch",
+      "transformers",
+      "zlib"
+    ]
+  },
+  "asp_keel": {
+    "files": {
+      "compress.py": {
+        "bytes": 238792,
+        "sha256": "edb7492198b8744f37231d738601bad2c61a098602bc7015d93226d99e745fde"
+      },
+      "assets.pt": {
+        "bytes": 101650834,
+        "sha256": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+      }
+    },
+    "imports": [
+      "contextlib",
+      "io",
+      "numpy",
+      "pathlib",
+      "torch",
+      "transformers",
+      "zlib"
+    ]
+  }
+}

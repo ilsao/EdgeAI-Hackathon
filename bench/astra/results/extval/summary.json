@@ -1,0 +1,5406 @@
+{
+  "split": "external",
+  "mode": "delayed",
+  "files": {
+    "v13_r180": {
+      "compress.py": "fd57ddd76e689ad2fda6238c79c529c29a5c906d03afff80f0bce02ea03415a6",
+      "assets.pt": "ae070b99e1df22648ecc7b55dc50eff9c12fe6e9071aec583c7d885007496a19"
+    },
+    "asp_zephyr": {
+      "compress.py": "91f0473530774b16e3f6fc4fcf4cef7aa12afdc62e8da0f058dbc4ab9ee06323",
+      "assets.pt": "da5ea84cdc3feb4881dbfbc00c24bde8e34e56eeab0a7ab680a92ea37e550263"
+    },
+    "asp_sound": {
+      "compress.py": "f514c2c4a0e613d9aca4c8e4796398ce74103c60590cb2ab5a7745fc924f41af",
+      "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+    },
+    "asp_keel": {
+      "compress.py": "edb7492198b8744f37231d738601bad2c61a098602bc7015d93226d99e745fde",
+      "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+    }
+  },
+  "plan": "058ac02ae9ac1fbc6431936c2fd8517b36df6dd00fcc512683efac644e41d553",
+  "source": "78e5e0a290e96f24d3d1661054dd031bdad43bfa5fb3f644aa8cccf5b722c805",
+  "helpers": {
+    "common.py": "0adc388a70a4d710d3ebfc5a7a34a4dbdaf5e83326303b2498ea8d0f433ba0b0",
+    "distill/continuation.py": "0037474dec78af7d2b0b5f9fe7be0735a25ef7c3fd07479102cd401321d032ab",
+    "ruler/evaluate_ruler.py": "303efbda63d622deebce415a08a5020f61b3d557e61129590ac2072a3823acaf",
+    "astra/regress.py": "efa32ca25ee0135a36233ae9da59fa8c7be3bd103ed813ed687fdee03b12c04f",
+    "astra/pooled.py": "086a1e0b2ce96882e5ceade9a2795c0af5a0d9ecd763f4a7205867cd012dc3aa"
+  },
+  "tag": "extval",
+  "shards": [
+    {
+      "part": 0,
+      "job": "1030022",
+      "host": "25a-hgpn075",
+      "sha256": "731019bebf6bd2747c83b78b48d4633b9b14f7c771379f0e6a0b0e088091e8ab"
+    },
+    {
+      "part": 1,
+      "job": "1030023",
+      "host": "25a-hgpn013",
+      "sha256": "c4b7ab907d74df9d20f07c8870ed287f29a75493597f9dca7fd0f77dba25364d"
+    },
+    {
+      "part": 2,
+      "job": "1030041",
+      "host": "25a-hgpn161",
+      "sha256": "1049f3b59fdfeba00614bade8e601419b12b368e73d8b678d2bc70a78d39b8c5"
+    },
+    {
+      "part": 3,
+      "job": "1030025",
+      "host": "25a-hgpn161",
+      "sha256": "cd7d579c87edea5007550726ceaed36dc593cfec1be221fe5e355b539692dc46"
+    },
+    {
+      "part": 4,
+      "job": "1030026",
+      "host": "25a-hgpn161",
+      "sha256": "2ff99971bf48ba88ac523fb77a72e1f1e51c0065577618306f8263e14d325824"
+    },
+    {
+      "part": 5,
+      "job": "1030027",
+      "host": "25a-hgpn016",
+      "sha256": "7ca62a4867a2f93028914f9ddd2711bc13e785cf3576035eb1c9def8eff10227"
+    },
+    {
+      "part": 6,
+      "job": "1030028",
+      "host": "25a-hgpn016",
+      "sha256": "69de6832976650d090e237a8d5ba84fc04efad1050a403e0f0fc0768a285e00b"
+    },
+    {
+      "part": 7,
+      "job": "1030029",
+      "host": "25a-hgpn029",
+      "sha256": "6e4937b161018f9c52dd9377cce92e0bb70e2b14084b64a4e93131139525f996"
+    },
+    {
+      "part": 8,
+      "job": "1030030",
+      "host": "25a-hgpn029",
+      "sha256": "b8f29ebdce655600f299565606783d16ed0db6d16afc06b678e896072befdf31"
+    },
+    {
+      "part": 9,
+      "job": "1030031",
+      "host": "25a-hgpn056",
+      "sha256": "08237d7bc38e6b205bcb8c77e0b92abfa541d23914221737fbf3f654c4d2f79d"
+    },
+    {
+      "part": 10,
+      "job": "1030032",
+      "host": "25a-hgpn056",
+      "sha256": "a3206f1879a101a16f40f3d0ef717abfbebfb4314379462d0d2e39be49b9270c"
+    },
+    {
+      "part": 11,
+      "job": "1030033",
+      "host": "25a-hgpn018",
+      "sha256": "cb891d5863eef3a3c304edf4093fcc61dfb720f3cb4c49e24d42f4ca99c0c83c"
+    },
+    {
+      "part": 12,
+      "job": "1030034",
+      "host": "25a-hgpn018",
+      "sha256": "3c7c331eb733b497371801630e4ed956f55144773175a6deda5be3b447868546"
+    },
+    {
+      "part": 13,
+      "job": "1030035",
+      "host": "25a-hgpn018",
+      "sha256": "ba35698ffa3fc43fd6dfe07a9716df6e6367b9480836eaf6d7b205a18c42c7f9"
+    },
+    {
+      "part": 14,
+      "job": "1030040",
+      "host": "25a-hgpn080",
+      "sha256": "27e3b810f2625eed8db056a0e736cd7fea2184e666eded002f8b959bb3e1f334"
+    },
+    {
+      "part": 15,
+      "job": "1030021",
+      "host": "25a-hgpn080",
+      "sha256": "95ed8b892f91b2083b0179a0b8bb143f956963d1b96c51deebd9f59e5f96ebb4"
+    }
+  ],
+  "run_sha256": "34edbf8df9315bac51bacd0e3826ff5d613e201868fb12a2cb4bc89a808b5508",
+  "selection": {
+    "quality_new": {
+      "questions": 240,
+      "packets": 15,
+      "articles": 30
+    },
+    "quality_seen": {
+      "questions": 340,
+      "packets": 85,
+      "articles": 85
+    },
+    "ruler": {
+      "questions": 182,
+      "packets": 182,
+      "articles": 182
+    }
+  },
+  "exclusions": {
+    "longbench": {
+      "2wikimqa.jsonl": "dda279cf93a99e1e5bfa3291fb199fd55978d10a1feb31822953cf77a1742e37",
+      "2wikimqa_e.jsonl": "525b5b182089a4012cc7429c33f4208358778615173c4a09349429fc80c89641",
+      "dureader.jsonl": "09d1054f8b2610ffd3f5f0b7710e8c77a58c3afeb90c3da60ffda5ad7e94eedf",
+      "gov_report.jsonl": "d28112beb3a9b41d80aa390837fa1a31c9e3da84a5262009c97585cc49f597c4",
+      "gov_report_e.jsonl": "0a3902fcf3d49f228549f02a2ef1ae84dbe8578b8be3d4611d54459487bdef84",
+      "hotpotqa.jsonl": "a0005ab2a1bc2ac3a70352dccbf96cccc4e0aac6bb677f6a55180fa51b92ef6f",
+      "hotpotqa_e.jsonl": "26a90a291cca5b2515bf466c6c3d1f57d8a4e67b0cf5aa39e1834913a15e6309",
+      "lcc.jsonl": "a35809a88d899f61c116690b12f9e96d443238852cedc1a9fe48d85bff6f7aa1",
+      "lcc_e.jsonl": "d6f21d2a1d6d52a350f134bfafc71e7d13ec6eacbe317556cfa6395808e9a8cc",
+      "lsht.jsonl": "b57834ed102ce3a6dbc501f4005016b1fe883371ba48b381c1d1f698291a4bdd",
+      "multi_news.jsonl": "f8817c00af317c2d7f81128f334bcfe5780c6c2a515d5c96811aa0ddf8b5ee6b",
+      "multi_news_e.jsonl": "029d5e2d44d381ba817ad3dcd753d8da7773ad87bbd0f6beb512afedf48a70f5",
+      "multifieldqa_en.jsonl": "0aac182fd317dcf6d74f8e1e0f3e61029407435346c2e0b3ff9fb45ae49c5c3f",
+      "multifieldqa_en_e.jsonl": "678a51335e3c90e0dd43bf1131045e4f2859cc693e7eded89cc6a1ee8d18faff",
+      "multifieldqa_zh.jsonl": "e5b4fd1a437c53c1c9e4e31eda7a259110b06d14be79c3ec455008c11fb9fab5",
+      "musique.jsonl": "4ac69b91281c4ec6b21316cb7282e83fb6b4dda04fc68480bb8d8ed1e19ff7bd",
+      "narrativeqa.jsonl": "0fb8d08ba5cdad4b74244224b0dc2e8b41ee6b850d954a13eb2d282621ce2f71",
+      "passage_count.jsonl": "0455a8f1e8e99d63a86bdc6bdb8b943b22509e3102bbef65ce6794045e03bbcd",
+      "passage_count_e.jsonl": "160525cc4b6bb4e8c584eb012097c5b96574290d0cae52eeafdc8d16d29bb9ee",
+      "passage_retrieval_en.jsonl": "0f34d2955bfc9bd21ccaa3f4c5aa4e41263aaf83d3fb6002ff7118c134f1eabd",
+      "passage_retrieval_en_e.jsonl": "46af1c77465170fb8ffffe3d488bb9c52cc3684118ab0d8a1ed490b39ce97512",
+      "passage_retrieval_zh.jsonl": "d71c1f71f9fee4c2108f822e9c58ac3cef94db47902c40ddfe168ecb5aab3cc0",
+      "qasper.jsonl": "29aa07d2a63f36f4fb8e8cd200a3428ee3126d750bde6af1c8f9bc41c2366854",
+      "qasper_e.jsonl": "97d95c01221a17a2ce51f9180d65a671bf2998504a2ff0cccffe97e9b08444d8",
+      "qmsum.jsonl": "e992f5157679b0c1ca281d0da19d1a8b3496117630ae639c9683ed3dab029113",
+      "repobench-p.jsonl": "919a4439e2a84ebb25bacc39ac3b3269a7641af6e02ae205ed78d8c53dfe3568",
+      "repobench-p_e.jsonl": "83c6bde23707f190b4ba04cf5fefc9c3779b26be5aed333bc5ac98d5952b233b",
+      "samsum.jsonl": "d435a4c7a05d2006872da8dd0c44c0a48648baa1ce4f62a4084d07aa7883f0cc",
+      "samsum_e.jsonl": "2ea79e3cfba856aa0dfe588972acbef915f12aef90d949807a2deac4ea65b9fa",
+      "trec.jsonl": "20a88e14f7442f58a39082cdd7396f1093ea8162da0a4ea7ead7d6757514c8f4",
+      "trec_e.jsonl": "bb1a5afbcd7f6e89411b16663d08f083e14019075e4ac40a6160944d1aecd66e",
+      "triviaqa.jsonl": "ed2529de2e10b12c00f49981870c23c7c51667069cdd8d0740e1423ff337d7fa",
+      "triviaqa_e.jsonl": "3c4cc5ca18f2578d1f6458d1219387c741c6fafad7e8518addea898c08ff0d73",
+      "vcsum.jsonl": "d7412361c418794607c801067c7542254ed5220e1f3ec174dfddc6710ded0e50"
+    },
+    "race": "ea4766ae684939d67e115c0abe7cbe803c198eef77ecfa8557b0d0f32cdbe58d",
+    "quality_train": "18609d4ef874d3ae041cf7ef6a69b64819e45c01ccc8993d5896500c46c81a5f",
+    "train_articles": 150,
+    "proxy": {
+      "dev": "91d7a06507cbaa50e3376e19d6e6b617f81fb57f04ffd6785e36239f87997ae9",
+      "replication": "c8ab8711746474a9ce2ae0c62b784d7fd679b982c3002733c8bcaf61129630f8"
+    },
+    "blocked_docs": 81841,
+    "blocked_questions": 57386,
+    "old_ruler_rows": 260,
+    "old_quality_rows": 340,
+    "skipped_quality": {},
+    "validation_articles": 115
+  },
+  "plan_builder": "78e5e0a290e96f24d3d1661054dd031bdad43bfa5fb3f644aa8cccf5b722c805",
+  "sampling_seed": 202612131933,
+  "draws": 10000,
+  "seed": 180395,
+  "pooled_sha256": "086a1e0b2ce96882e5ceade9a2795c0af5a0d9ecd763f4a7205867cd012dc3aa",
+  "quality_new": {
+    "questions": 240,
+    "packets": 15,
+    "bf16": 191.0,
+    "valid_draws": 10000,
+    "candidates": {
+      "v13_r180": {
+        "score": 178.0,
+        "performance": 93.19371727748691,
+        "delta": 0.0,
+        "delta_pp": 0.0,
+        "pass95": false,
+        "match_v13": true,
+        "within_0_2pp": true,
+        "within_0_2percent": true,
+        "above_387_68": false,
+        "performance_ci95": [
+          87.62886597938144,
+          99.47089947089947
+        ],
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "ratio_ci95": [
+          181.3082759574203,
+          181.49527884821606
+        ],
+        "wins": 9,
+        "losses": 22,
+        "gains_v13": 0,
+        "losses_v13": 0,
+        "gained_score_v13": 0.0,
+        "lost_score_v13": 0.0,
+        "correct": 191,
+        "retained": 169,
+        "retention": 88.48167539267016,
+        "perfect": 178,
+        "invalid": 2,
+        "agreement": 0.8541666666666666,
+        "raw": 13181976576,
+        "size": 72667716,
+        "ratio": 181.40072788306708,
+        "min_ratio": 181.03913051236555,
+        "peak_gib": 20.25013256072998,
+        "time_mean": 3.58714057888501,
+        "time_p95": 4.315361668996047,
+        "time_max": 4.403871558955871,
+        "over60": 0,
+        "slowest": {
+          "id": "qx-1297",
+          "task": "quality",
+          "cut": 6315,
+          "pre": 0.36098614701768383,
+          "compress": 3.315433403942734,
+          "dump": 0.0020613380474969745,
+          "load": 0.002558741020038724,
+          "restore": 0.5632379849557765,
+          "decode": 0.15959394397214055
+        },
+        "phase_mean": {
+          "pre": 0.2970543895343629,
+          "compress": 2.850015018185756,
+          "dump": 0.0020084837451577187,
+          "load": 0.0028231145387204986,
+          "restore": 0.3645871141964259,
+          "decode": 0.07065245868458685
+        }
+      },
+      "asp_zephyr": {
+        "score": 179.0,
+        "performance": 93.717277486911,
+        "delta": 1.0,
+        "delta_pp": 0.5235602094240838,
+        "pass95": false,
+        "match_v13": true,
+        "within_0_2pp": true,
+        "within_0_2percent": true,
+        "above_387_68": false,
+        "performance_ci95": [
+          88.29787234042553,
+          100.0
+        ],
+        "delta_ci95": [
+          -2.577319587628864,
+          3.7037037037037095
+        ],
+        "ratio_ci95": [
+          254.4231735461909,
+          255.365063247542
+        ],
+        "wins": 11,
+        "losses": 23,
+        "gains_v13": 8,
+        "losses_v13": 7,
+        "gained_score_v13": 8.0,
+        "lost_score_v13": 7.0,
+        "correct": 191,
+        "retained": 168,
+        "retention": 87.95811518324608,
+        "perfect": 179,
+        "invalid": 0,
+        "agreement": 0.8333333333333334,
+        "raw": 13181976576,
+        "size": 51715555,
+        "ratio": 254.8938433707228,
+        "min_ratio": 253.20191780318638,
+        "peak_gib": 18.80725908279419,
+        "time_mean": 2.5365873827026615,
+        "time_p95": 3.2867353450274095,
+        "time_max": 3.339536087063607,
+        "over60": 0,
+        "slowest": {
+          "id": "qx-1251",
+          "task": "quality",
+          "cut": 5875,
+          "pre": 0.3268287500250153,
+          "compress": 2.033898156019859,
+          "dump": 0.002333763986825943,
+          "load": 0.002316321013495326,
+          "restore": 0.8548662299872376,
+          "decode": 0.11929286603117362
+        },
+        "phase_mean": {
+          "pre": 0.2970543895343629,
+          "compress": 1.6373933615939071,
+          "dump": 0.0020092395367100834,
+          "load": 0.0025544249297430118,
+          "restore": 0.5278761820091555,
+          "decode": 0.06969978509878275
+        }
+      },
+      "asp_sound": {
+        "score": 179.0,
+        "performance": 93.717277486911,
+        "delta": 1.0,
+        "delta_pp": 0.5235602094240838,
+        "pass95": false,
+        "match_v13": true,
+        "within_0_2pp": true,
+        "within_0_2percent": true,
+        "above_387_68": false,
+        "performance_ci95": [
+          89.24731182795699,
+          99.46524064171123
+        ],
+        "delta_ci95": [
+          -3.1413612565444993,
+          4.2328042328042415
+        ],
+        "ratio_ci95": [
+          253.6310943008718,
+          254.29682984202384
+        ],
+        "wins": 11,
+        "losses": 23,
+        "gains_v13": 8,
+        "losses_v13": 7,
+        "gained_score_v13": 8.0,
+        "lost_score_v13": 7.0,
+        "correct": 191,
+        "retained": 168,
+        "retention": 87.95811518324608,
+        "perfect": 179,
+        "invalid": 2,
+        "agreement": 0.8375,
+        "raw": 13181976576,
+        "size": 51904419,
+        "ratio": 253.96636413558545,
+        "min_ratio": 252.68708579932618,
+        "peak_gib": 18.75194501876831,
+        "time_mean": 2.246696313902794,
+        "time_p95": 2.9587192749604583,
+        "time_max": 3.0538987000472844,
+        "over60": 0,
+        "slowest": {
+          "id": "qx-913",
+          "task": "quality",
+          "cut": 6213,
+          "pre": 0.34830750402761623,
+          "compress": 1.7177730109542608,
+          "dump": 0.002104367013089359,
+          "load": 0.0024344840203411877,
+          "restore": 0.805079261015635,
+          "decode": 0.17820007301634178
+        },
+        "phase_mean": {
+          "pre": 0.2970543895343629,
+          "compress": 1.3638116347254254,
+          "dump": 0.001999988337047398,
+          "load": 0.002576736349146813,
+          "restore": 0.5107594809223277,
+          "decode": 0.07049408403448372
+        }
+      },
+      "asp_keel": {
+        "score": 178.0,
+        "performance": 93.19371727748691,
+        "delta": 0.0,
+        "delta_pp": 0.0,
+        "pass95": false,
+        "match_v13": true,
+        "within_0_2pp": true,
+        "within_0_2percent": true,
+        "above_387_68": false,
+        "performance_ci95": [
+          87.62886597938144,
+          99.47089947089947
+        ],
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "ratio_ci95": [
+          198.90993973615062,
+          199.43079339607775
+        ],
+        "wins": 9,
+        "losses": 22,
+        "gains_v13": 0,
+        "losses_v13": 0,
+        "gained_score_v13": 0.0,
+        "lost_score_v13": 0.0,
+        "correct": 191,
+        "retained": 169,
+        "retention": 88.48167539267016,
+        "perfect": 178,
+        "invalid": 2,
+        "agreement": 0.8541666666666666,
+        "raw": 13181976576,
+        "size": 66188259,
+        "ratio": 199.15883534570685,
+        "min_ratio": 198.17311504237713,
+        "peak_gib": 20.25013256072998,
+        "time_mean": 4.540573483897363,
+        "time_p95": 5.308299991011154,
+        "time_max": 5.359055066015571,
+        "over60": 0,
+        "slowest": {
+          "id": "qx-1230",
+          "task": "quality",
+          "cut": 6175,
+          "pre": 0.3478143259999342,
+          "compress": 3.742378021008335,
+          "dump": 0.0024778270162642,
+          "load": 0.0027017260435968637,
+          "restore": 1.1417560439440422,
+          "decode": 0.12192712200339884
+        },
+        "phase_mean": {
+          "pre": 0.2970543895343629,
+          "compress": 3.320159800335144,
+          "dump": 0.002259910599483798,
+          "load": 0.002847171605875095,
+          "restore": 0.8475263619950663,
+          "decode": 0.07072584982743138
+        }
+      }
+    }
+  },
+  "quality_seen": {
+    "questions": 340,
+    "packets": 85,
+    "bf16": 228.0,
+    "valid_draws": 10000,
+    "candidates": {
+      "v13_r180": {
+        "score": 234.0,
+        "performance": 102.63157894736842,
+        "delta": 0.0,
+        "delta_pp": 0.0,
+        "pass95": true,
+        "match_v13": true,
+        "within_0_2pp": true,
+        "within_0_2percent": true,
+        "above_387_68": false,
+        "performance_ci95": [
+          97.72675145954963,
+          108.07174887892377
+        ],
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "ratio_ci95": [
+          180.89264265608094,
+          181.08957289476035
+        ],
+        "wins": 21,
+        "losses": 15,
+        "gains_v13": 0,
+        "losses_v13": 0,
+        "gained_score_v13": 0.0,
+        "lost_score_v13": 0.0,
+        "correct": 228,
+        "retained": 213,
+        "retention": 93.42105263157895,
+        "perfect": 234,
+        "invalid": 13,
+        "agreement": 0.85,
+        "raw": 83754860544,
+        "size": 462773100,
+        "ratio": 180.98472133319763,
+        "min_ratio": 180.36169052171098,
+        "peak_gib": 21.644163131713867,
+        "time_mean": 3.7184648227800876,
+        "time_p95": 4.224580204987433,
+        "time_max": 4.878135841980111,
+        "over60": 0,
+        "slowest": {
+          "id": "qx-815",
+          "task": "quality",
+          "cut": 7452,
+          "pre": 0.40293601201847196,
+          "compress": 3.5775508859660476,
+          "dump": 0.0023216960253193974,
+          "load": 0.0023982489947229624,
+          "restore": 0.5765575469704345,
+          "decode": 0.3163714520051144
+        },
+        "phase_mean": {
+          "pre": 0.25482194542830044,
+          "compress": 3.0194606506731363,
+          "dump": 0.002210591788239339,
+          "load": 0.0027113600455991485,
+          "restore": 0.3592295044368845,
+          "decode": 0.08003077040792798
+        }
+      },
+      "asp_zephyr": {
+        "score": 229.0,
+        "performance": 100.43859649122807,
+        "delta": -5.0,
+        "delta_pp": -2.192982456140351,
+        "pass95": true,
+        "match_v13": false,
+        "within_0_2pp": false,
+        "within_0_2percent": false,
+        "above_387_68": false,
+        "performance_ci95": [
+          94.66666666666667,
+          106.25
+        ],
+        "delta_ci95": [
+          -6.493668831168825,
+          1.769911504424769
+        ],
+        "ratio_ci95": [
+          254.67748350260632,
+          255.28778414053147
+        ],
+        "wins": 19,
+        "losses": 18,
+        "gains_v13": 8,
+        "losses_v13": 13,
+        "gained_score_v13": 8.0,
+        "lost_score_v13": 13.0,
+        "correct": 228,
+        "retained": 210,
+        "retention": 92.10526315789474,
+        "perfect": 229,
+        "invalid": 12,
+        "agreement": 0.8529411764705882,
+        "raw": 83754860544,
+        "size": 328493745,
+        "ratio": 254.96637856529048,
+        "min_ratio": 252.8787284368897,
+        "peak_gib": 19.70430564880371,
+        "time_mean": 2.673168691599858,
+        "time_p95": 3.2892192090512253,
+        "time_max": 3.8161845699651167,
+        "over60": 0,
+        "slowest": {
+          "id": "qx-780",
+          "task": "quality",
+          "cut": 7119,
+          "pre": 0.39811195398215204,
+          "compress": 2.399011628993321,
+          "dump": 0.002206498000305146,
+          "load": 0.002735787013079971,
+          "restore": 0.887442999985069,
+          "decode": 0.12667570199118927
+        },
+        "phase_mean": {
+          "pre": 0.25482194542830044,
+          "compress": 1.8438606231671977,
+          "dump": 0.002186404139844372,
+          "load": 0.0025453258004477794,
+          "restore": 0.4909034287283087,
+          "decode": 0.07885096433575896
+        }
+      },
+      "asp_sound": {
+        "score": 226.0,
+        "performance": 99.12280701754386,
+        "delta": -8.0,
+        "delta_pp": -3.508771929824561,
+        "pass95": true,
+        "match_v13": false,
+        "within_0_2pp": false,
+        "within_0_2percent": false,
+        "above_387_68": false,
+        "performance_ci95": [
+          93.7777316735823,
+          104.27396280400572
+        ],
+        "delta_ci95": [
+          -7.547379454926626,
+          0.42735042735043294
+        ],
+        "ratio_ci95": [
+          252.61207039248222,
+          254.44720434847088
+        ],
+        "wins": 19,
+        "losses": 21,
+        "gains_v13": 7,
+        "losses_v13": 15,
+        "gained_score_v13": 7.0,
+        "lost_score_v13": 15.0,
+        "correct": 228,
+        "retained": 207,
+        "retention": 90.78947368421052,
+        "perfect": 226,
+        "invalid": 9,
+        "agreement": 0.8411764705882353,
+        "raw": 83754860544,
+        "size": 330664753,
+        "ratio": 253.29237478177785,
+        "min_ratio": 250.7973935968186,
+        "peak_gib": 19.639554500579834,
+        "time_mean": 2.2917176372138783,
+        "time_p95": 2.7499597200076096,
+        "time_max": 2.8070017090067267,
+        "over60": 0,
+        "slowest": {
+          "id": "qx-1601",
+          "task": "quality",
+          "cut": 8416,
+          "pre": 0.31815647799521685,
+          "compress": 1.9004654310410842,
+          "dump": 0.002893113996833563,
+          "load": 0.002831611956935376,
+          "restore": 0.500416191003751,
+          "decode": 0.08223888301290572
+        },
+        "phase_mean": {
+          "pre": 0.25482194542830044,
+          "compress": 1.4715618496486809,
+          "dump": 0.002179604031912544,
+          "load": 0.0026146956555107063,
+          "restore": 0.4818993005189387,
+          "decode": 0.07864024193053518
+        }
+      },
+      "asp_keel": {
+        "score": 234.0,
+        "performance": 102.63157894736842,
+        "delta": 0.0,
+        "delta_pp": 0.0,
+        "pass95": true,
+        "match_v13": true,
+        "within_0_2pp": true,
+        "within_0_2percent": true,
+        "above_387_68": false,
+        "performance_ci95": [
+          97.72675145954963,
+          108.07174887892377
+        ],
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "ratio_ci95": [
+          197.40480799105947,
+          198.06196103922372
+        ],
+        "wins": 21,
+        "losses": 15,
+        "gains_v13": 0,
+        "losses_v13": 0,
+        "gained_score_v13": 0.0,
+        "lost_score_v13": 0.0,
+        "correct": 228,
+        "retained": 213,
+        "retention": 93.42105263157895,
+        "perfect": 234,
+        "invalid": 13,
+        "agreement": 0.85,
+        "raw": 83754860544,
+        "size": 423620017,
+        "ratio": 197.71223545368963,
+        "min_ratio": 195.70368207920143,
+        "peak_gib": 21.644219875335693,
+        "time_mean": 4.642251841391451,
+        "time_p95": 5.218075095093809,
+        "time_max": 5.795310532907024,
+        "over60": 0,
+        "slowest": {
+          "id": "qx-1095",
+          "task": "quality",
+          "cut": 7241,
+          "pre": 0.40106981695862487,
+          "compress": 4.192111963988282,
+          "dump": 0.0024283420061692595,
+          "load": 0.002999062999151647,
+          "restore": 1.0841423779493198,
+          "decode": 0.11255896900547668
+        },
+        "phase_mean": {
+          "pre": 0.25482194542830044,
+          "compress": 3.4926370923510097,
+          "dump": 0.0024930462932816764,
+          "load": 0.002758686007548343,
+          "restore": 0.8093047452611192,
+          "decode": 0.08023632605019135
+        }
+      }
+    }
+  },
+  "ruler": {
+    "questions": 182,
+    "packets": 182,
+    "bf16": 173.33333333333334,
+    "valid_draws": 10000,
+    "candidates": {
+      "v13_r180": {
+        "score": 168.78333333333333,
+        "performance": 97.37499999999999,
+        "delta": 0.0,
+        "delta_pp": 0.0,
+        "pass95": true,
+        "match_v13": true,
+        "within_0_2pp": true,
+        "within_0_2percent": true,
+        "above_387_68": false,
+        "performance_ci95": [
+          95.10762683846013,
+          99.55024076149043
+        ],
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "ratio_ci95": [
+          180.25165994418631,
+          180.431952734818
+        ],
+        "wins": 4,
+        "losses": 16,
+        "gains_v13": 0,
+        "losses_v13": 0,
+        "gained_score_v13": 0.0,
+        "lost_score_v13": 0.0,
+        "correct": 156,
+        "retained": 148,
+        "retention": 94.87179487179488,
+        "perfect": 152,
+        "invalid": 0,
+        "agreement": 0.5164835164835165,
+        "raw": 286149427200,
+        "size": 1586735336,
+        "ratio": 180.33847277981084,
+        "min_ratio": 179.4108129867173,
+        "peak_gib": 26.21599817276001,
+        "time_mean": 6.660865095588903,
+        "time_p95": 11.881903600005899,
+        "time_max": 13.66107466694666,
+        "over60": 0,
+        "slowest": {
+          "id": "rx16384-6349",
+          "task": "niah_multiquery",
+          "cut": 15950,
+          "pre": 0.6868076139944606,
+          "compress": 6.529202691977844,
+          "dump": 0.0044922149972990155,
+          "load": 0.004007207055110484,
+          "restore": 0.5849052049452439,
+          "decode": 5.851659733976703
+        },
+        "phase_mean": {
+          "pre": 0.4309365616313049,
+          "compress": 4.456288995887127,
+          "dump": 0.003223962586431938,
+          "load": 0.0033908125328457822,
+          "restore": 0.45127938907551274,
+          "decode": 1.3157453738756806
+        }
+      },
+      "asp_zephyr": {
+        "score": 165.56666666666666,
+        "performance": 95.51923076923077,
+        "delta": -3.2166666666666686,
+        "delta_pp": -1.8557692307692317,
+        "pass95": true,
+        "match_v13": false,
+        "within_0_2pp": false,
+        "within_0_2percent": false,
+        "above_387_68": false,
+        "performance_ci95": [
+          93.19495296605639,
+          97.59328051555228
+        ],
+        "delta_ci95": [
+          -4.320841757422221,
+          0.2211433946530998
+        ],
+        "ratio_ci95": [
+          273.39468452706393,
+          278.8164854335826
+        ],
+        "wins": 2,
+        "losses": 22,
+        "gains_v13": 7,
+        "losses_v13": 11,
+        "gained_score_v13": 1.7833333333333332,
+        "lost_score_v13": 5.0,
+        "correct": 156,
+        "retained": 146,
+        "retention": 93.58974358974359,
+        "perfect": 148,
+        "invalid": 0,
+        "agreement": 0.4725274725274725,
+        "raw": 286149427200,
+        "size": 1036544766,
+        "ratio": 276.06084810426796,
+        "min_ratio": 249.62484073474334,
+        "peak_gib": 22.94632339477539,
+        "time_mean": 5.213991259299871,
+        "time_p95": 9.828630629985128,
+        "time_max": 11.558884098078124,
+        "over60": 0,
+        "slowest": {
+          "id": "rx16384-6338",
+          "task": "niah_multiquery",
+          "cut": 15948,
+          "pre": 0.6936963780317456,
+          "compress": 4.949386371008586,
+          "dump": 0.0039668160025030375,
+          "load": 0.003644103999249637,
+          "restore": 0.8592548050219193,
+          "decode": 5.0489356240141205
+        },
+        "phase_mean": {
+          "pre": 0.4309365616313049,
+          "compress": 2.8604467530391986,
+          "dump": 0.0029536505337871078,
+          "load": 0.0029464409325865434,
+          "restore": 0.6376059604258594,
+          "decode": 1.2791018927371345
+        }
+      },
+      "asp_sound": {
+        "score": 161.15,
+        "performance": 92.97115384615384,
+        "delta": -7.633333333333326,
+        "delta_pp": -4.403846153846149,
+        "pass95": false,
+        "match_v13": false,
+        "within_0_2pp": false,
+        "within_0_2percent": false,
+        "above_387_68": false,
+        "performance_ci95": [
+          90.15548049667392,
+          95.44942720738148
+        ],
+        "delta_ci95": [
+          -7.277228241804692,
+          -1.966657976378587
+        ],
+        "ratio_ci95": [
+          324.73988119066155,
+          339.02899838118145
+        ],
+        "wins": 0,
+        "losses": 30,
+        "gains_v13": 2,
+        "losses_v13": 22,
+        "gained_score_v13": 0.8,
+        "lost_score_v13": 8.433333333333334,
+        "correct": 156,
+        "retained": 141,
+        "retention": 90.38461538461539,
+        "perfect": 141,
+        "invalid": 0,
+        "agreement": 0.46153846153846156,
+        "raw": 286149427200,
+        "size": 862640702,
+        "ratio": 331.71333851576134,
+        "min_ratio": 249.62484073474334,
+        "peak_gib": 22.89040517807007,
+        "time_mean": 4.953272359920628,
+        "time_p95": 9.213714135985356,
+        "time_max": 11.653721858921926,
+        "over60": 0,
+        "slowest": {
+          "id": "rx16384-6349",
+          "task": "niah_multiquery",
+          "cut": 15950,
+          "pre": 0.6868076139944606,
+          "compress": 4.380828949972056,
+          "dump": 0.003938016016036272,
+          "load": 0.003194034972693771,
+          "restore": 0.8667668999987654,
+          "decode": 5.712186343967915
+        },
+        "phase_mean": {
+          "pre": 0.4309365616313049,
+          "compress": 2.6401430087574695,
+          "dump": 0.0026160619595180174,
+          "load": 0.0027408301069114646,
+          "restore": 0.5949563943319774,
+          "decode": 1.2818795031334458
+        }
+      },
+      "asp_keel": {
+        "score": 168.78333333333333,
+        "performance": 97.37499999999999,
+        "delta": 0.0,
+        "delta_pp": 0.0,
+        "pass95": true,
+        "match_v13": true,
+        "within_0_2pp": true,
+        "within_0_2percent": true,
+        "above_387_68": false,
+        "performance_ci95": [
+          95.10762683846013,
+          99.55024076149043
+        ],
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "ratio_ci95": [
+          196.67985347156147,
+          197.23044002057787
+        ],
+        "wins": 4,
+        "losses": 16,
+        "gains_v13": 0,
+        "losses_v13": 0,
+        "gained_score_v13": 0.0,
+        "lost_score_v13": 0.0,
+        "correct": 156,
+        "retained": 148,
+        "retention": 94.87179487179488,
+        "perfect": 152,
+        "invalid": 0,
+        "agreement": 0.5164835164835165,
+        "raw": 286149427200,
+        "size": 1452928270,
+        "ratio": 196.94669937147,
+        "min_ratio": 194.02873995559452,
+        "peak_gib": 26.216069221496582,
+        "time_mean": 7.734508567757055,
+        "time_p95": 13.672009950969368,
+        "time_max": 15.463932833983563,
+        "over60": 0,
+        "slowest": {
+          "id": "rx16384-6349",
+          "task": "niah_multiquery",
+          "cut": 15950,
+          "pre": 0.6868076139944606,
+          "compress": 7.5094389069708996,
+          "dump": 0.005308660038281232,
+          "load": 0.0036757049965672195,
+          "restore": 1.4163734429748729,
+          "decode": 5.842328505008481
+        },
+        "phase_mean": {
+          "pre": 0.4309365616313049,
+          "compress": 5.0900558832860785,
+          "dump": 0.0035385973732355615,
+          "load": 0.0035128750343254387,
+          "restore": 0.8906384483606626,
+          "decode": 1.3158262020714484
+        }
+      }
+    }
+  },
+  "all": {
+    "questions": 762,
+    "packets": 282,
+    "bf16": 592.3333333333334,
+    "valid_draws": 10000,
+    "candidates": {
+      "v13_r180": {
+        "score": 580.7833333333333,
+        "performance": 98.0500844119302,
+        "delta": 0.0,
+        "delta_pp": 0.0,
+        "pass95": true,
+        "match_v13": true,
+        "within_0_2pp": true,
+        "within_0_2percent": true,
+        "above_387_68": false,
+        "performance_ci95": [
+          95.31161166815573,
+          100.89281564433422
+        ],
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "ratio_ci95": [
+          180.44230723581336,
+          180.5945108284124
+        ],
+        "wins": 34,
+        "losses": 53,
+        "gains_v13": 0,
+        "losses_v13": 0,
+        "gained_score_v13": 0.0,
+        "lost_score_v13": 0.0,
+        "correct": 575,
+        "retained": 530,
+        "retention": 92.17391304347827,
+        "perfect": 564,
+        "invalid": 15,
+        "agreement": 0.7716535433070866,
+        "raw": 383086264320,
+        "size": 2122176152,
+        "ratio": 180.51577102068953,
+        "min_ratio": 179.4108129867173,
+        "peak_gib": 26.21599817276001,
+        "time_mean": 4.379880874113927,
+        "time_p95": 8.772487061971333,
+        "time_max": 13.66107466694666,
+        "over60": 0,
+        "slowest": {
+          "id": "rx16384-6349",
+          "task": "niah_multiquery",
+          "cut": 15950,
+          "pre": 0.6868076139944606,
+          "compress": 6.529202691977844,
+          "dump": 0.0044922149972990155,
+          "load": 0.004007207055110484,
+          "restore": 0.5849052049452439,
+          "decode": 5.851659733976703
+        },
+        "phase_mean": {
+          "pre": 0.3101876235574367,
+          "compress": 3.3092714210563057,
+          "dump": 0.002388974406259633,
+          "load": 0.0029088422385492945,
+          "restore": 0.3829026085661762,
+          "decode": 0.37222140428919975
+        }
+      },
+      "asp_zephyr": {
+        "score": 573.5666666666667,
+        "performance": 96.83173888576252,
+        "delta": -7.216666666666583,
+        "delta_pp": -1.2183455261676843,
+        "pass95": true,
+        "match_v13": false,
+        "within_0_2pp": false,
+        "within_0_2percent": false,
+        "above_387_68": false,
+        "performance_ci95": [
+          93.91651410140591,
+          99.87848239223612
+        ],
+        "delta_ci95": [
+          -3.226649308923416,
+          0.6924247685170545
+        ],
+        "ratio_ci95": [
+          268.4167824219327,
+          272.3800770374505
+        ],
+        "wins": 32,
+        "losses": 63,
+        "gains_v13": 23,
+        "losses_v13": 31,
+        "gained_score_v13": 17.783333333333335,
+        "lost_score_v13": 25.0,
+        "correct": 575,
+        "retained": 524,
+        "retention": 91.1304347826087,
+        "perfect": 556,
+        "invalid": 12,
+        "agreement": 0.7559055118110236,
+        "raw": 383086264320,
+        "size": 1416754066,
+        "ratio": 270.397151851195,
+        "min_ratio": 249.62484073474334,
+        "peak_gib": 22.94632339477539,
+        "time_mean": 3.2370140894818467,
+        "time_p95": 7.158364449045621,
+        "time_max": 11.558884098078124,
+        "over60": 0,
+        "slowest": {
+          "id": "rx16384-6338",
+          "task": "niah_multiquery",
+          "cut": 15948,
+          "pre": 0.6936963780317456,
+          "compress": 4.949386371008586,
+          "dump": 0.0039668160025030375,
+          "load": 0.003644103999249637,
+          "restore": 0.8592548050219193,
+          "decode": 5.0489356240141205
+        },
+        "phase_mean": {
+          "pre": 0.3101876235574367,
+          "compress": 2.021638225344513,
+          "dump": 0.0023138573405600527,
+          "load": 0.002643996069581783,
+          "restore": 0.5375875777523998,
+          "decode": 0.36264280941735483
+        }
+      },
+      "asp_sound": {
+        "score": 566.15,
+        "performance": 95.57962858750703,
+        "delta": -14.633333333333326,
+        "delta_pp": -2.470455824423184,
+        "pass95": true,
+        "match_v13": false,
+        "within_0_2pp": false,
+        "within_0_2percent": false,
+        "above_387_68": false,
+        "performance_ci95": [
+          92.94698741543614,
+          98.36247376638347
+        ],
+        "delta_ci95": [
+          -4.5704870287438295,
+          -0.38041213803874196
+        ],
+        "ratio_ci95": [
+          303.0560701938171,
+          312.3315466359518
+        ],
+        "wins": 30,
+        "losses": 74,
+        "gains_v13": 17,
+        "losses_v13": 44,
+        "gained_score_v13": 15.8,
+        "lost_score_v13": 30.433333333333334,
+        "correct": 575,
+        "retained": 516,
+        "retention": 89.73913043478261,
+        "perfect": 546,
+        "invalid": 11,
+        "agreement": 0.7493438320209974,
+        "raw": 383086264320,
+        "size": 1245209874,
+        "ratio": 307.64794940904875,
+        "min_ratio": 249.62484073474334,
+        "peak_gib": 22.89040517807007,
+        "time_mean": 2.9132371148227603,
+        "time_p95": 7.035605908895377,
+        "time_max": 11.653721858921926,
+        "over60": 0,
+        "slowest": {
+          "id": "rx16384-6349",
+          "task": "niah_multiquery",
+          "cut": 15950,
+          "pre": 0.6868076139944606,
+          "compress": 4.380828949972056,
+          "dump": 0.003938016016036272,
+          "load": 0.003194034972693771,
+          "restore": 0.8667668999987654,
+          "decode": 5.712186343967915
+        },
+        "phase_mean": {
+          "pre": 0.3101876235574367,
+          "compress": 1.7167347097224581,
+          "dump": 0.0022272780162387396,
+          "load": 0.0026328665697201597,
+          "restore": 0.5179922590107844,
+          "decode": 0.3634623779461223
+        }
+      },
+      "asp_keel": {
+        "score": 580.7833333333333,
+        "performance": 98.0500844119302,
+        "delta": 0.0,
+        "delta_pp": 0.0,
+        "pass95": true,
+        "match_v13": true,
+        "within_0_2pp": true,
+        "within_0_2percent": true,
+        "above_387_68": false,
+        "performance_ci95": [
+          95.31161166815573,
+          100.89281564433422
+        ],
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "ratio_ci95": [
+          196.97213860048367,
+          197.42169367903756
+        ],
+        "wins": 34,
+        "losses": 53,
+        "gains_v13": 0,
+        "losses_v13": 0,
+        "gained_score_v13": 0.0,
+        "lost_score_v13": 0.0,
+        "correct": 575,
+        "retained": 530,
+        "retention": 92.17391304347827,
+        "perfect": 564,
+        "invalid": 15,
+        "agreement": 0.7716535433070866,
+        "raw": 383086264320,
+        "size": 1942736546,
+        "ratio": 197.18899359192886,
+        "min_ratio": 194.02873995559452,
+        "peak_gib": 26.216069221496582,
+        "time_mean": 5.348797666063313,
+        "time_p95": 10.044672645977698,
+        "time_max": 15.463932833983563,
+        "over60": 0,
+        "slowest": {
+          "id": "rx16384-6349",
+          "task": "niah_multiquery",
+          "cut": 15950,
+          "pre": 0.6868076139944606,
+          "compress": 7.5094389069708996,
+          "dump": 0.005308660038281232,
+          "load": 0.0036757049965672195,
+          "restore": 1.4163734429748729,
+          "decode": 5.842328505008481
+        },
+        "phase_mean": {
+          "pre": 0.3101876235574367,
+          "compress": 3.819849257529979,
+          "dump": 0.0026693425269301227,
+          "load": 0.002966689874309303,
+          "restore": 0.8407692098021483,
+          "decode": 0.37235554277250943
+        }
+      }
+    }
+  },
+  "unseen": {
+    "questions": 422,
+    "packets": 197,
+    "bf16": 364.3333333333333,
+    "valid_draws": 10000,
+    "candidates": {
+      "v13_r180": {
+        "score": 346.78333333333336,
+        "performance": 95.18298261665143,
+        "delta": 0.0,
+        "delta_pp": 0.0,
+        "pass95": true,
+        "match_v13": true,
+        "within_0_2pp": true,
+        "within_0_2percent": true,
+        "above_387_68": false,
+        "performance_ci95": [
+          92.10322967523383,
+          98.63725868676515
+        ],
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "ratio_ci95": [
+          180.29995843803565,
+          180.4779475047886
+        ],
+        "wins": 13,
+        "losses": 38,
+        "gains_v13": 0,
+        "losses_v13": 0,
+        "gained_score_v13": 0.0,
+        "lost_score_v13": 0.0,
+        "correct": 347,
+        "retained": 317,
+        "retention": 91.35446685878962,
+        "perfect": 330,
+        "invalid": 2,
+        "agreement": 0.7085308056872038,
+        "raw": 299331403776,
+        "size": 1659403052,
+        "ratio": 180.38499050319933,
+        "min_ratio": 179.4108129867173,
+        "peak_gib": 26.21599817276001,
+        "time_mean": 4.912775323055883,
+        "time_p95": 9.287373520957772,
+        "time_max": 13.66107466694666,
+        "over60": 0,
+        "slowest": {
+          "id": "rx16384-6349",
+          "task": "niah_multiquery",
+          "cut": 15950,
+          "pre": 0.6868076139944606,
+          "compress": 6.529202691977844,
+          "dump": 0.0044922149972990155,
+          "load": 0.004007207055110484,
+          "restore": 0.5849052049452439,
+          "decode": 5.851659733976703
+        },
+        "phase_mean": {
+          "pre": 0.3547950419553189,
+          "compress": 3.542768250274973,
+          "dump": 0.002532694998977406,
+          "load": 0.003067951114385905,
+          "restore": 0.40197572563716955,
+          "decode": 0.6076356590750586
+        }
+      },
+      "asp_zephyr": {
+        "score": 344.56666666666666,
+        "performance": 94.57456541628545,
+        "delta": -2.216666666666697,
+        "delta_pp": -0.6084172003659736,
+        "pass95": false,
+        "match_v13": false,
+        "within_0_2pp": false,
+        "within_0_2percent": false,
+        "above_387_68": false,
+        "performance_ci95": [
+          91.59589884648429,
+          98.11704428533372
+        ],
+        "delta_ci95": [
+          -2.5787745562326405,
+          1.301900527026464
+        ],
+        "ratio_ci95": [
+          272.4303395962646,
+          277.6623617418712
+        ],
+        "wins": 13,
+        "losses": 45,
+        "gains_v13": 15,
+        "losses_v13": 18,
+        "gained_score_v13": 9.783333333333333,
+        "lost_score_v13": 12.0,
+        "correct": 347,
+        "retained": 314,
+        "retention": 90.48991354466858,
+        "perfect": 327,
+        "invalid": 0,
+        "agreement": 0.6777251184834123,
+        "raw": 299331403776,
+        "size": 1088260321,
+        "ratio": 275.05496433146163,
+        "min_ratio": 249.62484073474334,
+        "peak_gib": 22.94632339477539,
+        "time_mean": 3.6912971114720743,
+        "time_p95": 7.382807818008587,
+        "time_max": 11.558884098078124,
+        "over60": 0,
+        "slowest": {
+          "id": "rx16384-6338",
+          "task": "niah_multiquery",
+          "cut": 15948,
+          "pre": 0.6936963780317456,
+          "compress": 4.949386371008586,
+          "dump": 0.0039668160025030375,
+          "load": 0.003644103999249637,
+          "restore": 0.8592548050219193,
+          "decode": 5.0489356240141205
+        },
+        "phase_mean": {
+          "pre": 0.3547950419553189,
+          "compress": 2.164871364539507,
+          "dump": 0.0024165447534589424,
+          "load": 0.0027234934428177105,
+          "restore": 0.5752003992410041,
+          "decode": 0.5912902675399676
+        }
+      },
+      "asp_sound": {
+        "score": 340.15,
+        "performance": 93.36230558096982,
+        "delta": -6.633333333333383,
+        "delta_pp": -1.8206770356816238,
+        "pass95": false,
+        "match_v13": false,
+        "within_0_2pp": false,
+        "within_0_2percent": false,
+        "above_387_68": false,
+        "performance_ci95": [
+          90.73081071625327,
+          96.62094970564401
+        ],
+        "delta_ci95": [
+          -4.112971272476519,
+          0.47589045995482754
+        ],
+        "ratio_ci95": [
+          320.7036023650303,
+          334.0997668342717
+        ],
+        "wins": 11,
+        "losses": 53,
+        "gains_v13": 10,
+        "losses_v13": 29,
+        "gained_score_v13": 8.8,
+        "lost_score_v13": 15.433333333333334,
+        "correct": 347,
+        "retained": 309,
+        "retention": 89.04899135446686,
+        "perfect": 320,
+        "invalid": 2,
+        "agreement": 0.6753554502369669,
+        "raw": 299331403776,
+        "size": 914545121,
+        "ratio": 327.3008590857706,
+        "min_ratio": 249.62484073474334,
+        "peak_gib": 22.89040517807007,
+        "time_mean": 3.413987404839395,
+        "time_p95": 7.167914449004456,
+        "time_max": 11.653721858921926,
+        "over60": 0,
+        "slowest": {
+          "id": "rx16384-6349",
+          "task": "niah_multiquery",
+          "cut": 15950,
+          "pre": 0.6868076139944606,
+          "compress": 4.380828949972056,
+          "dump": 0.003938016016036272,
+          "load": 0.003194034972693771,
+          "restore": 0.8667668999987654,
+          "decode": 5.712186343967915
+        },
+        "phase_mean": {
+          "pre": 0.3547950419553189,
+          "compress": 1.9142673458008568,
+          "dump": 0.0022656883353641107,
+          "load": 0.002647506642779909,
+          "restore": 0.5470718938146412,
+          "decode": 0.5929399282904342
+        }
+      },
+      "asp_keel": {
+        "score": 346.78333333333336,
+        "performance": 95.18298261665143,
+        "delta": 0.0,
+        "delta_pp": 0.0,
+        "pass95": true,
+        "match_v13": true,
+        "within_0_2pp": true,
+        "within_0_2percent": true,
+        "above_387_68": false,
+        "performance_ci95": [
+          92.10322967523383,
+          98.63725868676515
+        ],
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "ratio_ci95": [
+          196.77941567715348,
+          197.31974164435712
+        ],
+        "wins": 13,
+        "losses": 38,
+        "gains_v13": 0,
+        "losses_v13": 0,
+        "gained_score_v13": 0.0,
+        "lost_score_v13": 0.0,
+        "correct": 347,
+        "retained": 317,
+        "retention": 91.35446685878962,
+        "perfect": 330,
+        "invalid": 2,
+        "agreement": 0.7085308056872038,
+        "raw": 299331403776,
+        "size": 1519116529,
+        "ratio": 197.04308264820415,
+        "min_ratio": 194.02873995559452,
+        "peak_gib": 26.216069221496582,
+        "time_mean": 5.918052595893723,
+        "time_p95": 10.404988098016474,
+        "time_max": 15.463932833983563,
+        "over60": 0,
+        "slowest": {
+          "id": "rx16384-6349",
+          "task": "niah_multiquery",
+          "cut": 15950,
+          "pre": 0.6868076139944606,
+          "compress": 7.5094389069708996,
+          "dump": 0.005308660038281232,
+          "load": 0.0036757049965672195,
+          "restore": 1.4163734429748729,
+          "decode": 5.842328505008481
+        },
+        "phase_mean": {
+          "pre": 0.3547950419553189,
+          "compress": 4.083479911939575,
+          "dump": 0.002811382146457307,
+          "load": 0.003134275928097755,
+          "restore": 0.8661197262570058,
+          "decode": 0.6077122576672681
+        }
+      }
+    }
+  },
+  "unseen_non_niah": {
+    "questions": 310,
+    "packets": 85,
+    "bf16": 252.33333333333334,
+    "valid_draws": 10000,
+    "candidates": {
+      "v13_r180": {
+        "score": 235.03333333333333,
+        "performance": 93.1439894319683,
+        "delta": 0.0,
+        "delta_pp": 0.0,
+        "pass95": false,
+        "match_v13": true,
+        "within_0_2pp": true,
+        "within_0_2percent": true,
+        "above_387_68": false,
+        "performance_ci95": [
+          88.7133904236876,
+          98.09357305277754
+        ],
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "ratio_ci95": [
+          180.41902721646647,
+          180.69997486339216
+        ],
+        "wins": 13,
+        "losses": 37,
+        "gains_v13": 0,
+        "losses_v13": 0,
+        "gained_score_v13": 0.0,
+        "lost_score_v13": 0.0,
+        "correct": 235,
+        "retained": 206,
+        "retention": 87.65957446808511,
+        "perfect": 219,
+        "invalid": 2,
+        "agreement": 0.7612903225806451,
+        "raw": 119338205184,
+        "size": 660969772,
+        "ratio": 180.5501707330725,
+        "min_ratio": 179.5485720533416,
+        "peak_gib": 26.184391498565674,
+        "time_mean": 4.22509919489103,
+        "time_p95": 8.82446955202613,
+        "time_max": 9.287373520957772,
+        "over60": 0,
+        "slowest": {
+          "id": "rx16384-4901",
+          "task": "vt",
+          "cut": 15896,
+          "pre": 0.6769184410222806,
+          "compress": 6.579737463966012,
+          "dump": 0.004428968008141965,
+          "load": 0.0037277379888109863,
+          "restore": 0.5846215509809554,
+          "decode": 1.4379393589915708
+        },
+        "phase_mean": {
+          "pre": 0.3229178071489573,
+          "compress": 3.180422560895433,
+          "dump": 0.0022577504745699586,
+          "load": 0.0029381809427568148,
+          "restore": 0.38222393054860615,
+          "decode": 0.33433896488070697
+        }
+      },
+      "asp_zephyr": {
+        "score": 233.06666666666666,
+        "performance": 92.36459709379129,
+        "delta": -1.9666666666666686,
+        "delta_pp": -0.7793923381770153,
+        "pass95": false,
+        "match_v13": false,
+        "within_0_2pp": false,
+        "within_0_2percent": false,
+        "above_387_68": false,
+        "performance_ci95": [
+          88.02847834283232,
+          97.4505993432227
+        ],
+        "delta_ci95": [
+          -3.536235663800944,
+          2.017515713339008
+        ],
+        "ratio_ci95": [
+          279.4502967398834,
+          288.32024760208793
+        ],
+        "wins": 13,
+        "losses": 43,
+        "gains_v13": 14,
+        "losses_v13": 16,
+        "gained_score_v13": 9.533333333333333,
+        "lost_score_v13": 11.5,
+        "correct": 235,
+        "retained": 204,
+        "retention": 86.80851063829788,
+        "perfect": 217,
+        "invalid": 0,
+        "agreement": 0.7354838709677419,
+        "raw": 119338205184,
+        "size": 420416625,
+        "ratio": 283.8570077574834,
+        "min_ratio": 249.62484073474334,
+        "peak_gib": 22.8493013381958,
+        "time_mean": 3.0525612896948586,
+        "time_p95": 7.223931703949347,
+        "time_max": 7.382807818008587,
+        "over60": 0,
+        "slowest": {
+          "id": "rx16384-4631",
+          "task": "vt",
+          "cut": 15894,
+          "pre": 0.6887002100120299,
+          "compress": 4.37996455602115,
+          "dump": 0.003273587964940816,
+          "load": 0.004595172998961061,
+          "restore": 0.8722885089810006,
+          "decode": 1.4339857820305042
+        },
+        "phase_mean": {
+          "pre": 0.3229178071489573,
+          "compress": 1.841493820001544,
+          "dump": 0.0021875630373195294,
+          "load": 0.0026252474489381478,
+          "restore": 0.547858099769538,
+          "decode": 0.3354787522885618
+        }
+      },
+      "asp_sound": {
+        "score": 230.9,
+        "performance": 91.50594451783356,
+        "delta": -4.133333333333326,
+        "delta_pp": -1.6380449141347393,
+        "pass95": false,
+        "match_v13": false,
+        "within_0_2pp": false,
+        "within_0_2percent": false,
+        "above_387_68": true,
+        "performance_ci95": [
+          87.8234012338101,
+          96.11479691758323
+        ],
+        "delta_ci95": [
+          -4.824571467018151,
+          1.5455520243908651
+        ],
+        "ratio_ci95": [
+          373.613565337387,
+          405.0755286711396
+        ],
+        "wins": 11,
+        "losses": 48,
+        "gains_v13": 10,
+        "losses_v13": 25,
+        "gained_score_v13": 8.8,
+        "lost_score_v13": 12.933333333333334,
+        "correct": 235,
+        "retained": 202,
+        "retention": 85.95744680851064,
+        "perfect": 213,
+        "invalid": 2,
+        "agreement": 0.7354838709677419,
+        "raw": 119338205184,
+        "size": 307173233,
+        "ratio": 388.50457124302886,
+        "min_ratio": 249.62484073474334,
+        "peak_gib": 22.8493013381958,
+        "time_mean": 2.8038909088929125,
+        "time_p95": 7.059923056978732,
+        "time_max": 7.167914449004456,
+        "over60": 0,
+        "slowest": {
+          "id": "rx8192-3523",
+          "task": "cwe",
+          "cut": 9869,
+          "pre": 0.38251247198786587,
+          "compress": 2.2486662449664436,
+          "dump": 0.001875627029221505,
+          "load": 0.0024000239791348577,
+          "restore": 0.4839043809915893,
+          "decode": 4.048555700050201
+        },
+        "phase_mean": {
+          "pre": 0.3229178071489573,
+          "compress": 1.6190616965004723,
+          "dump": 0.002045445000347231,
+          "load": 0.002560959540442714,
+          "restore": 0.5191242033826007,
+          "decode": 0.3381807973200921
+        }
+      },
+      "asp_keel": {
+        "score": 235.03333333333333,
+        "performance": 93.1439894319683,
+        "delta": 0.0,
+        "delta_pp": 0.0,
+        "pass95": false,
+        "match_v13": true,
+        "within_0_2pp": true,
+        "within_0_2percent": true,
+        "above_387_68": false,
+        "performance_ci95": [
+          88.7133904236876,
+          98.09357305277754
+        ],
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "ratio_ci95": [
+          197.4068012670657,
+          198.26885785698073
+        ],
+        "wins": 13,
+        "losses": 37,
+        "gains_v13": 0,
+        "losses_v13": 0,
+        "gained_score_v13": 0.0,
+        "lost_score_v13": 0.0,
+        "correct": 235,
+        "retained": 206,
+        "retention": 87.65957446808511,
+        "perfect": 219,
+        "invalid": 2,
+        "agreement": 0.7612903225806451,
+        "raw": 119338205184,
+        "size": 603288379,
+        "ratio": 197.81286916517914,
+        "min_ratio": 194.02873995559452,
+        "peak_gib": 26.184391498565674,
+        "time_mean": 5.185307872871072,
+        "time_p95": 9.671790339984,
+        "time_max": 10.404988098016474,
+        "over60": 0,
+        "slowest": {
+          "id": "rx16384-4901",
+          "task": "vt",
+          "cut": 15896,
+          "pre": 0.6769184410222806,
+          "compress": 7.402357593993656,
+          "dump": 0.004636782978195697,
+          "load": 0.004002853005658835,
+          "restore": 0.8814709219732322,
+          "decode": 1.4356015050434507
+        },
+        "phase_mean": {
+          "pre": 0.3229178071489573,
+          "compress": 3.679808086977761,
+          "dump": 0.0025081214579498216,
+          "load": 0.0030088493311327073,
+          "restore": 0.8423996049467655,
+          "decode": 0.33466540300850606
+        }
+      }
+    }
+  },
+  "ruler_non_niah": {
+    "questions": 70,
+    "packets": 70,
+    "bf16": 61.333333333333336,
+    "valid_draws": 10000,
+    "candidates": {
+      "v13_r180": {
+        "score": 57.03333333333333,
+        "performance": 92.9891304347826,
+        "delta": 0.0,
+        "delta_pp": 0.0,
+        "pass95": false,
+        "match_v13": true,
+        "within_0_2pp": true,
+        "within_0_2percent": true,
+        "above_387_68": false,
+        "performance_ci95": [
+          86.68455119196912,
+          99.06029318089465
+        ],
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "ratio_ci95": [
+          180.30992477784912,
+          180.60330924368546
+        ],
+        "wins": 4,
+        "losses": 15,
+        "gains_v13": 0,
+        "losses_v13": 0,
+        "gained_score_v13": 0.0,
+        "lost_score_v13": 0.0,
+        "correct": 44,
+        "retained": 37,
+        "retention": 84.0909090909091,
+        "perfect": 41,
+        "invalid": 0,
+        "agreement": 0.44285714285714284,
+        "raw": 106156228608,
+        "size": 588302056,
+        "ratio": 180.4451089798673,
+        "min_ratio": 179.5485720533416,
+        "peak_gib": 26.184391498565674,
+        "time_mean": 6.412385878340241,
+        "time_p95": 9.189269774942659,
+        "time_max": 9.287373520957772,
+        "over60": 0,
+        "slowest": {
+          "id": "rx16384-4901",
+          "task": "vt",
+          "cut": 15896,
+          "pre": 0.6769184410222806,
+          "compress": 6.579737463966012,
+          "dump": 0.004428968008141965,
+          "load": 0.0037277379888109863,
+          "restore": 0.5846215509809554,
+          "decode": 1.4379393589915708
+        },
+        "phase_mean": {
+          "pre": 0.4115923818275665,
+          "compress": 4.3132484216143245,
+          "dump": 0.0031123792611262094,
+          "load": 0.0033326943280241853,
+          "restore": 0.4426930151846526,
+          "decode": 1.2384069861245475
+        }
+      },
+      "asp_zephyr": {
+        "score": 54.06666666666667,
+        "performance": 88.15217391304348,
+        "delta": -2.9666666666666615,
+        "delta_pp": -4.836956521739122,
+        "pass95": false,
+        "match_v13": false,
+        "within_0_2pp": false,
+        "within_0_2percent": false,
+        "above_387_68": false,
+        "performance_ci95": [
+          81.75104111399689,
+          94.00007890583903
+        ],
+        "delta_ci95": [
+          -11.514756064266605,
+          0.9388622460292967
+        ],
+        "ratio_ci95": [
+          282.8329089034993,
+          293.06390728060416
+        ],
+        "wins": 2,
+        "losses": 20,
+        "gains_v13": 6,
+        "losses_v13": 9,
+        "gained_score_v13": 1.5333333333333332,
+        "lost_score_v13": 4.5,
+        "correct": 44,
+        "retained": 36,
+        "retention": 81.81818181818181,
+        "perfect": 38,
+        "invalid": 0,
+        "agreement": 0.4,
+        "raw": 106156228608,
+        "size": 368701070,
+        "ratio": 287.91950239797245,
+        "min_ratio": 249.62484073474334,
+        "peak_gib": 22.8493013381958,
+        "time_mean": 4.821614685096678,
+        "time_p95": 7.340731843025424,
+        "time_max": 7.382807818008587,
+        "over60": 0,
+        "slowest": {
+          "id": "rx16384-4631",
+          "task": "vt",
+          "cut": 15894,
+          "pre": 0.6887002100120299,
+          "compress": 4.37996455602115,
+          "dump": 0.003273587964940816,
+          "load": 0.004595172998961061,
+          "restore": 0.8722885089810006,
+          "decode": 1.4339857820305042
+        },
+        "phase_mean": {
+          "pre": 0.4115923818275665,
+          "compress": 2.541266820256299,
+          "dump": 0.0027989578965519155,
+          "load": 0.0028680675147500423,
+          "restore": 0.6163675320908494,
+          "decode": 1.2467209255106615
+        }
+      },
+      "asp_sound": {
+        "score": 51.9,
+        "performance": 84.6195652173913,
+        "delta": -5.133333333333333,
+        "delta_pp": -8.369565217391303,
+        "pass95": false,
+        "match_v13": false,
+        "within_0_2pp": false,
+        "within_0_2percent": false,
+        "above_387_68": true,
+        "performance_ci95": [
+          78.2803356944872,
+          90.29573347887124
+        ],
+        "delta_ci95": [
+          -15.008076797176326,
+          -2.7545439644496157
+        ],
+        "ratio_ci95": [
+          396.5658771553784,
+          437.8008219500941
+        ],
+        "wins": 0,
+        "losses": 25,
+        "gains_v13": 2,
+        "losses_v13": 18,
+        "gained_score_v13": 0.8,
+        "lost_score_v13": 5.933333333333334,
+        "correct": 44,
+        "retained": 34,
+        "retention": 77.27272727272727,
+        "perfect": 34,
+        "invalid": 0,
+        "agreement": 0.38571428571428573,
+        "raw": 106156228608,
+        "size": 255268814,
+        "ratio": 415.86054694483755,
+        "min_ratio": 249.62484073474334,
+        "peak_gib": 22.8493013381958,
+        "time_mean": 4.714272377430461,
+        "time_p95": 7.111149466014467,
+        "time_max": 7.167914449004456,
+        "over60": 0,
+        "slowest": {
+          "id": "rx8192-3523",
+          "task": "cwe",
+          "cut": 9869,
+          "pre": 0.38251247198786587,
+          "compress": 2.2486662449664436,
+          "dump": 0.001875627029221505,
+          "load": 0.0024000239791348577,
+          "restore": 0.4839043809915893,
+          "decode": 4.048555700050201
+        },
+        "phase_mean": {
+          "pre": 0.4115923818275665,
+          "compress": 2.4942047654434907,
+          "dump": 0.0022012964173752283,
+          "load": 0.002506867624885802,
+          "restore": 0.5478032518178224,
+          "decode": 1.2559638142993208
+        }
+      },
+      "asp_keel": {
+        "score": 57.03333333333333,
+        "performance": 92.9891304347826,
+        "delta": 0.0,
+        "delta_pp": 0.0,
+        "pass95": false,
+        "match_v13": true,
+        "within_0_2pp": true,
+        "within_0_2percent": true,
+        "above_387_68": false,
+        "performance_ci95": [
+          86.68455119196912,
+          99.06029318089465
+        ],
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "ratio_ci95": [
+          197.21880385449145,
+          198.15343567107928
+        ],
+        "wins": 4,
+        "losses": 15,
+        "gains_v13": 0,
+        "losses_v13": 0,
+        "gained_score_v13": 0.0,
+        "lost_score_v13": 0.0,
+        "correct": 44,
+        "retained": 37,
+        "retention": 84.0909090909091,
+        "perfect": 41,
+        "invalid": 0,
+        "agreement": 0.44285714285714284,
+        "raw": 106156228608,
+        "size": 537100120,
+        "ratio": 197.64700221627209,
+        "min_ratio": 194.02873995559452,
+        "peak_gib": 26.184391498565674,
+        "time_mean": 7.395825777923788,
+        "time_p95": 10.335558948980179,
+        "time_max": 10.404988098016474,
+        "over60": 0,
+        "slowest": {
+          "id": "rx16384-4901",
+          "task": "vt",
+          "cut": 15896,
+          "pre": 0.6769184410222806,
+          "compress": 7.402357593993656,
+          "dump": 0.004636782978195697,
+          "load": 0.004002853005658835,
+          "restore": 0.8814709219732322,
+          "decode": 1.4356015050434507
+        },
+        "phase_mean": {
+          "pre": 0.4115923818275665,
+          "compress": 4.912887926895304,
+          "dump": 0.0033591301155476167,
+          "load": 0.003563172960587378,
+          "restore": 0.8248221522097343,
+          "decode": 1.239601013915048
+        }
+      }
+    }
+  },
+  "ruler_tasks": {
+    "cwe": {
+      "questions": 14,
+      "packets": 14,
+      "bf16": 12.4,
+      "valid_draws": 10000,
+      "candidates": {
+        "v13_r180": {
+          "score": 10.3,
+          "performance": 83.06451612903226,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": false,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            73.01587301587303,
+            92.56198347107436
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            180.28959180473203,
+            180.32174805931407
+          ],
+          "wins": 1,
+          "losses": 9,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 2,
+          "retained": 0,
+          "retention": 0.0,
+          "perfect": 1,
+          "invalid": 0,
+          "agreement": 0.0,
+          "raw": 20211499008,
+          "size": 112095816,
+          "ratio": 180.3055611638529,
+          "min_ratio": 180.2580617611966,
+          "peak_gib": 22.54840898513794,
+          "time_mean": 8.838950078705759,
+          "time_p95": 8.943649947061203,
+          "time_max": 8.943649947061203,
+          "over60": 0,
+          "slowest": {
+            "id": "rx8192-3659",
+            "task": "cwe",
+            "cut": 9839,
+            "pre": 0.37732635001884773,
+            "compress": 4.118393848009873,
+            "dump": 0.0030559260048903525,
+            "load": 0.0032924910192377865,
+            "restore": 0.438056944985874,
+            "decode": 4.00352438702248
+          },
+          "phase_mean": {
+            "pre": 0.3771911697029801,
+            "compress": 4.028945253929123,
+            "dump": 0.002942541942632358,
+            "load": 0.0034575320730384973,
+            "restore": 0.434190282207315,
+            "decode": 3.9922232988506687
+          }
+        },
+        "asp_zephyr": {
+          "score": 9.8,
+          "performance": 79.03225806451614,
+          "delta": -0.5,
+          "delta_pp": -4.032258064516129,
+          "pass95": false,
+          "match_v13": false,
+          "within_0_2pp": false,
+          "within_0_2percent": false,
+          "above_387_68": false,
+          "performance_ci95": [
+            66.66666666666666,
+            89.51612903225806
+          ],
+          "delta_ci95": [
+            -17.599999999999994,
+            5.468750000000014
+          ],
+          "ratio_ci95": [
+            272.503352658984,
+            272.9445904785708
+          ],
+          "wins": 1,
+          "losses": 12,
+          "gains_v13": 3,
+          "losses_v13": 3,
+          "gained_score_v13": 0.3999999999999999,
+          "lost_score_v13": 0.9,
+          "correct": 2,
+          "retained": 0,
+          "retention": 0.0,
+          "perfect": 1,
+          "invalid": 0,
+          "agreement": 0.0,
+          "raw": 20211499008,
+          "size": 74106742,
+          "ratio": 272.7349558559733,
+          "min_ratio": 271.98546363900573,
+          "peak_gib": 20.29150104522705,
+          "time_mean": 7.225600995771986,
+          "time_p95": 7.306252910988405,
+          "time_max": 7.306252910988405,
+          "over60": 0,
+          "slowest": {
+            "id": "rx8192-3523",
+            "task": "cwe",
+            "cut": 9869,
+            "pre": 0.38251247198786587,
+            "compress": 2.304853814013768,
+            "dump": 0.002826060983352363,
+            "load": 0.0029460000223480165,
+            "restore": 0.5679278870229609,
+            "decode": 4.04518667695811
+          },
+          "phase_mean": {
+            "pre": 0.3771911697029801,
+            "compress": 2.2815314534319833,
+            "dump": 0.0029719079902861267,
+            "load": 0.003016469210186707,
+            "restore": 0.5663878347259015,
+            "decode": 3.9945021607106486
+          }
+        },
+        "asp_sound": {
+          "score": 8.9,
+          "performance": 71.77419354838709,
+          "delta": -1.4000000000000004,
+          "delta_pp": -11.290322580645164,
+          "pass95": false,
+          "match_v13": false,
+          "within_0_2pp": false,
+          "within_0_2percent": false,
+          "above_387_68": true,
+          "performance_ci95": [
+            61.6,
+            81.14754098360655
+          ],
+          "delta_ci95": [
+            -17.213114754098356,
+            -5.6451612903225765
+          ],
+          "ratio_ci95": [
+            604.0321187511547,
+            605.7834146130758
+          ],
+          "wins": 0,
+          "losses": 13,
+          "gains_v13": 0,
+          "losses_v13": 9,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 1.4000000000000001,
+          "correct": 2,
+          "retained": 0,
+          "retention": 0.0,
+          "perfect": 0,
+          "invalid": 0,
+          "agreement": 0.0,
+          "raw": 20211499008,
+          "size": 33410998,
+          "ratio": 604.9355068052741,
+          "min_ratio": 601.8622201653418,
+          "peak_gib": 20.29150104522705,
+          "time_mean": 7.070670242072083,
+          "time_p95": 7.167914449004456,
+          "time_max": 7.167914449004456,
+          "over60": 0,
+          "slowest": {
+            "id": "rx8192-3523",
+            "task": "cwe",
+            "cut": 9869,
+            "pre": 0.38251247198786587,
+            "compress": 2.2486662449664436,
+            "dump": 0.001875627029221505,
+            "load": 0.0024000239791348577,
+            "restore": 0.4839043809915893,
+            "decode": 4.048555700050201
+          },
+          "phase_mean": {
+            "pre": 0.3771911697029801,
+            "compress": 2.2158080924959256,
+            "dump": 0.0017139629261302097,
+            "load": 0.0023471023637934457,
+            "restore": 0.4775023861480544,
+            "decode": 3.9961075284351995
+          }
+        },
+        "asp_keel": {
+          "score": 10.3,
+          "performance": 83.06451612903226,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": false,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            73.01587301587303,
+            92.56198347107436
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            194.146050201668,
+            194.21589081885523
+          ],
+          "wins": 1,
+          "losses": 9,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 2,
+          "retained": 0,
+          "retention": 0.0,
+          "perfect": 1,
+          "invalid": 0,
+          "agreement": 0.0,
+          "raw": 20211499008,
+          "size": 104086350,
+          "ratio": 194.18011110967,
+          "min_ratio": 194.0733017795606,
+          "peak_gib": 22.548457622528076,
+          "time_mean": 9.667546195763862,
+          "time_p95": 9.798429896996822,
+          "time_max": 9.798429896996822,
+          "over60": 0,
+          "slowest": {
+            "id": "rx8192-3659",
+            "task": "cwe",
+            "cut": 9839,
+            "pre": 0.37732635001884773,
+            "compress": 4.6830648420145735,
+            "dump": 0.0033495749812573195,
+            "load": 0.005107467994093895,
+            "restore": 0.7252441809978336,
+            "decode": 4.004337480990216
+          },
+          "phase_mean": {
+            "pre": 0.3771911697029801,
+            "compress": 4.573532836482627,
+            "dump": 0.003372399148897135,
+            "load": 0.0041279929989416686,
+            "restore": 0.7139390310746551,
+            "decode": 3.9953827663557604
+          }
+        }
+      }
+    },
+    "fwe": {
+      "questions": 14,
+      "packets": 14,
+      "bf16": 13.333333333333334,
+      "valid_draws": 10000,
+      "candidates": {
+        "v13_r180": {
+          "score": 13.333333333333334,
+          "performance": 100.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            92.68292682926828,
+            107.89473684210526
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            180.36679575683237,
+            181.04665769533773
+          ],
+          "wins": 1,
+          "losses": 1,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 12,
+          "retained": 11,
+          "retention": 91.66666666666667,
+          "perfect": 12,
+          "invalid": 0,
+          "agreement": 0.21428571428571427,
+          "raw": 21472395264,
+          "size": 118863752,
+          "ratio": 180.6471266698699,
+          "min_ratio": 180.08163984186862,
+          "peak_gib": 26.163280487060547,
+          "time_mean": 5.790359451506187,
+          "time_p95": 8.417275927902665,
+          "time_max": 8.417275927902665,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-1325",
+            "task": "fwe",
+            "cut": 15865,
+            "pre": 0.680221228976734,
+            "compress": 6.431627144978847,
+            "dump": 0.00444195099407807,
+            "load": 0.0050245539750903845,
+            "restore": 0.5754927389789373,
+            "decode": 0.7204683099989779
+          },
+          "phase_mean": {
+            "pre": 0.4156584579322953,
+            "compress": 4.351641276863769,
+            "dump": 0.003145650852405067,
+            "load": 0.003513002718266632,
+            "restore": 0.4451266917832462,
+            "decode": 0.5712743713562044
+          }
+        },
+        "asp_zephyr": {
+          "score": 13.666666666666666,
+          "performance": 102.49999999999999,
+          "delta": 0.33333333333333215,
+          "delta_pp": 2.499999999999991,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            100.0,
+            108.10810810810811
+          ],
+          "delta_ci95": [
+            0.0,
+            7.692307692307679
+          ],
+          "ratio_ci95": [
+            299.28121953806067,
+            304.7630888987484
+          ],
+          "wins": 1,
+          "losses": 0,
+          "gains_v13": 1,
+          "losses_v13": 0,
+          "gained_score_v13": 0.33333333333333337,
+          "lost_score_v13": 0.0,
+          "correct": 12,
+          "retained": 12,
+          "retention": 100.0,
+          "perfect": 13,
+          "invalid": 0,
+          "agreement": 0.2857142857142857,
+          "raw": 21472395264,
+          "size": 71022134,
+          "ratio": 302.3338507964292,
+          "min_ratio": 293.394036897262,
+          "peak_gib": 22.831560134887695,
+          "time_mean": 4.221705337138181,
+          "time_p95": 6.571021971991286,
+          "time_max": 6.571021971991286,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-1325",
+            "task": "fwe",
+            "cut": 15865,
+            "pre": 0.680221228976734,
+            "compress": 4.305240847053938,
+            "dump": 0.004474191984627396,
+            "load": 0.003472365962807089,
+            "restore": 0.8560439590364695,
+            "decode": 0.7215693789767101
+          },
+          "phase_mean": {
+            "pre": 0.4156584579322953,
+            "compress": 2.5717212021492224,
+            "dump": 0.002643058342593057,
+            "load": 0.002801546361297369,
+            "restore": 0.6360311025761932,
+            "decode": 0.5928499697765801
+          }
+        },
+        "asp_sound": {
+          "score": 13.0,
+          "performance": 97.5,
+          "delta": -0.3333333333333339,
+          "delta_pp": -2.5000000000000044,
+          "pass95": true,
+          "match_v13": false,
+          "within_0_2pp": false,
+          "within_0_2percent": false,
+          "above_387_68": true,
+          "performance_ci95": [
+            92.3076923076923,
+            100.0
+          ],
+          "delta_ci95": [
+            -8.108108108108098,
+            0.0
+          ],
+          "ratio_ci95": [
+            663.1874925697986,
+            669.1808205949961
+          ],
+          "wins": 0,
+          "losses": 1,
+          "gains_v13": 0,
+          "losses_v13": 1,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.33333333333333337,
+          "correct": 12,
+          "retained": 11,
+          "retention": 91.66666666666667,
+          "perfect": 11,
+          "invalid": 0,
+          "agreement": 0.2857142857142857,
+          "raw": 21472395264,
+          "size": 32221814,
+          "ratio": 666.3931231183942,
+          "min_ratio": 657.8964639271003,
+          "peak_gib": 22.831560134887695,
+          "time_mean": 4.045759565438077,
+          "time_p95": 6.3229184709489346,
+          "time_max": 6.3229184709489346,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-1325",
+            "task": "fwe",
+            "cut": 15865,
+            "pre": 0.680221228976734,
+            "compress": 4.199347321991809,
+            "dump": 0.0022207649890333414,
+            "load": 0.0025952489813789725,
+            "restore": 0.7166045529884286,
+            "decode": 0.7219293530215509
+          },
+          "phase_mean": {
+            "pre": 0.4156584579322953,
+            "compress": 2.4937541000004524,
+            "dump": 0.0017645366481571858,
+            "load": 0.0022196262185129206,
+            "restore": 0.5151318442118021,
+            "decode": 0.6172310004268573
+          }
+        },
+        "asp_keel": {
+          "score": 13.333333333333334,
+          "performance": 100.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            92.68292682926828,
+            107.89473684210526
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            197.23878880883944,
+            199.0653483958221
+          ],
+          "wins": 1,
+          "losses": 1,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 12,
+          "retained": 11,
+          "retention": 91.66666666666667,
+          "perfect": 12,
+          "invalid": 0,
+          "agreement": 0.21428571428571427,
+          "raw": 21472395264,
+          "size": 108455182,
+          "ratio": 197.98404159240636,
+          "min_ratio": 196.05810006045854,
+          "peak_gib": 26.163312435150146,
+          "time_mean": 6.633911902446665,
+          "time_p95": 9.68208965996746,
+          "time_max": 9.68208965996746,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-1325",
+            "task": "fwe",
+            "cut": 15865,
+            "pre": 0.680221228976734,
+            "compress": 7.279438016994391,
+            "dump": 0.004995356954168528,
+            "load": 0.005456869024783373,
+            "restore": 0.9898450269829482,
+            "decode": 0.722133161034435
+          },
+          "phase_mean": {
+            "pre": 0.4156584579322953,
+            "compress": 4.920257529285403,
+            "dump": 0.003402979005061622,
+            "load": 0.003634956220464249,
+            "restore": 0.7183278489225943,
+            "decode": 0.5726301310808465
+          }
+        }
+      }
+    },
+    "niah_multikey_1": {
+      "questions": 14,
+      "packets": 14,
+      "bf16": 14.0,
+      "valid_draws": 10000,
+      "candidates": {
+        "v13_r180": {
+          "score": 14.0,
+          "performance": 100.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            100.0,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            179.6061604087394,
+            180.25738108738207
+          ],
+          "wins": 0,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 14,
+          "retained": 14,
+          "retention": 100.0,
+          "perfect": 14,
+          "invalid": 0,
+          "agreement": 1.0,
+          "raw": 24183373824,
+          "size": 134455112,
+          "ratio": 179.86206299095568,
+          "min_ratio": 179.4230787191125,
+          "peak_gib": 26.214813232421875,
+          "time_mean": 6.276675739487733,
+          "time_p95": 8.395976311003324,
+          "time_max": 8.395976311003324,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-2810",
+            "task": "niah_multikey_1",
+            "cut": 15950,
+            "pre": 0.6809877529740334,
+            "compress": 6.569856951013207,
+            "dump": 0.00450210296548903,
+            "load": 0.004012537014205009,
+            "restore": 0.5866757120238617,
+            "decode": 0.5499412550125271
+          },
+          "phase_mean": {
+            "pre": 0.483790765703556,
+            "compress": 4.874312684867099,
+            "dump": 0.0035127285601837294,
+            "load": 0.0037255055878111826,
+            "restore": 0.47661606063983136,
+            "decode": 0.43471799412925194
+          }
+        },
+        "asp_zephyr": {
+          "score": 14.0,
+          "performance": 100.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            100.0,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            251.2151143861528,
+            252.56167490581709
+          ],
+          "wins": 0,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 14,
+          "retained": 14,
+          "retention": 100.0,
+          "perfect": 14,
+          "invalid": 0,
+          "agreement": 1.0,
+          "raw": 24183373824,
+          "size": 96063606,
+          "ratio": 251.74334829779343,
+          "min_ratio": 250.84727179218842,
+          "peak_gib": 22.944172382354736,
+          "time_mean": 5.135901693915782,
+          "time_p95": 7.095685994019732,
+          "time_max": 7.095685994019732,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-2696",
+            "task": "niah_multikey_1",
+            "cut": 15947,
+            "pre": 0.6798095349804498,
+            "compress": 4.988167816016357,
+            "dump": 0.004979462013579905,
+            "load": 0.003524216008372605,
+            "restore": 0.8715088909957558,
+            "decode": 0.5476960740052164
+          },
+          "phase_mean": {
+            "pre": 0.483790765703556,
+            "compress": 3.511891110712895,
+            "dump": 0.0036328559300662683,
+            "load": 0.003198670709805031,
+            "restore": 0.6978539426470108,
+            "decode": 0.43553434821244863
+          }
+        },
+        "asp_sound": {
+          "score": 14.0,
+          "performance": 100.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            100.0,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            250.97417229386187,
+            252.49135304050148
+          ],
+          "wins": 0,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 14,
+          "retained": 14,
+          "retention": 100.0,
+          "perfect": 14,
+          "invalid": 0,
+          "agreement": 1.0,
+          "raw": 24183373824,
+          "size": 96130230,
+          "ratio": 251.56887509787504,
+          "min_ratio": 250.55822936478538,
+          "peak_gib": 22.867023944854736,
+          "time_mean": 4.637227453071058,
+          "time_p95": 6.493267666024622,
+          "time_max": 6.493267666024622,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-2810",
+            "task": "niah_multikey_1",
+            "cut": 15950,
+            "pre": 0.6809877529740334,
+            "compress": 4.38143323402619,
+            "dump": 0.004818876972422004,
+            "load": 0.0034324200241826475,
+            "restore": 0.8720290529890917,
+            "decode": 0.550566329038702
+          },
+          "phase_mean": {
+            "pre": 0.483790765703556,
+            "compress": 3.014430899002556,
+            "dump": 0.0034700568565832718,
+            "load": 0.003156620214992602,
+            "restore": 0.6971997285727412,
+            "decode": 0.43517938272062956
+          }
+        },
+        "asp_keel": {
+          "score": 14.0,
+          "performance": 100.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            100.0,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            194.5785100142875,
+            196.27701170490113
+          ],
+          "wins": 0,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 14,
+          "retained": 14,
+          "retention": 100.0,
+          "perfect": 14,
+          "invalid": 0,
+          "agreement": 1.0,
+          "raw": 24183373824,
+          "size": 123860982,
+          "ratio": 195.24610118140353,
+          "min_ratio": 194.1472838831544,
+          "peak_gib": 26.214871406555176,
+          "time_mean": 7.629076152154345,
+          "time_p95": 10.209561159950681,
+          "time_max": 10.209561159950681,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-2810",
+            "task": "niah_multikey_1",
+            "cut": 15950,
+            "pre": 0.6809877529740334,
+            "compress": 7.551484396972228,
+            "dump": 0.004792254010681063,
+            "load": 0.0039175780257210135,
+            "restore": 1.4185083439806476,
+            "decode": 0.5498708339873701
+          },
+          "phase_mean": {
+            "pre": 0.483790765703556,
+            "compress": 5.608085542796679,
+            "dump": 0.003913641204625102,
+            "load": 0.003604241501307115,
+            "restore": 1.0945286349368482,
+            "decode": 0.43515332601132933
+          }
+        }
+      }
+    },
+    "niah_multikey_2": {
+      "questions": 14,
+      "packets": 14,
+      "bf16": 14.0,
+      "valid_draws": 10000,
+      "candidates": {
+        "v13_r180": {
+          "score": 14.0,
+          "performance": 100.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            100.0,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            181.1396661457682,
+            182.38379692051925
+          ],
+          "wins": 0,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 14,
+          "retained": 14,
+          "retention": 100.0,
+          "perfect": 14,
+          "invalid": 0,
+          "agreement": 1.0,
+          "raw": 14117879808,
+          "size": 77727752,
+          "ratio": 181.63242142909266,
+          "min_ratio": 180.81630682727445,
+          "peak_gib": 22.196833610534668,
+          "time_mean": 4.02112526262811,
+          "time_p95": 5.085017456964124,
+          "time_max": 5.085017456964124,
+          "over60": 0,
+          "slowest": {
+            "id": "rx8192-793",
+            "task": "niah_multikey_2",
+            "cut": 9250,
+            "pre": 0.3556294069858268,
+            "compress": 3.938683644984849,
+            "dump": 0.0027640589978545904,
+            "load": 0.003142345987726003,
+            "restore": 0.4157659920165315,
+            "decode": 0.3690320079913363
+          },
+          "phase_mean": {
+            "pre": 0.25536374114536947,
+            "compress": 3.092955803935183,
+            "dump": 0.0022804784904500203,
+            "load": 0.0026901086343319286,
+            "restore": 0.35337541792874355,
+            "decode": 0.31445971249403165
+          }
+        },
+        "asp_zephyr": {
+          "score": 14.0,
+          "performance": 100.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            100.0,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            267.15611205195137,
+            268.76005761328935
+          ],
+          "wins": 0,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 14,
+          "retained": 14,
+          "retention": 100.0,
+          "perfect": 14,
+          "invalid": 0,
+          "agreement": 1.0,
+          "raw": 14117879808,
+          "size": 52718326,
+          "ratio": 267.7983327467568,
+          "min_ratio": 266.24889202171954,
+          "peak_gib": 20.02562665939331,
+          "time_mean": 2.5579278156510554,
+          "time_p95": 3.4619208450312726,
+          "time_max": 3.4619208450312726,
+          "over60": 0,
+          "slowest": {
+            "id": "rx8192-978",
+            "task": "niah_multikey_2",
+            "cut": 9312,
+            "pre": 0.35553939203964546,
+            "compress": 2.1754189759958535,
+            "dump": 0.0030221730121411383,
+            "load": 0.0028780970023944974,
+            "restore": 0.5500998049974442,
+            "decode": 0.3749624019837938
+          },
+          "phase_mean": {
+            "pre": 0.25536374114536947,
+            "compress": 1.5426404782961722,
+            "dump": 0.0021804086406648692,
+            "load": 0.002500205857878817,
+            "restore": 0.44137665607351145,
+            "decode": 0.3138663256374587
+          }
+        },
+        "asp_sound": {
+          "score": 12.0,
+          "performance": 85.71428571428571,
+          "delta": -2.0,
+          "delta_pp": -14.285714285714286,
+          "pass95": false,
+          "match_v13": false,
+          "within_0_2pp": false,
+          "within_0_2percent": false,
+          "above_387_68": true,
+          "performance_ci95": [
+            64.28571428571429,
+            100.0
+          ],
+          "delta_ci95": [
+            -35.71428571428571,
+            0.0
+          ],
+          "ratio_ci95": [
+            604.5808114737883,
+            620.183952901539
+          ],
+          "wins": 0,
+          "losses": 2,
+          "gains_v13": 0,
+          "losses_v13": 2,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 2.0,
+          "correct": 14,
+          "retained": 12,
+          "retention": 85.71428571428571,
+          "perfect": 12,
+          "invalid": 0,
+          "agreement": 0.8571428571428571,
+          "raw": 14117879808,
+          "size": 23120886,
+          "ratio": 610.6115400594942,
+          "min_ratio": 598.8371510149091,
+          "peak_gib": 20.02562665939331,
+          "time_mean": 2.423046664571822,
+          "time_p95": 3.2965982329915278,
+          "time_max": 3.2965982329915278,
+          "over60": 0,
+          "slowest": {
+            "id": "rx8192-978",
+            "task": "niah_multikey_2",
+            "cut": 9312,
+            "pre": 0.35553939203964546,
+            "compress": 2.1038925370085053,
+            "dump": 0.001636756001971662,
+            "load": 0.0021776329958811402,
+            "restore": 0.45795809297123924,
+            "decode": 0.37539382197428495
+          },
+          "phase_mean": {
+            "pre": 0.25536374114536947,
+            "compress": 1.4916163228543675,
+            "dump": 0.0013795528627399886,
+            "load": 0.0020272909979602055,
+            "restore": 0.3651862160685206,
+            "decode": 0.3074735406428642
+          }
+        },
+        "asp_keel": {
+          "score": 14.0,
+          "performance": 100.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            100.0,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            195.69396215064467,
+            199.64395195707664
+          ],
+          "wins": 0,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 14,
+          "retained": 14,
+          "retention": 100.0,
+          "perfect": 14,
+          "invalid": 0,
+          "agreement": 1.0,
+          "raw": 14117879808,
+          "size": 71575800,
+          "ratio": 197.24375847702714,
+          "min_ratio": 194.76480865924592,
+          "peak_gib": 22.196866512298584,
+          "time_mean": 4.625344897878157,
+          "time_p95": 5.878946011012886,
+          "time_max": 5.878946011012886,
+          "over60": 0,
+          "slowest": {
+            "id": "rx8192-793",
+            "task": "niah_multikey_2",
+            "cut": 9250,
+            "pre": 0.3556294069858268,
+            "compress": 4.456490408047102,
+            "dump": 0.0031322650029323995,
+            "load": 0.003397060965653509,
+            "restore": 0.6907541750115342,
+            "decode": 0.3695426949998364
+          },
+          "phase_mean": {
+            "pre": 0.25536374114536947,
+            "compress": 3.4935719519396247,
+            "dump": 0.0025942457931315793,
+            "load": 0.002947025919898546,
+            "restore": 0.5566613751496854,
+            "decode": 0.31420655793044716
+          }
+        }
+      }
+    },
+    "niah_multikey_3": {
+      "questions": 14,
+      "packets": 14,
+      "bf16": 14.0,
+      "valid_draws": 10000,
+      "candidates": {
+        "v13_r180": {
+          "score": 14.0,
+          "performance": 100.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            100.0,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            181.24634776671653,
+            181.26138929748186
+          ],
+          "wins": 0,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 14,
+          "retained": 14,
+          "retention": 100.0,
+          "perfect": 14,
+          "invalid": 0,
+          "agreement": 0.35714285714285715,
+          "raw": 19751141376,
+          "size": 108969352,
+          "ratio": 181.25409588560277,
+          "min_ratio": 181.22315697817564,
+          "peak_gib": 22.365235328674316,
+          "time_mean": 5.968545857509265,
+          "time_p95": 6.121416785928886,
+          "time_max": 6.121416785928886,
+          "over60": 0,
+          "slowest": {
+            "id": "rx8192-5707",
+            "task": "niah_multikey_3",
+            "cut": 9562,
+            "pre": 0.3682491129729897,
+            "compress": 4.022982994036283,
+            "dump": 0.002887351962272078,
+            "load": 0.0030531780212186277,
+            "restore": 0.42793094099033624,
+            "decode": 1.2963132079457864
+          },
+          "phase_mean": {
+            "pre": 0.3668154647249529,
+            "compress": 3.94626285315774,
+            "dump": 0.00297894370409527,
+            "load": 0.003139657072357035,
+            "restore": 0.422688546282838,
+            "decode": 1.2266603925672825
+          }
+        },
+        "asp_zephyr": {
+          "score": 14.0,
+          "performance": 100.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            100.0,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            275.56547197227917,
+            275.93036059622045
+          ],
+          "wins": 0,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 14,
+          "retained": 14,
+          "retention": 100.0,
+          "perfect": 14,
+          "invalid": 0,
+          "agreement": 0.14285714285714285,
+          "raw": 19751141376,
+          "size": 71626358,
+          "ratio": 275.75241751088333,
+          "min_ratio": 275.0826650775096,
+          "peak_gib": 20.164607524871826,
+          "time_mean": 4.385389054859323,
+          "time_p95": 4.654505464015529,
+          "time_max": 4.654505464015529,
+          "over60": 0,
+          "slowest": {
+            "id": "rx8192-5855",
+            "task": "niah_multikey_3",
+            "cut": 9581,
+            "pre": 0.3634510280098766,
+            "compress": 2.22604355198564,
+            "dump": 0.0025651800096966326,
+            "load": 0.0027949130162596703,
+            "restore": 0.5522553870105185,
+            "decode": 1.507395403983537
+          },
+          "phase_mean": {
+            "pre": 0.3668154647249529,
+            "compress": 2.2144150186504703,
+            "dump": 0.002720228279940784,
+            "load": 0.0027366019951711807,
+            "restore": 0.5537199550724056,
+            "decode": 1.2449817861363823
+          }
+        },
+        "asp_sound": {
+          "score": 14.0,
+          "performance": 100.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            100.0,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            275.56547197227917,
+            275.93036059622045
+          ],
+          "wins": 0,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 14,
+          "retained": 14,
+          "retention": 100.0,
+          "perfect": 14,
+          "invalid": 0,
+          "agreement": 0.14285714285714285,
+          "raw": 19751141376,
+          "size": 71626358,
+          "ratio": 275.75241751088333,
+          "min_ratio": 275.0826650775096,
+          "peak_gib": 20.164607524871826,
+          "time_mean": 4.381872690740108,
+          "time_p95": 4.483082977007143,
+          "time_max": 4.483082977007143,
+          "over60": 0,
+          "slowest": {
+            "id": "rx8192-5855",
+            "task": "niah_multikey_3",
+            "cut": 9581,
+            "pre": 0.3634510280098766,
+            "compress": 2.216437669994775,
+            "dump": 0.0026683059986680746,
+            "load": 0.0028820139705203474,
+            "restore": 0.5548104020417668,
+            "decode": 1.3428335569915362
+          },
+          "phase_mean": {
+            "pre": 0.3668154647249529,
+            "compress": 2.215391881568524,
+            "dump": 0.0028319562926688896,
+            "load": 0.0027833473577629775,
+            "restore": 0.5538997525789975,
+            "decode": 1.2401502882172022
+          }
+        },
+        "asp_keel": {
+          "score": 14.0,
+          "performance": 100.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            100.0,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            195.01567596228858,
+            195.04450611275644
+          ],
+          "wins": 0,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 14,
+          "retained": 14,
+          "retention": 100.0,
+          "perfect": 14,
+          "invalid": 0,
+          "agreement": 0.35714285714285715,
+          "raw": 19751141376,
+          "size": 101272526,
+          "ratio": 195.02961124915558,
+          "min_ratio": 194.99156474686006,
+          "peak_gib": 22.365304946899414,
+          "time_mean": 6.769597980015013,
+          "time_p95": 6.921550500032026,
+          "time_max": 6.921550500032026,
+          "over60": 0,
+          "slowest": {
+            "id": "rx8192-5707",
+            "task": "niah_multikey_3",
+            "cut": 9562,
+            "pre": 0.3682491129729897,
+            "compress": 4.543714057013858,
+            "dump": 0.0029936610371805727,
+            "load": 0.004269013996236026,
+            "restore": 0.705368113995064,
+            "decode": 1.2969565410166979
+          },
+          "phase_mean": {
+            "pre": 0.3668154647249529,
+            "compress": 4.471326828219129,
+            "dump": 0.0031522638538652764,
+            "load": 0.003514115366020373,
+            "restore": 0.6969193101394922,
+            "decode": 1.2278699977115528
+          }
+        }
+      }
+    },
+    "niah_multiquery": {
+      "questions": 14,
+      "packets": 14,
+      "bf16": 14.0,
+      "valid_draws": 10000,
+      "candidates": {
+        "v13_r180": {
+          "score": 14.0,
+          "performance": 100.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            100.0,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            179.59589698279703,
+            180.26040593845465
+          ],
+          "wins": 0,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 14,
+          "retained": 14,
+          "retention": 100.0,
+          "perfect": 14,
+          "invalid": 0,
+          "agreement": 0.0,
+          "raw": 24185143296,
+          "size": 134467912,
+          "ratio": 179.85810098694773,
+          "min_ratio": 179.42178526233818,
+          "peak_gib": 26.213554859161377,
+          "time_mean": 9.503682118857146,
+          "time_p95": 13.66107466694666,
+          "time_max": 13.66107466694666,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-6349",
+            "task": "niah_multiquery",
+            "cut": 15950,
+            "pre": 0.6868076139944606,
+            "compress": 6.529202691977844,
+            "dump": 0.0044922149972990155,
+            "load": 0.004007207055110484,
+            "restore": 0.5849052049452439,
+            "decode": 5.851659733976703
+          },
+          "phase_mean": {
+            "pre": 0.484031222644262,
+            "compress": 4.874797719643019,
+            "dump": 0.0035327251493332107,
+            "load": 0.0035986667831561397,
+            "restore": 0.47629863063671757,
+            "decode": 3.6614231540006585
+          }
+        },
+        "asp_zephyr": {
+          "score": 14.0,
+          "performance": 100.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            100.0,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            251.1968299714612,
+            252.5562777526787
+          ],
+          "wins": 0,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 14,
+          "retained": 14,
+          "retention": 100.0,
+          "perfect": 14,
+          "invalid": 0,
+          "agreement": 0.0,
+          "raw": 24185143296,
+          "size": 96075574,
+          "ratio": 251.7304064818806,
+          "min_ratio": 250.84073979158447,
+          "peak_gib": 22.944602489471436,
+          "time_mean": 8.16292506755313,
+          "time_p95": 11.558884098078124,
+          "time_max": 11.558884098078124,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-6338",
+            "task": "niah_multiquery",
+            "cut": 15948,
+            "pre": 0.6936963780317456,
+            "compress": 4.949386371008586,
+            "dump": 0.0039668160025030375,
+            "load": 0.003644103999249637,
+            "restore": 0.8592548050219193,
+            "decode": 5.0489356240141205
+          },
+          "phase_mean": {
+            "pre": 0.484031222644262,
+            "compress": 3.5105731059905207,
+            "dump": 0.0032837427861522883,
+            "load": 0.0031229290678831084,
+            "restore": 0.6949219784998734,
+            "decode": 3.4669920885644387
+          }
+        },
+        "asp_sound": {
+          "score": 14.0,
+          "performance": 100.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            100.0,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            250.95359049925656,
+            252.4835658817596
+          ],
+          "wins": 0,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 14,
+          "retained": 14,
+          "retention": 100.0,
+          "perfect": 14,
+          "invalid": 0,
+          "agreement": 0.0,
+          "raw": 24185143296,
+          "size": 96142838,
+          "ratio": 251.5542894209135,
+          "min_ratio": 250.55993771592458,
+          "peak_gib": 22.89040517807007,
+          "time_mean": 7.735685877427126,
+          "time_p95": 11.653721858921926,
+          "time_max": 11.653721858921926,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-6349",
+            "task": "niah_multiquery",
+            "cut": 15950,
+            "pre": 0.6868076139944606,
+            "compress": 4.380828949972056,
+            "dump": 0.003938016016036272,
+            "load": 0.003194034972693771,
+            "restore": 0.8667668999987654,
+            "decode": 5.712186343967915
+          },
+          "phase_mean": {
+            "pre": 0.484031222644262,
+            "compress": 3.02166711663345,
+            "dump": 0.0032844047278298865,
+            "load": 0.003267148709190743,
+            "restore": 0.694945759073432,
+            "decode": 3.5284902256389614
+          }
+        },
+        "asp_keel": {
+          "score": 14.0,
+          "performance": 100.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            100.0,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            194.5761487770372,
+            196.28583197349354
+          ],
+          "wins": 0,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 14,
+          "retained": 14,
+          "retention": 100.0,
+          "perfect": 14,
+          "invalid": 0,
+          "agreement": 0.0,
+          "raw": 24185143296,
+          "size": 123868534,
+          "ratio": 195.248482524222,
+          "min_ratio": 194.16923441573832,
+          "peak_gib": 26.213618755340576,
+          "time_mean": 10.837430505726454,
+          "time_p95": 15.463932833983563,
+          "time_max": 15.463932833983563,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-6349",
+            "task": "niah_multiquery",
+            "cut": 15950,
+            "pre": 0.6868076139944606,
+            "compress": 7.5094389069708996,
+            "dump": 0.005308660038281232,
+            "load": 0.0036757049965672195,
+            "restore": 1.4163734429748729,
+            "decode": 5.842328505008481
+          },
+          "phase_mean": {
+            "pre": 0.484031222644262,
+            "compress": 5.5978903729327225,
+            "dump": 0.003958144719945267,
+            "load": 0.0035405585076659918,
+            "restore": 1.0860153541351403,
+            "decode": 3.661994852786717
+          }
+        }
+      }
+    },
+    "niah_multivalue": {
+      "questions": 14,
+      "packets": 14,
+      "bf16": 14.0,
+      "valid_draws": 10000,
+      "candidates": {
+        "v13_r180": {
+          "score": 13.75,
+          "performance": 98.21428571428571,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            94.64285714285714,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            179.59428653888168,
+            180.26145025103656
+          ],
+          "wins": 0,
+          "losses": 1,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 14,
+          "retained": 13,
+          "retention": 92.85714285714286,
+          "perfect": 13,
+          "invalid": 0,
+          "agreement": 0.0,
+          "raw": 24186470400,
+          "size": 134476168,
+          "ratio": 179.8569275114978,
+          "min_ratio": 179.4108129867173,
+          "peak_gib": 26.21599817276001,
+          "time_mean": 8.913036937201728,
+          "time_p95": 13.419743666017894,
+          "time_max": 13.419743666017894,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-5182",
+            "task": "niah_multivalue",
+            "cut": 15951,
+            "pre": 0.6951421680278145,
+            "compress": 6.586417582002468,
+            "dump": 0.004558910964988172,
+            "load": 0.004627415968570858,
+            "restore": 0.5834107600385323,
+            "decode": 5.5455868290155195
+          },
+          "phase_mean": {
+            "pre": 0.4842964944213496,
+            "compress": 4.9178784993543685,
+            "dump": 0.003461123997112736,
+            "load": 0.0035587843532474445,
+            "restore": 0.4796444663661532,
+            "decode": 3.0241975687094964
+          }
+        },
+        "asp_zephyr": {
+          "score": 13.5,
+          "performance": 96.42857142857143,
+          "delta": -0.25,
+          "delta_pp": -1.7857142857142858,
+          "pass95": true,
+          "match_v13": false,
+          "within_0_2pp": false,
+          "within_0_2percent": false,
+          "above_387_68": false,
+          "performance_ci95": [
+            91.07142857142857,
+            100.0
+          ],
+          "delta_ci95": [
+            -7.142857142857139,
+            3.5714285714285694
+          ],
+          "ratio_ci95": [
+            251.2377466153545,
+            252.58372024542263
+          ],
+          "wins": 0,
+          "losses": 2,
+          "gains_v13": 1,
+          "losses_v13": 2,
+          "gained_score_v13": 0.25,
+          "lost_score_v13": 0.5,
+          "correct": 14,
+          "retained": 12,
+          "retention": 85.71428571428571,
+          "perfect": 12,
+          "invalid": 0,
+          "agreement": 0.0,
+          "raw": 24186470400,
+          "size": 96066614,
+          "ratio": 251.76769944238902,
+          "min_ratio": 250.85101273254614,
+          "peak_gib": 22.94632339477539,
+          "time_mean": 7.408814753850622,
+          "time_p95": 10.557022892928217,
+          "time_max": 10.557022892928217,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-5400",
+            "task": "niah_multivalue",
+            "cut": 15947,
+            "pre": 0.6907470370060764,
+            "compress": 4.978072975995019,
+            "dump": 0.003926281991880387,
+            "load": 0.0036618669982999563,
+            "restore": 0.8777561879833229,
+            "decode": 4.002858542953618
+          },
+          "phase_mean": {
+            "pre": 0.4842964944213496,
+            "compress": 3.526867790147662,
+            "dump": 0.0034207734279334545,
+            "load": 0.0032561083623607245,
+            "restore": 0.6998704312843204,
+            "decode": 2.6911031562069962
+          }
+        },
+        "asp_sound": {
+          "score": 13.25,
+          "performance": 94.64285714285714,
+          "delta": -0.5,
+          "delta_pp": -3.5714285714285716,
+          "pass95": false,
+          "match_v13": false,
+          "within_0_2pp": false,
+          "within_0_2percent": false,
+          "above_387_68": false,
+          "performance_ci95": [
+            89.28571428571429,
+            100.0
+          ],
+          "delta_ci95": [
+            -8.92857142857143,
+            0.0
+          ],
+          "ratio_ci95": [
+            250.99859507857445,
+            252.5124741724226
+          ],
+          "wins": 0,
+          "losses": 3,
+          "gains_v13": 0,
+          "losses_v13": 2,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.5,
+          "correct": 14,
+          "retained": 11,
+          "retention": 78.57142857142857,
+          "perfect": 11,
+          "invalid": 0,
+          "agreement": 0.0,
+          "raw": 24186470400,
+          "size": 96132918,
+          "ratio": 251.5940523099486,
+          "min_ratio": 250.5790637893128,
+          "peak_gib": 22.877209186553955,
+          "time_mean": 6.843288164993282,
+          "time_p95": 9.773907818947919,
+          "time_max": 9.773907818947919,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-5400",
+            "task": "niah_multivalue",
+            "cut": 15947,
+            "pre": 0.6907470370060764,
+            "compress": 4.385257625952363,
+            "dump": 0.0048343290109187365,
+            "load": 0.005410182988271117,
+            "restore": 0.8744759890250862,
+            "decode": 3.8131826549652033
+          },
+          "phase_mean": {
+            "pre": 0.4842964944213496,
+            "compress": 3.0251351637042325,
+            "dump": 0.0034135341411456466,
+            "load": 0.0033074499307466404,
+            "restore": 0.6987663730064274,
+            "decode": 2.6283691497893806
+          }
+        },
+        "asp_keel": {
+          "score": 13.75,
+          "performance": 98.21428571428571,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            94.64285714285714,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            194.58720884844257,
+            196.30376716404237
+          ],
+          "wins": 0,
+          "losses": 1,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 14,
+          "retained": 13,
+          "retention": 92.85714285714286,
+          "perfect": 13,
+          "invalid": 0,
+          "agreement": 0.0,
+          "raw": 24186470400,
+          "size": 123865206,
+          "ratio": 195.26444254248446,
+          "min_ratio": 194.18038204668065,
+          "peak_gib": 26.216069221496582,
+          "time_mean": 10.255290545556429,
+          "time_p95": 15.227351413981523,
+          "time_max": 15.227351413981523,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-5182",
+            "task": "niah_multivalue",
+            "cut": 15951,
+            "pre": 0.6951421680278145,
+            "compress": 7.569320797978435,
+            "dump": 0.004673234012443572,
+            "load": 0.00462084001628682,
+            "restore": 1.4136703559779562,
+            "decode": 5.539924017968588
+          },
+          "phase_mean": {
+            "pre": 0.4842964944213496,
+            "compress": 5.649026708718988,
+            "dump": 0.0038857537147123367,
+            "load": 0.0035832502887517747,
+            "restore": 1.0976360364168483,
+            "decode": 3.0168623019957783
+          }
+        }
+      }
+    },
+    "niah_single_1": {
+      "questions": 14,
+      "packets": 14,
+      "bf16": 14.0,
+      "valid_draws": 10000,
+      "candidates": {
+        "v13_r180": {
+          "score": 14.0,
+          "performance": 100.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            100.0,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            180.68220204494963,
+            181.16080382828974
+          ],
+          "wins": 0,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 14,
+          "retained": 14,
+          "retention": 100.0,
+          "perfect": 14,
+          "invalid": 0,
+          "agreement": 0.6428571428571429,
+          "raw": 24203427840,
+          "size": 133812872,
+          "ratio": 180.87518396585943,
+          "min_ratio": 180.49823152470555,
+          "peak_gib": 26.019853591918945,
+          "time_mean": 6.123438670620089,
+          "time_p95": 8.238253339019138,
+          "time_max": 8.238253339019138,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-97",
+            "task": "niah_single_1",
+            "cut": 15626,
+            "pre": 0.6698971629957668,
+            "compress": 6.449881546024699,
+            "dump": 0.0048900090041570365,
+            "load": 0.004220322007313371,
+            "restore": 0.5706478770007379,
+            "decode": 0.5387164219864644
+          },
+          "phase_mean": {
+            "pre": 0.4794798644891541,
+            "compress": 4.722799325931452,
+            "dump": 0.00352285842278174,
+            "load": 0.0036461637812733117,
+            "restore": 0.478514751714621,
+            "decode": 0.43547570628080784
+          }
+        },
+        "asp_zephyr": {
+          "score": 14.0,
+          "performance": 100.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": true,
+          "performance_ci95": [
+            100.0,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            397.4338857123865,
+            418.5604827653614
+          ],
+          "wins": 0,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 14,
+          "retained": 14,
+          "retention": 100.0,
+          "perfect": 14,
+          "invalid": 0,
+          "agreement": 0.35714285714285715,
+          "raw": 24203427840,
+          "size": 59078774,
+          "ratio": 409.68060440793846,
+          "min_ratio": 378.7984547912862,
+          "peak_gib": 22.726263999938965,
+          "time_mean": 4.632790995986268,
+          "time_p95": 6.355450738919899,
+          "time_max": 6.355450738919899,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-464",
+            "task": "niah_single_1",
+            "cut": 15624,
+            "pre": 0.6674536459613591,
+            "compress": 4.289703472983092,
+            "dump": 0.00293446599971503,
+            "load": 0.002903649990912527,
+            "restore": 0.8559011520119384,
+            "decode": 0.5365543519728817
+          },
+          "phase_mean": {
+            "pre": 0.4794798644891541,
+            "compress": 3.0140005192869075,
+            "dump": 0.002328946296724358,
+            "load": 0.0027400271418238325,
+            "restore": 0.6986169914265962,
+            "decode": 0.4356246473450613
+          }
+        },
+        "asp_sound": {
+          "score": 14.0,
+          "performance": 100.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": true,
+          "performance_ci95": [
+            100.0,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            848.6808969070341,
+            893.2476283109963
+          ],
+          "wins": 0,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 14,
+          "retained": 14,
+          "retention": 100.0,
+          "perfect": 14,
+          "invalid": 0,
+          "agreement": 0.35714285714285715,
+          "raw": 24203427840,
+          "size": 27678646,
+          "ratio": 874.4440692655269,
+          "min_ratio": 810.5125256656203,
+          "peak_gib": 22.726263999938965,
+          "time_mean": 4.410404193501953,
+          "time_p95": 6.094649211969227,
+          "time_max": 6.094649211969227,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-464",
+            "task": "niah_single_1",
+            "cut": 15624,
+            "pre": 0.6674536459613591,
+            "compress": 4.179276122013107,
+            "dump": 0.0021189789986237884,
+            "load": 0.0022663859999738634,
+            "restore": 0.7077049399958923,
+            "decode": 0.5358291390002705
+          },
+          "phase_mean": {
+            "pre": 0.4794798644891541,
+            "compress": 2.9252730020754307,
+            "dump": 0.001685029427920069,
+            "load": 0.0021746936378934023,
+            "restore": 0.5664911924354133,
+            "decode": 0.43530041143614134
+          }
+        },
+        "asp_keel": {
+          "score": 14.0,
+          "performance": 100.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            100.0,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            203.90126862958112,
+            205.06979067434983
+          ],
+          "wins": 0,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 14,
+          "retained": 14,
+          "retention": 100.0,
+          "perfect": 14,
+          "invalid": 0,
+          "agreement": 0.6428571428571429,
+          "raw": 24203427840,
+          "size": 118416226,
+          "ratio": 204.39283244848556,
+          "min_ratio": 203.36423195065979,
+          "peak_gib": 26.019909381866455,
+          "time_mean": 7.003099107761435,
+          "time_p95": 9.584009722981136,
+          "time_max": 9.584009722981136,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-97",
+            "task": "niah_single_1",
+            "cut": 15626,
+            "pre": 0.6698971629957668,
+            "compress": 7.501449780014809,
+            "dump": 0.00626154599012807,
+            "load": 0.004159984993748367,
+            "restore": 0.8641696280101314,
+            "decode": 0.5380716209765524
+          },
+          "phase_mean": {
+            "pre": 0.4794798644891541,
+            "compress": 5.368589562496969,
+            "dump": 0.0036712560021052404,
+            "load": 0.003537250283573355,
+            "restore": 0.7124278925725126,
+            "decode": 0.435393281917121
+          }
+        }
+      }
+    },
+    "niah_single_2": {
+      "questions": 14,
+      "packets": 14,
+      "bf16": 14.0,
+      "valid_draws": 10000,
+      "candidates": {
+        "v13_r180": {
+          "score": 14.0,
+          "performance": 100.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            100.0,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            179.57122917645955,
+            180.18815998031855
+          ],
+          "wins": 0,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 14,
+          "retained": 14,
+          "retention": 100.0,
+          "perfect": 14,
+          "invalid": 0,
+          "agreement": 1.0,
+          "raw": 24656855040,
+          "size": 137119624,
+          "ratio": 179.82003101175366,
+          "min_ratio": 179.41165011240273,
+          "peak_gib": 26.174220085144043,
+          "time_mean": 6.395097202504985,
+          "time_p95": 8.370607375050895,
+          "time_max": 8.370607375050895,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-3141",
+            "task": "niah_single_2",
+            "cut": 15885,
+            "pre": 0.6907660480355844,
+            "compress": 6.548807510000188,
+            "dump": 0.005178256949875504,
+            "load": 0.0043365160236135125,
+            "restore": 0.5771622459869832,
+            "decode": 0.5443567980546504
+          },
+          "phase_mean": {
+            "pre": 0.49514164564815083,
+            "compress": 4.968002217002712,
+            "dump": 0.003539873636327684,
+            "load": 0.003516996786597052,
+            "restore": 0.4828375899191347,
+            "decode": 0.44205887951206285
+          }
+        },
+        "asp_zephyr": {
+          "score": 14.0,
+          "performance": 100.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            100.0,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            251.10964065625714,
+            252.37628291158504
+          ],
+          "wins": 0,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 14,
+          "retained": 14,
+          "retention": 100.0,
+          "perfect": 14,
+          "invalid": 0,
+          "agreement": 1.0,
+          "raw": 24656855040,
+          "size": 97991798,
+          "ratio": 251.6216208217753,
+          "min_ratio": 250.79363541542526,
+          "peak_gib": 22.91665029525757,
+          "time_mean": 5.2300183930118305,
+          "time_p95": 7.065887195058167,
+          "time_max": 7.065887195058167,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-3190",
+            "task": "niah_single_2",
+            "cut": 15885,
+            "pre": 0.7009644790086895,
+            "compress": 4.9613146189949475,
+            "dump": 0.003729613032191992,
+            "load": 0.003329325991217047,
+            "restore": 0.855489113018848,
+            "decode": 0.5410600450122729
+          },
+          "phase_mean": {
+            "pre": 0.49514164564815083,
+            "compress": 3.57666128778614,
+            "dump": 0.0034012479424875763,
+            "load": 0.003199775778089783,
+            "restore": 0.7101853304318085,
+            "decode": 0.44142910542515373
+          }
+        },
+        "asp_sound": {
+          "score": 14.0,
+          "performance": 100.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            100.0,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            250.58659830093842,
+            251.8629340464174
+          ],
+          "wins": 0,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 14,
+          "retained": 14,
+          "retention": 100.0,
+          "perfect": 14,
+          "invalid": 0,
+          "agreement": 1.0,
+          "raw": 24656855040,
+          "size": 98194358,
+          "ratio": 251.10256375422304,
+          "min_ratio": 250.27224813013694,
+          "peak_gib": 22.83772373199463,
+          "time_mean": 4.730183425434267,
+          "time_p95": 6.470784255012404,
+          "time_max": 6.470784255012404,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-3358",
+            "task": "niah_single_2",
+            "cut": 15883,
+            "pre": 0.6852270009694621,
+            "compress": 4.370901798014529,
+            "dump": 0.003852898022159934,
+            "load": 0.003752588003408164,
+            "restore": 0.8613915899768472,
+            "decode": 0.5456583800259978
+          },
+          "phase_mean": {
+            "pre": 0.49514164564815083,
+            "compress": 3.07692908914344,
+            "dump": 0.003386391867284796,
+            "load": 0.0031503489922865163,
+            "restore": 0.7096627248517636,
+            "decode": 0.44191322493134066
+          }
+        },
+        "asp_keel": {
+          "score": 14.0,
+          "performance": 100.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            100.0,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            194.5523659659235,
+            196.04436469624227
+          ],
+          "wins": 0,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 14,
+          "retained": 14,
+          "retention": 100.0,
+          "perfect": 14,
+          "invalid": 0,
+          "agreement": 1.0,
+          "raw": 24656855040,
+          "size": 126345526,
+          "ratio": 195.1541603459706,
+          "min_ratio": 194.19277524186097,
+          "peak_gib": 26.174278736114502,
+          "time_mean": 7.759562315061755,
+          "time_p95": 10.229931259993464,
+          "time_max": 10.229931259993464,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-3141",
+            "task": "niah_single_2",
+            "cut": 15885,
+            "pre": 0.6907660480355844,
+            "compress": 7.5901826019980945,
+            "dump": 0.006061400985345244,
+            "load": 0.004246541007887572,
+            "restore": 1.3943718069931492,
+            "decode": 0.5443028609734029
+          },
+          "phase_mean": {
+            "pre": 0.49514164564815083,
+            "compress": 5.709663186642241,
+            "dump": 0.004093472280406526,
+            "load": 0.003546172844445599,
+            "restore": 1.1050008310786714,
+            "decode": 0.442117006567839
+          }
+        }
+      }
+    },
+    "niah_single_3": {
+      "questions": 14,
+      "packets": 14,
+      "bf16": 14.0,
+      "valid_draws": 10000,
+      "candidates": {
+        "v13_r180": {
+          "score": 14.0,
+          "performance": 100.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            100.0,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            179.58249940787832,
+            180.1852503889747
+          ],
+          "wins": 0,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 14,
+          "retained": 14,
+          "retention": 100.0,
+          "perfect": 14,
+          "invalid": 0,
+          "agreement": 0.5,
+          "raw": 24708907008,
+          "size": 137404488,
+          "ratio": 179.82605493934085,
+          "min_ratio": 179.43115521984453,
+          "peak_gib": 26.19172763824463,
+          "time_mean": 7.327715062145477,
+          "time_p95": 9.60467388300458,
+          "time_max": 9.60467388300458,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-2059",
+            "task": "niah_single_3",
+            "cut": 15915,
+            "pre": 0.6885547999991104,
+            "compress": 6.494339771976229,
+            "dump": 0.004455696034710854,
+            "load": 0.004437322029843926,
+            "restore": 0.5774382840027101,
+            "decode": 1.8354480089619756
+          },
+          "phase_mean": {
+            "pre": 0.495294193292336,
+            "compress": 4.96850573456946,
+            "dump": 0.003520885357699756,
+            "load": 0.003541208288100149,
+            "restore": 0.48319151857036297,
+            "decode": 1.373661522067518
+          }
+        },
+        "asp_zephyr": {
+          "score": 14.0,
+          "performance": 100.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            100.0,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            251.06526911603765,
+            252.2939428516284
+          ],
+          "wins": 0,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 14,
+          "retained": 14,
+          "retention": 100.0,
+          "perfect": 14,
+          "invalid": 0,
+          "agreement": 0.6428571428571429,
+          "raw": 24708907008,
+          "size": 98222646,
+          "ratio": 251.5601850921426,
+          "min_ratio": 250.69897190188485,
+          "peak_gib": 22.92912197113037,
+          "time_mean": 6.160045170586922,
+          "time_p95": 8.34951093205018,
+          "time_max": 8.34951093205018,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-2059",
+            "task": "niah_single_3",
+            "cut": 15915,
+            "pre": 0.6885547999991104,
+            "compress": 4.953613036021125,
+            "dump": 0.003922503034118563,
+            "load": 0.004178297996986657,
+            "restore": 0.8627773890038952,
+            "decode": 1.8364649059949443
+          },
+          "phase_mean": {
+            "pre": 0.495294193292336,
+            "compress": 3.582424377357321,
+            "dump": 0.0034344641525032265,
+            "load": 0.003209075636862378,
+            "restore": 0.7104945396463985,
+            "decode": 1.3651885205015009
+          }
+        },
+        "asp_sound": {
+          "score": 14.0,
+          "performance": 100.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            100.0,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            250.7045552840039,
+            252.04397825745346
+          ],
+          "wins": 0,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 14,
+          "retained": 14,
+          "retention": 100.0,
+          "perfect": 14,
+          "invalid": 0,
+          "agreement": 0.7142857142857143,
+          "raw": 24708907008,
+          "size": 98345654,
+          "ratio": 251.24554063161753,
+          "min_ratio": 250.36377522934458,
+          "peak_gib": 22.855008125305176,
+          "time_mean": 5.659470322076231,
+          "time_p95": 7.755751859978773,
+          "time_max": 7.755751859978773,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-2059",
+            "task": "niah_single_3",
+            "cut": 15915,
+            "pre": 0.6885547999991104,
+            "compress": 4.3659309089998715,
+            "dump": 0.003975605999585241,
+            "load": 0.003822812985163182,
+            "restore": 0.8612468169885688,
+            "decode": 1.8322209150064737
+          },
+          "phase_mean": {
+            "pre": 0.495294193292336,
+            "compress": 3.080391811647652,
+            "dump": 0.0035513972106855363,
+            "load": 0.003229553424586941,
+            "restore": 0.7092651206392995,
+            "decode": 1.3677382458616714
+          }
+        },
+        "asp_keel": {
+          "score": 14.0,
+          "performance": 100.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            100.0,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            194.5247044134469,
+            196.04459084810986
+          ],
+          "wins": 0,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 14,
+          "retained": 14,
+          "retention": 100.0,
+          "perfect": 14,
+          "invalid": 0,
+          "agreement": 0.5,
+          "raw": 24708907008,
+          "size": 126623350,
+          "ratio": 195.1370502202003,
+          "min_ratio": 194.13951300131288,
+          "peak_gib": 26.19184684753418,
+          "time_mean": 8.69008098706919,
+          "time_p95": 11.399419243040029,
+          "time_max": 11.399419243040029,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-2059",
+            "task": "niah_single_3",
+            "cut": 15915,
+            "pre": 0.6885547999991104,
+            "compress": 7.480892438034061,
+            "dump": 0.004596336977556348,
+            "load": 0.004494649998378009,
+            "restore": 1.3861439360189252,
+            "decode": 1.8347370820119977
+          },
+          "phase_mean": {
+            "pre": 0.495294193292336,
+            "compress": 5.7081326944961415,
+            "dump": 0.003937337705532887,
+            "load": 0.0035788959316310604,
+            "restore": 1.1049996332107443,
+            "decode": 1.3741382324328046
+          }
+        }
+      }
+    },
+    "qa_1": {
+      "questions": 14,
+      "packets": 14,
+      "bf16": 10.0,
+      "valid_draws": 10000,
+      "candidates": {
+        "v13_r180": {
+          "score": 11.0,
+          "performance": 110.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            100.0,
+            142.85714285714286
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            179.85951858471947,
+            180.5696587733178
+          ],
+          "wins": 1,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 10,
+          "retained": 10,
+          "retention": 100.0,
+          "perfect": 11,
+          "invalid": 0,
+          "agreement": 0.6428571428571429,
+          "raw": 21067186176,
+          "size": 116943624,
+          "ratio": 180.14822403656655,
+          "min_ratio": 179.58827227732917,
+          "peak_gib": 25.73167896270752,
+          "time_mean": 5.4336154746457135,
+          "time_p95": 7.896675692056306,
+          "time_max": 7.896675692056306,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-1575",
+            "task": "qa_1",
+            "cut": 15155,
+            "pre": 0.646294005040545,
+            "compress": 6.158814363006968,
+            "dump": 0.0043436079868115485,
+            "load": 0.0043993270373903215,
+            "restore": 0.563949049974326,
+            "decode": 0.5188753390102647
+          },
+          "phase_mean": {
+            "pre": 0.40821278943829903,
+            "compress": 4.273277818927974,
+            "dump": 0.003112903995705502,
+            "load": 0.0032391665611482623,
+            "restore": 0.4399163320111776,
+            "decode": 0.30585646371140945
+          }
+        },
+        "asp_zephyr": {
+          "score": 10.0,
+          "performance": 100.0,
+          "delta": -1.0,
+          "delta_pp": -10.0,
+          "pass95": true,
+          "match_v13": false,
+          "within_0_2pp": false,
+          "within_0_2percent": false,
+          "above_387_68": false,
+          "performance_ci95": [
+            100.0,
+            100.0
+          ],
+          "delta_ci95": [
+            -42.85714285714286,
+            0.0
+          ],
+          "ratio_ci95": [
+            250.72089906029169,
+            253.2657816446683
+          ],
+          "wins": 0,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 1,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 1.0,
+          "correct": 10,
+          "retained": 10,
+          "retention": 100.0,
+          "perfect": 10,
+          "invalid": 0,
+          "agreement": 0.5714285714285714,
+          "raw": 21067186176,
+          "size": 83682038,
+          "ratio": 251.7527856575386,
+          "min_ratio": 249.62484073474334,
+          "peak_gib": 22.515479564666748,
+          "time_mean": 3.8768583941481274,
+          "time_p95": 6.064069475105498,
+          "time_max": 6.064069475105498,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-1575",
+            "task": "qa_1",
+            "cut": 15155,
+            "pre": 0.646294005040545,
+            "compress": 4.061134174990002,
+            "dump": 0.004108218010514975,
+            "load": 0.0035420189960859716,
+            "restore": 0.8299769390141591,
+            "decode": 0.5190141190541908
+          },
+          "phase_mean": {
+            "pre": 0.40821278943829903,
+            "compress": 2.5206235106327637,
+            "dump": 0.0030535818576546653,
+            "load": 0.0029649947869724463,
+            "restore": 0.6150050770749138,
+            "decode": 0.32699844035752385
+          }
+        },
+        "asp_sound": {
+          "score": 10.0,
+          "performance": 100.0,
+          "delta": -1.0,
+          "delta_pp": -10.0,
+          "pass95": true,
+          "match_v13": false,
+          "within_0_2pp": false,
+          "within_0_2percent": false,
+          "above_387_68": false,
+          "performance_ci95": [
+            100.0,
+            100.0
+          ],
+          "delta_ci95": [
+            -42.85714285714286,
+            0.0
+          ],
+          "ratio_ci95": [
+            250.8207620944359,
+            253.95964780308478
+          ],
+          "wins": 0,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 1,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 1.0,
+          "correct": 10,
+          "retained": 10,
+          "retention": 100.0,
+          "perfect": 10,
+          "invalid": 0,
+          "agreement": 0.5714285714285714,
+          "raw": 21067186176,
+          "size": 83578038,
+          "ratio": 252.0660532375742,
+          "min_ratio": 249.62484073474334,
+          "peak_gib": 22.515479564666748,
+          "time_mean": 3.8719039229992114,
+          "time_p95": 6.073232204013038,
+          "time_max": 6.073232204013038,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-1575",
+            "task": "qa_1",
+            "cut": 15155,
+            "pre": 0.646294005040545,
+            "compress": 4.066776353982277,
+            "dump": 0.00418226100737229,
+            "load": 0.0037693929625675082,
+            "restore": 0.8325531000155024,
+            "decode": 0.519657091004774
+          },
+          "phase_mean": {
+            "pre": 0.40821278943829903,
+            "compress": 2.5182436602190137,
+            "dump": 0.0031538567855022848,
+            "load": 0.0029274674847589006,
+            "restore": 0.6134670489326319,
+            "decode": 0.32589910013900536
+          }
+        },
+        "asp_keel": {
+          "score": 11.0,
+          "performance": 110.0,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": true,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            100.0,
+            142.85714285714286
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            194.9955992138989,
+            197.54379577816061
+          ],
+          "wins": 1,
+          "losses": 0,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 10,
+          "retained": 10,
+          "retention": 100.0,
+          "perfect": 11,
+          "invalid": 0,
+          "agreement": 0.6428571428571429,
+          "raw": 21067186176,
+          "size": 107472566,
+          "ratio": 196.0238501795891,
+          "min_ratio": 194.02873995559452,
+          "peak_gib": 25.73173713684082,
+          "time_mean": 6.665791908574257,
+          "time_p95": 9.631182289042044,
+          "time_max": 9.631182289042044,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-1575",
+            "task": "qa_1",
+            "cut": 15155,
+            "pre": 0.646294005040545,
+            "compress": 7.098642900993582,
+            "dump": 0.004826744028832763,
+            "load": 0.004116451018489897,
+            "restore": 1.3576165679842234,
+            "decode": 0.5196856199763715
+          },
+          "phase_mean": {
+            "pre": 0.40821278943829903,
+            "compress": 4.920997531926592,
+            "dump": 0.0034068240742531736,
+            "load": 0.0033094685807424995,
+            "restore": 1.024088141633131,
+            "decode": 0.30577715292123947
+          }
+        }
+      }
+    },
+    "qa_2": {
+      "questions": 14,
+      "packets": 14,
+      "bf16": 13.0,
+      "valid_draws": 10000,
+      "candidates": {
+        "v13_r180": {
+          "score": 11.0,
+          "performance": 84.61538461538461,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": false,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            61.53846153846154,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            179.9365977344098,
+            181.04296765005984
+          ],
+          "wins": 0,
+          "losses": 2,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 13,
+          "retained": 11,
+          "retention": 84.61538461538461,
+          "perfect": 11,
+          "invalid": 0,
+          "agreement": 0.7857142857142857,
+          "raw": 19260407808,
+          "size": 106789384,
+          "ratio": 180.3588248809451,
+          "min_ratio": 179.5485720533416,
+          "peak_gib": 25.972833156585693,
+          "time_mean": 5.0355468338530045,
+          "time_p95": 7.817576106986962,
+          "time_max": 7.817576106986962,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-4145",
+            "task": "qa_2",
+            "cut": 15547,
+            "pre": 0.6664855129783973,
+            "compress": 6.319428510032594,
+            "dump": 0.004360641993116587,
+            "load": 0.004134202026762068,
+            "restore": 0.564416408946272,
+            "decode": 0.2587508310098201
+          },
+          "phase_mean": {
+            "pre": 0.37393176035090747,
+            "compress": 4.039667771493051,
+            "dump": 0.002859599081732865,
+            "load": 0.0030647624974205557,
+            "restore": 0.4168219032830426,
+            "decode": 0.19920103714684956
+          }
+        },
+        "asp_zephyr": {
+          "score": 9.0,
+          "performance": 69.23076923076923,
+          "delta": -2.0,
+          "delta_pp": -15.384615384615385,
+          "pass95": false,
+          "match_v13": false,
+          "within_0_2pp": false,
+          "within_0_2percent": false,
+          "above_387_68": false,
+          "performance_ci95": [
+            42.857142857142854,
+            92.3076923076923
+          ],
+          "delta_ci95": [
+            -38.46153846153845,
+            0.0
+          ],
+          "ratio_ci95": [
+            251.5213731307093,
+            253.8758836948326
+          ],
+          "wins": 0,
+          "losses": 4,
+          "gains_v13": 0,
+          "losses_v13": 2,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 2.0,
+          "correct": 13,
+          "retained": 9,
+          "retention": 69.23076923076923,
+          "perfect": 9,
+          "invalid": 0,
+          "agreement": 0.6428571428571429,
+          "raw": 19260407808,
+          "size": 76299126,
+          "ratio": 252.4328759414623,
+          "min_ratio": 250.51479289100516,
+          "peak_gib": 22.687954425811768,
+          "time_mean": 3.455949939342515,
+          "time_p95": 6.007625000027474,
+          "time_max": 6.007625000027474,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-4145",
+            "task": "qa_2",
+            "cut": 15547,
+            "pre": 0.6664855129783973,
+            "compress": 4.237736426002812,
+            "dump": 0.0038126030121929944,
+            "load": 0.0033835380454547703,
+            "restore": 0.8369237330043688,
+            "decode": 0.25928318698424846
+          },
+          "phase_mean": {
+            "pre": 0.37393176035090747,
+            "compress": 2.3163124682822462,
+            "dump": 0.0028248021429005477,
+            "load": 0.002766133360897324,
+            "restore": 0.5683992552138599,
+            "decode": 0.19171551999170333
+          }
+        },
+        "asp_sound": {
+          "score": 9.0,
+          "performance": 69.23076923076923,
+          "delta": -2.0,
+          "delta_pp": -15.384615384615385,
+          "pass95": false,
+          "match_v13": false,
+          "within_0_2pp": false,
+          "within_0_2percent": false,
+          "above_387_68": false,
+          "performance_ci95": [
+            42.857142857142854,
+            92.3076923076923
+          ],
+          "delta_ci95": [
+            -38.46153846153845,
+            0.0
+          ],
+          "ratio_ci95": [
+            251.5213731307093,
+            253.8758836948326
+          ],
+          "wins": 0,
+          "losses": 4,
+          "gains_v13": 0,
+          "losses_v13": 2,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 2.0,
+          "correct": 13,
+          "retained": 9,
+          "retention": 69.23076923076923,
+          "perfect": 9,
+          "invalid": 0,
+          "agreement": 0.6428571428571429,
+          "raw": 19260407808,
+          "size": 76299126,
+          "ratio": 252.4328759414623,
+          "min_ratio": 250.51479289100516,
+          "peak_gib": 22.687954425811768,
+          "time_mean": 3.460524097854172,
+          "time_p95": 6.000645710970275,
+          "time_max": 6.000645710970275,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-4145",
+            "task": "qa_2",
+            "cut": 15547,
+            "pre": 0.6664855129783973,
+            "compress": 4.231467770005111,
+            "dump": 0.0038750930107198656,
+            "load": 0.003450250020250678,
+            "restore": 0.8358604079694487,
+            "decode": 0.2595066769863479
+          },
+          "phase_mean": {
+            "pre": 0.37393176035090747,
+            "compress": 2.31818615771564,
+            "dump": 0.0027027148670250817,
+            "load": 0.002852908493618348,
+            "restore": 0.5690211749336284,
+            "decode": 0.19382938149335263
+          }
+        },
+        "asp_keel": {
+          "score": 11.0,
+          "performance": 84.61538461538461,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": false,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            61.53846153846154,
+            100.0
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            195.63932813112103,
+            198.62002700057934
+          ],
+          "wins": 0,
+          "losses": 2,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 13,
+          "retained": 11,
+          "retention": 84.61538461538461,
+          "perfect": 11,
+          "invalid": 0,
+          "agreement": 0.7857142857142857,
+          "raw": 19260407808,
+          "size": 97881206,
+          "ratio": 196.7732989313597,
+          "min_ratio": 194.5068952943754,
+          "peak_gib": 25.972880363464355,
+          "time_mean": 6.166376929842435,
+          "time_p95": 9.50785220990656,
+          "time_max": 9.50785220990656,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-4145",
+            "task": "qa_2",
+            "cut": 15547,
+            "pre": 0.6664855129783973,
+            "compress": 7.228274175955448,
+            "dump": 0.0053949590073898435,
+            "load": 0.003894770983606577,
+            "restore": 1.3447832009987906,
+            "decode": 0.25901958998292685
+          },
+          "phase_mean": {
+            "pre": 0.37393176035090747,
+            "compress": 4.642449092926524,
+            "dump": 0.003139613998687959,
+            "load": 0.0031519898579322864,
+            "restore": 0.9433782430631774,
+            "decode": 0.20032622964520538
+          }
+        }
+      }
+    },
+    "vt": {
+      "questions": 14,
+      "packets": 14,
+      "bf16": 12.6,
+      "valid_draws": 10000,
+      "candidates": {
+        "v13_r180": {
+          "score": 11.4,
+          "performance": 90.47619047619048,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": false,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            77.41935483870968,
+            101.63934426229507
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            180.50451211106687,
+            181.0336666308401
+          ],
+          "wins": 1,
+          "losses": 3,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 7,
+          "retained": 5,
+          "retention": 71.42857142857143,
+          "perfect": 6,
+          "invalid": 0,
+          "agreement": 0.5714285714285714,
+          "raw": 24144740352,
+          "size": 133609480,
+          "ratio": 180.71128150487525,
+          "min_ratio": 180.31665043277553,
+          "peak_gib": 26.184391498565674,
+          "time_mean": 6.963457552990543,
+          "time_p95": 9.287373520957772,
+          "time_max": 9.287373520957772,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-4901",
+            "task": "vt",
+            "cut": 15896,
+            "pre": 0.6769184410222806,
+            "compress": 6.579737463966012,
+            "dump": 0.004428968008141965,
+            "load": 0.0037277379888109863,
+            "restore": 0.5846215509809554,
+            "decode": 1.4379393589915708
+          },
+          "phase_mean": {
+            "pre": 0.4829677317133506,
+            "compress": 4.872709986857704,
+            "dump": 0.0035012004331552555,
+            "load": 0.0033890077902469784,
+            "restore": 0.4774098666384816,
+            "decode": 1.1234797595576052
+          }
+        },
+        "asp_zephyr": {
+          "score": 11.6,
+          "performance": 92.06349206349206,
+          "delta": 0.1999999999999993,
+          "delta_pp": 1.5873015873015817,
+          "pass95": false,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            84.12698412698414,
+            98.41269841269842
+          ],
+          "delta_ci95": [
+            -8.1967213114754,
+            12.500000000000014
+          ],
+          "ratio_ci95": [
+            368.8365822132647,
+            387.78321043123617
+          ],
+          "wins": 0,
+          "losses": 4,
+          "gains_v13": 2,
+          "losses_v13": 3,
+          "gained_score_v13": 0.8,
+          "lost_score_v13": 0.6000000000000001,
+          "correct": 7,
+          "retained": 5,
+          "retention": 71.42857142857143,
+          "perfect": 5,
+          "invalid": 0,
+          "agreement": 0.5,
+          "raw": 24144740352,
+          "size": 63591030,
+          "ratio": 379.68783257638694,
+          "min_ratio": 351.5623230115172,
+          "peak_gib": 22.8493013381958,
+          "time_mean": 5.327958759082581,
+          "time_p95": 7.382807818008587,
+          "time_max": 7.382807818008587,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-4631",
+            "task": "vt",
+            "cut": 15894,
+            "pre": 0.6887002100120299,
+            "compress": 4.37996455602115,
+            "dump": 0.003273587964940816,
+            "load": 0.004595172998961061,
+            "restore": 0.8722885089810006,
+            "decode": 1.4339857820305042
+          },
+          "phase_mean": {
+            "pre": 0.4829677317133506,
+            "compress": 3.016145466785279,
+            "dump": 0.0025014391493251814,
+            "load": 0.0027911938543963644,
+            "restore": 0.6960143908633784,
+            "decode": 1.1275385367168513
+          }
+        },
+        "asp_sound": {
+          "score": 11.0,
+          "performance": 87.3015873015873,
+          "delta": -0.40000000000000036,
+          "delta_pp": -3.1746031746031775,
+          "pass95": false,
+          "match_v13": false,
+          "within_0_2pp": false,
+          "within_0_2percent": false,
+          "above_387_68": true,
+          "performance_ci95": [
+            79.68749999999999,
+            93.84615384615384
+          ],
+          "delta_ci95": [
+            -15.873015873015873,
+            9.523809523809533
+          ],
+          "ratio_ci95": [
+            791.6133928439709,
+            825.9403894807233
+          ],
+          "wins": 0,
+          "losses": 7,
+          "gains_v13": 2,
+          "losses_v13": 5,
+          "gained_score_v13": 0.8,
+          "lost_score_v13": 1.2000000000000002,
+          "correct": 7,
+          "retained": 4,
+          "retention": 57.142857142857146,
+          "perfect": 4,
+          "invalid": 0,
+          "agreement": 0.42857142857142855,
+          "raw": 24144740352,
+          "size": 29758838,
+          "ratio": 811.3468796059847,
+          "min_ratio": 760.9715330200858,
+          "peak_gib": 22.8493013381958,
+          "time_mean": 5.122504058788763,
+          "time_p95": 7.116318914049771,
+          "time_max": 7.116318914049771,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-4631",
+            "task": "vt",
+            "cut": 15894,
+            "pre": 0.6887002100120299,
+            "compress": 4.267909143993165,
+            "dump": 0.002166268997825682,
+            "load": 0.0024051800137385726,
+            "restore": 0.7212135629961267,
+            "decode": 1.4339245480368845
+          },
+          "phase_mean": {
+            "pre": 0.4829677317133506,
+            "compress": 2.9250318167864213,
+            "dump": 0.0016714108600613794,
+            "load": 0.0021872335637453943,
+            "restore": 0.5638938048629955,
+            "decode": 1.1467520610021893
+          }
+        },
+        "asp_keel": {
+          "score": 11.4,
+          "performance": 90.47619047619048,
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "pass95": false,
+          "match_v13": true,
+          "within_0_2pp": true,
+          "within_0_2percent": true,
+          "above_387_68": false,
+          "performance_ci95": [
+            77.41935483870968,
+            101.63934426229507
+          ],
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "ratio_ci95": [
+            201.9586685975176,
+            203.37363661027766
+          ],
+          "wins": 1,
+          "losses": 3,
+          "gains_v13": 0,
+          "losses_v13": 0,
+          "gained_score_v13": 0.0,
+          "lost_score_v13": 0.0,
+          "correct": 7,
+          "retained": 5,
+          "retention": 71.42857142857143,
+          "perfect": 6,
+          "invalid": 0,
+          "agreement": 0.5714285714285714,
+          "raw": 24144740352,
+          "size": 119204816,
+          "ratio": 202.5483630795588,
+          "min_ratio": 201.0912844585648,
+          "peak_gib": 26.184391498565674,
+          "time_mean": 7.845501952991721,
+          "time_p95": 10.404988098016474,
+          "time_max": 10.404988098016474,
+          "over60": 0,
+          "slowest": {
+            "id": "rx16384-4901",
+            "task": "vt",
+            "cut": 15896,
+            "pre": 0.6769184410222806,
+            "compress": 7.402357593993656,
+            "dump": 0.004636782978195697,
+            "load": 0.004002853005658835,
+            "restore": 0.8814709219732322,
+            "decode": 1.4356015050434507
+          },
+          "phase_mean": {
+            "pre": 0.4829677317133506,
+            "compress": 5.507202643855375,
+            "dump": 0.003473834350838193,
+            "load": 0.0035914571448561867,
+            "restore": 0.7243774963551134,
+            "decode": 1.1238887895721876
+          }
+        }
+      }
+    }
+  }
+}

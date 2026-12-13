@@ -1,0 +1,57 @@
+{
+  "job": "1026198",
+  "lock": {
+    "compress.py": "7e191d565fbf21d1d768933ec4e6596fbc24a9630241ad9ad23cbef5e8179bc4",
+    "assets.pt": "73b92cf184354be055280a8af7b0b9ebbc91e6e15999260a2e2f6ec4666f1e26"
+  },
+  "cases": [
+    {
+      "tag": "race",
+      "n": 4501,
+      "direct": false,
+      "extra": false,
+      "ratio": 189.96829642062457,
+      "equal": true
+    },
+    {
+      "tag": "delayed",
+      "n": 5177,
+      "direct": false,
+      "extra": false,
+      "ratio": 188.78892224232,
+      "equal": true
+    },
+    {
+      "tag": "prompt",
+      "n": 5286,
+      "direct": true,
+      "extra": false,
+      "ratio": 222.854332429758,
+      "equal": true
+    },
+    {
+      "tag": "prompt",
+      "n": 15397,
+      "direct": true,
+      "extra": false,
+      "ratio": 203.00639085905257,
+      "equal": true
+    },
+    {
+      "tag": "choice",
+      "n": 11226,
+      "direct": true,
+      "extra": false,
+      "ratio": 210.75049863097692,
+      "equal": true
+    },
+    {
+      "tag": "prompt",
+      "n": 8841,
+      "direct": true,
+      "extra": true,
+      "ratio": 193.62703575151798,
+      "equal": true
+    }
+  ]
+}

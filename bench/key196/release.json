@@ -1,0 +1,164 @@
+{
+  "delayed": "equal",
+  "direct": "stop.balance",
+  "stream": "copy",
+  "streams": {
+    "seed": {
+      "before": 70080636,
+      "after": 69955132,
+      "saved": 125504,
+      "min": 8256,
+      "max": 12672,
+      "mean_enc": 0.2629971804150652,
+      "max_dec": 0.7414416060200892,
+      "max_enc": 0.5167075360077433
+    },
+    "copy": {
+      "before": 70080636,
+      "after": 69115288,
+      "saved": 965348,
+      "min": 29443,
+      "max": 185411,
+      "mean_enc": 0.3244959315804105,
+      "max_dec": 1.011685106990626,
+      "max_enc": 0.6906289079925045
+    }
+  },
+  "experiments": {
+    "gain.logit": {
+      "pass": false,
+      "correct": 959,
+      "lb": 98.32992740821223,
+      "cost": 0.4699143428885887
+    },
+    "gain.half": {
+      "pass": false,
+      "correct": 958,
+      "lb": 99.66222539890295,
+      "cost": 0.4391976762219221
+    },
+    "gain.entropy": {
+      "pass": false,
+      "correct": 955,
+      "lb": 100.65063682700566,
+      "cost": 0.3283085815948772
+    },
+    "diffuse.amplitude": {
+      "pass": false,
+      "correct": 951,
+      "lb": 99.73445809030011,
+      "cost": 0.448522389189054
+    },
+    "diffuse.diffuse": {
+      "pass": false,
+      "correct": 953,
+      "lb": 100.77929674955666,
+      "cost": 0.3426432181449797
+    },
+    "diffuse.wide_step": {
+      "pass": false,
+      "correct": 946,
+      "lb": 99.0739067917663,
+      "cost": 0.464307658587223
+    },
+    "map.joint": {
+      "pass": false,
+      "correct": 955,
+      "lb": 98.80644198103617,
+      "cost": 0.4255036138626245
+    },
+    "map.local": {
+      "pass": false,
+      "correct": 952,
+      "lb": 98.13899310398988,
+      "cost": 0.47072861386262443
+    },
+    "map.latent": {
+      "pass": false,
+      "correct": 956,
+      "lb": 99.58554579853462,
+      "cost": 0.4443893428885887
+    },
+    "sign.local": {
+      "pass": false,
+      "correct": 957,
+      "lb": 100.6557702338218,
+      "cost": 0.38763414065235885
+    },
+    "sign.peak": {
+      "pass": false,
+      "correct": 955,
+      "lb": 99.08605164718796,
+      "cost": 0.43362580731902545
+    },
+    "sign.mix": {
+      "pass": false,
+      "correct": 954,
+      "lb": 100.62936560363687,
+      "cost": 0.3891966406523587
+    }
+  },
+  "prompts": {
+    "margin.boost": {
+      "pass": false,
+      "race": -1,
+      "lb": -0.3506199637892978
+    },
+    "margin.soft": {
+      "pass": false,
+      "race": -2,
+      "lb": -1.5106199637892976
+    },
+    "margin.focus": {
+      "pass": false,
+      "race": -3,
+      "lb": 0.04079952099535983
+    },
+    "margin.stable": {
+      "pass": false,
+      "race": 0,
+      "lb": 0.04363267358321232
+    },
+    "margin.debiased": {
+      "pass": false,
+      "race": -2,
+      "lb": -1.239413107609302
+    },
+    "stop.short": {
+      "pass": true,
+      "race": 1,
+      "lb": 0.0
+    },
+    "stop.balance": {
+      "pass": true,
+      "race": 1,
+      "lb": 0.04363267358321232
+    },
+    "stop.joint": {
+      "pass": true,
+      "race": 1,
+      "lb": 0.04363267358321232
+    },
+    "stop.mix": {
+      "pass": true,
+      "race": 1,
+      "lb": 0.04363267358321232
+    }
+  },
+  "validated_dev": true,
+  "head": true,
+  "head_job": "1026178",
+  "traces": [
+    "results/ablation.json",
+    "results/gain.json",
+    "results/diffuse.json",
+    "results/map.json",
+    "results/pqmap.json",
+    "results/sign.json",
+    "results/margin.json",
+    "results/stop.json",
+    "results/neighbor.json",
+    "results/seed.json",
+    "results/copy.json"
+  ]
+}

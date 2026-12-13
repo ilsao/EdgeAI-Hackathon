@@ -1,0 +1,11 @@
+{
+  "tag": "risk1",
+  "kind": "stats",
+  "parts": 1,
+  "ranks": [
+    13
+  ],
+  "priority": 1,
+  "op": "difficulty",
+  "source": "pooled1"
+}

@@ -1,0 +1,88 @@
+{
+  "spec": {
+    "tag": "dyn1",
+    "kind": "train",
+    "parts": 16,
+    "ranks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "priority": 119,
+    "dynamic": true,
+    "name": "asp_bridge",
+    "epochs": 4,
+    "coeff": [
+      {
+        "spread": 1.1,
+        "tail": 0.55,
+        "field_floor": 0,
+        "field_gain": 1,
+        "knee": 0.6,
+        "edge_q": 15,
+        "overhead": 420000,
+        "residual_budget": 289,
+        "plain": 16
+      },
+      {
+        "spread": 1.1,
+        "tail": 0.55,
+        "field_floor": 1,
+        "field_gain": 1,
+        "knee": 0.6,
+        "edge_q": 15,
+        "overhead": 420000,
+        "head_bias": 1.5,
+        "priority_mix": 0.3,
+        "residual_budget": 295,
+        "plain": 8
+      },
+      {
+        "spread": 1.1,
+        "tail": 0.55,
+        "field_floor": 1,
+        "field_gain": 1,
+        "knee": 0.6,
+        "edge_q": 15,
+        "overhead": 420000,
+        "head_bias": 1.5,
+        "priority_mix": 0.3,
+        "residual_budget": 397,
+        "plain": 16
+      }
+    ],
+    "synthetic": 3,
+    "prose": 6
+  },
+  "hashes": [
+    "84ccdb193a13a7121f4e9e219926b2301496aa6b28d0a60b5f87f200ea2fef76",
+    "2f106eac3028f03c3e7de1b517103c49803d7f88f663a9a2e6154c0b4ff28121",
+    "9b046ada3f0b137b5473c9e4383e085d6acbc885a326ca28b58dc12e3dce2bb0",
+    "0b1247ff7ee5ee4496f8fe23a0fc6f1ab556af8392ad85a8473ad78755a14202",
+    "206e203777f77fd94cf74bd4a6cedf799136e85bd6935a59231b6ab5a717e917",
+    "0dd2e915adaec3a52da3bf024f7bf8af92d89cac2c9790fe7e22fb6daef1186f",
+    "3ec4fc3e42a9175e0e8d6bb58be103342ac8a1a854f5ae500c5db63fc66e6d73",
+    "80965ef16c2bbd24cf9111b78ad4f1c185d10111c15dba1838a65fba7e2795f0",
+    "73d61c175468ea8bc66a071055070191c680cbfd896bedd6eec94ceab7500106",
+    "95b5d0e678068cbc35b29a55766206c89ee54387d63e24481bfdb77bd5f15d9b",
+    "6a103ac87c2681c0c1a4f8f7145d5908acadd78ee71ea6bd1342ff2805e47c6b",
+    "9d7d1895ccc1f57baf75977768d7c70ad4d302e557f162efbec77107050b0430",
+    "f1da4971a4441042080d325c39bffb53e3b6d027e4dbfe5e19fd7a572efb6265",
+    "f209f104933c7ad28b745de9d18995171703bd2d7d663b73ff1062c5dedd2c11",
+    "319272381fe282e149e8f8b4afef7cd07811571e38418b9b622489e14fa66691",
+    "b3a2c7a1f9895079ebe2513e94cd93d76554b923c4b52b1b5957ca1926beb051"
+  ]
+}

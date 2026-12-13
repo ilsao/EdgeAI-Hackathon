@@ -1,0 +1,5300 @@
+{
+  "tag": "repfull",
+  "split": "replication",
+  "n": 600,
+  "primary": "exact",
+  "protocol": "complete_chat_replay_n_minus_1",
+  "plan": "c8ab8711746474a9ce2ae0c62b784d7fd679b982c3002733c8bcaf61129630f8",
+  "files": {
+    "v13_r180": {
+      "compress.py": "fd57ddd76e689ad2fda6238c79c529c29a5c906d03afff80f0bce02ea03415a6",
+      "assets.pt": "ae070b99e1df22648ecc7b55dc50eff9c12fe6e9071aec583c7d885007496a19"
+    },
+    "asp_zephyr": {
+      "compress.py": "91f0473530774b16e3f6fc4fcf4cef7aa12afdc62e8da0f058dbc4ab9ee06323",
+      "assets.pt": "da5ea84cdc3feb4881dbfbc00c24bde8e34e56eeab0a7ab680a92ea37e550263"
+    },
+    "asp_sound": {
+      "compress.py": "f514c2c4a0e613d9aca4c8e4796398ce74103c60590cb2ab5a7745fc924f41af",
+      "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+    },
+    "asp_keel": {
+      "compress.py": "edb7492198b8744f37231d738601bad2c61a098602bc7015d93226d99e745fde",
+      "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+    }
+  },
+  "source": "6ec4ffe21ee3447cb6e5aaabe74cd04ceb416108c9b06893885918b342d03ce8",
+  "shards": [
+    {
+      "part": 0,
+      "sha": "be8a9f09b7f65d4cbabfde4d224b94c155f18765841fe59968b13f5887e5deca",
+      "host": "25a-hgpn115",
+      "job": "1031660",
+      "init": {
+        "encode": {
+          "model": 3.3958407070022076,
+          "codecs": {
+            "v13_r180": 0.3739478919887915,
+            "asp_zephyr": 0.28410951199475676,
+            "asp_sound": 0.2613281990052201,
+            "asp_keel": 0.2737158939708024
+          }
+        },
+        "decode": {
+          "model": 3.3977806589682586,
+          "codecs": {
+            "v13_r180": 0.40368952899007127,
+            "asp_zephyr": 0.28628006496001035,
+            "asp_sound": 0.2682050699950196,
+            "asp_keel": 0.29084662697277963
+          }
+        }
+      }
+    },
+    {
+      "part": 1,
+      "sha": "262524c1f80a9f5f6033252d70d9194988c5590c6c1588f6e5a4897024e1aa36",
+      "host": "25a-hgpn018",
+      "job": "1031661",
+      "init": {
+        "encode": {
+          "model": 3.982182940002531,
+          "codecs": {
+            "v13_r180": 0.3993742329766974,
+            "asp_zephyr": 0.2918273039977066,
+            "asp_sound": 0.2729766520205885,
+            "asp_keel": 0.3007300249882974
+          }
+        },
+        "decode": {
+          "model": 3.9531018959823996,
+          "codecs": {
+            "v13_r180": 0.3874301659525372,
+            "asp_zephyr": 0.2927278919960372,
+            "asp_sound": 0.2597209339728579,
+            "asp_keel": 0.28876032697735354
+          }
+        }
+      }
+    },
+    {
+      "part": 2,
+      "sha": "614b5bfcb137b38d72dcb4b0840c54a7cc74fa58d035da21debb1485253b4e20",
+      "host": "25a-hgpn031",
+      "job": "1031662",
+      "init": {
+        "encode": {
+          "model": 3.2028583989595063,
+          "codecs": {
+            "v13_r180": 0.40733129100408405,
+            "asp_zephyr": 0.3159113909932785,
+            "asp_sound": 0.2855275649926625,
+            "asp_keel": 0.31034095404902473
+          }
+        },
+        "decode": {
+          "model": 3.06652152701281,
+          "codecs": {
+            "v13_r180": 0.3855504379607737,
+            "asp_zephyr": 0.289794317970518,
+            "asp_sound": 0.25052564998622984,
+            "asp_keel": 0.27541218302212656
+          }
+        }
+      }
+    },
+    {
+      "part": 3,
+      "sha": "3e5afdb1004eeed9bd1258889778a796539d4b105e346f9ecca023a4a2f2701d",
+      "host": "25a-hgpn031",
+      "job": "1031663",
+      "init": {
+        "encode": {
+          "model": 3.180551724974066,
+          "codecs": {
+            "v13_r180": 0.44028068898478523,
+            "asp_zephyr": 0.31427455198718235,
+            "asp_sound": 0.27616173098795116,
+            "asp_keel": 0.3047162549919449
+          }
+        },
+        "decode": {
+          "model": 3.1423559399554506,
+          "codecs": {
+            "v13_r180": 0.3971848890068941,
+            "asp_zephyr": 0.3166717549902387,
+            "asp_sound": 0.27122334099840373,
+            "asp_keel": 0.2964503449620679
+          }
+        }
+      }
+    },
+    {
+      "part": 4,
+      "sha": "265ce4e49cfce42b29247877740b73b1607d601ba08ce5134594b0fb6c37498b",
+      "host": "25a-hgpn175",
+      "job": "1031664",
+      "init": {
+        "encode": {
+          "model": 3.911049643997103,
+          "codecs": {
+            "v13_r180": 0.3975837809848599,
+            "asp_zephyr": 0.28821107497788034,
+            "asp_sound": 0.26155680598458275,
+            "asp_keel": 0.2839476600056514
+          }
+        },
+        "decode": {
+          "model": 3.1198353790096007,
+          "codecs": {
+            "v13_r180": 0.3958707840065472,
+            "asp_zephyr": 0.2873221019981429,
+            "asp_sound": 0.24686505799763836,
+            "asp_keel": 0.2716143249999732
+          }
+        }
+      }
+    },
+    {
+      "part": 5,
+      "sha": "8e3b62a4e50e7e8041132196b7179c0ee5e6ca7403f6b0c623ce7301bd7d7319",
+      "host": "25a-hgpn175",
+      "job": "1031665",
+      "init": {
+        "encode": {
+          "model": 3.912734654993983,
+          "codecs": {
+            "v13_r180": 0.3961392299970612,
+            "asp_zephyr": 0.2882721679925453,
+            "asp_sound": 0.26141055100015365,
+            "asp_keel": 0.28639003599528223
+          }
+        },
+        "decode": {
+          "model": 3.0893424810201395,
+          "codecs": {
+            "v13_r180": 0.37694403500063345,
+            "asp_zephyr": 0.28448188898619264,
+            "asp_sound": 0.2606570209900383,
+            "asp_keel": 0.2785848079947755
+          }
+        }
+      }
+    },
+    {
+      "part": 6,
+      "sha": "34725b84feee44e03232246e162447ccbc29c319d268669189846d31f03e046c",
+      "host": "25a-hgpn021",
+      "job": "1031666",
+      "init": {
+        "encode": {
+          "model": 3.3277560209971853,
+          "codecs": {
+            "v13_r180": 0.38343425595667213,
+            "asp_zephyr": 0.28995140199549496,
+            "asp_sound": 0.25284760299837217,
+            "asp_keel": 0.2766937699634582
+          }
+        },
+        "decode": {
+          "model": 3.2833025350118987,
+          "codecs": {
+            "v13_r180": 0.3942044400027953,
+            "asp_zephyr": 0.2920128889963962,
+            "asp_sound": 0.2646944649750367,
+            "asp_keel": 0.2842784780077636
+          }
+        }
+      }
+    },
+    {
+      "part": 7,
+      "sha": "c792793e31d545ca26a13227b91ca8f5daa6b8123614d0446756d0325bd2d7d2",
+      "host": "25a-hgpn021",
+      "job": "1031667",
+      "init": {
+        "encode": {
+          "model": 3.3123147910228,
+          "codecs": {
+            "v13_r180": 0.38152620900655165,
+            "asp_zephyr": 0.30556484300177544,
+            "asp_sound": 0.274790475028567,
+            "asp_keel": 0.2908881380571984
+          }
+        },
+        "decode": {
+          "model": 3.336097408027854,
+          "codecs": {
+            "v13_r180": 0.4041396179818548,
+            "asp_zephyr": 0.3015653189504519,
+            "asp_sound": 0.2631728270207532,
+            "asp_keel": 0.285113595018629
+          }
+        }
+      }
+    },
+    {
+      "part": 8,
+      "sha": "eb3b73a8dd2400fbb5d2710cbfb33b3eaf92c6d45eac6b3407539cd505644695",
+      "host": "25a-hgpn056",
+      "job": "1031668",
+      "init": {
+        "encode": {
+          "model": 3.7636452660080977,
+          "codecs": {
+            "v13_r180": 0.4002410600078292,
+            "asp_zephyr": 0.3121330130379647,
+            "asp_sound": 0.2828241329989396,
+            "asp_keel": 0.29207410401431844
+          }
+        },
+        "decode": {
+          "model": 3.448892032029107,
+          "codecs": {
+            "v13_r180": 0.3936524339951575,
+            "asp_zephyr": 0.30409531499026343,
+            "asp_sound": 0.2883865300100297,
+            "asp_keel": 0.30302272003609687
+          }
+        }
+      }
+    },
+    {
+      "part": 9,
+      "sha": "f56e54c1a4b03a02c624f0227db68d1624279aa929e1d828355bca34ec2e42d5",
+      "host": "25a-hgpn056",
+      "job": "1031669",
+      "init": {
+        "encode": {
+          "model": 3.77023799601011,
+          "codecs": {
+            "v13_r180": 0.3974536519963294,
+            "asp_zephyr": 0.31444898003246635,
+            "asp_sound": 0.2760834679938853,
+            "asp_keel": 0.3041933660279028
+          }
+        },
+        "decode": {
+          "model": 3.7807915119919926,
+          "codecs": {
+            "v13_r180": 0.416240491962526,
+            "asp_zephyr": 0.30492321599740535,
+            "asp_sound": 0.2769763479591347,
+            "asp_keel": 0.3061061669723131
+          }
+        }
+      }
+    },
+    {
+      "part": 10,
+      "sha": "9e2be3d8cbb9e784a425adae14c434a61a66b11189a0c897d2710ab0511ba036",
+      "host": "25a-hgpn056",
+      "job": "1031670",
+      "init": {
+        "encode": {
+          "model": 4.347517198009882,
+          "codecs": {
+            "v13_r180": 0.40404021000722423,
+            "asp_zephyr": 0.3257170610013418,
+            "asp_sound": 0.2658179809805006,
+            "asp_keel": 0.29188997100573033
+          }
+        },
+        "decode": {
+          "model": 4.361491920019034,
+          "codecs": {
+            "v13_r180": 0.40996095299487934,
+            "asp_zephyr": 0.312539835984353,
+            "asp_sound": 0.27828786498866975,
+            "asp_keel": 0.307343602005858
+          }
+        }
+      }
+    },
+    {
+      "part": 11,
+      "sha": "0166861ea0f76f1c7667c32fea8134240fb606d784d904cacbed72650da1c08f",
+      "host": "25a-hgpn075",
+      "job": "1031671",
+      "init": {
+        "encode": {
+          "model": 3.78265188500518,
+          "codecs": {
+            "v13_r180": 0.3859776189783588,
+            "asp_zephyr": 0.30151551199378446,
+            "asp_sound": 0.27090486499946564,
+            "asp_keel": 0.28253676003078
+          }
+        },
+        "decode": {
+          "model": 3.706801404012367,
+          "codecs": {
+            "v13_r180": 0.377974521019496,
+            "asp_zephyr": 0.2950074970140122,
+            "asp_sound": 0.26463758101454005,
+            "asp_keel": 0.2867088909843005
+          }
+        }
+      }
+    },
+    {
+      "part": 12,
+      "sha": "60cc1f2df5b9bace38193b871668bc5f8cf5205835491505858bcfebfde5f3e2",
+      "host": "25a-hgpn075",
+      "job": "1031672",
+      "init": {
+        "encode": {
+          "model": 3.893736776022706,
+          "codecs": {
+            "v13_r180": 0.38465974701102823,
+            "asp_zephyr": 0.294718727003783,
+            "asp_sound": 0.25879412598442286,
+            "asp_keel": 0.28786637500161305
+          }
+        },
+        "decode": {
+          "model": 3.9002130530425347,
+          "codecs": {
+            "v13_r180": 0.3895956030464731,
+            "asp_zephyr": 0.2986357010086067,
+            "asp_sound": 0.26013613399118185,
+            "asp_keel": 0.28279820701573044
+          }
+        }
+      }
+    },
+    {
+      "part": 13,
+      "sha": "c3a6f5e6e3445cdab14bd5d0c67bfe961a3d27b85f12fba6db84a2e786679849",
+      "host": "25a-hgpn075",
+      "job": "1031673",
+      "init": {
+        "encode": {
+          "model": 4.063538326998241,
+          "codecs": {
+            "v13_r180": 0.44161853403784335,
+            "asp_zephyr": 0.3514621609938331,
+            "asp_sound": 0.31762279296526685,
+            "asp_keel": 0.3097017640247941
+          }
+        },
+        "decode": {
+          "model": 4.125046810950153,
+          "codecs": {
+            "v13_r180": 0.4579979359987192,
+            "asp_zephyr": 0.34108210302656516,
+            "asp_sound": 0.28722731495508924,
+            "asp_keel": 0.31245630903868005
+          }
+        }
+      }
+    },
+    {
+      "part": 14,
+      "sha": "da8853de23c3d61d8788c189b563e03dd4cddfa633a2844155c33bb64f9338ab",
+      "host": "25a-hgpn111",
+      "job": "1031674",
+      "init": {
+        "encode": {
+          "model": 3.651756684994325,
+          "codecs": {
+            "v13_r180": 0.41074349300470203,
+            "asp_zephyr": 0.32492824498331174,
+            "asp_sound": 0.30111820000456646,
+            "asp_keel": 0.3172523690154776
+          }
+        },
+        "decode": {
+          "model": 3.3632148599717766,
+          "codecs": {
+            "v13_r180": 0.39303936704527587,
+            "asp_zephyr": 0.29084040597081184,
+            "asp_sound": 0.2673905249685049,
+            "asp_keel": 0.28811943100299686
+          }
+        }
+      }
+    },
+    {
+      "part": 15,
+      "sha": "92555292e2360cec1d0667ce45fab9e49d361e85fbb7b987280a5bbd2239dc9e",
+      "host": "25a-hgpn111",
+      "job": "1031562",
+      "init": {
+        "encode": {
+          "model": 3.6182109559886158,
+          "codecs": {
+            "v13_r180": 0.41208639298565686,
+            "asp_zephyr": 0.3125489590456709,
+            "asp_sound": 0.2793545059976168,
+            "asp_keel": 0.3049585200496949
+          }
+        },
+        "decode": {
+          "model": 3.3224559410009533,
+          "codecs": {
+            "v13_r180": 0.3754037829930894,
+            "asp_zephyr": 0.29457483999431133,
+            "asp_sound": 0.25511686300160363,
+            "asp_keel": 0.27661247202195227
+          }
+        }
+      }
+    }
+  ],
+  "all": {
+    "v13_r180": {
+      "n": 600,
+      "raw": 884357480448,
+      "size": 4988391815,
+      "ratio": 177.28308305469386,
+      "branches": {
+        "online_fit": 529,
+        "shared": 71
+      },
+      "gate": 0,
+      "agreement": 0.9466666666666667,
+      "times": {
+        "pre": 0.46891221281592155,
+        "compress": 3.8099958232342517,
+        "dump": 0.005977524523914326,
+        "load": 0.003446805453131674,
+        "restore": 0.43997074434305733,
+        "decode": 0.19276724846626167,
+        "total": 4.9210703588365385
+      },
+      "max_seconds": 9.475223598943558,
+      "p95_seconds": 7.274843485967722,
+      "over60": 0,
+      "peak_bytes": 27783642112,
+      "early": 590,
+      "truncated": 8,
+      "over16": 11,
+      "token_match": 568,
+      "same_v13": 600,
+      "exact": {
+        "score": 302.0,
+        "bf16": 306.0,
+        "v13": 302.0,
+        "delta_v13": 0.0,
+        "performance": 98.69281045751634,
+        "gap_pp": 0.0,
+        "retained": 301,
+        "bf16_correct": 306,
+        "retention": 98.36601307189542,
+        "wins_v13": 0,
+        "losses_v13": 0
+      },
+      "contains": {
+        "score": 349.0,
+        "bf16": 352.0,
+        "v13": 349.0,
+        "delta_v13": 0.0,
+        "performance": 99.14772727272727,
+        "gap_pp": 0.0,
+        "retained": 347,
+        "bf16_correct": 352,
+        "retention": 98.57954545454545,
+        "wins_v13": 0,
+        "losses_v13": 0
+      },
+      "f1": {
+        "score": 350.9958319458319,
+        "bf16": 353.49107004107003,
+        "v13": 350.9958319458319,
+        "delta_v13": 0.0,
+        "performance": 99.29411566324767,
+        "gap_pp": 0.0,
+        "retained": 316,
+        "bf16_correct": 320,
+        "retention": 98.75,
+        "wins_v13": 0,
+        "losses_v13": 0
+      },
+      "normalized": {
+        "score": 317.0,
+        "bf16": 320.0,
+        "v13": 317.0,
+        "delta_v13": 0.0,
+        "performance": 99.0625,
+        "gap_pp": 0.0,
+        "retained": 316,
+        "bf16_correct": 320,
+        "retention": 98.75,
+        "wins_v13": 0,
+        "losses_v13": 0
+      }
+    },
+    "asp_zephyr": {
+      "n": 600,
+      "raw": 884357480448,
+      "size": 580176035,
+      "ratio": 1524.2916409809998,
+      "branches": {
+        "merged": 479,
+        "joint": 106,
+        "extended": 11,
+        "fallback": 4
+      },
+      "gate": 600,
+      "agreement": 0.9866666666666667,
+      "times": {
+        "pre": 0.46891221281592155,
+        "compress": 0.5572333038608486,
+        "dump": 0.0016523059883426564,
+        "load": 0.0010363499680534005,
+        "restore": 0.020239863765697617,
+        "decode": 0.191958248984544,
+        "total": 1.2410322853834077
+      },
+      "max_seconds": 11.147786275018007,
+      "p95_seconds": 2.043907758081332,
+      "over60": 0,
+      "peak_bytes": 24288427520,
+      "early": 590,
+      "truncated": 7,
+      "over16": 11,
+      "token_match": 592,
+      "same_v13": 566,
+      "exact": {
+        "score": 306.0,
+        "bf16": 306.0,
+        "v13": 302.0,
+        "delta_v13": 4.0,
+        "performance": 100.0,
+        "gap_pp": 1.3071895424836601,
+        "retained": 306,
+        "bf16_correct": 306,
+        "retention": 100.0,
+        "wins_v13": 5,
+        "losses_v13": 1
+      },
+      "contains": {
+        "score": 352.0,
+        "bf16": 352.0,
+        "v13": 349.0,
+        "delta_v13": 3.0,
+        "performance": 100.0,
+        "gap_pp": 0.8522727272727273,
+        "retained": 352,
+        "bf16_correct": 352,
+        "retention": 100.0,
+        "wins_v13": 5,
+        "losses_v13": 2
+      },
+      "f1": {
+        "score": 353.49107004107003,
+        "bf16": 353.49107004107003,
+        "v13": 350.9958319458319,
+        "delta_v13": 2.4952380952381077,
+        "performance": 100.0,
+        "gap_pp": 0.7058843367523261,
+        "retained": 320,
+        "bf16_correct": 320,
+        "retention": 100.0,
+        "wins_v13": 6,
+        "losses_v13": 2
+      },
+      "normalized": {
+        "score": 320.0,
+        "bf16": 320.0,
+        "v13": 317.0,
+        "delta_v13": 3.0,
+        "performance": 100.0,
+        "gap_pp": 0.9375,
+        "retained": 320,
+        "bf16_correct": 320,
+        "retention": 100.0,
+        "wins_v13": 4,
+        "losses_v13": 1
+      }
+    },
+    "asp_sound": {
+      "n": 600,
+      "raw": 884357480448,
+      "size": 580176035,
+      "ratio": 1524.2916409809998,
+      "branches": {
+        "merged": 479,
+        "joint": 106,
+        "extended": 11,
+        "fallback": 4
+      },
+      "gate": 600,
+      "agreement": 0.9866666666666667,
+      "times": {
+        "pre": 0.46891221281592155,
+        "compress": 0.5566411538369721,
+        "dump": 0.0016502558181430988,
+        "load": 0.0010167843423550948,
+        "restore": 0.01882601464225445,
+        "decode": 0.1933601737137845,
+        "total": 1.2404065951694307
+      },
+      "max_seconds": 11.484184783010278,
+      "p95_seconds": 2.0866101170540787,
+      "over60": 0,
+      "peak_bytes": 24288427520,
+      "early": 590,
+      "truncated": 7,
+      "over16": 11,
+      "token_match": 592,
+      "same_v13": 566,
+      "exact": {
+        "score": 306.0,
+        "bf16": 306.0,
+        "v13": 302.0,
+        "delta_v13": 4.0,
+        "performance": 100.0,
+        "gap_pp": 1.3071895424836601,
+        "retained": 306,
+        "bf16_correct": 306,
+        "retention": 100.0,
+        "wins_v13": 5,
+        "losses_v13": 1
+      },
+      "contains": {
+        "score": 352.0,
+        "bf16": 352.0,
+        "v13": 349.0,
+        "delta_v13": 3.0,
+        "performance": 100.0,
+        "gap_pp": 0.8522727272727273,
+        "retained": 352,
+        "bf16_correct": 352,
+        "retention": 100.0,
+        "wins_v13": 5,
+        "losses_v13": 2
+      },
+      "f1": {
+        "score": 353.49107004107003,
+        "bf16": 353.49107004107003,
+        "v13": 350.9958319458319,
+        "delta_v13": 2.4952380952381077,
+        "performance": 100.0,
+        "gap_pp": 0.7058843367523261,
+        "retained": 320,
+        "bf16_correct": 320,
+        "retention": 100.0,
+        "wins_v13": 6,
+        "losses_v13": 2
+      },
+      "normalized": {
+        "score": 320.0,
+        "bf16": 320.0,
+        "v13": 317.0,
+        "delta_v13": 3.0,
+        "performance": 100.0,
+        "gap_pp": 0.9375,
+        "retained": 320,
+        "bf16_correct": 320,
+        "retention": 100.0,
+        "wins_v13": 4,
+        "losses_v13": 1
+      }
+    },
+    "asp_keel": {
+      "n": 600,
+      "raw": 884357480448,
+      "size": 580176035,
+      "ratio": 1524.2916409809998,
+      "branches": {
+        "merged": 479,
+        "joint": 106,
+        "extended": 11,
+        "fallback": 4
+      },
+      "gate": 600,
+      "agreement": 0.9866666666666667,
+      "times": {
+        "pre": 0.46891221281592155,
+        "compress": 0.5547522750102022,
+        "dump": 0.0016470388126617764,
+        "load": 0.0010091157528707602,
+        "restore": 0.018183680742561895,
+        "decode": 0.19245640554610874,
+        "total": 1.2369607286803268
+      },
+      "max_seconds": 10.997502077021636,
+      "p95_seconds": 2.0495167289627716,
+      "over60": 0,
+      "peak_bytes": 24288427520,
+      "early": 590,
+      "truncated": 7,
+      "over16": 11,
+      "token_match": 592,
+      "same_v13": 566,
+      "exact": {
+        "score": 306.0,
+        "bf16": 306.0,
+        "v13": 302.0,
+        "delta_v13": 4.0,
+        "performance": 100.0,
+        "gap_pp": 1.3071895424836601,
+        "retained": 306,
+        "bf16_correct": 306,
+        "retention": 100.0,
+        "wins_v13": 5,
+        "losses_v13": 1
+      },
+      "contains": {
+        "score": 352.0,
+        "bf16": 352.0,
+        "v13": 349.0,
+        "delta_v13": 3.0,
+        "performance": 100.0,
+        "gap_pp": 0.8522727272727273,
+        "retained": 352,
+        "bf16_correct": 352,
+        "retention": 100.0,
+        "wins_v13": 5,
+        "losses_v13": 2
+      },
+      "f1": {
+        "score": 353.49107004107003,
+        "bf16": 353.49107004107003,
+        "v13": 350.9958319458319,
+        "delta_v13": 2.4952380952381077,
+        "performance": 100.0,
+        "gap_pp": 0.7058843367523261,
+        "retained": 320,
+        "bf16_correct": 320,
+        "retention": 100.0,
+        "wins_v13": 6,
+        "losses_v13": 2
+      },
+      "normalized": {
+        "score": 320.0,
+        "bf16": 320.0,
+        "v13": 317.0,
+        "delta_v13": 3.0,
+        "performance": 100.0,
+        "gap_pp": 0.9375,
+        "retained": 320,
+        "bf16_correct": 320,
+        "retention": 100.0,
+        "wins_v13": 4,
+        "losses_v13": 1
+      }
+    }
+  },
+  "by_kind": {
+    "extract": {
+      "v13_r180": {
+        "n": 90,
+        "raw": 132450140160,
+        "size": 747255295,
+        "ratio": 177.24884794560072,
+        "branches": {
+          "online_fit": 81,
+          "shared": 9
+        },
+        "gate": 0,
+        "agreement": 0.9666666666666667,
+        "times": {
+          "pre": 0.4686304638194593,
+          "compress": 3.7995989262116683,
+          "dump": 0.005920569929488314,
+          "load": 0.003472483653200066,
+          "restore": 0.4403872180791546,
+          "decode": 0.18126085759302238,
+          "total": 4.899270519285993
+        },
+        "max_seconds": 7.4655349280219525,
+        "p95_seconds": 7.185003035003319,
+        "over60": 0,
+        "peak_bytes": 27783642112,
+        "early": 90,
+        "truncated": 0,
+        "over16": 0,
+        "token_match": 87,
+        "same_v13": 90,
+        "exact": {
+          "score": 30.0,
+          "bf16": 30.0,
+          "v13": 30.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 30,
+          "bf16_correct": 30,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 30.0,
+          "bf16": 30.0,
+          "v13": 30.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 30,
+          "bf16_correct": 30,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 30.5,
+          "bf16": 30.5,
+          "v13": 30.5,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 30,
+          "bf16_correct": 30,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 30.0,
+          "bf16": 30.0,
+          "v13": 30.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 30,
+          "bf16_correct": 30,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      },
+      "asp_zephyr": {
+        "n": 90,
+        "raw": 132450140160,
+        "size": 79172654,
+        "ratio": 1672.9278793660246,
+        "branches": {
+          "merged": 70,
+          "joint": 20
+        },
+        "gate": 90,
+        "agreement": 1.0,
+        "times": {
+          "pre": 0.4686304638194593,
+          "compress": 0.43448718391041946,
+          "dump": 0.0016447762570654353,
+          "load": 0.001007846445039225,
+          "restore": 0.0020245514696903733,
+          "decode": 0.18130612679944735,
+          "total": 1.0891009487011212
+        },
+        "max_seconds": 1.5289216009550728,
+        "p95_seconds": 1.47526990796905,
+        "over60": 0,
+        "peak_bytes": 24288427520,
+        "early": 90,
+        "truncated": 0,
+        "over16": 0,
+        "token_match": 90,
+        "same_v13": 87,
+        "exact": {
+          "score": 30.0,
+          "bf16": 30.0,
+          "v13": 30.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 30,
+          "bf16_correct": 30,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 30.0,
+          "bf16": 30.0,
+          "v13": 30.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 30,
+          "bf16_correct": 30,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 30.5,
+          "bf16": 30.5,
+          "v13": 30.5,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 30,
+          "bf16_correct": 30,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 30.0,
+          "bf16": 30.0,
+          "v13": 30.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 30,
+          "bf16_correct": 30,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      },
+      "asp_sound": {
+        "n": 90,
+        "raw": 132450140160,
+        "size": 79172654,
+        "ratio": 1672.9278793660246,
+        "branches": {
+          "merged": 70,
+          "joint": 20
+        },
+        "gate": 90,
+        "agreement": 1.0,
+        "times": {
+          "pre": 0.4686304638194593,
+          "compress": 0.43398716347874144,
+          "dump": 0.0016339298790424234,
+          "load": 0.0009834144102771664,
+          "restore": 0.002031032576148088,
+          "decode": 0.18133594836916828,
+          "total": 1.0886019525328368
+        },
+        "max_seconds": 1.5271050040028058,
+        "p95_seconds": 1.4709434250253253,
+        "over60": 0,
+        "peak_bytes": 24288427520,
+        "early": 90,
+        "truncated": 0,
+        "over16": 0,
+        "token_match": 90,
+        "same_v13": 87,
+        "exact": {
+          "score": 30.0,
+          "bf16": 30.0,
+          "v13": 30.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 30,
+          "bf16_correct": 30,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 30.0,
+          "bf16": 30.0,
+          "v13": 30.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 30,
+          "bf16_correct": 30,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 30.5,
+          "bf16": 30.5,
+          "v13": 30.5,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 30,
+          "bf16_correct": 30,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 30.0,
+          "bf16": 30.0,
+          "v13": 30.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 30,
+          "bf16_correct": 30,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      },
+      "asp_keel": {
+        "n": 90,
+        "raw": 132450140160,
+        "size": 79172654,
+        "ratio": 1672.9278793660246,
+        "branches": {
+          "merged": 70,
+          "joint": 20
+        },
+        "gate": 90,
+        "agreement": 1.0,
+        "times": {
+          "pre": 0.4686304638194593,
+          "compress": 0.43294046985489937,
+          "dump": 0.0016327687458316277,
+          "load": 0.0009709991103995384,
+          "restore": 0.0020306936943800084,
+          "decode": 0.18276001550386556,
+          "total": 1.0889654107288353
+        },
+        "max_seconds": 1.529630072938744,
+        "p95_seconds": 1.4710076320916414,
+        "over60": 0,
+        "peak_bytes": 24288427520,
+        "early": 90,
+        "truncated": 0,
+        "over16": 0,
+        "token_match": 90,
+        "same_v13": 87,
+        "exact": {
+          "score": 30.0,
+          "bf16": 30.0,
+          "v13": 30.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 30,
+          "bf16_correct": 30,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 30.0,
+          "bf16": 30.0,
+          "v13": 30.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 30,
+          "bf16_correct": 30,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 30.5,
+          "bf16": 30.5,
+          "v13": 30.5,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 30,
+          "bf16_correct": 30,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 30.0,
+          "bf16": 30.0,
+          "v13": 30.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 30,
+          "bf16_correct": 30,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      }
+    },
+    "integrate": {
+      "v13_r180": {
+        "n": 60,
+        "raw": 88397217792,
+        "size": 498821674,
+        "ratio": 177.21206274609472,
+        "branches": {
+          "online_fit": 54,
+          "shared": 6
+        },
+        "gate": 0,
+        "agreement": 0.8,
+        "times": {
+          "pre": 0.4722387660333576,
+          "compress": 3.868544576514493,
+          "dump": 0.005974738616593337,
+          "load": 0.0034407136685331353,
+          "restore": 0.43991232158005006,
+          "decode": 0.268202427533591,
+          "total": 5.0583135439466185
+        },
+        "max_seconds": 9.475223598943558,
+        "p95_seconds": 8.6869007430505,
+        "over60": 0,
+        "peak_bytes": 27770790400,
+        "early": 54,
+        "truncated": 6,
+        "over16": 7,
+        "token_match": 48,
+        "same_v13": 60,
+        "exact": {
+          "score": 2.0,
+          "bf16": 2.0,
+          "v13": 2.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 2,
+          "bf16_correct": 2,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 2.0,
+          "bf16": 3.0,
+          "v13": 2.0,
+          "delta_v13": 0.0,
+          "performance": 66.66666666666667,
+          "gap_pp": 0.0,
+          "retained": 2,
+          "bf16_correct": 3,
+          "retention": 66.66666666666667,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 4.0,
+          "bf16": 4.4,
+          "v13": 4.0,
+          "delta_v13": 0.0,
+          "performance": 90.9090909090909,
+          "gap_pp": 0.0,
+          "retained": 2,
+          "bf16_correct": 2,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 2.0,
+          "bf16": 2.0,
+          "v13": 2.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 2,
+          "bf16_correct": 2,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      },
+      "asp_zephyr": {
+        "n": 60,
+        "raw": 88397217792,
+        "size": 99747813,
+        "ratio": 886.2070769611761,
+        "branches": {
+          "merged": 35,
+          "joint": 18,
+          "extended": 5,
+          "fallback": 2
+        },
+        "gate": 60,
+        "agreement": 0.9,
+        "times": {
+          "pre": 0.4722387660333576,
+          "compress": 1.0838955779307677,
+          "dump": 0.0020984481006356267,
+          "load": 0.001374248133894677,
+          "restore": 0.09173574251666045,
+          "decode": 0.24878775783096596,
+          "total": 1.900130540546282
+        },
+        "max_seconds": 10.88802630698774,
+        "p95_seconds": 8.111835777934175,
+        "over60": 0,
+        "peak_bytes": 24282450432,
+        "early": 55,
+        "truncated": 4,
+        "over16": 6,
+        "token_match": 54,
+        "same_v13": 48,
+        "exact": {
+          "score": 2.0,
+          "bf16": 2.0,
+          "v13": 2.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 2,
+          "bf16_correct": 2,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 3.0,
+          "bf16": 3.0,
+          "v13": 2.0,
+          "delta_v13": 1.0,
+          "performance": 100.0,
+          "gap_pp": 33.333333333333336,
+          "retained": 3,
+          "bf16_correct": 3,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 4.4,
+          "bf16": 4.4,
+          "v13": 4.0,
+          "delta_v13": 0.40000000000000036,
+          "performance": 100.0,
+          "gap_pp": 9.090909090909099,
+          "retained": 2,
+          "bf16_correct": 2,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 2.0,
+          "bf16": 2.0,
+          "v13": 2.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 2,
+          "bf16_correct": 2,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      },
+      "asp_sound": {
+        "n": 60,
+        "raw": 88397217792,
+        "size": 99747813,
+        "ratio": 886.2070769611761,
+        "branches": {
+          "merged": 35,
+          "joint": 18,
+          "extended": 5,
+          "fallback": 2
+        },
+        "gate": 60,
+        "agreement": 0.9,
+        "times": {
+          "pre": 0.4722387660333576,
+          "compress": 1.0867788912151204,
+          "dump": 0.0021312701336379785,
+          "load": 0.001330346250809574,
+          "restore": 0.08717970696695071,
+          "decode": 0.25106608063166885,
+          "total": 1.900725061231545
+        },
+        "max_seconds": 11.484184783010278,
+        "p95_seconds": 8.060364781995304,
+        "over60": 0,
+        "peak_bytes": 24282450432,
+        "early": 55,
+        "truncated": 4,
+        "over16": 6,
+        "token_match": 54,
+        "same_v13": 48,
+        "exact": {
+          "score": 2.0,
+          "bf16": 2.0,
+          "v13": 2.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 2,
+          "bf16_correct": 2,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 3.0,
+          "bf16": 3.0,
+          "v13": 2.0,
+          "delta_v13": 1.0,
+          "performance": 100.0,
+          "gap_pp": 33.333333333333336,
+          "retained": 3,
+          "bf16_correct": 3,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 4.4,
+          "bf16": 4.4,
+          "v13": 4.0,
+          "delta_v13": 0.40000000000000036,
+          "performance": 100.0,
+          "gap_pp": 9.090909090909099,
+          "retained": 2,
+          "bf16_correct": 2,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 2.0,
+          "bf16": 2.0,
+          "v13": 2.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 2,
+          "bf16_correct": 2,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      },
+      "asp_keel": {
+        "n": 60,
+        "raw": 88397217792,
+        "size": 99747813,
+        "ratio": 886.2070769611761,
+        "branches": {
+          "merged": 35,
+          "joint": 18,
+          "extended": 5,
+          "fallback": 2
+        },
+        "gate": 60,
+        "agreement": 0.9,
+        "times": {
+          "pre": 0.4722387660333576,
+          "compress": 1.0747311621608484,
+          "dump": 0.002116868135150677,
+          "load": 0.0012959876311166832,
+          "restore": 0.08300226905072729,
+          "decode": 0.24900637536532788,
+          "total": 1.8823914283765286
+        },
+        "max_seconds": 10.997502077021636,
+        "p95_seconds": 8.061945838009706,
+        "over60": 0,
+        "peak_bytes": 24282450432,
+        "early": 55,
+        "truncated": 4,
+        "over16": 6,
+        "token_match": 54,
+        "same_v13": 48,
+        "exact": {
+          "score": 2.0,
+          "bf16": 2.0,
+          "v13": 2.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 2,
+          "bf16_correct": 2,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 3.0,
+          "bf16": 3.0,
+          "v13": 2.0,
+          "delta_v13": 1.0,
+          "performance": 100.0,
+          "gap_pp": 33.333333333333336,
+          "retained": 3,
+          "bf16_correct": 3,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 4.4,
+          "bf16": 4.4,
+          "v13": 4.0,
+          "delta_v13": 0.40000000000000036,
+          "performance": 100.0,
+          "gap_pp": 9.090909090909099,
+          "retained": 2,
+          "bf16_correct": 2,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 2.0,
+          "bf16": 2.0,
+          "v13": 2.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 2,
+          "bf16_correct": 2,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      }
+    },
+    "mc": {
+      "v13_r180": {
+        "n": 90,
+        "raw": 132371251200,
+        "size": 747033718,
+        "ratio": 177.19581862300893,
+        "branches": {
+          "online_fit": 82,
+          "shared": 8
+        },
+        "gate": 0,
+        "agreement": 1.0,
+        "times": {
+          "pre": 0.46751956458546273,
+          "compress": 3.7201020543305074,
+          "dump": 0.0060007050827456014,
+          "load": 0.0034457530189279675,
+          "restore": 0.4391661679032647,
+          "decode": 0.09348934227665369,
+          "total": 4.7297235871975625
+        },
+        "max_seconds": 7.319765966007253,
+        "p95_seconds": 7.009234035911504,
+        "over60": 0,
+        "peak_bytes": 27606700544,
+        "early": 86,
+        "truncated": 2,
+        "over16": 0,
+        "token_match": 90,
+        "same_v13": 90,
+        "exact": {
+          "score": 73.0,
+          "bf16": 73.0,
+          "v13": 73.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 73,
+          "bf16_correct": 73,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 82.0,
+          "bf16": 82.0,
+          "v13": 82.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 82,
+          "bf16_correct": 82,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 76.46666666666667,
+          "bf16": 76.46666666666667,
+          "v13": 76.46666666666667,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 73,
+          "bf16_correct": 73,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 73.0,
+          "bf16": 73.0,
+          "v13": 73.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 73,
+          "bf16_correct": 73,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      },
+      "asp_zephyr": {
+        "n": 90,
+        "raw": 132371251200,
+        "size": 42632144,
+        "ratio": 3104.9635035948463,
+        "branches": {
+          "merged": 80,
+          "joint": 9,
+          "extended": 1
+        },
+        "gate": 90,
+        "agreement": 1.0,
+        "times": {
+          "pre": 0.46751956458546273,
+          "compress": 0.28095198879018424,
+          "dump": 0.0012276832670775346,
+          "load": 0.0008793144108494744,
+          "restore": 0.009630295511710251,
+          "decode": 0.09022389460135148,
+          "total": 0.8504327411666357
+        },
+        "max_seconds": 6.636123700009193,
+        "p95_seconds": 1.2832960610394366,
+        "over60": 0,
+        "peak_bytes": 24162668544,
+        "early": 86,
+        "truncated": 2,
+        "over16": 0,
+        "token_match": 90,
+        "same_v13": 90,
+        "exact": {
+          "score": 73.0,
+          "bf16": 73.0,
+          "v13": 73.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 73,
+          "bf16_correct": 73,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 82.0,
+          "bf16": 82.0,
+          "v13": 82.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 82,
+          "bf16_correct": 82,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 76.46666666666667,
+          "bf16": 76.46666666666667,
+          "v13": 76.46666666666667,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 73,
+          "bf16_correct": 73,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 73.0,
+          "bf16": 73.0,
+          "v13": 73.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 73,
+          "bf16_correct": 73,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      },
+      "asp_sound": {
+        "n": 90,
+        "raw": 132371251200,
+        "size": 42632144,
+        "ratio": 3104.9635035948463,
+        "branches": {
+          "merged": 80,
+          "joint": 9,
+          "extended": 1
+        },
+        "gate": 90,
+        "agreement": 1.0,
+        "times": {
+          "pre": 0.46751956458546273,
+          "compress": 0.2828420922748693,
+          "dump": 0.0012456006140887945,
+          "load": 0.0008648062655184831,
+          "restore": 0.01112967041198216,
+          "decode": 0.09030509096208132,
+          "total": 0.8539068251140027
+        },
+        "max_seconds": 6.990909490035847,
+        "p95_seconds": 1.2837714910274372,
+        "over60": 0,
+        "peak_bytes": 24162668544,
+        "early": 86,
+        "truncated": 2,
+        "over16": 0,
+        "token_match": 90,
+        "same_v13": 90,
+        "exact": {
+          "score": 73.0,
+          "bf16": 73.0,
+          "v13": 73.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 73,
+          "bf16_correct": 73,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 82.0,
+          "bf16": 82.0,
+          "v13": 82.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 82,
+          "bf16_correct": 82,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 76.46666666666667,
+          "bf16": 76.46666666666667,
+          "v13": 76.46666666666667,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 73,
+          "bf16_correct": 73,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 73.0,
+          "bf16": 73.0,
+          "v13": 73.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 73,
+          "bf16_correct": 73,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      },
+      "asp_keel": {
+        "n": 90,
+        "raw": 132371251200,
+        "size": 42632144,
+        "ratio": 3104.9635035948463,
+        "branches": {
+          "merged": 80,
+          "joint": 9,
+          "extended": 1
+        },
+        "gate": 90,
+        "agreement": 1.0,
+        "times": {
+          "pre": 0.46751956458546273,
+          "compress": 0.27924883733277156,
+          "dump": 0.0012578789380818813,
+          "load": 0.0008666052761125482,
+          "restore": 0.009592719032985366,
+          "decode": 0.09041473147840912,
+          "total": 0.8489003366438233
+        },
+        "max_seconds": 6.634587414970156,
+        "p95_seconds": 1.2834463780163787,
+        "over60": 0,
+        "peak_bytes": 24162668544,
+        "early": 86,
+        "truncated": 2,
+        "over16": 0,
+        "token_match": 90,
+        "same_v13": 90,
+        "exact": {
+          "score": 73.0,
+          "bf16": 73.0,
+          "v13": 73.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 73,
+          "bf16_correct": 73,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 82.0,
+          "bf16": 82.0,
+          "v13": 82.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 82,
+          "bf16_correct": 82,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 76.46666666666667,
+          "bf16": 76.46666666666667,
+          "v13": 76.46666666666667,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 73,
+          "bf16_correct": 73,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 73.0,
+          "bf16": 73.0,
+          "v13": 73.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 73,
+          "bf16_correct": 73,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      }
+    },
+    "multi": {
+      "v13_r180": {
+        "n": 120,
+        "raw": 177219993600,
+        "size": 1000130123,
+        "ratio": 177.19693620307044,
+        "branches": {
+          "online_fit": 109,
+          "shared": 11
+        },
+        "gate": 0,
+        "agreement": 0.9583333333333334,
+        "times": {
+          "pre": 0.4705463493167675,
+          "compress": 3.798903962024633,
+          "dump": 0.006056230822772098,
+          "load": 0.0034871115616018264,
+          "restore": 0.4411769527500534,
+          "decode": 0.15552725744540416,
+          "total": 4.875697863921232
+        },
+        "max_seconds": 8.112883451976813,
+        "p95_seconds": 7.259755009028595,
+        "over60": 0,
+        "peak_bytes": 27765522432,
+        "early": 120,
+        "truncated": 0,
+        "over16": 0,
+        "token_match": 115,
+        "same_v13": 120,
+        "exact": {
+          "score": 71.0,
+          "bf16": 74.0,
+          "v13": 71.0,
+          "delta_v13": 0.0,
+          "performance": 95.94594594594595,
+          "gap_pp": 0.0,
+          "retained": 71,
+          "bf16_correct": 74,
+          "retention": 95.94594594594595,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 86.0,
+          "bf16": 87.0,
+          "v13": 86.0,
+          "delta_v13": 0.0,
+          "performance": 98.85057471264368,
+          "gap_pp": 0.0,
+          "retained": 85,
+          "bf16_correct": 87,
+          "retention": 97.70114942528735,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 89.32063492063492,
+          "bf16": 90.34920634920636,
+          "v13": 89.32063492063492,
+          "delta_v13": 0.0,
+          "performance": 98.86156008432887,
+          "gap_pp": 0.0,
+          "retained": 77,
+          "bf16_correct": 79,
+          "retention": 97.46835443037975,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 77.0,
+          "bf16": 79.0,
+          "v13": 77.0,
+          "delta_v13": 0.0,
+          "performance": 97.46835443037975,
+          "gap_pp": 0.0,
+          "retained": 77,
+          "bf16_correct": 79,
+          "retention": 97.46835443037975,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      },
+      "asp_zephyr": {
+        "n": 120,
+        "raw": 177219993600,
+        "size": 79602550,
+        "ratio": 2226.310508897014,
+        "branches": {
+          "merged": 109,
+          "joint": 10,
+          "fallback": 1
+        },
+        "gate": 120,
+        "agreement": 1.0,
+        "times": {
+          "pre": 0.4705463493167675,
+          "compress": 0.4201577280483131,
+          "dump": 0.0014199390670304032,
+          "load": 0.0009030948824753674,
+          "restore": 0.009639443373695636,
+          "decode": 0.16471535440238463,
+          "total": 1.0673819090906667
+        },
+        "max_seconds": 11.147786275018007,
+        "p95_seconds": 1.655064000049606,
+        "over60": 0,
+        "peak_bytes": 24275993088,
+        "early": 119,
+        "truncated": 1,
+        "over16": 1,
+        "token_match": 120,
+        "same_v13": 115,
+        "exact": {
+          "score": 74.0,
+          "bf16": 74.0,
+          "v13": 71.0,
+          "delta_v13": 3.0,
+          "performance": 100.0,
+          "gap_pp": 4.054054054054054,
+          "retained": 74,
+          "bf16_correct": 74,
+          "retention": 100.0,
+          "wins_v13": 3,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 87.0,
+          "bf16": 87.0,
+          "v13": 86.0,
+          "delta_v13": 1.0,
+          "performance": 100.0,
+          "gap_pp": 1.1494252873563218,
+          "retained": 87,
+          "bf16_correct": 87,
+          "retention": 100.0,
+          "wins_v13": 2,
+          "losses_v13": 1
+        },
+        "f1": {
+          "score": 90.34920634920636,
+          "bf16": 90.34920634920636,
+          "v13": 89.32063492063492,
+          "delta_v13": 1.0285714285714391,
+          "performance": 100.0,
+          "gap_pp": 1.138439915671129,
+          "retained": 79,
+          "bf16_correct": 79,
+          "retention": 100.0,
+          "wins_v13": 2,
+          "losses_v13": 1
+        },
+        "normalized": {
+          "score": 79.0,
+          "bf16": 79.0,
+          "v13": 77.0,
+          "delta_v13": 2.0,
+          "performance": 100.0,
+          "gap_pp": 2.5316455696202533,
+          "retained": 79,
+          "bf16_correct": 79,
+          "retention": 100.0,
+          "wins_v13": 2,
+          "losses_v13": 0
+        }
+      },
+      "asp_sound": {
+        "n": 120,
+        "raw": 177219993600,
+        "size": 79602550,
+        "ratio": 2226.310508897014,
+        "branches": {
+          "merged": 109,
+          "joint": 10,
+          "fallback": 1
+        },
+        "gate": 120,
+        "agreement": 1.0,
+        "times": {
+          "pre": 0.4705463493167675,
+          "compress": 0.4186586196320908,
+          "dump": 0.001459665940880465,
+          "load": 0.000872462415281916,
+          "restore": 0.008531588950184717,
+          "decode": 0.16472936425852822,
+          "total": 1.0647980505137336
+        },
+        "max_seconds": 10.917234709893819,
+        "p95_seconds": 1.6545893620932475,
+        "over60": 0,
+        "peak_bytes": 24275993088,
+        "early": 119,
+        "truncated": 1,
+        "over16": 1,
+        "token_match": 120,
+        "same_v13": 115,
+        "exact": {
+          "score": 74.0,
+          "bf16": 74.0,
+          "v13": 71.0,
+          "delta_v13": 3.0,
+          "performance": 100.0,
+          "gap_pp": 4.054054054054054,
+          "retained": 74,
+          "bf16_correct": 74,
+          "retention": 100.0,
+          "wins_v13": 3,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 87.0,
+          "bf16": 87.0,
+          "v13": 86.0,
+          "delta_v13": 1.0,
+          "performance": 100.0,
+          "gap_pp": 1.1494252873563218,
+          "retained": 87,
+          "bf16_correct": 87,
+          "retention": 100.0,
+          "wins_v13": 2,
+          "losses_v13": 1
+        },
+        "f1": {
+          "score": 90.34920634920636,
+          "bf16": 90.34920634920636,
+          "v13": 89.32063492063492,
+          "delta_v13": 1.0285714285714391,
+          "performance": 100.0,
+          "gap_pp": 1.138439915671129,
+          "retained": 79,
+          "bf16_correct": 79,
+          "retention": 100.0,
+          "wins_v13": 2,
+          "losses_v13": 1
+        },
+        "normalized": {
+          "score": 79.0,
+          "bf16": 79.0,
+          "v13": 77.0,
+          "delta_v13": 2.0,
+          "performance": 100.0,
+          "gap_pp": 2.5316455696202533,
+          "retained": 79,
+          "bf16_correct": 79,
+          "retention": 100.0,
+          "wins_v13": 2,
+          "losses_v13": 0
+        }
+      },
+      "asp_keel": {
+        "n": 120,
+        "raw": 177219993600,
+        "size": 79602550,
+        "ratio": 2226.310508897014,
+        "branches": {
+          "merged": 109,
+          "joint": 10,
+          "fallback": 1
+        },
+        "gate": 120,
+        "agreement": 1.0,
+        "times": {
+          "pre": 0.4705463493167675,
+          "compress": 0.4179146588020861,
+          "dump": 0.0014055057334189768,
+          "load": 0.0008944011317604842,
+          "restore": 0.00847216616748483,
+          "decode": 0.16473648893443169,
+          "total": 1.0639695700859495
+        },
+        "max_seconds": 10.921644625952467,
+        "p95_seconds": 1.6553954750997946,
+        "over60": 0,
+        "peak_bytes": 24275993088,
+        "early": 119,
+        "truncated": 1,
+        "over16": 1,
+        "token_match": 120,
+        "same_v13": 115,
+        "exact": {
+          "score": 74.0,
+          "bf16": 74.0,
+          "v13": 71.0,
+          "delta_v13": 3.0,
+          "performance": 100.0,
+          "gap_pp": 4.054054054054054,
+          "retained": 74,
+          "bf16_correct": 74,
+          "retention": 100.0,
+          "wins_v13": 3,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 87.0,
+          "bf16": 87.0,
+          "v13": 86.0,
+          "delta_v13": 1.0,
+          "performance": 100.0,
+          "gap_pp": 1.1494252873563218,
+          "retained": 87,
+          "bf16_correct": 87,
+          "retention": 100.0,
+          "wins_v13": 2,
+          "losses_v13": 1
+        },
+        "f1": {
+          "score": 90.34920634920636,
+          "bf16": 90.34920634920636,
+          "v13": 89.32063492063492,
+          "delta_v13": 1.0285714285714391,
+          "performance": 100.0,
+          "gap_pp": 1.138439915671129,
+          "retained": 79,
+          "bf16_correct": 79,
+          "retention": 100.0,
+          "wins_v13": 2,
+          "losses_v13": 1
+        },
+        "normalized": {
+          "score": 79.0,
+          "bf16": 79.0,
+          "v13": 77.0,
+          "delta_v13": 2.0,
+          "performance": 100.0,
+          "gap_pp": 2.5316455696202533,
+          "retained": 79,
+          "bf16_correct": 79,
+          "retention": 100.0,
+          "wins_v13": 2,
+          "losses_v13": 0
+        }
+      }
+    },
+    "retrieve": {
+      "v13_r180": {
+        "n": 60,
+        "raw": 87843225600,
+        "size": 494811488,
+        "ratio": 177.52867047419886,
+        "branches": {
+          "online_fit": 48,
+          "shared": 12
+        },
+        "gate": 0,
+        "agreement": 0.9666666666666667,
+        "times": {
+          "pre": 0.4658810915168336,
+          "compress": 3.8755189698626054,
+          "dump": 0.006023189351253677,
+          "load": 0.003422291678725742,
+          "restore": 0.4381917196199841,
+          "decode": 0.3064580184034033,
+          "total": 5.0954952804328055
+        },
+        "max_seconds": 7.602723677002359,
+        "p95_seconds": 7.342455803009216,
+        "over60": 0,
+        "peak_bytes": 27664289280,
+        "early": 60,
+        "truncated": 0,
+        "over16": 0,
+        "token_match": 58,
+        "same_v13": 60,
+        "exact": {
+          "score": 56.0,
+          "bf16": 56.0,
+          "v13": 56.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 55,
+          "bf16_correct": 56,
+          "retention": 98.21428571428571,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 56.0,
+          "bf16": 56.0,
+          "v13": 56.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 55,
+          "bf16_correct": 56,
+          "retention": 98.21428571428571,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 56.0,
+          "bf16": 56.0,
+          "v13": 56.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 55,
+          "bf16_correct": 56,
+          "retention": 98.21428571428571,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 56.0,
+          "bf16": 56.0,
+          "v13": 56.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 55,
+          "bf16_correct": 56,
+          "retention": 98.21428571428571,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      },
+      "asp_zephyr": {
+        "n": 60,
+        "raw": 87843225600,
+        "size": 88753898,
+        "ratio": 989.7393531943802,
+        "branches": {
+          "merged": 42,
+          "joint": 18
+        },
+        "gate": 60,
+        "agreement": 1.0,
+        "times": {
+          "pre": 0.4658810915168336,
+          "compress": 0.765961460446124,
+          "dump": 0.002109577819161738,
+          "load": 0.0011895487162594993,
+          "restore": 0.0025515993829079283,
+          "decode": 0.3073671991820447,
+          "total": 1.5450604770633314
+        },
+        "max_seconds": 2.4255446399911307,
+        "p95_seconds": 2.167792019958142,
+        "over60": 0,
+        "peak_bytes": 24202869248,
+        "early": 60,
+        "truncated": 0,
+        "over16": 0,
+        "token_match": 60,
+        "same_v13": 58,
+        "exact": {
+          "score": 56.0,
+          "bf16": 56.0,
+          "v13": 56.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 56,
+          "bf16_correct": 56,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 1
+        },
+        "contains": {
+          "score": 56.0,
+          "bf16": 56.0,
+          "v13": 56.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 56,
+          "bf16_correct": 56,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 1
+        },
+        "f1": {
+          "score": 56.0,
+          "bf16": 56.0,
+          "v13": 56.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 56,
+          "bf16_correct": 56,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 1
+        },
+        "normalized": {
+          "score": 56.0,
+          "bf16": 56.0,
+          "v13": 56.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 56,
+          "bf16_correct": 56,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 1
+        }
+      },
+      "asp_sound": {
+        "n": 60,
+        "raw": 87843225600,
+        "size": 88753898,
+        "ratio": 989.7393531943802,
+        "branches": {
+          "merged": 42,
+          "joint": 18
+        },
+        "gate": 60,
+        "agreement": 1.0,
+        "times": {
+          "pre": 0.4658810915168336,
+          "compress": 0.759871502831811,
+          "dump": 0.002113719285989646,
+          "load": 0.0011695984969264828,
+          "restore": 0.00210536873540453,
+          "decode": 0.3095978182483426,
+          "total": 1.5407390991153078
+        },
+        "max_seconds": 2.4350269580609165,
+        "p95_seconds": 2.166443217021879,
+        "over60": 0,
+        "peak_bytes": 24202869248,
+        "early": 60,
+        "truncated": 0,
+        "over16": 0,
+        "token_match": 60,
+        "same_v13": 58,
+        "exact": {
+          "score": 56.0,
+          "bf16": 56.0,
+          "v13": 56.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 56,
+          "bf16_correct": 56,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 1
+        },
+        "contains": {
+          "score": 56.0,
+          "bf16": 56.0,
+          "v13": 56.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 56,
+          "bf16_correct": 56,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 1
+        },
+        "f1": {
+          "score": 56.0,
+          "bf16": 56.0,
+          "v13": 56.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 56,
+          "bf16_correct": 56,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 1
+        },
+        "normalized": {
+          "score": 56.0,
+          "bf16": 56.0,
+          "v13": 56.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 56,
+          "bf16_correct": 56,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 1
+        }
+      },
+      "asp_keel": {
+        "n": 60,
+        "raw": 87843225600,
+        "size": 88753898,
+        "ratio": 989.7393531943802,
+        "branches": {
+          "merged": 42,
+          "joint": 18
+        },
+        "gate": 60,
+        "agreement": 1.0,
+        "times": {
+          "pre": 0.4658810915168336,
+          "compress": 0.7619979409292379,
+          "dump": 0.0021021077530652597,
+          "load": 0.001149612466300217,
+          "restore": 0.0021951909977360627,
+          "decode": 0.30736280678684125,
+          "total": 1.5406887504500142
+        },
+        "max_seconds": 2.426162167044822,
+        "p95_seconds": 2.1735825809882954,
+        "over60": 0,
+        "peak_bytes": 24202869248,
+        "early": 60,
+        "truncated": 0,
+        "over16": 0,
+        "token_match": 60,
+        "same_v13": 58,
+        "exact": {
+          "score": 56.0,
+          "bf16": 56.0,
+          "v13": 56.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 56,
+          "bf16_correct": 56,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 1
+        },
+        "contains": {
+          "score": 56.0,
+          "bf16": 56.0,
+          "v13": 56.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 56,
+          "bf16_correct": 56,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 1
+        },
+        "f1": {
+          "score": 56.0,
+          "bf16": 56.0,
+          "v13": 56.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 56,
+          "bf16_correct": 56,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 1
+        },
+        "normalized": {
+          "score": 56.0,
+          "bf16": 56.0,
+          "v13": 56.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 56,
+          "bf16_correct": 56,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 1
+        }
+      }
+    },
+    "single": {
+      "v13_r180": {
+        "n": 120,
+        "raw": 177250369536,
+        "size": 999382986,
+        "ratio": 177.35980301749905,
+        "branches": {
+          "online_fit": 102,
+          "shared": 18
+        },
+        "gate": 0,
+        "agreement": 0.9666666666666667,
+        "times": {
+          "pre": 0.4681729923647557,
+          "compress": 3.8233110263201526,
+          "dump": 0.0059152256692565665,
+          "load": 0.0034304118070091743,
+          "restore": 0.43972822311964893,
+          "decode": 0.2067189891160524,
+          "total": 4.947276868396875
+        },
+        "max_seconds": 7.845575686020311,
+        "p95_seconds": 7.131276903965045,
+        "over60": 0,
+        "peak_bytes": 27749657088,
+        "early": 120,
+        "truncated": 0,
+        "over16": 4,
+        "token_match": 116,
+        "same_v13": 120,
+        "exact": {
+          "score": 70.0,
+          "bf16": 71.0,
+          "v13": 70.0,
+          "delta_v13": 0.0,
+          "performance": 98.59154929577464,
+          "gap_pp": 0.0,
+          "retained": 70,
+          "bf16_correct": 71,
+          "retention": 98.59154929577464,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 93.0,
+          "bf16": 94.0,
+          "v13": 93.0,
+          "delta_v13": 0.0,
+          "performance": 98.93617021276596,
+          "gap_pp": 0.0,
+          "retained": 93,
+          "bf16_correct": 94,
+          "retention": 98.93617021276596,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 94.70853035853035,
+          "bf16": 95.77519702519703,
+          "v13": 94.70853035853035,
+          "delta_v13": 0.0,
+          "performance": 98.88628089547437,
+          "gap_pp": 0.0,
+          "retained": 79,
+          "bf16_correct": 80,
+          "retention": 98.75,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 79.0,
+          "bf16": 80.0,
+          "v13": 79.0,
+          "delta_v13": 0.0,
+          "performance": 98.75,
+          "gap_pp": 0.0,
+          "retained": 79,
+          "bf16_correct": 80,
+          "retention": 98.75,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      },
+      "asp_zephyr": {
+        "n": 120,
+        "raw": 177250369536,
+        "size": 130131102,
+        "ratio": 1362.0907439637297,
+        "branches": {
+          "merged": 93,
+          "joint": 23,
+          "extended": 3,
+          "fallback": 1
+        },
+        "gate": 120,
+        "agreement": 0.9833333333333333,
+        "times": {
+          "pre": 0.4681729923647557,
+          "compress": 0.6089479282275231,
+          "dump": 0.0017617077234414562,
+          "load": 0.0010638465302084418,
+          "restore": 0.024566042127116817,
+          "decode": 0.2069573656655848,
+          "total": 1.3114698826386302
+        },
+        "max_seconds": 7.570269282994559,
+        "p95_seconds": 2.566222464956809,
+        "over60": 0,
+        "peak_bytes": 24262414336,
+        "early": 120,
+        "truncated": 0,
+        "over16": 4,
+        "token_match": 118,
+        "same_v13": 114,
+        "exact": {
+          "score": 71.0,
+          "bf16": 71.0,
+          "v13": 70.0,
+          "delta_v13": 1.0,
+          "performance": 100.0,
+          "gap_pp": 1.408450704225352,
+          "retained": 71,
+          "bf16_correct": 71,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 94.0,
+          "bf16": 94.0,
+          "v13": 93.0,
+          "delta_v13": 1.0,
+          "performance": 100.0,
+          "gap_pp": 1.0638297872340425,
+          "retained": 94,
+          "bf16_correct": 94,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 95.77519702519703,
+          "bf16": 95.77519702519703,
+          "v13": 94.70853035853035,
+          "delta_v13": 1.066666666666677,
+          "performance": 100.0,
+          "gap_pp": 1.1137191045256247,
+          "retained": 80,
+          "bf16_correct": 80,
+          "retention": 100.0,
+          "wins_v13": 2,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 80.0,
+          "bf16": 80.0,
+          "v13": 79.0,
+          "delta_v13": 1.0,
+          "performance": 100.0,
+          "gap_pp": 1.25,
+          "retained": 80,
+          "bf16_correct": 80,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 0
+        }
+      },
+      "asp_sound": {
+        "n": 120,
+        "raw": 177250369536,
+        "size": 130131102,
+        "ratio": 1362.0907439637297,
+        "branches": {
+          "merged": 93,
+          "joint": 23,
+          "extended": 3,
+          "fallback": 1
+        },
+        "gate": 120,
+        "agreement": 0.9833333333333333,
+        "times": {
+          "pre": 0.4681729923647557,
+          "compress": 0.6074615809414051,
+          "dump": 0.0016634218423860147,
+          "load": 0.0010653790828655473,
+          "restore": 0.021090668884911186,
+          "decode": 0.21056892993777485,
+          "total": 1.3100229730540984
+        },
+        "max_seconds": 7.327090638980735,
+        "p95_seconds": 2.719118073990103,
+        "over60": 0,
+        "peak_bytes": 24262414336,
+        "early": 120,
+        "truncated": 0,
+        "over16": 4,
+        "token_match": 118,
+        "same_v13": 114,
+        "exact": {
+          "score": 71.0,
+          "bf16": 71.0,
+          "v13": 70.0,
+          "delta_v13": 1.0,
+          "performance": 100.0,
+          "gap_pp": 1.408450704225352,
+          "retained": 71,
+          "bf16_correct": 71,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 94.0,
+          "bf16": 94.0,
+          "v13": 93.0,
+          "delta_v13": 1.0,
+          "performance": 100.0,
+          "gap_pp": 1.0638297872340425,
+          "retained": 94,
+          "bf16_correct": 94,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 95.77519702519703,
+          "bf16": 95.77519702519703,
+          "v13": 94.70853035853035,
+          "delta_v13": 1.066666666666677,
+          "performance": 100.0,
+          "gap_pp": 1.1137191045256247,
+          "retained": 80,
+          "bf16_correct": 80,
+          "retention": 100.0,
+          "wins_v13": 2,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 80.0,
+          "bf16": 80.0,
+          "v13": 79.0,
+          "delta_v13": 1.0,
+          "performance": 100.0,
+          "gap_pp": 1.25,
+          "retained": 80,
+          "bf16_correct": 80,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 0
+        }
+      },
+      "asp_keel": {
+        "n": 120,
+        "raw": 177250369536,
+        "size": 130131102,
+        "ratio": 1362.0907439637297,
+        "branches": {
+          "merged": 93,
+          "joint": 23,
+          "extended": 3,
+          "fallback": 1
+        },
+        "gate": 120,
+        "agreement": 0.9833333333333333,
+        "times": {
+          "pre": 0.4681729923647557,
+          "compress": 0.6071092672515078,
+          "dump": 0.0017015335744266244,
+          "load": 0.0010417880126624367,
+          "restore": 0.02109938023010424,
+          "decode": 0.20805339523164246,
+          "total": 1.3071783566650992
+        },
+        "max_seconds": 7.326208359998418,
+        "p95_seconds": 2.568185653013643,
+        "over60": 0,
+        "peak_bytes": 24262414336,
+        "early": 120,
+        "truncated": 0,
+        "over16": 4,
+        "token_match": 118,
+        "same_v13": 114,
+        "exact": {
+          "score": 71.0,
+          "bf16": 71.0,
+          "v13": 70.0,
+          "delta_v13": 1.0,
+          "performance": 100.0,
+          "gap_pp": 1.408450704225352,
+          "retained": 71,
+          "bf16_correct": 71,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 94.0,
+          "bf16": 94.0,
+          "v13": 93.0,
+          "delta_v13": 1.0,
+          "performance": 100.0,
+          "gap_pp": 1.0638297872340425,
+          "retained": 94,
+          "bf16_correct": 94,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 95.77519702519703,
+          "bf16": 95.77519702519703,
+          "v13": 94.70853035853035,
+          "delta_v13": 1.066666666666677,
+          "performance": 100.0,
+          "gap_pp": 1.1137191045256247,
+          "retained": 80,
+          "bf16_correct": 80,
+          "retention": 100.0,
+          "wins_v13": 2,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 80.0,
+          "bf16": 80.0,
+          "v13": 79.0,
+          "delta_v13": 1.0,
+          "performance": 100.0,
+          "gap_pp": 1.25,
+          "retained": 80,
+          "bf16_correct": 80,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 0
+        }
+      }
+    },
+    "trace": {
+      "v13_r180": {
+        "n": 60,
+        "raw": 88825282560,
+        "size": 500956531,
+        "ratio": 177.31135749979873,
+        "branches": {
+          "online_fit": 53,
+          "shared": 7
+        },
+        "gate": 0,
+        "agreement": 0.9,
+        "times": {
+          "pre": 0.4693385446385946,
+          "compress": 3.8319132384625845,
+          "dump": 0.0059524917688880425,
+          "load": 0.0033926474386438104,
+          "restore": 0.44046297151750574,
+          "decode": 0.21639424579819508,
+          "total": 4.967454139624412
+        },
+        "max_seconds": 7.520576087990776,
+        "p95_seconds": 7.246714951004833,
+        "over60": 0,
+        "peak_bytes": 27689001472,
+        "early": 60,
+        "truncated": 0,
+        "over16": 0,
+        "token_match": 54,
+        "same_v13": 60,
+        "exact": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      },
+      "asp_zephyr": {
+        "n": 60,
+        "raw": 88825282560,
+        "size": 60135874,
+        "ratio": 1477.0764379345346,
+        "branches": {
+          "merged": 50,
+          "joint": 8,
+          "extended": 2
+        },
+        "gate": 60,
+        "agreement": 1.0,
+        "times": {
+          "pre": 0.4693385446385946,
+          "compress": 0.5911059286290159,
+          "dump": 0.0016430510964710265,
+          "load": 0.0010350787211791611,
+          "restore": 0.022218054283681947,
+          "decode": 0.21278706059529212,
+          "total": 1.2981277179642348
+        },
+        "max_seconds": 5.724816636997275,
+        "p95_seconds": 1.732835863949731,
+        "over60": 0,
+        "peak_bytes": 24221256192,
+        "early": 60,
+        "truncated": 0,
+        "over16": 0,
+        "token_match": 60,
+        "same_v13": 54,
+        "exact": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      },
+      "asp_sound": {
+        "n": 60,
+        "raw": 88825282560,
+        "size": 60135874,
+        "ratio": 1477.0764379345346,
+        "branches": {
+          "merged": 50,
+          "joint": 8,
+          "extended": 2
+        },
+        "gate": 60,
+        "agreement": 1.0,
+        "times": {
+          "pre": 0.4693385446385946,
+          "compress": 0.5922768595453818,
+          "dump": 0.0016920974555735787,
+          "load": 0.0010198846658264907,
+          "restore": 0.019989500567802073,
+          "decode": 0.21487969086835315,
+          "total": 1.2991965777415317
+        },
+        "max_seconds": 5.731798545049969,
+        "p95_seconds": 1.748428444028832,
+        "over60": 0,
+        "peak_bytes": 24221256192,
+        "early": 60,
+        "truncated": 0,
+        "over16": 0,
+        "token_match": 60,
+        "same_v13": 54,
+        "exact": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      },
+      "asp_keel": {
+        "n": 60,
+        "raw": 88825282560,
+        "size": 60135874,
+        "ratio": 1477.0764379345346,
+        "branches": {
+          "merged": 50,
+          "joint": 8,
+          "extended": 2
+        },
+        "gate": 60,
+        "agreement": 1.0,
+        "times": {
+          "pre": 0.4693385446385946,
+          "compress": 0.5924618341232417,
+          "dump": 0.0017013620968403605,
+          "load": 0.0010167725626767303,
+          "restore": 0.0200611354909294,
+          "decode": 0.21285298450335782,
+          "total": 1.2974326334156407
+        },
+        "max_seconds": 5.72504128102446,
+        "p95_seconds": 1.731311471958179,
+        "over60": 0,
+        "peak_bytes": 24221256192,
+        "early": 60,
+        "truncated": 0,
+        "over16": 0,
+        "token_match": 60,
+        "same_v13": 54,
+        "exact": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      }
+    }
+  },
+  "by_bf16_window": {
+    "censored": {
+      "v13_r180": {
+        "n": 2,
+        "raw": 1856913408,
+        "size": 10483686,
+        "ratio": 177.12409623867026,
+        "branches": {
+          "online_fit": 2
+        },
+        "gate": 0,
+        "agreement": 1.0,
+        "times": {
+          "pre": 0.2725156815140508,
+          "compress": 2.760517112998059,
+          "dump": 0.004425307008204982,
+          "load": 0.0028951489948667586,
+          "restore": 0.3493638845102396,
+          "decode": 0.21126998297404498,
+          "total": 3.600987117999466
+        },
+        "max_seconds": 3.901157339976635,
+        "p95_seconds": 3.901157339976635,
+        "over60": 0,
+        "peak_bytes": 22587658240,
+        "early": 0,
+        "truncated": 2,
+        "over16": 0,
+        "token_match": 2,
+        "same_v13": 2,
+        "exact": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 2.0,
+          "bf16": 2.0,
+          "v13": 2.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 2,
+          "bf16_correct": 2,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 0.3333333333333333,
+          "bf16": 0.3333333333333333,
+          "v13": 0.3333333333333333,
+          "delta_v13": 0.0,
+          "performance": 99.99999999999999,
+          "gap_pp": 0.0,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      },
+      "asp_zephyr": {
+        "n": 2,
+        "raw": 1856913408,
+        "size": 4496824,
+        "ratio": 412.93886707596295,
+        "branches": {
+          "joint": 2
+        },
+        "gate": 2,
+        "agreement": 1.0,
+        "times": {
+          "pre": 0.2725156815140508,
+          "compress": 0.9887090650154278,
+          "dump": 0.0026623220182955265,
+          "load": 0.0016720840067137033,
+          "restore": 0.0027948319911956787,
+          "decode": 0.20978393050609156,
+          "total": 1.478137915051775
+        },
+        "max_seconds": 1.6729797690641135,
+        "p95_seconds": 1.6729797690641135,
+        "over60": 0,
+        "peak_bytes": 20649862656,
+        "early": 0,
+        "truncated": 2,
+        "over16": 0,
+        "token_match": 2,
+        "same_v13": 2,
+        "exact": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 2.0,
+          "bf16": 2.0,
+          "v13": 2.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 2,
+          "bf16_correct": 2,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 0.3333333333333333,
+          "bf16": 0.3333333333333333,
+          "v13": 0.3333333333333333,
+          "delta_v13": 0.0,
+          "performance": 99.99999999999999,
+          "gap_pp": 0.0,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      },
+      "asp_sound": {
+        "n": 2,
+        "raw": 1856913408,
+        "size": 4496824,
+        "ratio": 412.93886707596295,
+        "branches": {
+          "joint": 2
+        },
+        "gate": 2,
+        "agreement": 1.0,
+        "times": {
+          "pre": 0.2725156815140508,
+          "compress": 0.9884042670018971,
+          "dump": 0.0028920329932589084,
+          "load": 0.0016267484752461314,
+          "restore": 0.0027496540278661996,
+          "decode": 0.2097783169883769,
+          "total": 1.477966701000696
+        },
+        "max_seconds": 1.672161910973955,
+        "p95_seconds": 1.672161910973955,
+        "over60": 0,
+        "peak_bytes": 20649862656,
+        "early": 0,
+        "truncated": 2,
+        "over16": 0,
+        "token_match": 2,
+        "same_v13": 2,
+        "exact": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 2.0,
+          "bf16": 2.0,
+          "v13": 2.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 2,
+          "bf16_correct": 2,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 0.3333333333333333,
+          "bf16": 0.3333333333333333,
+          "v13": 0.3333333333333333,
+          "delta_v13": 0.0,
+          "performance": 99.99999999999999,
+          "gap_pp": 0.0,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      },
+      "asp_keel": {
+        "n": 2,
+        "raw": 1856913408,
+        "size": 4496824,
+        "ratio": 412.93886707596295,
+        "branches": {
+          "joint": 2
+        },
+        "gate": 2,
+        "agreement": 1.0,
+        "times": {
+          "pre": 0.2725156815140508,
+          "compress": 0.9888973775086924,
+          "dump": 0.0026607364998199046,
+          "load": 0.0016162919928319752,
+          "restore": 0.002769393991911784,
+          "decode": 0.20976540798437782,
+          "total": 1.4782248894916847
+        },
+        "max_seconds": 1.6730034009669907,
+        "p95_seconds": 1.6730034009669907,
+        "over60": 0,
+        "peak_bytes": 20649862656,
+        "early": 0,
+        "truncated": 2,
+        "over16": 0,
+        "token_match": 2,
+        "same_v13": 2,
+        "exact": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 2.0,
+          "bf16": 2.0,
+          "v13": 2.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 2,
+          "bf16_correct": 2,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 0.3333333333333333,
+          "bf16": 0.3333333333333333,
+          "v13": 0.3333333333333333,
+          "delta_v13": 0.0,
+          "performance": 99.99999999999999,
+          "gap_pp": 0.0,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      }
+    },
+    "over16": {
+      "v13_r180": {
+        "n": 12,
+        "raw": 20611694592,
+        "size": 116387501,
+        "ratio": 177.0954304792574,
+        "branches": {
+          "online_fit": 11,
+          "shared": 1
+        },
+        "gate": 0,
+        "agreement": 0.4166666666666667,
+        "times": {
+          "pre": 0.5765797325075255,
+          "compress": 5.00587742432981,
+          "dump": 0.006648195080439716,
+          "load": 0.0036942581718903966,
+          "restore": 0.47902446182706626,
+          "decode": 0.8851909479223347,
+          "total": 6.957015019839067
+        },
+        "max_seconds": 9.475223598943558,
+        "p95_seconds": 9.475223598943558,
+        "over60": 0,
+        "peak_bytes": 27764072960,
+        "early": 6,
+        "truncated": 6,
+        "over16": 10,
+        "token_match": 5,
+        "same_v13": 12,
+        "exact": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 3.0,
+          "bf16": 3.0,
+          "v13": 3.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 2,
+          "bf16_correct": 3,
+          "retention": 66.66666666666667,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 2.9047619047619047,
+          "bf16": 2.7333333333333334,
+          "v13": 2.9047619047619047,
+          "delta_v13": 0.0,
+          "performance": 106.27177700348432,
+          "gap_pp": 0.0,
+          "retained": 1,
+          "bf16_correct": 1,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 1.0,
+          "bf16": 1.0,
+          "v13": 1.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 1,
+          "bf16_correct": 1,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      },
+      "asp_zephyr": {
+        "n": 12,
+        "raw": 20611694592,
+        "size": 65760331,
+        "ratio": 313.43660043317,
+        "branches": {
+          "extended": 7,
+          "merged": 2,
+          "fallback": 1,
+          "joint": 2
+        },
+        "gate": 12,
+        "agreement": 0.5,
+        "times": {
+          "pre": 0.5765797325075255,
+          "compress": 4.807445446155422,
+          "dump": 0.004577002512329879,
+          "load": 0.002956996082502883,
+          "restore": 0.49597393751416047,
+          "decode": 0.9133932146578445,
+          "total": 6.800926329429785
+        },
+        "max_seconds": 11.147786275018007,
+        "p95_seconds": 11.147786275018007,
+        "over60": 0,
+        "peak_bytes": 24254994432,
+        "early": 6,
+        "truncated": 5,
+        "over16": 10,
+        "token_match": 6,
+        "same_v13": 4,
+        "exact": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 3.0,
+          "bf16": 3.0,
+          "v13": 3.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 3,
+          "bf16_correct": 3,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 1
+        },
+        "f1": {
+          "score": 2.7333333333333334,
+          "bf16": 2.7333333333333334,
+          "v13": 2.9047619047619047,
+          "delta_v13": -0.17142857142857126,
+          "performance": 99.99999999999999,
+          "gap_pp": -6.271777003484313,
+          "retained": 1,
+          "bf16_correct": 1,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 1
+        },
+        "normalized": {
+          "score": 1.0,
+          "bf16": 1.0,
+          "v13": 1.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 1,
+          "bf16_correct": 1,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      },
+      "asp_sound": {
+        "n": 12,
+        "raw": 20611694592,
+        "size": 65760331,
+        "ratio": 313.43660043317,
+        "branches": {
+          "extended": 7,
+          "merged": 2,
+          "fallback": 1,
+          "joint": 2
+        },
+        "gate": 12,
+        "agreement": 0.5,
+        "times": {
+          "pre": 0.5765797325075255,
+          "compress": 4.779475174909749,
+          "dump": 0.004735886179939068,
+          "load": 0.002903843400417827,
+          "restore": 0.44981066750672954,
+          "decode": 0.9138289944069887,
+          "total": 6.727334298911349
+        },
+        "max_seconds": 11.484184783010278,
+        "p95_seconds": 11.484184783010278,
+        "over60": 0,
+        "peak_bytes": 24254994432,
+        "early": 6,
+        "truncated": 5,
+        "over16": 10,
+        "token_match": 6,
+        "same_v13": 4,
+        "exact": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 3.0,
+          "bf16": 3.0,
+          "v13": 3.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 3,
+          "bf16_correct": 3,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 1
+        },
+        "f1": {
+          "score": 2.7333333333333334,
+          "bf16": 2.7333333333333334,
+          "v13": 2.9047619047619047,
+          "delta_v13": -0.17142857142857126,
+          "performance": 99.99999999999999,
+          "gap_pp": -6.271777003484313,
+          "retained": 1,
+          "bf16_correct": 1,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 1
+        },
+        "normalized": {
+          "score": 1.0,
+          "bf16": 1.0,
+          "v13": 1.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 1,
+          "bf16_correct": 1,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      },
+      "asp_keel": {
+        "n": 12,
+        "raw": 20611694592,
+        "size": 65760331,
+        "ratio": 313.43660043317,
+        "branches": {
+          "extended": 7,
+          "merged": 2,
+          "fallback": 1,
+          "joint": 2
+        },
+        "gate": 12,
+        "agreement": 0.5,
+        "times": {
+          "pre": 0.5765797325075255,
+          "compress": 4.745573732827324,
+          "dump": 0.004535122335558602,
+          "load": 0.0029817435812825956,
+          "restore": 0.42912548107900267,
+          "decode": 0.9136845657485537,
+          "total": 6.672480378079247
+        },
+        "max_seconds": 10.997502077021636,
+        "p95_seconds": 10.997502077021636,
+        "over60": 0,
+        "peak_bytes": 24254994432,
+        "early": 6,
+        "truncated": 5,
+        "over16": 10,
+        "token_match": 6,
+        "same_v13": 4,
+        "exact": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 3.0,
+          "bf16": 3.0,
+          "v13": 3.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 3,
+          "bf16_correct": 3,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 1
+        },
+        "f1": {
+          "score": 2.7333333333333334,
+          "bf16": 2.7333333333333334,
+          "v13": 2.9047619047619047,
+          "delta_v13": -0.17142857142857126,
+          "performance": 99.99999999999999,
+          "gap_pp": -6.271777003484313,
+          "retained": 1,
+          "bf16_correct": 1,
+          "retention": 100.0,
+          "wins_v13": 1,
+          "losses_v13": 1
+        },
+        "normalized": {
+          "score": 1.0,
+          "bf16": 1.0,
+          "v13": 1.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 1,
+          "bf16_correct": 1,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      }
+    },
+    "short_eos": {
+      "v13_r180": {
+        "n": 586,
+        "raw": 861888872448,
+        "size": 4861520628,
+        "ratio": 177.28791841053564,
+        "branches": {
+          "online_fit": 516,
+          "shared": 70
+        },
+        "gate": 0,
+        "agreement": 0.9573378839590444,
+        "times": {
+          "pre": 0.4673777125195128,
+          "compress": 3.7890886188098927,
+          "dump": 0.005969088326564691,
+          "load": 0.0034436209485095323,
+          "restore": 0.4394802479434968,
+          "decode": 0.17852477429819263,
+          "total": 4.883884062846169
+        },
+        "max_seconds": 8.063404054089915,
+        "p95_seconds": 7.197094031085726,
+        "over60": 0,
+        "peak_bytes": 27783642112,
+        "early": 584,
+        "truncated": 0,
+        "over16": 1,
+        "token_match": 561,
+        "same_v13": 586,
+        "exact": {
+          "score": 302.0,
+          "bf16": 306.0,
+          "v13": 302.0,
+          "delta_v13": 0.0,
+          "performance": 98.69281045751634,
+          "gap_pp": 0.0,
+          "retained": 301,
+          "bf16_correct": 306,
+          "retention": 98.36601307189542,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 344.0,
+          "bf16": 347.0,
+          "v13": 344.0,
+          "delta_v13": 0.0,
+          "performance": 99.13544668587896,
+          "gap_pp": 0.0,
+          "retained": 343,
+          "bf16_correct": 347,
+          "retention": 98.84726224783861,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 347.7577367077367,
+          "bf16": 350.42440337440337,
+          "v13": 347.7577367077367,
+          "delta_v13": 0.0,
+          "performance": 99.23901799047438,
+          "gap_pp": 0.0,
+          "retained": 315,
+          "bf16_correct": 319,
+          "retention": 98.74608150470219,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 316.0,
+          "bf16": 319.0,
+          "v13": 316.0,
+          "delta_v13": 0.0,
+          "performance": 99.05956112852665,
+          "gap_pp": 0.0,
+          "retained": 315,
+          "bf16_correct": 319,
+          "retention": 98.74608150470219,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      },
+      "asp_zephyr": {
+        "n": 586,
+        "raw": 861888872448,
+        "size": 509918880,
+        "ratio": 1690.24702997465,
+        "branches": {
+          "merged": 477,
+          "joint": 102,
+          "extended": 4,
+          "fallback": 3
+        },
+        "gate": 586,
+        "agreement": 0.9965870307167235,
+        "times": {
+          "pre": 0.4673777125195128,
+          "compress": 0.46872562940718976,
+          "dump": 0.0015889674382611677,
+          "load": 0.0009948495901511575,
+          "restore": 0.010557408439020909,
+          "decode": 0.17712399821471003,
+          "total": 1.1263685656088458
+        },
+        "max_seconds": 7.570269282994559,
+        "p95_seconds": 1.9111684070085175,
+        "over60": 0,
+        "peak_bytes": 24288427520,
+        "early": 584,
+        "truncated": 0,
+        "over16": 1,
+        "token_match": 584,
+        "same_v13": 560,
+        "exact": {
+          "score": 306.0,
+          "bf16": 306.0,
+          "v13": 302.0,
+          "delta_v13": 4.0,
+          "performance": 100.0,
+          "gap_pp": 1.3071895424836601,
+          "retained": 306,
+          "bf16_correct": 306,
+          "retention": 100.0,
+          "wins_v13": 5,
+          "losses_v13": 1
+        },
+        "contains": {
+          "score": 347.0,
+          "bf16": 347.0,
+          "v13": 344.0,
+          "delta_v13": 3.0,
+          "performance": 100.0,
+          "gap_pp": 0.8645533141210374,
+          "retained": 347,
+          "bf16_correct": 347,
+          "retention": 100.0,
+          "wins_v13": 4,
+          "losses_v13": 1
+        },
+        "f1": {
+          "score": 350.42440337440337,
+          "bf16": 350.42440337440337,
+          "v13": 347.7577367077367,
+          "delta_v13": 2.6666666666666856,
+          "performance": 99.99999999999999,
+          "gap_pp": 0.7609820095256161,
+          "retained": 319,
+          "bf16_correct": 319,
+          "retention": 100.0,
+          "wins_v13": 5,
+          "losses_v13": 1
+        },
+        "normalized": {
+          "score": 319.0,
+          "bf16": 319.0,
+          "v13": 316.0,
+          "delta_v13": 3.0,
+          "performance": 100.0,
+          "gap_pp": 0.9404388714733543,
+          "retained": 319,
+          "bf16_correct": 319,
+          "retention": 100.0,
+          "wins_v13": 4,
+          "losses_v13": 1
+        }
+      },
+      "asp_sound": {
+        "n": 586,
+        "raw": 861888872448,
+        "size": 509918880,
+        "ratio": 1690.24702997465,
+        "branches": {
+          "merged": 477,
+          "joint": 102,
+          "extended": 4,
+          "fallback": 3
+        },
+        "gate": 586,
+        "agreement": 0.9965870307167235,
+        "times": {
+          "pre": 0.4673777125195128,
+          "compress": 0.4686931427803114,
+          "dump": 0.0015828307009216258,
+          "load": 0.0009760597059002572,
+          "restore": 0.010055258476478127,
+          "decode": 0.178550511367594,
+          "total": 1.127235515550718
+        },
+        "max_seconds": 7.327090638980735,
+        "p95_seconds": 1.910424158006208,
+        "over60": 0,
+        "peak_bytes": 24288427520,
+        "early": 584,
+        "truncated": 0,
+        "over16": 1,
+        "token_match": 584,
+        "same_v13": 560,
+        "exact": {
+          "score": 306.0,
+          "bf16": 306.0,
+          "v13": 302.0,
+          "delta_v13": 4.0,
+          "performance": 100.0,
+          "gap_pp": 1.3071895424836601,
+          "retained": 306,
+          "bf16_correct": 306,
+          "retention": 100.0,
+          "wins_v13": 5,
+          "losses_v13": 1
+        },
+        "contains": {
+          "score": 347.0,
+          "bf16": 347.0,
+          "v13": 344.0,
+          "delta_v13": 3.0,
+          "performance": 100.0,
+          "gap_pp": 0.8645533141210374,
+          "retained": 347,
+          "bf16_correct": 347,
+          "retention": 100.0,
+          "wins_v13": 4,
+          "losses_v13": 1
+        },
+        "f1": {
+          "score": 350.42440337440337,
+          "bf16": 350.42440337440337,
+          "v13": 347.7577367077367,
+          "delta_v13": 2.6666666666666856,
+          "performance": 99.99999999999999,
+          "gap_pp": 0.7609820095256161,
+          "retained": 319,
+          "bf16_correct": 319,
+          "retention": 100.0,
+          "wins_v13": 5,
+          "losses_v13": 1
+        },
+        "normalized": {
+          "score": 319.0,
+          "bf16": 319.0,
+          "v13": 316.0,
+          "delta_v13": 3.0,
+          "performance": 100.0,
+          "gap_pp": 0.9404388714733543,
+          "retained": 319,
+          "bf16_correct": 319,
+          "retention": 100.0,
+          "wins_v13": 4,
+          "losses_v13": 1
+        }
+      },
+      "asp_keel": {
+        "n": 586,
+        "raw": 861888872448,
+        "size": 509918880,
+        "ratio": 1690.24702997465,
+        "branches": {
+          "merged": 477,
+          "joint": 102,
+          "extended": 4,
+          "fallback": 3
+        },
+        "gate": 586,
+        "agreement": 0.9965870307167235,
+        "times": {
+          "pre": 0.4673777125195128,
+          "compress": 0.4674516816675359,
+          "dump": 0.0015844374514858751,
+          "load": 0.0009666483699000018,
+          "restore": 0.009821098779189899,
+          "decode": 0.17762815311043317,
+          "total": 1.1248297318980578
+        },
+        "max_seconds": 7.326208359998418,
+        "p95_seconds": 1.9108936509874184,
+        "over60": 0,
+        "peak_bytes": 24288427520,
+        "early": 584,
+        "truncated": 0,
+        "over16": 1,
+        "token_match": 584,
+        "same_v13": 560,
+        "exact": {
+          "score": 306.0,
+          "bf16": 306.0,
+          "v13": 302.0,
+          "delta_v13": 4.0,
+          "performance": 100.0,
+          "gap_pp": 1.3071895424836601,
+          "retained": 306,
+          "bf16_correct": 306,
+          "retention": 100.0,
+          "wins_v13": 5,
+          "losses_v13": 1
+        },
+        "contains": {
+          "score": 347.0,
+          "bf16": 347.0,
+          "v13": 344.0,
+          "delta_v13": 3.0,
+          "performance": 100.0,
+          "gap_pp": 0.8645533141210374,
+          "retained": 347,
+          "bf16_correct": 347,
+          "retention": 100.0,
+          "wins_v13": 4,
+          "losses_v13": 1
+        },
+        "f1": {
+          "score": 350.42440337440337,
+          "bf16": 350.42440337440337,
+          "v13": 347.7577367077367,
+          "delta_v13": 2.6666666666666856,
+          "performance": 99.99999999999999,
+          "gap_pp": 0.7609820095256161,
+          "retained": 319,
+          "bf16_correct": 319,
+          "retention": 100.0,
+          "wins_v13": 5,
+          "losses_v13": 1
+        },
+        "normalized": {
+          "score": 319.0,
+          "bf16": 319.0,
+          "v13": 316.0,
+          "delta_v13": 3.0,
+          "performance": 100.0,
+          "gap_pp": 0.9404388714733543,
+          "retained": 319,
+          "bf16_correct": 319,
+          "retention": 100.0,
+          "wins_v13": 4,
+          "losses_v13": 1
+        }
+      }
+    }
+  },
+  "by_branch": {
+    "v13_r180": {
+      "online_fit": {
+        "n": 529,
+        "raw": 781946634240,
+        "size": 4420351267,
+        "ratio": 176.89694483730267,
+        "branches": {
+          "online_fit": 529
+        },
+        "gate": 0,
+        "agreement": 0.945179584120983,
+        "times": {
+          "pre": 0.4705505356681027,
+          "compress": 3.817857447459159,
+          "dump": 0.006018040535706562,
+          "load": 0.0034744985787187386,
+          "restore": 0.4408452707367121,
+          "decode": 0.19103160624886162,
+          "total": 4.929777399227261
+        },
+        "max_seconds": 9.475223598943558,
+        "p95_seconds": 7.280596098105889,
+        "over60": 0,
+        "peak_bytes": 27783642112,
+        "early": 520,
+        "truncated": 8,
+        "over16": 11,
+        "token_match": 500,
+        "same_v13": 529,
+        "exact": {
+          "score": 267.0,
+          "bf16": 271.0,
+          "v13": 267.0,
+          "delta_v13": 0.0,
+          "performance": 98.5239852398524,
+          "gap_pp": 0.0,
+          "retained": 266,
+          "bf16_correct": 271,
+          "retention": 98.1549815498155,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 307.0,
+          "bf16": 308.0,
+          "v13": 307.0,
+          "delta_v13": 0.0,
+          "performance": 99.67532467532467,
+          "gap_pp": 0.0,
+          "retained": 305,
+          "bf16_correct": 308,
+          "retention": 99.02597402597402,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 311.59155844155845,
+          "bf16": 313.28679653679654,
+          "v13": 311.59155844155845,
+          "delta_v13": 0.0,
+          "performance": 99.45888619821264,
+          "gap_pp": 0.0,
+          "retained": 279,
+          "bf16_correct": 283,
+          "retention": 98.58657243816255,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 280.0,
+          "bf16": 283.0,
+          "v13": 280.0,
+          "delta_v13": 0.0,
+          "performance": 98.93992932862191,
+          "gap_pp": 0.0,
+          "retained": 279,
+          "bf16_correct": 283,
+          "retention": 98.58657243816255,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      },
+      "shared": {
+        "n": 71,
+        "raw": 102410846208,
+        "size": 568040548,
+        "ratio": 180.28791530565172,
+        "branches": {
+          "shared": 71
+        },
+        "gate": 0,
+        "agreement": 0.9577464788732394,
+        "times": {
+          "pre": 0.4567055538186843,
+          "compress": 3.7514211864036042,
+          "dump": 0.005675651703659497,
+          "load": 0.003240472165306925,
+          "restore": 0.4334549068466721,
+          "decode": 0.20569900526914378,
+          "total": 4.856196776207071
+        },
+        "max_seconds": 7.524817446013913,
+        "p95_seconds": 7.261480916000437,
+        "over60": 0,
+        "peak_bytes": 27689001472,
+        "early": 70,
+        "truncated": 0,
+        "over16": 0,
+        "token_match": 68,
+        "same_v13": 71,
+        "exact": {
+          "score": 35.0,
+          "bf16": 35.0,
+          "v13": 35.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 35,
+          "bf16_correct": 35,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 42.0,
+          "bf16": 44.0,
+          "v13": 42.0,
+          "delta_v13": 0.0,
+          "performance": 95.45454545454545,
+          "gap_pp": 0.0,
+          "retained": 42,
+          "bf16_correct": 44,
+          "retention": 95.45454545454545,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 39.404273504273505,
+          "bf16": 40.2042735042735,
+          "v13": 39.404273504273505,
+          "delta_v13": 0.0,
+          "performance": 98.01016178065011,
+          "gap_pp": 0.0,
+          "retained": 37,
+          "bf16_correct": 37,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 37.0,
+          "bf16": 37.0,
+          "v13": 37.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 37,
+          "bf16_correct": 37,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      }
+    },
+    "asp_zephyr": {
+      "extended": {
+        "n": 11,
+        "raw": 18043748352,
+        "size": 68622732,
+        "ratio": 262.94127071478295,
+        "branches": {
+          "extended": 11
+        },
+        "gate": 11,
+        "agreement": 0.45454545454545453,
+        "times": {
+          "pre": 0.5469155107275583,
+          "compress": 5.3981554258974604,
+          "dump": 0.004809806006960571,
+          "load": 0.0033957379081667486,
+          "restore": 0.7116032181974415,
+          "decode": 0.6269882470845584,
+          "total": 7.291867945822147
+        },
+        "max_seconds": 10.88802630698774,
+        "p95_seconds": 10.88802630698774,
+        "over60": 0,
+        "peak_bytes": 24087446528,
+        "early": 7,
+        "truncated": 4,
+        "over16": 5,
+        "token_match": 5,
+        "same_v13": 4,
+        "exact": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 2.0,
+          "bf16": 2.0,
+          "v13": 2.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 2,
+          "bf16_correct": 2,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 1.1666666666666665,
+          "bf16": 1.1666666666666665,
+          "v13": 1.1666666666666665,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      },
+      "fallback": {
+        "n": 4,
+        "raw": 7430750208,
+        "size": 29103476,
+        "ratio": 255.32174259871914,
+        "branches": {
+          "fallback": 4
+        },
+        "gate": 4,
+        "agreement": 0.5,
+        "times": {
+          "pre": 0.6147997989901341,
+          "compress": 4.711431683717819,
+          "dump": 0.005674068022926804,
+          "load": 0.003229669753636699,
+          "restore": 0.7872227500047302,
+          "decode": 0.6037008312559919,
+          "total": 6.726058801745239
+        },
+        "max_seconds": 11.147786275018007,
+        "p95_seconds": 11.147786275018007,
+        "over60": 0,
+        "peak_bytes": 24282450432,
+        "early": 3,
+        "truncated": 1,
+        "over16": 2,
+        "token_match": 2,
+        "same_v13": 1,
+        "exact": {
+          "score": 1.0,
+          "bf16": 1.0,
+          "v13": 1.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 1,
+          "bf16_correct": 1,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 1.0,
+          "bf16": 1.0,
+          "v13": 2.0,
+          "delta_v13": -1.0,
+          "performance": 100.0,
+          "gap_pp": -100.0,
+          "retained": 1,
+          "bf16_correct": 1,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 1
+        },
+        "f1": {
+          "score": 1.0,
+          "bf16": 1.0,
+          "v13": 1.5714285714285714,
+          "delta_v13": -0.5714285714285714,
+          "performance": 100.0,
+          "gap_pp": -57.14285714285714,
+          "retained": 1,
+          "bf16_correct": 1,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 1
+        },
+        "normalized": {
+          "score": 1.0,
+          "bf16": 1.0,
+          "v13": 1.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 1,
+          "bf16_correct": 1,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      },
+      "joint": {
+        "n": 106,
+        "raw": 156900999168,
+        "size": 228005528,
+        "ratio": 688.1455925401949,
+        "branches": {
+          "joint": 106
+        },
+        "gate": 106,
+        "agreement": 1.0,
+        "times": {
+          "pre": 0.4685220232275688,
+          "compress": 0.7072479055265298,
+          "dump": 0.0024911610207537997,
+          "load": 0.0016024052063859824,
+          "restore": 0.0029404534719981042,
+          "decode": 0.22008067436949,
+          "total": 1.4028846228227265
+        },
+        "max_seconds": 6.085259487037547,
+        "p95_seconds": 2.359032809967175,
+        "over60": 0,
+        "peak_bytes": 24254994432,
+        "early": 103,
+        "truncated": 2,
+        "over16": 2,
+        "token_match": 106,
+        "same_v13": 93,
+        "exact": {
+          "score": 40.0,
+          "bf16": 40.0,
+          "v13": 37.0,
+          "delta_v13": 3.0,
+          "performance": 100.0,
+          "gap_pp": 7.5,
+          "retained": 40,
+          "bf16_correct": 40,
+          "retention": 100.0,
+          "wins_v13": 3,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 52.0,
+          "bf16": 52.0,
+          "v13": 50.0,
+          "delta_v13": 2.0,
+          "performance": 100.0,
+          "gap_pp": 3.8461538461538463,
+          "retained": 52,
+          "bf16_correct": 52,
+          "retention": 100.0,
+          "wins_v13": 2,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 50.47092352092352,
+          "bf16": 50.47092352092352,
+          "v13": 48.40425685425686,
+          "delta_v13": 2.066666666666663,
+          "performance": 99.99999999999999,
+          "gap_pp": 4.094766892485915,
+          "retained": 43,
+          "bf16_correct": 43,
+          "retention": 100.0,
+          "wins_v13": 3,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 43.0,
+          "bf16": 43.0,
+          "v13": 41.0,
+          "delta_v13": 2.0,
+          "performance": 100.0,
+          "gap_pp": 4.651162790697675,
+          "retained": 43,
+          "bf16_correct": 43,
+          "retention": 100.0,
+          "wins_v13": 2,
+          "losses_v13": 0
+        }
+      },
+      "merged": {
+        "n": 479,
+        "raw": 701981982720,
+        "size": 254444299,
+        "ratio": 2758.8827318155004,
+        "branches": {
+          "merged": 479
+        },
+        "gate": 479,
+        "agreement": 1.0,
+        "times": {
+          "pre": 0.4659889841617264,
+          "compress": 0.3781759246575232,
+          "dump": 0.0013605770075937737,
+          "load": 0.0008385871251581318,
+          "restore": 0.0017864379774446605,
+          "decode": 0.17230631286974185,
+          "total": 1.020456823799188
+        },
+        "max_seconds": 2.963781449070666,
+        "p95_seconds": 1.773046801041346,
+        "over60": 0,
+        "peak_bytes": 24288427520,
+        "early": 477,
+        "truncated": 0,
+        "over16": 2,
+        "token_match": 479,
+        "same_v13": 468,
+        "exact": {
+          "score": 265.0,
+          "bf16": 265.0,
+          "v13": 264.0,
+          "delta_v13": 1.0,
+          "performance": 100.0,
+          "gap_pp": 0.37735849056603776,
+          "retained": 265,
+          "bf16_correct": 265,
+          "retention": 100.0,
+          "wins_v13": 2,
+          "losses_v13": 1
+        },
+        "contains": {
+          "score": 297.0,
+          "bf16": 297.0,
+          "v13": 295.0,
+          "delta_v13": 2.0,
+          "performance": 100.0,
+          "gap_pp": 0.6734006734006734,
+          "retained": 297,
+          "bf16_correct": 297,
+          "retention": 100.0,
+          "wins_v13": 3,
+          "losses_v13": 1
+        },
+        "f1": {
+          "score": 300.8534798534798,
+          "bf16": 300.8534798534798,
+          "v13": 299.8534798534798,
+          "delta_v13": 1.0,
+          "performance": 100.0,
+          "gap_pp": 0.3323877126124701,
+          "retained": 276,
+          "bf16_correct": 276,
+          "retention": 100.0,
+          "wins_v13": 3,
+          "losses_v13": 1
+        },
+        "normalized": {
+          "score": 276.0,
+          "bf16": 276.0,
+          "v13": 275.0,
+          "delta_v13": 1.0,
+          "performance": 100.0,
+          "gap_pp": 0.36231884057971014,
+          "retained": 276,
+          "bf16_correct": 276,
+          "retention": 100.0,
+          "wins_v13": 2,
+          "losses_v13": 1
+        }
+      }
+    },
+    "asp_sound": {
+      "extended": {
+        "n": 11,
+        "raw": 18043748352,
+        "size": 68622732,
+        "ratio": 262.94127071478295,
+        "branches": {
+          "extended": 11
+        },
+        "gate": 11,
+        "agreement": 0.45454545454545453,
+        "times": {
+          "pre": 0.5469155107275583,
+          "compress": 5.378567755812335,
+          "dump": 0.004959822378375314,
+          "load": 0.003588225263890556,
+          "restore": 0.662023924008033,
+          "decode": 0.6272992755402811,
+          "total": 7.223354513730473
+        },
+        "max_seconds": 11.484184783010278,
+        "p95_seconds": 11.484184783010278,
+        "over60": 0,
+        "peak_bytes": 24087446528,
+        "early": 7,
+        "truncated": 4,
+        "over16": 5,
+        "token_match": 5,
+        "same_v13": 4,
+        "exact": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 2.0,
+          "bf16": 2.0,
+          "v13": 2.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 2,
+          "bf16_correct": 2,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 1.1666666666666665,
+          "bf16": 1.1666666666666665,
+          "v13": 1.1666666666666665,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      },
+      "fallback": {
+        "n": 4,
+        "raw": 7430750208,
+        "size": 29103476,
+        "ratio": 255.32174259871914,
+        "branches": {
+          "fallback": 4
+        },
+        "gate": 4,
+        "agreement": 0.5,
+        "times": {
+          "pre": 0.6147997989901341,
+          "compress": 4.673194576491369,
+          "dump": 0.005566505751630757,
+          "load": 0.003199864244379569,
+          "restore": 0.7177044222407858,
+          "decode": 0.6038936405093409,
+          "total": 6.61835880822764
+        },
+        "max_seconds": 10.917234709893819,
+        "p95_seconds": 10.917234709893819,
+        "over60": 0,
+        "peak_bytes": 24282450432,
+        "early": 3,
+        "truncated": 1,
+        "over16": 2,
+        "token_match": 2,
+        "same_v13": 1,
+        "exact": {
+          "score": 1.0,
+          "bf16": 1.0,
+          "v13": 1.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 1,
+          "bf16_correct": 1,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 1.0,
+          "bf16": 1.0,
+          "v13": 2.0,
+          "delta_v13": -1.0,
+          "performance": 100.0,
+          "gap_pp": -100.0,
+          "retained": 1,
+          "bf16_correct": 1,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 1
+        },
+        "f1": {
+          "score": 1.0,
+          "bf16": 1.0,
+          "v13": 1.5714285714285714,
+          "delta_v13": -0.5714285714285714,
+          "performance": 100.0,
+          "gap_pp": -57.14285714285714,
+          "retained": 1,
+          "bf16_correct": 1,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 1
+        },
+        "normalized": {
+          "score": 1.0,
+          "bf16": 1.0,
+          "v13": 1.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 1,
+          "bf16_correct": 1,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      },
+      "joint": {
+        "n": 106,
+        "raw": 156900999168,
+        "size": 228005528,
+        "ratio": 688.1455925401949,
+        "branches": {
+          "joint": 106
+        },
+        "gate": 106,
+        "agreement": 1.0,
+        "times": {
+          "pre": 0.4685220232275688,
+          "compress": 0.7065047150843486,
+          "dump": 0.0025012409363934806,
+          "load": 0.0015642988382408149,
+          "restore": 0.0026755295597776806,
+          "decode": 0.222804760309716,
+          "total": 1.4045725679560455
+        },
+        "max_seconds": 6.079561370017473,
+        "p95_seconds": 2.3587074269889854,
+        "over60": 0,
+        "peak_bytes": 24254994432,
+        "early": 103,
+        "truncated": 2,
+        "over16": 2,
+        "token_match": 106,
+        "same_v13": 93,
+        "exact": {
+          "score": 40.0,
+          "bf16": 40.0,
+          "v13": 37.0,
+          "delta_v13": 3.0,
+          "performance": 100.0,
+          "gap_pp": 7.5,
+          "retained": 40,
+          "bf16_correct": 40,
+          "retention": 100.0,
+          "wins_v13": 3,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 52.0,
+          "bf16": 52.0,
+          "v13": 50.0,
+          "delta_v13": 2.0,
+          "performance": 100.0,
+          "gap_pp": 3.8461538461538463,
+          "retained": 52,
+          "bf16_correct": 52,
+          "retention": 100.0,
+          "wins_v13": 2,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 50.47092352092352,
+          "bf16": 50.47092352092352,
+          "v13": 48.40425685425686,
+          "delta_v13": 2.066666666666663,
+          "performance": 99.99999999999999,
+          "gap_pp": 4.094766892485915,
+          "retained": 43,
+          "bf16_correct": 43,
+          "retention": 100.0,
+          "wins_v13": 3,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 43.0,
+          "bf16": 43.0,
+          "v13": 41.0,
+          "delta_v13": 2.0,
+          "performance": 100.0,
+          "gap_pp": 4.651162790697675,
+          "retained": 43,
+          "bf16_correct": 43,
+          "retention": 100.0,
+          "wins_v13": 2,
+          "losses_v13": 0
+        }
+      },
+      "merged": {
+        "n": 479,
+        "raw": 701981982720,
+        "size": 254444299,
+        "ratio": 2758.8827318155004,
+        "branches": {
+          "merged": 479
+        },
+        "gate": 479,
+        "agreement": 1.0,
+        "times": {
+          "pre": 0.4659889841617264,
+          "compress": 0.37836778472513805,
+          "dump": 0.0013532314873893505,
+          "load": 0.0008183402790797831,
+          "restore": 0.001793156156502567,
+          "decode": 0.17345079967110721,
+          "total": 1.0217722964809435
+        },
+        "max_seconds": 2.959520628035534,
+        "p95_seconds": 1.7725601120037027,
+        "over60": 0,
+        "peak_bytes": 24288427520,
+        "early": 477,
+        "truncated": 0,
+        "over16": 2,
+        "token_match": 479,
+        "same_v13": 468,
+        "exact": {
+          "score": 265.0,
+          "bf16": 265.0,
+          "v13": 264.0,
+          "delta_v13": 1.0,
+          "performance": 100.0,
+          "gap_pp": 0.37735849056603776,
+          "retained": 265,
+          "bf16_correct": 265,
+          "retention": 100.0,
+          "wins_v13": 2,
+          "losses_v13": 1
+        },
+        "contains": {
+          "score": 297.0,
+          "bf16": 297.0,
+          "v13": 295.0,
+          "delta_v13": 2.0,
+          "performance": 100.0,
+          "gap_pp": 0.6734006734006734,
+          "retained": 297,
+          "bf16_correct": 297,
+          "retention": 100.0,
+          "wins_v13": 3,
+          "losses_v13": 1
+        },
+        "f1": {
+          "score": 300.8534798534798,
+          "bf16": 300.8534798534798,
+          "v13": 299.8534798534798,
+          "delta_v13": 1.0,
+          "performance": 100.0,
+          "gap_pp": 0.3323877126124701,
+          "retained": 276,
+          "bf16_correct": 276,
+          "retention": 100.0,
+          "wins_v13": 3,
+          "losses_v13": 1
+        },
+        "normalized": {
+          "score": 276.0,
+          "bf16": 276.0,
+          "v13": 275.0,
+          "delta_v13": 1.0,
+          "performance": 100.0,
+          "gap_pp": 0.36231884057971014,
+          "retained": 276,
+          "bf16_correct": 276,
+          "retention": 100.0,
+          "wins_v13": 2,
+          "losses_v13": 1
+        }
+      }
+    },
+    "asp_keel": {
+      "extended": {
+        "n": 11,
+        "raw": 18043748352,
+        "size": 68622732,
+        "ratio": 262.94127071478295,
+        "branches": {
+          "extended": 11
+        },
+        "gate": 11,
+        "agreement": 0.45454545454545453,
+        "times": {
+          "pre": 0.5469155107275583,
+          "compress": 5.322069742171814,
+          "dump": 0.004851723367623476,
+          "load": 0.0032964481876909054,
+          "restore": 0.6266799020893152,
+          "decode": 0.6270224032711915,
+          "total": 7.1308357298151925
+        },
+        "max_seconds": 10.997502077021636,
+        "p95_seconds": 10.997502077021636,
+        "over60": 0,
+        "peak_bytes": 24087446528,
+        "early": 7,
+        "truncated": 4,
+        "over16": 5,
+        "token_match": 5,
+        "same_v13": 4,
+        "exact": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 2.0,
+          "bf16": 2.0,
+          "v13": 2.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 2,
+          "bf16_correct": 2,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 1.1666666666666665,
+          "bf16": 1.1666666666666665,
+          "v13": 1.1666666666666665,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 0.0,
+          "bf16": 0.0,
+          "v13": 0.0,
+          "delta_v13": 0.0,
+          "performance": null,
+          "gap_pp": null,
+          "retained": 0,
+          "bf16_correct": 0,
+          "retention": null,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      },
+      "fallback": {
+        "n": 4,
+        "raw": 7430750208,
+        "size": 29103476,
+        "ratio": 255.32174259871914,
+        "branches": {
+          "fallback": 4
+        },
+        "gate": 4,
+        "agreement": 0.5,
+        "times": {
+          "pre": 0.6147997989901341,
+          "compress": 4.664994105238293,
+          "dump": 0.005719254011637531,
+          "load": 0.003971260724938475,
+          "restore": 0.7162351010047132,
+          "decode": 0.6043679305148544,
+          "total": 6.610087450484571
+        },
+        "max_seconds": 10.921644625952467,
+        "p95_seconds": 10.921644625952467,
+        "over60": 0,
+        "peak_bytes": 24282450432,
+        "early": 3,
+        "truncated": 1,
+        "over16": 2,
+        "token_match": 2,
+        "same_v13": 1,
+        "exact": {
+          "score": 1.0,
+          "bf16": 1.0,
+          "v13": 1.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 1,
+          "bf16_correct": 1,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 1.0,
+          "bf16": 1.0,
+          "v13": 2.0,
+          "delta_v13": -1.0,
+          "performance": 100.0,
+          "gap_pp": -100.0,
+          "retained": 1,
+          "bf16_correct": 1,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 1
+        },
+        "f1": {
+          "score": 1.0,
+          "bf16": 1.0,
+          "v13": 1.5714285714285714,
+          "delta_v13": -0.5714285714285714,
+          "performance": 100.0,
+          "gap_pp": -57.14285714285714,
+          "retained": 1,
+          "bf16_correct": 1,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 1
+        },
+        "normalized": {
+          "score": 1.0,
+          "bf16": 1.0,
+          "v13": 1.0,
+          "delta_v13": 0.0,
+          "performance": 100.0,
+          "gap_pp": 0.0,
+          "retained": 1,
+          "bf16_correct": 1,
+          "retention": 100.0,
+          "wins_v13": 0,
+          "losses_v13": 0
+        }
+      },
+      "joint": {
+        "n": 106,
+        "raw": 156900999168,
+        "size": 228005528,
+        "ratio": 688.1455925401949,
+        "branches": {
+          "joint": 106
+        },
+        "gate": 106,
+        "agreement": 1.0,
+        "times": {
+          "pre": 0.4685220232275688,
+          "compress": 0.705163882469005,
+          "dump": 0.00250644293418242,
+          "load": 0.0015572147536693352,
+          "restore": 0.0026748088146735616,
+          "decode": 0.22011324249066297,
+          "total": 1.4005376146897621
+        },
+        "max_seconds": 6.078780944983009,
+        "p95_seconds": 2.3639972470118664,
+        "over60": 0,
+        "peak_bytes": 24254994432,
+        "early": 103,
+        "truncated": 2,
+        "over16": 2,
+        "token_match": 106,
+        "same_v13": 93,
+        "exact": {
+          "score": 40.0,
+          "bf16": 40.0,
+          "v13": 37.0,
+          "delta_v13": 3.0,
+          "performance": 100.0,
+          "gap_pp": 7.5,
+          "retained": 40,
+          "bf16_correct": 40,
+          "retention": 100.0,
+          "wins_v13": 3,
+          "losses_v13": 0
+        },
+        "contains": {
+          "score": 52.0,
+          "bf16": 52.0,
+          "v13": 50.0,
+          "delta_v13": 2.0,
+          "performance": 100.0,
+          "gap_pp": 3.8461538461538463,
+          "retained": 52,
+          "bf16_correct": 52,
+          "retention": 100.0,
+          "wins_v13": 2,
+          "losses_v13": 0
+        },
+        "f1": {
+          "score": 50.47092352092352,
+          "bf16": 50.47092352092352,
+          "v13": 48.40425685425686,
+          "delta_v13": 2.066666666666663,
+          "performance": 99.99999999999999,
+          "gap_pp": 4.094766892485915,
+          "retained": 43,
+          "bf16_correct": 43,
+          "retention": 100.0,
+          "wins_v13": 3,
+          "losses_v13": 0
+        },
+        "normalized": {
+          "score": 43.0,
+          "bf16": 43.0,
+          "v13": 41.0,
+          "delta_v13": 2.0,
+          "performance": 100.0,
+          "gap_pp": 4.651162790697675,
+          "retained": 43,
+          "bf16_correct": 43,
+          "retention": 100.0,
+          "wins_v13": 2,
+          "losses_v13": 0
+        }
+      },
+      "merged": {
+        "n": 479,
+        "raw": 701981982720,
+        "size": 254444299,
+        "ratio": 2758.8827318155004,
+        "branches": {
+          "merged": 479
+        },
+        "gate": 479,
+        "agreement": 1.0,
+        "times": {
+          "pre": 0.4659889841617264,
+          "compress": 0.37766440475900565,
+          "dump": 0.0013492575438065154,
+          "load": 0.0008105609913761018,
+          "restore": 0.0018126500713578687,
+          "decode": 0.172916746274765,
+          "total": 1.0205426038020375
+        },
+        "max_seconds": 2.9599413290270604,
+        "p95_seconds": 1.782930415996816,
+        "over60": 0,
+        "peak_bytes": 24288427520,
+        "early": 477,
+        "truncated": 0,
+        "over16": 2,
+        "token_match": 479,
+        "same_v13": 468,
+        "exact": {
+          "score": 265.0,
+          "bf16": 265.0,
+          "v13": 264.0,
+          "delta_v13": 1.0,
+          "performance": 100.0,
+          "gap_pp": 0.37735849056603776,
+          "retained": 265,
+          "bf16_correct": 265,
+          "retention": 100.0,
+          "wins_v13": 2,
+          "losses_v13": 1
+        },
+        "contains": {
+          "score": 297.0,
+          "bf16": 297.0,
+          "v13": 295.0,
+          "delta_v13": 2.0,
+          "performance": 100.0,
+          "gap_pp": 0.6734006734006734,
+          "retained": 297,
+          "bf16_correct": 297,
+          "retention": 100.0,
+          "wins_v13": 3,
+          "losses_v13": 1
+        },
+        "f1": {
+          "score": 300.8534798534798,
+          "bf16": 300.8534798534798,
+          "v13": 299.8534798534798,
+          "delta_v13": 1.0,
+          "performance": 100.0,
+          "gap_pp": 0.3323877126124701,
+          "retained": 276,
+          "bf16_correct": 276,
+          "retention": 100.0,
+          "wins_v13": 3,
+          "losses_v13": 1
+        },
+        "normalized": {
+          "score": 276.0,
+          "bf16": 276.0,
+          "v13": 275.0,
+          "delta_v13": 1.0,
+          "performance": 100.0,
+          "gap_pp": 0.36231884057971014,
+          "retained": 276,
+          "bf16_correct": 276,
+          "retention": 100.0,
+          "wins_v13": 2,
+          "losses_v13": 1
+        }
+      }
+    }
+  },
+  "paired": {
+    "v13_r180": {
+      "wins_v13": [],
+      "losses_v13": []
+    },
+    "asp_zephyr": {
+      "wins_v13": [
+        "e757a2c4879d801a94decc9c",
+        "3c50486bdb6dcab5be4aed70",
+        "a0ec4796b218cf4ecb74cc12",
+        "564f3f51144f9ed5fac6a34c",
+        "5a03cb61d7af2e44afc9af83"
+      ],
+      "losses_v13": [
+        "d9cf1d8d0b654e73bc793bd2"
+      ]
+    },
+    "asp_sound": {
+      "wins_v13": [
+        "e757a2c4879d801a94decc9c",
+        "3c50486bdb6dcab5be4aed70",
+        "a0ec4796b218cf4ecb74cc12",
+        "564f3f51144f9ed5fac6a34c",
+        "5a03cb61d7af2e44afc9af83"
+      ],
+      "losses_v13": [
+        "d9cf1d8d0b654e73bc793bd2"
+      ]
+    },
+    "asp_keel": {
+      "wins_v13": [
+        "e757a2c4879d801a94decc9c",
+        "3c50486bdb6dcab5be4aed70",
+        "a0ec4796b218cf4ecb74cc12",
+        "564f3f51144f9ed5fac6a34c",
+        "5a03cb61d7af2e44afc9af83"
+      ],
+      "losses_v13": [
+        "d9cf1d8d0b654e73bc793bd2"
+      ]
+    }
+  }
+}

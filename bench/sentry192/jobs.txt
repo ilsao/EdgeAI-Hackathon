@@ -1,0 +1,25 @@
+1025792 probe_select logs/slurm/slurm-1025792.out logs/slurm/slurm-1025792-rank%t.{out,err}
+1025793 0 probe_select 1025792 logs/slurm/slurm-1025793_%a.out
+1025800 probe_direct cascade 15 logs/slurm/slurm-1025800.out logs/slurm/slurm-1025800-rank%t.{out,err}
+1025801 0 probe_direct cascade 1025800 logs/slurm/slurm-1025801_%a.out
+1025804 replicate logs/slurm/slurm-1025804.out logs/slurm/slurm-1025804-rank%t.{out,err}
+1025805 0 replicate 1025804 logs/slurm/slurm-1025805_%a.out
+1025808 augment logs/slurm/slurm-1025808.out logs/slurm/slurm-1025808-rank%t.{out,err}
+1025809 0 augment 1025808 logs/slurm/slurm-1025809_%a.out
+1025824 0 nibble_test logs/slurm/slurm-1025824_%a.out
+1025829 bridge logs/slurm/slurm-1025829.out logs/slurm/slurm-1025829-rank%t.{out,err}
+1025830 0 bridge 1025829 logs/slurm/slurm-1025830_%a.out
+1025837 0 nibble_test logs/slurm/slurm-1025837_%a.out
+1025840 0 choose_sentry logs/slurm/slurm-1025840_%a.out
+1025844 0 dev_pairs logs/slurm/slurm-1025844_%a.out
+1025849 0 verify sentry192 logs/slurm/slurm-1025849_%a.out
+1025850 0 parity logs/slurm/slurm-1025850_%a.out
+1025851 0 seal logs/slurm/slurm-1025851_%a.out
+1025852 eval logs/slurm/slurm-1025852.out logs/slurm/slurm-1025852-rank%t.{out,err}
+1025853 0 gather185 1025852 1025852 logs/slurm/slurm-1025853_%a.out
+1025854 0 paired_best logs/slurm/slurm-1025854_%a.out
+1025855 0 parity logs/slurm/slurm-1025855_%a.out
+1025856 0 seal logs/slurm/slurm-1025856_%a.out
+1025857 eval logs/slurm/slurm-1025857.out logs/slurm/slurm-1025857-rank%t.{out,err}
+1025858 0 gather185 1025857 1025857 logs/slurm/slurm-1025858_%a.out
+1025859 0 paired_best logs/slurm/slurm-1025859_%a.out

@@ -1,0 +1,89 @@
+"""Lock one complete portable version after conformance tests."""
+
+import json
+
+from make import HERE, SUB, digest
+
+
+def get(p):
+    return json.loads((HERE / p).read_bytes())
+
+
+def main():
+    name = "spectrum197"
+    tests = get("results/spectrum197-verify.json")
+    parity = get("results/parity.json")
+    lock = get(name + ".json")
+    selection = get("release.json")
+    assert selection["stream"] and selection["validated_dev"]
+    if selection["head"]:
+        assert any(r["extra"] for r in parity["cases"])
+    assert (
+        lock
+        == tests["hashes"]
+        == parity["lock"]
+        == {p.name: digest(p) for p in (SUB / name).iterdir()}
+    )
+    assert len(tests["cases"]) == 7 and all(
+        x["total"] < 60 and x["ratio"] >= 185.1 for x in tests["cases"]
+    )
+    assert len(parity["cases"]) == 5 + int(selection["head"]) and all(
+        x["equal"] for x in parity["cases"]
+    )
+    paths = [
+        p.name
+        for p in sorted(HERE.iterdir())
+        if p.suffix in (".py", ".inc", ".sbatch", ".sh")
+    ]
+    paths += [
+        "release.json",
+        "decision.json",
+        "results/latent.json",
+        "../key196/key196.json",
+        "../key196/locked.json",
+        "../replay195/replay195.json",
+        "../replay195/locked.json",
+        "../replay195/views_dev.py",
+        "../replay195/results/matched.json",
+        "../detail194/locked.json",
+        "../sentry192/bridge.py",
+        "../sentry192/augment.py",
+        "../focus188/full.py",
+        *selection["traces"],
+        "../detail194/detail194.json",
+        "../detail194/results/contrast.json",
+        "../factor193/rescue.py",
+        "../factor193/results/rescue.json",
+        "../sentry192/sentry192.json",
+        "results/spectrum197-verify.json",
+        "results/parity.json",
+        "spectrum197.json",
+        "protocol.md",
+        "../focus188/focus188.json",
+        "../exact185/exact185.json",
+        "../pool185/pool185.json",
+        "../fit176/fit176.json",
+        "../fresh174/settings.py",
+        "../fresh174/trial.py",
+        "../fresh174/report.py",
+        "../fixed/dev.json",
+        "../fixed/validation.json",
+        "../rate174/experiment.py",
+        "../distill/continuation.py",
+        "../response175/training.py",
+    ]
+    data = {
+        "version": name,
+        "sha256": lock,
+        "files": {k: digest(HERE / k) for k in paths},
+        "baseline": "fit176",
+        "verification": tests["job"],
+        "selection": selection,
+    }
+    with (HERE / "locked.json").open("x") as file:
+        file.write(json.dumps(data, indent=2) + "\n")
+    print(data["sha256"])
+
+
+if __name__ == "__main__":
+    main()

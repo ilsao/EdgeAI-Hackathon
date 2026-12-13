@@ -1,0 +1,412 @@
+{
+  "tag": "guard10",
+  "files": {
+    "asp_glide": {
+      "compress.py": "08c0b0652a9c15ed0d54d9adaf6b3e9149e81e5254d5cb90168faf14e8383da4",
+      "assets.pt": "da5ea84cdc3feb4881dbfbc00c24bde8e34e56eeab0a7ab680a92ea37e550263"
+    },
+    "asp_flight": {
+      "compress.py": "45ed72846872d5b35dbbac1c4b065d5ada2072427f50cbe932b71636fc2ba03b",
+      "assets.pt": "da5ea84cdc3feb4881dbfbc00c24bde8e34e56eeab0a7ab680a92ea37e550263"
+    },
+    "asp_wind": {
+      "compress.py": "528b096edf06b49d374accc61a8964bd5a5cb4e26428b7f8179b46ff0548103f",
+      "assets.pt": "da5ea84cdc3feb4881dbfbc00c24bde8e34e56eeab0a7ab680a92ea37e550263"
+    }
+  },
+  "helpers": {
+    "common.py": "0adc388a70a4d710d3ebfc5a7a34a4dbdaf5e83326303b2498ea8d0f433ba0b0",
+    "distill/continuation.py": "0037474dec78af7d2b0b5f9fe7be0735a25ef7c3fd07479102cd401321d032ab",
+    "ruler/evaluate_ruler.py": "303efbda63d622deebce415a08a5020f61b3d557e61129590ac2072a3823acaf"
+  },
+  "source": "efa32ca25ee0135a36233ae9da59fa8c7be3bd103ed813ed687fdee03b12c04f",
+  "plan": "a3c50bc53d168fe2eca7d28ee947e38bb9746cec2fb9ac53b2c80b5ac37691af",
+  "shards": [
+    {
+      "part": 0,
+      "sha256": "769afaf462ec2f19a4deae9139e3a54e032713afcdd9ef2f22ccc14e9ff2442e",
+      "job": "1030021",
+      "host": "25a-hgpn080"
+    },
+    {
+      "part": 1,
+      "sha256": "fcc7ad0b79190b36626ae394030d627540f9e9579b1cac2a7431e543d3cf7ecc",
+      "job": "1030023",
+      "host": "25a-hgpn013"
+    },
+    {
+      "part": 2,
+      "sha256": "9f0ae6dad80181e876ac8c74dc857668f130b8d50a66c8a46bc079f405ebca9c",
+      "job": "1030041",
+      "host": "25a-hgpn161"
+    },
+    {
+      "part": 3,
+      "sha256": "bf49e14ad9a548a14e89a465e1749d0abfccaa80d660d62493b6842250978c8e",
+      "job": "1030025",
+      "host": "25a-hgpn161"
+    },
+    {
+      "part": 4,
+      "sha256": "0bbfc2991c6074f1d1a7e3dd4d3e987be744fddbff34109c3d7930483ac7d67d",
+      "job": "1030031",
+      "host": "25a-hgpn056"
+    },
+    {
+      "part": 5,
+      "sha256": "19a126b765ffd9d8e19fc66fcd04a8ba06eef81e94bf1b0be63fe3ad6a016d73",
+      "job": "1030027",
+      "host": "25a-hgpn016"
+    },
+    {
+      "part": 6,
+      "sha256": "17e194bb6861ca2cafe539f891433ea26201008cdd8bec222371e1ead0cd1b2e",
+      "job": "1030029",
+      "host": "25a-hgpn029"
+    },
+    {
+      "part": 7,
+      "sha256": "56824720a1626b9479930d91ab305baca7d96ba98b37bdbf69b7262a3bbd615d",
+      "job": "1030029",
+      "host": "25a-hgpn029"
+    },
+    {
+      "part": 8,
+      "sha256": "4e1385234f5bbd208e0c3fdb4f4f0f39537c10c55757fa8afb2503b984d852d2",
+      "job": "1030022",
+      "host": "25a-hgpn075"
+    },
+    {
+      "part": 9,
+      "sha256": "329823a60b11ff703112b2bde5a38f8e18bbfe880bdde8494698da1af39acd1b",
+      "job": "1030031",
+      "host": "25a-hgpn056"
+    },
+    {
+      "part": 10,
+      "sha256": "d19f8216d63a7d5c677d6493a680b94b3bc3b2dd22a069c46d064c005e45c615",
+      "job": "1030032",
+      "host": "25a-hgpn056"
+    },
+    {
+      "part": 11,
+      "sha256": "5ff1af8f8e8960a27f3e1d29db6fe41a0534de0e51f79af778059c2d243f024f",
+      "job": "1030033",
+      "host": "25a-hgpn018"
+    },
+    {
+      "part": 12,
+      "sha256": "4cb2cbfaacd1fd744fdc44c329717458809ef816f3a12a850b522a9b9dc77f4a",
+      "job": "1030034",
+      "host": "25a-hgpn018"
+    },
+    {
+      "part": 13,
+      "sha256": "c51e436602ac66eb6bf35532353abef2b9202993af9d375a089b84b1d5a0a303",
+      "job": "1030035",
+      "host": "25a-hgpn018"
+    },
+    {
+      "part": 14,
+      "sha256": "9a51a4040d96042ba58af4aca0a4d9ae2beb69f3fd77988af54816a50d14dcb5",
+      "job": "1030040",
+      "host": "25a-hgpn080"
+    },
+    {
+      "part": 15,
+      "sha256": "5b4b809eec23f707b5931692306be2151dab08d0a628d6901171ddfbe5594afd",
+      "job": "1030021",
+      "host": "25a-hgpn080"
+    }
+  ],
+  "all": {
+    "questions": 468,
+    "packets": 213,
+    "bf16": 354.1333333333333,
+    "candidates": {
+      "asp_glide": {
+        "score": 329.76666666666665,
+        "performance": 93.11935240963855,
+        "correct": 337,
+        "retained": 291,
+        "wins": 19,
+        "losses": 59,
+        "agreement": 0.7286324786324786,
+        "invalid": 9,
+        "raw": 276600176640,
+        "size": 722047601,
+        "ratio": 383.0774816742311,
+        "peak_gib": 22.821024417877197,
+        "time_mean": 3.2754629953323096,
+        "time_p95": 7.02909298799932,
+        "time_max": 11.287738948012702
+      },
+      "asp_flight": {
+        "score": 334.01666666666665,
+        "performance": 94.31946536144578,
+        "correct": 337,
+        "retained": 295,
+        "wins": 21,
+        "losses": 54,
+        "agreement": 0.7414529914529915,
+        "invalid": 10,
+        "raw": 276600176640,
+        "size": 795183601,
+        "ratio": 347.84441768184803,
+        "peak_gib": 22.821024417877197,
+        "time_mean": 3.2800985075584137,
+        "time_p95": 7.030141876020934,
+        "time_max": 11.341605919937138
+      },
+      "asp_wind": {
+        "score": 345.03333333333336,
+        "performance": 97.43034638554218,
+        "correct": 337,
+        "retained": 306,
+        "wins": 24,
+        "losses": 40,
+        "agreement": 0.7564102564102564,
+        "invalid": 10,
+        "raw": 276600176640,
+        "size": 906915889,
+        "ratio": 304.9898893545573,
+        "peak_gib": 22.821024417877197,
+        "time_mean": 3.2989414666718893,
+        "time_p95": 7.1052173600764945,
+        "time_max": 11.466198622016236
+      }
+    }
+  },
+  "quality": {
+    "questions": 340,
+    "packets": 85,
+    "bf16": 239.0,
+    "candidates": {
+      "asp_glide": {
+        "score": 232.0,
+        "performance": 97.07112970711297,
+        "correct": 239,
+        "retained": 215,
+        "wins": 17,
+        "losses": 24,
+        "agreement": 0.8558823529411764,
+        "invalid": 9,
+        "raw": 83754860544,
+        "size": 325531889,
+        "ratio": 257.286193378124,
+        "peak_gib": 19.579006671905518,
+        "time_mean": 2.7064604203553992,
+        "time_p95": 3.307793564046733,
+        "time_max": 4.1028264430351555
+      },
+      "asp_flight": {
+        "score": 231.0,
+        "performance": 96.65271966527196,
+        "correct": 239,
+        "retained": 215,
+        "wins": 16,
+        "losses": 24,
+        "agreement": 0.861764705882353,
+        "invalid": 10,
+        "raw": 83754860544,
+        "size": 327741361,
+        "ratio": 255.5516956677311,
+        "peak_gib": 19.579006671905518,
+        "time_mean": 2.702259897014729,
+        "time_p95": 3.232612663996406,
+        "time_max": 4.125208688958082
+      },
+      "asp_wind": {
+        "score": 231.0,
+        "performance": 96.65271966527196,
+        "correct": 239,
+        "retained": 215,
+        "wins": 16,
+        "losses": 24,
+        "agreement": 0.861764705882353,
+        "invalid": 10,
+        "raw": 83754860544,
+        "size": 328099441,
+        "ratio": 255.2727925677874,
+        "peak_gib": 19.579006671905518,
+        "time_mean": 2.700702084165053,
+        "time_p95": 3.506099581019953,
+        "time_max": 4.018881379975937
+      }
+    }
+  },
+  "ruler": {
+    "questions": 128,
+    "packets": 128,
+    "bf16": 115.13333333333334,
+    "candidates": {
+      "asp_glide": {
+        "score": 97.76666666666667,
+        "performance": 84.91603937463809,
+        "correct": 98,
+        "retained": 76,
+        "wins": 2,
+        "losses": 35,
+        "agreement": 0.390625,
+        "invalid": 0,
+        "raw": 192845316096,
+        "size": 396515712,
+        "ratio": 486.3497467056236,
+        "peak_gib": 22.821024417877197,
+        "time_mean": 4.786876085114727,
+        "time_p95": 8.076505151984747,
+        "time_max": 11.287738948012702
+      },
+      "asp_flight": {
+        "score": 103.01666666666667,
+        "performance": 89.47596988998262,
+        "correct": 98,
+        "retained": 80,
+        "wins": 5,
+        "losses": 30,
+        "agreement": 0.421875,
+        "invalid": 0,
+        "raw": 192845316096,
+        "size": 467442240,
+        "ratio": 412.5543213552973,
+        "peak_gib": 22.821024417877197,
+        "time_mean": 4.814982316815076,
+        "time_p95": 8.137259328912478,
+        "time_max": 11.341605919937138
+      },
+      "asp_wind": {
+        "score": 114.03333333333333,
+        "performance": 99.04458598726114,
+        "correct": 98,
+        "retained": 91,
+        "wins": 8,
+        "losses": 16,
+        "agreement": 0.4765625,
+        "invalid": 0,
+        "raw": 192845316096,
+        "size": 578816448,
+        "ratio": 333.17179697008197,
+        "peak_gib": 22.821024417877197,
+        "time_mean": 4.888014826455674,
+        "time_p95": 8.242603257996961,
+        "time_max": 11.466198622016236
+      }
+    }
+  },
+  "quality_hard": {
+    "questions": 188,
+    "packets": 78,
+    "bf16": 128.0,
+    "candidates": {
+      "asp_glide": {
+        "score": 118.0,
+        "performance": 92.1875,
+        "correct": 128,
+        "retained": 111,
+        "wins": 7,
+        "losses": 17,
+        "agreement": 0.851063829787234,
+        "invalid": 6,
+        "raw": 76852740096,
+        "size": 300110262,
+        "ratio": 256.081680059311,
+        "peak_gib": 19.579006671905518,
+        "time_mean": 2.714468721993592,
+        "time_p95": 3.262812240049243,
+        "time_max": 4.066334647999611
+      },
+      "asp_flight": {
+        "score": 118.0,
+        "performance": 92.1875,
+        "correct": 128,
+        "retained": 111,
+        "wins": 7,
+        "losses": 17,
+        "agreement": 0.851063829787234,
+        "invalid": 6,
+        "raw": 76852740096,
+        "size": 301343222,
+        "ratio": 255.03390979207092,
+        "peak_gib": 19.579006671905518,
+        "time_mean": 2.7218283930408864,
+        "time_p95": 3.2192473269533366,
+        "time_max": 4.125208688958082
+      },
+      "asp_wind": {
+        "score": 118.0,
+        "performance": 92.1875,
+        "correct": 128,
+        "retained": 111,
+        "wins": 7,
+        "losses": 17,
+        "agreement": 0.851063829787234,
+        "invalid": 6,
+        "raw": 76852740096,
+        "size": 301453430,
+        "ratio": 254.94067224910992,
+        "peak_gib": 19.579006671905518,
+        "time_mean": 2.7436475764450425,
+        "time_p95": 3.6472376119345427,
+        "time_max": 3.764623443945311
+      }
+    }
+  },
+  "ruler_non_niah": {
+    "questions": 80,
+    "packets": 80,
+    "bf16": 67.13333333333334,
+    "candidates": {
+      "asp_glide": {
+        "score": 55.766666666666666,
+        "performance": 83.06852035749752,
+        "correct": 50,
+        "retained": 37,
+        "wins": 2,
+        "losses": 26,
+        "agreement": 0.325,
+        "invalid": 0,
+        "raw": 115712262144,
+        "size": 215349968,
+        "ratio": 537.3219379535733,
+        "peak_gib": 22.796823501586914,
+        "time_mean": 4.493277193188987,
+        "time_p95": 7.092505126958713,
+        "time_max": 7.323984517017379
+      },
+      "asp_flight": {
+        "score": 59.766666666666666,
+        "performance": 89.02681231380338,
+        "correct": 50,
+        "retained": 39,
+        "wins": 5,
+        "losses": 23,
+        "agreement": 0.3625,
+        "invalid": 0,
+        "raw": 115712262144,
+        "size": 256459856,
+        "ratio": 451.19054478452176,
+        "peak_gib": 22.796823501586914,
+        "time_mean": 4.517097058348009,
+        "time_p95": 7.102286705048755,
+        "time_max": 7.157696216017939
+      },
+      "asp_wind": {
+        "score": 66.03333333333333,
+        "performance": 98.36146971201588,
+        "correct": 50,
+        "retained": 43,
+        "wins": 8,
+        "losses": 16,
+        "agreement": 0.4125,
+        "invalid": 0,
+        "raw": 115712262144,
+        "size": 312275728,
+        "ratio": 370.54516815985136,
+        "peak_gib": 22.796823501586914,
+        "time_mean": 4.559841856780258,
+        "time_p95": 7.16272152698366,
+        "time_max": 7.177151674055494
+      }
+    }
+  }
+}

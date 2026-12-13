@@ -1,0 +1,45 @@
+{
+  "job": "1025280",
+  "lock": {
+    "assets.pt": "8cb0e9169f84a24c9b8aa46e309750690403b3eea53d17c0b2e291c0abf88929",
+    "compress.py": "c50ae0656c952f56e89b336d5d8d9fc07e538323f2bcef1c84f73ef1776ca49f"
+  },
+  "checks": [
+    {
+      "tag": "race",
+      "n": 4501,
+      "i": 0,
+      "direct": false,
+      "ratio": 185.87157963246855,
+      "size_or_packet": true,
+      "tensors_equal": true
+    },
+    {
+      "tag": "delayed",
+      "n": 5177,
+      "i": 0,
+      "direct": false,
+      "ratio": 186.1804559469335,
+      "size_or_packet": true,
+      "tensors_equal": true
+    },
+    {
+      "tag": "prompt",
+      "n": 5286,
+      "i": 0,
+      "direct": true,
+      "ratio": 217.06258272622185,
+      "size_or_packet": true,
+      "tensors_equal": true
+    },
+    {
+      "tag": "prompt",
+      "n": 15397,
+      "i": 1,
+      "direct": true,
+      "ratio": 192.84978598955726,
+      "size_or_packet": true,
+      "tensors_equal": true
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "version": "sentry192",
+  "validation": "1025858",
+  "longbench": "1025858",
+  "checksums": {
+    "compress.py": "a31bdf83ea5134ef247a06153edde27af415fd84bb3c8e175fd005ba2f0c41fc",
+    "assets.pt": "73b92cf184354be055280a8af7b0b9ebbc91e6e15999260a2e2f6ec4666f1e26"
+  },
+  "quality_delayed": {
+    "ratio": 187.19271580401949,
+    "minimum": 186.81420952780715,
+    "below185": 0,
+    "n": 340,
+    "baseline_differences": 0,
+    "base": 239.0,
+    "score": 232.0,
+    "performance": 97.07112970711297
+  },
+  "quality_prompt": {
+    "ratio": 201.94532368270683,
+    "minimum": 192.537026782206,
+    "below185": 0,
+    "n": 340,
+    "baseline_differences": 0,
+    "base": 240.0,
+    "score": 240.0,
+    "performance": 100.0
+  },
+  "ruler": {
+    "ratio": 187.1878257512489,
+    "minimum": 186.38414912839738,
+    "below185": 0,
+    "n": 128,
+    "baseline_differences": 0,
+    "base": 115.13333333333334,
+    "score": 114.46666666666667,
+    "performance": 99.42096120440068
+  },
+  "longbench_delayed": {
+    "ratio": 186.93306702808513,
+    "minimum": 185.92044580885803,
+    "below185": 0,
+    "n": 640,
+    "base": 362.10514685304315,
+    "score": 350.34179145489,
+    "performance": 96.7513979018566
+  },
+  "longbench_prompt": {
+    "ratio": 195.10293760657632,
+    "minimum": 192.16048336693632,
+    "below185": 0,
+    "n": 640,
+    "base": 362.4376727176969,
+    "score": 360.7129577080295,
+    "performance": 99.52413473005308
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "direct": "prior",
+  "delayed": "fold",
+  "stream": "spectrum197",
+  "packing": "tangent199",
+  "head": true,
+  "assets": "ebc6400ddb664915236027547d83373d6174120b27e9fc2bc0e3fe48cb431399",
+  "baseline": "spectrum197",
+  "traces": [
+    "results/reading.json",
+    "results/overlap.json",
+    "results/paired.json"
+  ],
+  "policy": "Only the preselected correction order is evaluated. Extra label ranking diagnostics are excluded from selection."
+}

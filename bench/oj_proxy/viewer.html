@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>KV 快取壓縮比較 · Qwen3-8B</title>
+<style>
+:root{color-scheme:light;--ink:#152f40;--muted:#556b78;--paper:#f4f6f7;--line:#dce4e8;
+--teal:#007565;--rust:#a8432a;--blue:#456a94;--faint:#e9f1f3}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);
+font:15px/1.55 system-ui,"PingFang TC","Microsoft JhengHei",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1160px,94%);margin:auto;padding:30px 0}
+header,.controls,.head,.line{display:flex;justify-content:space-between;align-items:center;gap:16px}
+header{margin-bottom:20px}
+.brand{display:flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.09em;color:var(--teal);font-weight:700}
+h1,h2,p{margin:0}
+h1{font-weight:750;font-size:30px;letter-spacing:.01em;margin-top:3px}
+h2,summary{font-weight:700;font-size:18px}
+small,.sub{font-size:13px;color:var(--muted)}
+fieldset{margin:0;padding:0;border:0;min-width:0}
+legend{font-size:12px;color:var(--muted);font-weight:600;padding:0;margin-bottom:5px}
+.options{display:flex;flex-wrap:wrap;gap:4px;border:1px solid var(--line);border-radius:9px;background:white;padding:4px}
+label{position:relative;cursor:pointer;flex:1}
+label input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%;margin:0}
+label span{display:block;text-align:center;white-space:nowrap;padding:6px 14px;border-radius:6px;color:#395263;font-size:14px;font-weight:600}
+label:hover span{background:var(--faint)}
+label input:checked+span{background:var(--ink);color:white}
+label input:focus-visible+span{outline:3px solid #339ab4;outline-offset:2px}
+.controls{justify-content:start;gap:25px;flex-wrap:wrap;align-items:end}
+#count{margin-left:auto;text-align:right;font-size:14px}
+#notes{margin:12px 0 18px;line-height:1.65}
+.panel{background:white;border:1px solid var(--line);border-radius:14px;padding:22px 24px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;margin-bottom:16px}
+.head{margin-bottom:12px}
+.axis,.pair{display:grid;grid-template-columns:182px minmax(0,1fr) 139px;align-items:center;gap:13px}
+.axis{font-size:12px;color:var(--muted)}
+.axis>div{display:flex;justify-content:space-between}
+.pair{font-size:14px;border-bottom:1px solid #edf1f4}
+.pair b{font-weight:650}
+.val{text-align:right;padding:7px 0}
+.val small{display:block;font-size:12px}
+.val strong{font-size:16px}
+.track{height:100%;position:relative;display:flex;align-items:center;border-inline:1px solid var(--line);
+background:linear-gradient(to right,transparent calc(50% - 1px),#8798a3 calc(50% - 1px),#8798a3 50%,transparent 50%)}
+.track:before,.track:after{content:"";width:1px;position:absolute;inset-block:0;background:#e8eef0;left:25%}
+.track:after{left:75%}
+.ci,.point{position:absolute;z-index:1;background:currentColor}
+.ci{height:3px}
+.ci:before,.ci:after{content:"";width:2px;height:11px;position:absolute;top:-4px;background:currentColor}
+.ci:after{right:0}
+.point{width:11px;height:11px;border-radius:50%;transform:translateX(-50%);box-shadow:0 0 0 2px white}
+.pos{color:var(--teal)}.neg{color:var(--rust)}.zero{color:var(--blue)}
+.chartnote{margin-top:12px}
+.order{display:flex;flex-direction:column;justify-content:space-between;gap:15px}
+#repack .line{margin-top:7px;font-size:14px}
+#repack strong{font-size:18px;color:var(--teal)}
+#rank{font-size:29px;font-weight:720;letter-spacing:.04em;margin:4px 0}
+#frequency{font-size:27px;line-height:1.35;font-weight:700;color:var(--teal)}
+meter{display:block;width:100%;height:12px;margin:5px 0 8px;accent-color:var(--teal)}
+meter::-webkit-meter-bar{background:#e0ecea;border:0}
+meter::-webkit-meter-optimum-value{background:var(--teal)}
+.rule{border-top:1px solid var(--line);padding-top:12px}
+.scroll{overflow-x:auto;margin:0 -24px}
+table{width:100%;border-collapse:collapse;font-size:14px;white-space:nowrap;text-align:right}
+th,td{padding:10px 13px;border-bottom:1px solid #e9eef0}
+thead th{font-size:13px;font-weight:600;background:#f4f8f9;color:#475f70}
+tbody th{font-weight:600;background:white}
+tr>:first-child{position:sticky;left:0;text-align:left;padding-left:24px}
+tr>:last-child{padding-right:24px}
+tbody tr:hover>*{background:#f3f9f8}
+td small{display:block;font-size:12px}
+.tag{display:inline-block;border:1px solid #d4dfe4;padding:0 6px;border-radius:5px;font-size:12px;margin-right:7px;
+background:var(--paper);min-width:24px;text-align:center;color:#425c6d}
+.tag.alt{background:#eaf7f4;color:#076454;border-color:#c4e7de}
+.hint{margin-top:12px;font-size:13px;color:var(--muted)}
+details{margin-top:16px}
+summary{cursor:pointer}
+details .line{margin:16px 0 12px;flex-wrap:wrap}
+details .line .sub{flex:1;min-width:180px}
+footer{margin-top:18px;line-height:1.8}
+footer b{color:var(--ink)}
+@media(max-width:1050px){
+  .top{grid-template-columns:1fr}
+  .order{display:grid;grid-template-columns:1fr 1fr}
+  .order .rule{padding:0 0 0 24px;border-top:0;border-left:1px solid var(--line)}
+  .controls{gap:10px 18px} #count{margin:0;text-align:left} #count small{display:inline;margin-left:10px}
+  label span{padding:6px 10px}
+}
+@media(max-width:670px){
+  main{padding-top:18px;width:94%} h1{font-size:25px}
+  header,.head{align-items:start;flex-direction:column;gap:8px}
+  fieldset{width:100%} label span{padding:7px 5px;font-size:13px}
+  .panel{padding:16px} .scroll{margin-inline:-16px} tr>:first-child{padding-left:16px}
+  .pair{grid-template-columns:1fr auto;gap:0;padding-bottom:10px}
+  .track{grid-area:2/1/3/3;height:22px}
+  .axis{display:block} .axis>span{display:none}
+  .order{display:flex}
+  .order .rule{padding:12px 0 0;border:0;border-top:1px solid var(--line)}
+  th,td{padding:9px 10px} table{font-size:13px}
+}
+@media print{
+  main{width:100%;padding:0}.panel{break-inside:avoid;border-radius:0} body{background:white}
+  .options label:has(input:not(:checked)){display:none}
+  .scroll{overflow:visible}table,thead th{font-size:10px}th,td{padding:5px}
+  *{print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <div class="brand">
+        <svg aria-hidden="true" width="24" height="22" viewBox="0 0 24 22" fill="currentColor">
+          <path d="M1 5 12 0l11 5-11 5zM1 9l11 5 11-5v3l-11 5L1 12zM1 15l11 5 11-5v2l-11 5L1 17z"/>
+        </svg> QWEN3-8B　／　本地代理評測
+      </div>
+      <h1>KV 快取壓縮比較</h1>
+    </div>
+    <fieldset><legend>比較版本</legend><div class="options" id="family"></div></fieldset>
+  </header>
+  <div class="controls">
+    <fieldset><legend>資料集</legend><div class="options" id="split"></div></fieldset>
+    <fieldset><legend>提問時機</legend><div class="options" id="mode"></div></fieldset>
+    <fieldset><legend>計分方式</legend><div class="options" id="metric"></div></fieldset>
+    <div id="count" aria-live="polite"></div>
+  </div>
+  <div id="notes" class="sub"></div>
+  <noscript>請在瀏覽器啟用 JavaScript，才能檢視內嵌的彙總數據。</noscript>
+  <div class="top">
+    <section class="panel">
+      <div class="head"><h2>Performance 分差</h2><small>百分點 · 95% 配對信賴區間</small></div>
+      <div id="chart"></div>
+      <p class="sub chartnote">正值代表前者較高。圓點為分差，橫線為區間。區間涵蓋零時，資料仍與兩版同分相容。<span id="resamples"></span></p>
+    </section>
+    <section class="panel order" id="repack" hidden>
+      <div>
+        <h2>重新封裝後的一致性</h2>
+        <p class="sub">比較 v13_exact 與 v13_r180</p>
+        <div class="line">還原 KV 與遮罩相同<strong id="equalKV"></strong></div>
+        <div class="line">輸出文字相同<strong id="equalText"></strong></div>
+      </div>
+      <div class="rule">
+        <div class="line">序列化總大小變化<strong id="byteChange"></strong></div>
+        <p class="sub">逐題比對所有層的位元及原始輸出文字。此項檢查不隨計分方式改變。</p>
+      </div>
+    </section>
+    <section class="panel order" id="historyOrder" hidden>
+      <div><h2>三次提交的本地順序</h2><div id="rank"></div><p id="status" class="sub"></p></div>
+      <div class="rule">
+        <div class="line"><b>B &gt; C &gt; A</b><strong id="frequency"></strong></div>
+        <meter min="0" max="1" id="bar" aria-label="重抽得到 B 高於 C、C 高於 A 的比例"></meter>
+        <p id="draws" class="sub"></p>
+      </div>
+    </section>
+  </div>
+  <section class="panel">
+    <div class="head"><h2 id="versionTitle">版本表現</h2><small id="bf16"></small></div>
+    <div class="scroll" tabindex="0" aria-label="可左右捲動版本表">
+      <table aria-labelledby="versionTitle">
+        <thead><tr><th>版本</th><th>總分</th><th>Performance</th><th>壓縮率</th>
+          <th>滿分保留率</th><th>進步 / 退步</th><th>輸出一致率</th><th>最慢單題</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <p class="hint" id="legend"></p>
+  </section>
+  <details class="panel">
+    <summary>分組查看 Performance</summary>
+    <div class="line">
+      <fieldset aria-label="分組方式"><div id="group" class="options"></div></fieldset>
+      <p class="sub">各組按實際作答計分。BF16 總分較小時，少量答對或答錯就可能明顯改變比率。</p>
+    </div>
+    <div class="scroll" tabindex="0" aria-label="可左右捲動分組表">
+      <table aria-label="各組 Performance"><thead id="groupsHead"></thead><tbody id="groups"></tbody></table>
+    </div>
+  </details>
+  <footer class="sub">
+    <p><b>讀表方式</b>　Performance 為壓縮後總分除以同模式 BF16 總分，可能超過 100%。壓縮率為 BF16 快取總位元組數除以實際序列化總位元組數。分母為零時顯示「—」。</p>
+    <p><b>比較範圍</b>　整份資料集按原題型比例呈現，未重新加權。依題型和長度分層，同題的各版本與提問時機一起重抽。區間只描述本地樣本，無法預測官方排名。</p>
+    <p><b>計時環境</b>　H200 單題時間包含預填、壓縮、序列化、讀取、還原及解碼，不含模型載入與初始化。RTX 5090 上的耗時仍待驗證。</p>
+  </footer>
+</main>
+<script type="application/json" id="source">__REPORT_DATA__</script>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const data = JSON.parse(el('source').textContent);
+const familyNames = {v13:'v13 系列', history:'歷史 A / B / C'};
+const aliases = {v13_r180:'對照', v13_exact:'重封裝', v13_joint:'候選',
+  final:'A', fit176:'B', sentry192:'C', spectrum197:'對照', jointkv:'候選'};
+const historicalPairs = [
+  ['fit176_minus_sentry192', 'B − C'],
+  ['sentry192_minus_final', 'C − A'],
+  ['jointkv_minus_spectrum197', 'jointkv − spectrum197']
+];
+const modeNames = {delayed:'延後提問', prompt:'完整輸入', mixed:'各半混合'};
+const modeNotes = {
+  delayed:'只壓縮文件與聊天開頭，還原後再輸入指令和問題。',
+  prompt:'先壓縮完整輸入，還原後重算最後一個 token，再生成答案。',
+  mixed:'同題兩種時機各占一半。先合計兩組分數，再除以合計 BF16 分數。'
+};
+const metricNames = {exact:'完整比對', contains:'包含', normalized:'正規化', f1:'Token F1'};
+const metricNotes = {
+  exact:'主指標忽略大小寫與首尾空白，保留字串內的空白。',
+  contains:'忽略大小寫後檢查是否包含參考答案。短字串可能誤中，例如 2 會命中 12。',
+  normalized:'正規化字形、標點、空白與英文冠詞，再比對完整答案。',
+  f1:'以重疊詞元計算精確率和召回率的調和平均。中日韓文字按字元切分。'
+};
+const taskNames = {single:'單跳問答', multi:'多跳問答', extract:'數字與實體', mc:'選擇題',
+  integrate:'多文件整合', trace:'變數追蹤', retrieve:'長文檢索'};
+const lengths = {'4-8k':'4–8 Ki', '8-12k':'8–12 Ki', '12-16k':'12–16 Ki'};
+const state = {family:data.v13 ? 'v13' : 'history', split:'dev', mode:'delayed', metric:'exact', group:'tasks'};
+const numeric = Number.isFinite;
+const fmt = (x, digits=2, suffix='') => numeric(x) ? x.toFixed(digits)+suffix : '—';
+const pct = x => fmt(x, 2, '%');
+const pts = x => fmt(x, state.metric === 'f1' ? 2 : 0);
+const signed = x => numeric(x) ? (x > 0 ? '+' : x < 0 ? '−' : '') + fmt(Math.abs(x)) : '—';
+function choices(key, labels) {
+  el(key).innerHTML = Object.entries(labels).map(([id, label]) =>
+    `<label><input type="radio" name="${key}" value="${id}" ${id === state[key] ? 'checked' : ''}><span>${label}</span></label>`
+  ).join('');
+}
+function splits() {
+  const available = data[state.family];
+  if (!(state.split in available)) state.split = Object.keys(available)[0];
+  choices('split', Object.fromEntries(Object.keys(available).map(k => [k, k === 'dev' ? '開發集' : '複驗集'])));
+  modes();
+}
+function modes() {
+  const available = data[state.family][state.split].modes;
+  if (!(state.mode in available)) state.mode = Object.keys(available)[0];
+  choices('mode', Object.fromEntries(Object.entries(modeNames).filter(([id]) => id in available)));
+}
+function plot(metric, names) {
+  const pairs = state.family === 'v13'
+    ? names.filter(n => n !== 'v13_r180').map(n => [n + '_minus_v13_r180', n + ' − v13_r180'])
+    : historicalPairs;
+  const values = pairs.map(([key]) => metric.comparisons[key]);
+  const max = Math.max(1, ...values.flatMap(v => [v?.estimate_pp, ...(v?.ci95_pp || [])]).filter(numeric).map(Math.abs));
+  const step = 10 ** Math.floor(Math.log10(max));
+  const span = Math.ceil(max * 1.09 / step * 2) * step / 2;
+  const x = value => 50 + 50 * value / span;
+  const axis = `<div class="axis"><span>版本配對</span><div><span>−${span}</span><span>0</span><span>+${span}</span></div><span style="text-align:right">分差與區間</span></div>`;
+  el('chart').innerHTML = axis + pairs.map(([, label], i) => {
+    const v = values[i];
+    const [lo, hi] = v?.ci95_pp || [];
+    const color = lo > 0 ? 'pos' : hi < 0 ? 'neg' : 'zero';
+    const line = numeric(lo) && numeric(hi)
+      ? `<i class="ci" style="left:${x(lo)}%;width:${x(hi)-x(lo)}%"></i>` : '';
+    const dot = numeric(v?.estimate_pp)
+      ? `<i class="point" style="left:${x(v.estimate_pp)}%"></i>` : '';
+    return `<div class="pair"><b>${label}</b><div class="track ${color}" aria-hidden="true">${line}${dot}</div>
+      <div class="val"><strong class="${color}">${signed(v?.estimate_pp)}</strong>
+      <small>${line ? '['+signed(lo)+', '+signed(hi)+']' : '—'}</small></div></div>`;
+  }).join('');
+}
+function order(metric, total) {
+  const ranks = (metric.ranking || []).map(tied => tied.filter(n => ['final','fit176','sentry192'].includes(n))
+    .map(n => aliases[n]).sort().join(' = ')).filter(Boolean);
+  el('rank').textContent = ranks.join(' > ') || '—';
+  el('status').textContent = metric.b_gt_c_gt_a == null ? 'BF16 分母為零，無法比較。'
+    : metric.b_gt_c_gt_a ? '與官方觀測的 B > C > A 順序相符。' : '未重現官方觀測的 B > C > A 順序。';
+  const rate = metric.bootstrap_b_gt_c_gt_a;
+  el('frequency').textContent = numeric(rate) ? pct(rate * 100) : '—';
+  el('bar').hidden = !numeric(rate);
+  el('bar').value = rate ?? 0;
+  el('draws').textContent = numeric(rate)
+    ? `在 ${metric.valid_draws.toLocaleString('en-US')} 次有效重抽中，${Math.round(rate*metric.valid_draws).toLocaleString('en-US')} 次符合此順序。並列不計。`
+    : `${total.toLocaleString('en-US')} 次重抽皆無法判讀。`;
+}
+function repack(panel) {
+  const r = panel.repack;
+  el('equalKV').textContent = r.equal_kv + ' / ' + panel.n;
+  el('equalText').textContent = r.equal_text + ' / ' + panel.n;
+  el('byteChange').textContent = signed(-r.saved_pct) + '%';
+}
+function versions(view, metric, names) {
+  const key = state.metric;
+  el('bf16').textContent = 'BF16 總分　' + pts(view.versions[names[0]][key].bf16) + ' / ' + view.answers;
+  el('rows').innerHTML = names.map((name, i) => {
+    const item = view.versions[name], s = item[key];
+    const ci = metric.performance_ci95?.[name];
+    return `<tr>
+      <th scope="row"><span class="tag ${i >= 3 ? 'alt' : ''}">${aliases[name]}</span>${name}</th>
+      <td>${pts(s.score)}</td>
+      <td><b>${pct(s.performance)}</b><small>${ci ? '[' + ci.map(v => fmt(v)).join(', ') + ']' : '—'}</small></td>
+      <td>${fmt(item.ratio, 2, '×')}</td>
+      <td>${pct(s.retention)}<small>${s.retained} / ${s.bf16_correct}</small></td>
+      <td><b class="pos">+${s.gains}</b> / <b class="neg">−${s.losses}</b></td>
+      <td>${pct(100 * item.agreement)}</td><td>${fmt(item.max_time, 2, ' 秒')}</td>
+    </tr>`;
+  }).join('');
+  el('legend').textContent = '方括號為 95% 信賴區間。滿分保留率是 BF16 滿分作答中仍得滿分的比例。進步與退步統計分數高於或低於 BF16 的作答次數。輸出一致率逐字比對原始文字，包含空白與大小寫。';
+}
+function breakdown(view, names) {
+  const labels = state.group === 'tasks' ? taskNames : lengths;
+  const cells = view[state.group], m = state.metric;
+  el('groupsHead').innerHTML = `<tr><th>${state.group === 'tasks' ? '題型' : '輸入長度'}</th>
+    <th>作答次數</th><th>BF16 總分</th>${names.map(n => '<th>'+n+'</th>').join('')}</tr>`;
+  el('groups').innerHTML = Object.entries(labels).filter(([id]) => cells[id]).map(([id, title]) => {
+    const row = cells[id];
+    return `<tr><th scope="row">${title}</th><td>${row.n}</td><td>${pts(row.bf16[m])}</td>${
+      names.map(n => '<td>' + pct(row.performance[n][m]) + '</td>').join('')}</tr>`;
+  }).join('');
+}
+function render() {
+  const panel = data[state.family][state.split], view = panel.modes[state.mode], metric = view.metrics[state.metric];
+  const names = Object.keys(view.versions);
+  const v13 = state.family === 'v13';
+  el('count').textContent = panel.n + ' 題　' + view.answers + ' 次作答';
+  el('notes').textContent = modeNotes[state.mode] + '　' + metricNotes[state.metric];
+  el('resamples').textContent = ' 有效重抽 ' + metric.valid_draws + ' / ' + panel.replicates + ' 次。';
+  plot(metric, names);
+  el('historyOrder').hidden = v13;
+  el('repack').hidden = !v13;
+  if (v13) repack(panel);
+  else order(metric, panel.replicates);
+  versions(view, metric, names);
+  breakdown(view, names);
+}
+choices('family', Object.fromEntries(Object.keys(data).map(k => [k, familyNames[k]])));
+splits();
+choices('metric', metricNames);
+choices('group', {tasks:'題型', lengths:'輸入長度'});
+document.addEventListener('change', event => {
+  const input = event.target;
+  if (input.type !== 'radio') return;
+  state[input.name] = input.value;
+  if (input.name === 'family') splits();
+  if (input.name === 'split') modes();
+  render();
+});
+render();
+</script>
+</body>
+</html>

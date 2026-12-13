@@ -1,0 +1,10 @@
+{
+  "tag": "legacy_pre",
+  "kind": "stats",
+  "parts": 1,
+  "ranks": [
+    6
+  ],
+  "priority": 1,
+  "op": "legacy_check"
+}

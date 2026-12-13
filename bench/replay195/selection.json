@@ -1,0 +1,37 @@
+{
+  "calibration": {
+    "n": 479,
+    "skipped_no_rank": 1,
+    "before": 0.1731355866388309,
+    "after": 0.07749005219206681,
+    "lower": 477,
+    "peak": 26.02
+  },
+  "eligible": [],
+  "transfer": [],
+  "delayed": "equal",
+  "head": true,
+  "head_job": "1026072",
+  "multi": false,
+  "stream": true,
+  "bytes": 209336,
+  "before": 70289972,
+  "after": 70080636,
+  "stream_encode_mean": 0.18015564183103075,
+  "stream_decode_mean": 0.39160048816605314,
+  "traces": [
+    "results/replay.json",
+    "results/prior.json",
+    "results/metric.json",
+    "results/gradient.json",
+    "results/synthesis.json",
+    "results/consensus.json",
+    "results/head.json",
+    "results/views.json",
+    "results/multi.json",
+    "results/multi-detail.json",
+    "results/stream.json"
+  ],
+  "validated_dev": true,
+  "multi_job": "1026140"
+}

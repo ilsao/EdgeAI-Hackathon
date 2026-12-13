@@ -1,0 +1,3494 @@
+{
+  "meta": [
+    {
+      "tag": "unseen",
+      "split": "blind",
+      "manifest": [
+        {
+          "job": "1030022",
+          "host": "25a-hgpn075",
+          "part": 0,
+          "sha": "e3cbd015b314b63f98eb230a9ba43f36675df09d061467f85ae21ed19ef64cee"
+        },
+        {
+          "job": "1030023",
+          "host": "25a-hgpn013",
+          "part": 1,
+          "sha": "707ca4a26b67da2305d40df72dbe10c0a1661a5c1875286d75385f30b39387ed"
+        },
+        {
+          "job": "1030041",
+          "host": "25a-hgpn161",
+          "part": 2,
+          "sha": "4c9815ffa58ad64e74c2e7b7c7d8e01ebb7b790379a85b1de139324b3f3b1a83"
+        },
+        {
+          "job": "1030025",
+          "host": "25a-hgpn161",
+          "part": 3,
+          "sha": "5eefc0c20a8ef45bee01925cfba30f26e314dcfa0145f90f3a459ef0c561f27c"
+        },
+        {
+          "job": "1030026",
+          "host": "25a-hgpn161",
+          "part": 4,
+          "sha": "228ba1d14507d5c33ed14d1073a94db756a8b46113691a498dd636b69403bbcb"
+        },
+        {
+          "job": "1030027",
+          "host": "25a-hgpn016",
+          "part": 5,
+          "sha": "199bae4294d640162eec00b45820bb24fa2cc57545a19bbd5d4b8f71e51a0d0f"
+        },
+        {
+          "job": "1030028",
+          "host": "25a-hgpn016",
+          "part": 6,
+          "sha": "c1d7f24d35f63252b26f16add6f42423a28379e8d39b333d937f8fe771daec57"
+        },
+        {
+          "job": "1030029",
+          "host": "25a-hgpn029",
+          "part": 7,
+          "sha": "a3a8f234ddd1e34ca085a0e28652d92d45a13e294091b02fced46b0d0ea5354e"
+        },
+        {
+          "job": "1030030",
+          "host": "25a-hgpn029",
+          "part": 8,
+          "sha": "ec87f61381e2a4db718ff1c3a016781756b613a5b77ed54975ca257b76213f85"
+        },
+        {
+          "job": "1030031",
+          "host": "25a-hgpn056",
+          "part": 9,
+          "sha": "3249f0b63aaed4daca2ce3dee9b4aa83140c52eafed2cb14dd6e6c9b6322089f"
+        },
+        {
+          "job": "1030032",
+          "host": "25a-hgpn056",
+          "part": 10,
+          "sha": "9141fdab5a543427196706661fdefb7f5cf586dede2538b06a3495a58c421327"
+        },
+        {
+          "job": "1030033",
+          "host": "25a-hgpn018",
+          "part": 11,
+          "sha": "3c814e0edff14675c20554d733adc8bd05b312e370bd459f176650a426932140"
+        },
+        {
+          "job": "1030034",
+          "host": "25a-hgpn018",
+          "part": 12,
+          "sha": "08712a77c44632c8925c7388dbd2de0a16273f8a7e62e11908c3ead8572a04fc"
+        },
+        {
+          "job": "1030035",
+          "host": "25a-hgpn018",
+          "part": 13,
+          "sha": "42c8498b21c22a7354b6e7df6b687fbf63ce86b66751350c3d4f7d9f0fd4547a"
+        },
+        {
+          "job": "1030040",
+          "host": "25a-hgpn080",
+          "part": 14,
+          "sha": "90a85d44ad2d76309c07aa45df38aee10b3abfe5a1eccef33a174ef7a6813efc"
+        },
+        {
+          "job": "1030021",
+          "host": "25a-hgpn080",
+          "part": 15,
+          "sha": "bf9ff29be49e9365bbbd0095875bb3a41bac520b98ed613616803bbc685e3891"
+        }
+      ],
+      "source": "e762494a67c88a4736f391a8c4f836f0654b07f6395f55099c0de8dcaf553ac1",
+      "plan": "3b8749bdb36e81f50fae21a02c8729564ec56c5f4623e4439f5c32ee5a803239",
+      "files": {
+        "v13_r180": {
+          "compress.py": "fd57ddd76e689ad2fda6238c79c529c29a5c906d03afff80f0bce02ea03415a6",
+          "assets.pt": "ae070b99e1df22648ecc7b55dc50eff9c12fe6e9071aec583c7d885007496a19"
+        },
+        "asp_zephyr": {
+          "compress.py": "91f0473530774b16e3f6fc4fcf4cef7aa12afdc62e8da0f058dbc4ab9ee06323",
+          "assets.pt": "da5ea84cdc3feb4881dbfbc00c24bde8e34e56eeab0a7ab680a92ea37e550263"
+        },
+        "asp_sound": {
+          "compress.py": "f514c2c4a0e613d9aca4c8e4796398ce74103c60590cb2ab5a7745fc924f41af",
+          "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+        },
+        "asp_keel": {
+          "compress.py": "edb7492198b8744f37231d738601bad2c61a098602bc7015d93226d99e745fde",
+          "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+        }
+      }
+    }
+  ],
+  "n": 200,
+  "metric": "exact",
+  "all": {
+    "matched": {
+      "n": 200,
+      "exact": {
+        "sum": 98.0,
+        "base": 98.0,
+        "performance": 100.0,
+        "retained": 98,
+        "correct": 98,
+        "lost": 0,
+        "gained": 0
+      },
+      "contains": {
+        "sum": 111.0,
+        "base": 111.0,
+        "performance": 100.0,
+        "retained": 111,
+        "correct": 111,
+        "lost": 0,
+        "gained": 0
+      },
+      "normalized": {
+        "sum": 103.0,
+        "base": 103.0,
+        "performance": 100.0,
+        "retained": 103,
+        "correct": 103,
+        "lost": 0,
+        "gained": 0
+      },
+      "f1": {
+        "sum": 119.02431139122315,
+        "base": 119.02431139122315,
+        "performance": 100.0,
+        "retained": 103,
+        "correct": 103,
+        "lost": 0,
+        "gained": 0
+      },
+      "agreement": 1.0,
+      "vs_v13": {
+        "delta": 14.0,
+        "delta_pp": 14.285714,
+        "loss": 5,
+        "gain": 19
+      }
+    },
+    "v13_r180": {
+      "n": 200,
+      "exact": {
+        "sum": 84.0,
+        "base": 98.0,
+        "performance": 85.714286,
+        "retained": 79,
+        "correct": 98,
+        "lost": 19,
+        "gained": 5
+      },
+      "contains": {
+        "sum": 92.0,
+        "base": 111.0,
+        "performance": 82.882883,
+        "retained": 90,
+        "correct": 111,
+        "lost": 21,
+        "gained": 2
+      },
+      "normalized": {
+        "sum": 90.0,
+        "base": 103.0,
+        "performance": 87.378641,
+        "retained": 85,
+        "correct": 103,
+        "lost": 18,
+        "gained": 5
+      },
+      "f1": {
+        "sum": 103.71666666666667,
+        "base": 119.02431139122315,
+        "performance": 87.13906,
+        "retained": 85,
+        "correct": 103,
+        "lost": 25,
+        "gained": 5
+      },
+      "agreement": 0.645,
+      "raw": 295529103360,
+      "size": 1639568352,
+      "ratio": 180.24811408411475,
+      "min_ratio": 179.5288800162144,
+      "phase_mean": {
+        "pre": 0.4774309086453286,
+        "compress": 4.18316508222837,
+        "dump": 0.0030076140895835125,
+        "load": 0.0036243476372328585,
+        "restore": 0.43674547422036997,
+        "decode": 0.18765275137498974
+      },
+      "time_mean": 5.291626178195875,
+      "time_max": 8.251872903027106,
+      "time95": 7.69174370765686,
+      "max_encode": 7.415206906967796,
+      "max_restore": 0.6533907990087755,
+      "peak_gib": 25.8767352104187,
+      "vs_v13": {
+        "delta": 0.0,
+        "delta_pp": 0.0,
+        "loss": 0,
+        "gain": 0
+      }
+    },
+    "asp_zephyr": {
+      "n": 200,
+      "exact": {
+        "sum": 75.0,
+        "base": 98.0,
+        "performance": 76.530612,
+        "retained": 71,
+        "correct": 98,
+        "lost": 27,
+        "gained": 4
+      },
+      "contains": {
+        "sum": 86.0,
+        "base": 111.0,
+        "performance": 77.477477,
+        "retained": 84,
+        "correct": 111,
+        "lost": 27,
+        "gained": 2
+      },
+      "normalized": {
+        "sum": 79.0,
+        "base": 103.0,
+        "performance": 76.699029,
+        "retained": 75,
+        "correct": 103,
+        "lost": 28,
+        "gained": 4
+      },
+      "f1": {
+        "sum": 97.3873015873016,
+        "base": 119.02431139122315,
+        "performance": 81.821353,
+        "retained": 75,
+        "correct": 103,
+        "lost": 34,
+        "gained": 5
+      },
+      "agreement": 0.62,
+      "raw": 295529103360,
+      "size": 1156757608,
+      "ratio": 255.48057891831044,
+      "min_ratio": 249.72899285597205,
+      "phase_mean": {
+        "pre": 0.4774309086453286,
+        "compress": 2.4502959896207903,
+        "dump": 0.0029591136117232963,
+        "load": 0.003191109735344071,
+        "restore": 0.6033306447998621,
+        "decode": 0.19526462687761523
+      },
+      "time_mean": 3.7324723932906636,
+      "time_max": 6.545498973049689,
+      "time95": 5.865329979881061,
+      "max_encode": 5.247035920037888,
+      "max_restore": 1.0485223210416734,
+      "peak_gib": 22.617155075073242,
+      "vs_v13": {
+        "delta": -9.0,
+        "delta_pp": -9.183673,
+        "loss": 13,
+        "gain": 4
+      }
+    },
+    "asp_sound": {
+      "n": 200,
+      "exact": {
+        "sum": 76.0,
+        "base": 98.0,
+        "performance": 77.55102,
+        "retained": 72,
+        "correct": 98,
+        "lost": 26,
+        "gained": 4
+      },
+      "contains": {
+        "sum": 87.0,
+        "base": 111.0,
+        "performance": 78.378378,
+        "retained": 85,
+        "correct": 111,
+        "lost": 26,
+        "gained": 2
+      },
+      "normalized": {
+        "sum": 80.0,
+        "base": 103.0,
+        "performance": 77.669903,
+        "retained": 76,
+        "correct": 103,
+        "lost": 27,
+        "gained": 4
+      },
+      "f1": {
+        "sum": 96.8873015873016,
+        "base": 119.02431139122315,
+        "performance": 81.40127,
+        "retained": 76,
+        "correct": 103,
+        "lost": 36,
+        "gained": 6
+      },
+      "agreement": 0.605,
+      "raw": 295529103360,
+      "size": 1009914280,
+      "ratio": 292.62790834089407,
+      "min_ratio": 249.72899285597205,
+      "phase_mean": {
+        "pre": 0.4774309086453286,
+        "compress": 2.4308583755159634,
+        "dump": 0.00267585163586773,
+        "load": 0.003081733820436057,
+        "restore": 0.5750242881901795,
+        "decode": 0.1950263197044842
+      },
+      "time_mean": 3.6840974775122595,
+      "time_max": 6.939336210954934,
+      "time95": 5.776010092449724,
+      "max_encode": 5.349085991969332,
+      "max_restore": 1.0622632279992104,
+      "peak_gib": 22.617155075073242,
+      "vs_v13": {
+        "delta": -8.0,
+        "delta_pp": -8.163265,
+        "loss": 12,
+        "gain": 4
+      }
+    },
+    "asp_keel": {
+      "n": 200,
+      "exact": {
+        "sum": 84.0,
+        "base": 98.0,
+        "performance": 85.714286,
+        "retained": 79,
+        "correct": 98,
+        "lost": 19,
+        "gained": 5
+      },
+      "contains": {
+        "sum": 92.0,
+        "base": 111.0,
+        "performance": 82.882883,
+        "retained": 90,
+        "correct": 111,
+        "lost": 21,
+        "gained": 2
+      },
+      "normalized": {
+        "sum": 90.0,
+        "base": 103.0,
+        "performance": 87.378641,
+        "retained": 85,
+        "correct": 103,
+        "lost": 18,
+        "gained": 5
+      },
+      "f1": {
+        "sum": 103.71666666666667,
+        "base": 119.02431139122315,
+        "performance": 87.13906,
+        "retained": 85,
+        "correct": 103,
+        "lost": 25,
+        "gained": 5
+      },
+      "agreement": 0.645,
+      "raw": 295529103360,
+      "size": 1488012136,
+      "ratio": 198.6066485683555,
+      "min_ratio": 194.05284522854726,
+      "phase_mean": {
+        "pre": 0.4774309086453286,
+        "compress": 4.8190990432517715,
+        "dump": 0.0032931555004324766,
+        "load": 0.0035718642969732174,
+        "restore": 0.9906025587819749,
+        "decode": 0.1877280179146328
+      },
+      "time_mean": 6.481725548391114,
+      "time_max": 9.974412614945322,
+      "time95": 9.407122145523317,
+      "max_encode": 8.09946003195364,
+      "max_restore": 1.406321576971095,
+      "peak_gib": 25.8767352104187,
+      "vs_v13": {
+        "delta": 0.0,
+        "delta_pp": 0.0,
+        "loss": 0,
+        "gain": 0
+      }
+    }
+  },
+  "by_task": {
+    "extract": {
+      "matched": {
+        "n": 30,
+        "exact": {
+          "sum": 12.0,
+          "base": 12.0,
+          "performance": 100.0,
+          "retained": 12,
+          "correct": 12,
+          "lost": 0,
+          "gained": 0
+        },
+        "contains": {
+          "sum": 12.0,
+          "base": 12.0,
+          "performance": 100.0,
+          "retained": 12,
+          "correct": 12,
+          "lost": 0,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 12.0,
+          "base": 12.0,
+          "performance": 100.0,
+          "retained": 12,
+          "correct": 12,
+          "lost": 0,
+          "gained": 0
+        },
+        "f1": {
+          "sum": 12.0,
+          "base": 12.0,
+          "performance": 100.0,
+          "retained": 12,
+          "correct": 12,
+          "lost": 0,
+          "gained": 0
+        },
+        "agreement": 1.0,
+        "vs_v13": {
+          "delta": 7.0,
+          "delta_pp": 58.333333,
+          "loss": 0,
+          "gain": 7
+        }
+      },
+      "asp_zephyr": {
+        "n": 30,
+        "exact": {
+          "sum": 4.0,
+          "base": 12.0,
+          "performance": 33.333333,
+          "retained": 4,
+          "correct": 12,
+          "lost": 8,
+          "gained": 0
+        },
+        "contains": {
+          "sum": 4.0,
+          "base": 12.0,
+          "performance": 33.333333,
+          "retained": 4,
+          "correct": 12,
+          "lost": 8,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 4.0,
+          "base": 12.0,
+          "performance": 33.333333,
+          "retained": 4,
+          "correct": 12,
+          "lost": 8,
+          "gained": 0
+        },
+        "f1": {
+          "sum": 4.5,
+          "base": 12.0,
+          "performance": 37.5,
+          "retained": 4,
+          "correct": 12,
+          "lost": 8,
+          "gained": 0
+        },
+        "agreement": 0.4666666666666667,
+        "raw": 44494848000,
+        "size": 170917894,
+        "ratio": 260.32878687353826,
+        "min_ratio": 258.6070184282246,
+        "phase_mean": {
+          "pre": 0.4728716514985232,
+          "compress": 2.459435815996646,
+          "dump": 0.0029810523012808216,
+          "load": 0.0031080456644607085,
+          "restore": 0.5969178123011564,
+          "decode": 0.18860166719532573
+        },
+        "time_mean": 3.7239160449573925,
+        "time_max": 6.0045279959449545,
+        "time95": 5.892609175681718,
+        "max_encode": 4.9572101249941625,
+        "max_restore": 0.8428233939921483,
+        "peak_gib": 22.604848384857178,
+        "vs_v13": {
+          "delta": -1.0,
+          "delta_pp": -8.333333,
+          "loss": 2,
+          "gain": 1
+        }
+      },
+      "asp_sound": {
+        "n": 30,
+        "exact": {
+          "sum": 7.0,
+          "base": 12.0,
+          "performance": 58.333333,
+          "retained": 7,
+          "correct": 12,
+          "lost": 5,
+          "gained": 0
+        },
+        "contains": {
+          "sum": 7.0,
+          "base": 12.0,
+          "performance": 58.333333,
+          "retained": 7,
+          "correct": 12,
+          "lost": 5,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 7.0,
+          "base": 12.0,
+          "performance": 58.333333,
+          "retained": 7,
+          "correct": 12,
+          "lost": 5,
+          "gained": 0
+        },
+        "f1": {
+          "sum": 7.0,
+          "base": 12.0,
+          "performance": 58.333333,
+          "retained": 7,
+          "correct": 12,
+          "lost": 5,
+          "gained": 0
+        },
+        "agreement": 0.4666666666666667,
+        "raw": 44494848000,
+        "size": 120973766,
+        "ratio": 367.80576046545497,
+        "min_ratio": 336.68413021120205,
+        "phase_mean": {
+          "pre": 0.4728716514985232,
+          "compress": 2.4240720600976298,
+          "dump": 0.002271605797189598,
+          "load": 0.0027581634679033113,
+          "restore": 0.5431155855961455,
+          "decode": 0.18849816516934273
+        },
+        "time_mean": 3.633587231626734,
+        "time_max": 5.857973108068109,
+        "time95": 5.76890796321095,
+        "max_encode": 4.8961759400554,
+        "max_restore": 0.7614199060481042,
+        "peak_gib": 22.604848384857178,
+        "vs_v13": {
+          "delta": 2.0,
+          "delta_pp": 16.666667,
+          "loss": 0,
+          "gain": 2
+        }
+      },
+      "asp_keel": {
+        "n": 30,
+        "exact": {
+          "sum": 5.0,
+          "base": 12.0,
+          "performance": 41.666667,
+          "retained": 5,
+          "correct": 12,
+          "lost": 7,
+          "gained": 0
+        },
+        "contains": {
+          "sum": 5.0,
+          "base": 12.0,
+          "performance": 41.666667,
+          "retained": 5,
+          "correct": 12,
+          "lost": 7,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 5.0,
+          "base": 12.0,
+          "performance": 41.666667,
+          "retained": 5,
+          "correct": 12,
+          "lost": 7,
+          "gained": 0
+        },
+        "f1": {
+          "sum": 5.0,
+          "base": 12.0,
+          "performance": 41.666667,
+          "retained": 5,
+          "correct": 12,
+          "lost": 7,
+          "gained": 0
+        },
+        "agreement": 0.43333333333333335,
+        "raw": 44494848000,
+        "size": 220329542,
+        "ratio": 201.94680929350818,
+        "min_ratio": 200.03765020064154,
+        "phase_mean": {
+          "pre": 0.4728716514985232,
+          "compress": 4.831945806902755,
+          "dump": 0.0031932468603675566,
+          "load": 0.0034667789625624818,
+          "restore": 1.000224499963224,
+          "decode": 0.19007574006488237
+        },
+        "time_mean": 6.501777724252316,
+        "time_max": 9.529107118025422,
+        "time95": 9.412018963086302,
+        "max_encode": 7.958471382036805,
+        "max_restore": 1.3692199109937064,
+        "peak_gib": 25.86097002029419,
+        "vs_v13": {
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "loss": 0,
+          "gain": 0
+        }
+      },
+      "v13_r180": {
+        "n": 30,
+        "exact": {
+          "sum": 5.0,
+          "base": 12.0,
+          "performance": 41.666667,
+          "retained": 5,
+          "correct": 12,
+          "lost": 7,
+          "gained": 0
+        },
+        "contains": {
+          "sum": 5.0,
+          "base": 12.0,
+          "performance": 41.666667,
+          "retained": 5,
+          "correct": 12,
+          "lost": 7,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 5.0,
+          "base": 12.0,
+          "performance": 41.666667,
+          "retained": 5,
+          "correct": 12,
+          "lost": 7,
+          "gained": 0
+        },
+        "f1": {
+          "sum": 5.0,
+          "base": 12.0,
+          "performance": 41.666667,
+          "retained": 5,
+          "correct": 12,
+          "lost": 7,
+          "gained": 0
+        },
+        "agreement": 0.43333333333333335,
+        "raw": 44494848000,
+        "size": 246956296,
+        "ratio": 180.1729646933156,
+        "min_ratio": 179.5288800162144,
+        "phase_mean": {
+          "pre": 0.4728716514985232,
+          "compress": 4.202561780657076,
+          "dump": 0.003001122366792212,
+          "load": 0.003567519731586799,
+          "restore": 0.4371713220025413,
+          "decode": 0.19001535956049337
+        },
+        "time_mean": 5.309188755817013,
+        "time_max": 7.804789972025901,
+        "time95": 7.718199670914328,
+        "max_encode": 7.027545032033231,
+        "max_restore": 0.5712402620119974,
+        "peak_gib": 25.86087656021118,
+        "vs_v13": {
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "loss": 0,
+          "gain": 0
+        }
+      }
+    },
+    "integrate": {
+      "matched": {
+        "n": 20,
+        "exact": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "contains": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "f1": {
+          "sum": 2.0,
+          "base": 2.0,
+          "performance": 100.0,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "agreement": 1.0,
+        "vs_v13": {
+          "delta": 0.0,
+          "delta_pp": null,
+          "loss": 0,
+          "gain": 0
+        }
+      },
+      "v13_r180": {
+        "n": 20,
+        "exact": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "contains": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "f1": {
+          "sum": 1.5,
+          "base": 2.0,
+          "performance": 75.0,
+          "retained": 0,
+          "correct": 0,
+          "lost": 1,
+          "gained": 0
+        },
+        "agreement": 0.4,
+        "raw": 29863378944,
+        "size": 165706992,
+        "ratio": 180.2179774284962,
+        "min_ratio": 179.58644990621133,
+        "phase_mean": {
+          "pre": 0.47435014105285517,
+          "compress": 4.211056275398005,
+          "dump": 0.00308946255245246,
+          "load": 0.0036621501436457037,
+          "restore": 0.43724799240007994,
+          "decode": 0.15958273879950866
+        },
+        "time_mean": 5.288988760346546,
+        "time_max": 7.681049938080832,
+        "time95": 7.674557054639445,
+        "max_encode": 6.905267966038082,
+        "max_restore": 0.5700469059520401,
+        "peak_gib": 25.732919692993164,
+        "vs_v13": {
+          "delta": 0.0,
+          "delta_pp": null,
+          "loss": 0,
+          "gain": 0
+        }
+      },
+      "asp_zephyr": {
+        "n": 20,
+        "exact": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "contains": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "f1": {
+          "sum": 2.0,
+          "base": 2.0,
+          "performance": 100.0,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "agreement": 0.35,
+        "raw": 29863378944,
+        "size": 115651332,
+        "ratio": 258.2190661150362,
+        "min_ratio": 256.70056467165364,
+        "phase_mean": {
+          "pre": 0.47435014105285517,
+          "compress": 2.47017685683677,
+          "dump": 0.0028965099627384916,
+          "load": 0.0031616279477020724,
+          "restore": 0.5980009866034379,
+          "decode": 0.20567016820132267
+        },
+        "time_mean": 3.7542562906048262,
+        "time_max": 5.862183570978232,
+        "time95": 5.855402018825407,
+        "max_encode": 4.816421231022105,
+        "max_restore": 0.8399185259477235,
+        "peak_gib": 22.51482391357422,
+        "vs_v13": {
+          "delta": 0.0,
+          "delta_pp": null,
+          "loss": 0,
+          "gain": 0
+        }
+      },
+      "asp_sound": {
+        "n": 20,
+        "exact": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "contains": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "f1": {
+          "sum": 1.0,
+          "base": 2.0,
+          "performance": 50.0,
+          "retained": 0,
+          "correct": 0,
+          "lost": 3,
+          "gained": 1
+        },
+        "agreement": 0.3,
+        "raw": 29863378944,
+        "size": 84972932,
+        "ratio": 351.4457868065562,
+        "min_ratio": 325.2530434446633,
+        "phase_mean": {
+          "pre": 0.47435014105285517,
+          "compress": 2.4366988966648933,
+          "dump": 0.0023841248883400114,
+          "load": 0.0028798431099858134,
+          "restore": 0.5495543653029017,
+          "decode": 0.20359753476222978
+        },
+        "time_mean": 3.6694649057812057,
+        "time_max": 5.738916256057564,
+        "time95": 5.7290699345059695,
+        "max_encode": 4.768253607035149,
+        "max_restore": 0.7643268030369654,
+        "peak_gib": 22.51482391357422,
+        "vs_v13": {
+          "delta": 0.0,
+          "delta_pp": null,
+          "loss": 0,
+          "gain": 0
+        }
+      },
+      "asp_keel": {
+        "n": 20,
+        "exact": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "contains": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "f1": {
+          "sum": 1.5,
+          "base": 2.0,
+          "performance": 75.0,
+          "retained": 0,
+          "correct": 0,
+          "lost": 1,
+          "gained": 0
+        },
+        "agreement": 0.4,
+        "raw": 29863378944,
+        "size": 148900932,
+        "ratio": 200.55871070034672,
+        "min_ratio": 198.55131639975338,
+        "phase_mean": {
+          "pre": 0.47435014105285517,
+          "compress": 4.848627890259377,
+          "dump": 0.00334392890217714,
+          "load": 0.003538463349104859,
+          "restore": 1.0008811273582978,
+          "decode": 0.15948075445194262
+        },
+        "time_mean": 6.490222305373754,
+        "time_max": 9.393036193097942,
+        "time95": 9.375641133476165,
+        "max_encode": 7.819942571048159,
+        "max_restore": 1.3727525800350122,
+        "peak_gib": 25.73298692703247,
+        "vs_v13": {
+          "delta": 0.0,
+          "delta_pp": null,
+          "loss": 0,
+          "gain": 0
+        }
+      }
+    },
+    "mc": {
+      "matched": {
+        "n": 30,
+        "exact": {
+          "sum": 23.0,
+          "base": 23.0,
+          "performance": 100.0,
+          "retained": 23,
+          "correct": 23,
+          "lost": 0,
+          "gained": 0
+        },
+        "contains": {
+          "sum": 28.0,
+          "base": 28.0,
+          "performance": 100.0,
+          "retained": 28,
+          "correct": 28,
+          "lost": 0,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 23.0,
+          "base": 23.0,
+          "performance": 100.0,
+          "retained": 23,
+          "correct": 23,
+          "lost": 0,
+          "gained": 0
+        },
+        "f1": {
+          "sum": 25.4,
+          "base": 25.4,
+          "performance": 100.0,
+          "retained": 23,
+          "correct": 23,
+          "lost": 0,
+          "gained": 0
+        },
+        "agreement": 1.0,
+        "vs_v13": {
+          "delta": -3.0,
+          "delta_pp": -13.043478,
+          "loss": 3,
+          "gain": 0
+        }
+      },
+      "v13_r180": {
+        "n": 30,
+        "exact": {
+          "sum": 26.0,
+          "base": 23.0,
+          "performance": 113.043478,
+          "retained": 23,
+          "correct": 23,
+          "lost": 0,
+          "gained": 3
+        },
+        "contains": {
+          "sum": 27.0,
+          "base": 28.0,
+          "performance": 96.428571,
+          "retained": 27,
+          "correct": 28,
+          "lost": 1,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 26.0,
+          "base": 23.0,
+          "performance": 113.043478,
+          "retained": 23,
+          "correct": 23,
+          "lost": 0,
+          "gained": 3
+        },
+        "f1": {
+          "sum": 26.666666666666668,
+          "base": 25.4,
+          "performance": 104.986877,
+          "retained": 23,
+          "correct": 23,
+          "lost": 1,
+          "gained": 3
+        },
+        "agreement": 0.8666666666666667,
+        "raw": 44025348096,
+        "size": 244255304,
+        "ratio": 180.2431610492274,
+        "min_ratio": 179.59503680757024,
+        "phase_mean": {
+          "pre": 0.46533561680310714,
+          "compress": 4.153037165536079,
+          "dump": 0.002973551134346053,
+          "load": 0.003500362728179122,
+          "restore": 0.4336618941025032,
+          "decode": 0.09696903260385928
+        },
+        "time_mean": 5.155477622908075,
+        "time_max": 7.434857895015739,
+        "time95": 7.375442464856315,
+        "max_encode": 6.764628696022555,
+        "max_restore": 0.5615198540035635,
+        "peak_gib": 25.596040725708008,
+        "vs_v13": {
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "loss": 0,
+          "gain": 0
+        }
+      },
+      "asp_zephyr": {
+        "n": 30,
+        "exact": {
+          "sum": 23.0,
+          "base": 23.0,
+          "performance": 100.0,
+          "retained": 21,
+          "correct": 23,
+          "lost": 2,
+          "gained": 2
+        },
+        "contains": {
+          "sum": 27.0,
+          "base": 28.0,
+          "performance": 96.428571,
+          "retained": 27,
+          "correct": 28,
+          "lost": 1,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 23.0,
+          "base": 23.0,
+          "performance": 100.0,
+          "retained": 21,
+          "correct": 23,
+          "lost": 2,
+          "gained": 2
+        },
+        "f1": {
+          "sum": 25.0,
+          "base": 25.4,
+          "performance": 98.425197,
+          "retained": 21,
+          "correct": 23,
+          "lost": 3,
+          "gained": 2
+        },
+        "agreement": 0.8333333333333334,
+        "raw": 44025348096,
+        "size": 174745030,
+        "ratio": 251.94048778382995,
+        "min_ratio": 249.72899285597205,
+        "phase_mean": {
+          "pre": 0.46533561680310714,
+          "compress": 2.423837997537339,
+          "dump": 0.0029411880668097487,
+          "load": 0.0031332805655741444,
+          "restore": 0.5895719297327257,
+          "decode": 0.11009102103610834
+        },
+        "time_mean": 3.5949110337416643,
+        "time_max": 5.777553508989513,
+        "time95": 5.597015736991307,
+        "max_encode": 4.722527398029342,
+        "max_restore": 0.8112966709886678,
+        "peak_gib": 22.42040205001831,
+        "vs_v13": {
+          "delta": -3.0,
+          "delta_pp": -13.043478,
+          "loss": 3,
+          "gain": 0
+        }
+      },
+      "asp_sound": {
+        "n": 30,
+        "exact": {
+          "sum": 23.0,
+          "base": 23.0,
+          "performance": 100.0,
+          "retained": 21,
+          "correct": 23,
+          "lost": 2,
+          "gained": 2
+        },
+        "contains": {
+          "sum": 27.0,
+          "base": 28.0,
+          "performance": 96.428571,
+          "retained": 27,
+          "correct": 28,
+          "lost": 1,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 23.0,
+          "base": 23.0,
+          "performance": 100.0,
+          "retained": 21,
+          "correct": 23,
+          "lost": 2,
+          "gained": 2
+        },
+        "f1": {
+          "sum": 25.0,
+          "base": 25.4,
+          "performance": 98.425197,
+          "retained": 21,
+          "correct": 23,
+          "lost": 3,
+          "gained": 2
+        },
+        "agreement": 0.8333333333333334,
+        "raw": 44025348096,
+        "size": 174744902,
+        "ratio": 251.94067232931351,
+        "min_ratio": 249.72899285597205,
+        "phase_mean": {
+          "pre": 0.46533561680310714,
+          "compress": 2.422842844001328,
+          "dump": 0.0029942920024041086,
+          "load": 0.003140054668377464,
+          "restore": 0.5887321087318317,
+          "decode": 0.11017012566250438
+        },
+        "time_mean": 3.593215041869553,
+        "time_max": 5.774809803056996,
+        "time95": 5.597739615841419,
+        "max_encode": 4.722470970009454,
+        "max_restore": 0.80852344003506,
+        "peak_gib": 22.42040205001831,
+        "vs_v13": {
+          "delta": -3.0,
+          "delta_pp": -13.043478,
+          "loss": 3,
+          "gain": 0
+        }
+      },
+      "asp_keel": {
+        "n": 30,
+        "exact": {
+          "sum": 26.0,
+          "base": 23.0,
+          "performance": 113.043478,
+          "retained": 23,
+          "correct": 23,
+          "lost": 0,
+          "gained": 3
+        },
+        "contains": {
+          "sum": 27.0,
+          "base": 28.0,
+          "performance": 96.428571,
+          "retained": 27,
+          "correct": 28,
+          "lost": 1,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 26.0,
+          "base": 23.0,
+          "performance": 113.043478,
+          "retained": 23,
+          "correct": 23,
+          "lost": 0,
+          "gained": 3
+        },
+        "f1": {
+          "sum": 26.666666666666668,
+          "base": 25.4,
+          "performance": 104.986877,
+          "retained": 23,
+          "correct": 23,
+          "lost": 1,
+          "gained": 3
+        },
+        "agreement": 0.8666666666666667,
+        "raw": 44025348096,
+        "size": 224418054,
+        "ratio": 196.1756075828017,
+        "min_ratio": 194.05284522854726,
+        "phase_mean": {
+          "pre": 0.46533561680310714,
+          "compress": 4.77542153467075,
+          "dump": 0.003258074967501064,
+          "load": 0.003456681058742106,
+          "restore": 0.9778573550031676,
+          "decode": 0.0969379625748843
+        },
+        "time_mean": 6.322267225078152,
+        "time_max": 9.065080907021184,
+        "time95": 8.985491093283054,
+        "max_encode": 7.654023998999037,
+        "max_restore": 1.3195874220109545,
+        "peak_gib": 25.59615135192871,
+        "vs_v13": {
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "loss": 0,
+          "gain": 0
+        }
+      }
+    },
+    "multi": {
+      "matched": {
+        "n": 40,
+        "exact": {
+          "sum": 21.0,
+          "base": 21.0,
+          "performance": 100.0,
+          "retained": 21,
+          "correct": 21,
+          "lost": 0,
+          "gained": 0
+        },
+        "contains": {
+          "sum": 24.0,
+          "base": 24.0,
+          "performance": 100.0,
+          "retained": 24,
+          "correct": 24,
+          "lost": 0,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 23.0,
+          "base": 23.0,
+          "performance": 100.0,
+          "retained": 23,
+          "correct": 23,
+          "lost": 0,
+          "gained": 0
+        },
+        "f1": {
+          "sum": 28.819642857142856,
+          "base": 28.819642857142856,
+          "performance": 100.0,
+          "retained": 23,
+          "correct": 23,
+          "lost": 0,
+          "gained": 0
+        },
+        "agreement": 1.0,
+        "vs_v13": {
+          "delta": 5.0,
+          "delta_pp": 23.809524,
+          "loss": 1,
+          "gain": 6
+        }
+      },
+      "asp_zephyr": {
+        "n": 40,
+        "exact": {
+          "sum": 16.0,
+          "base": 21.0,
+          "performance": 76.190476,
+          "retained": 15,
+          "correct": 21,
+          "lost": 6,
+          "gained": 1
+        },
+        "contains": {
+          "sum": 20.0,
+          "base": 24.0,
+          "performance": 83.333333,
+          "retained": 19,
+          "correct": 24,
+          "lost": 5,
+          "gained": 1
+        },
+        "normalized": {
+          "sum": 18.0,
+          "base": 23.0,
+          "performance": 78.26087,
+          "retained": 17,
+          "correct": 23,
+          "lost": 6,
+          "gained": 1
+        },
+        "f1": {
+          "sum": 24.4,
+          "base": 28.819642857142856,
+          "performance": 84.664477,
+          "retained": 17,
+          "correct": 23,
+          "lost": 9,
+          "gained": 1
+        },
+        "agreement": 0.675,
+        "raw": 58586185728,
+        "size": 232108616,
+        "ratio": 252.40849192776196,
+        "min_ratio": 250.4504578591326,
+        "phase_mean": {
+          "pre": 0.4642595394005184,
+          "compress": 2.411860359819548,
+          "dump": 0.002957937523024157,
+          "load": 0.003237374626041856,
+          "restore": 0.5885461111785844,
+          "decode": 0.19304741204541642
+        },
+        "time_mean": 3.663908734593133,
+        "time_max": 6.33721249300288,
+        "time95": 5.844575512199662,
+        "max_encode": 4.836637251020875,
+        "max_restore": 0.8289570490014739,
+        "peak_gib": 22.594802379608154,
+        "vs_v13": {
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "loss": 1,
+          "gain": 1
+        }
+      },
+      "asp_sound": {
+        "n": 40,
+        "exact": {
+          "sum": 16.0,
+          "base": 21.0,
+          "performance": 76.190476,
+          "retained": 15,
+          "correct": 21,
+          "lost": 6,
+          "gained": 1
+        },
+        "contains": {
+          "sum": 20.0,
+          "base": 24.0,
+          "performance": 83.333333,
+          "retained": 19,
+          "correct": 24,
+          "lost": 5,
+          "gained": 1
+        },
+        "normalized": {
+          "sum": 18.0,
+          "base": 23.0,
+          "performance": 78.26087,
+          "retained": 17,
+          "correct": 23,
+          "lost": 6,
+          "gained": 1
+        },
+        "f1": {
+          "sum": 24.4,
+          "base": 28.819642857142856,
+          "performance": 84.664477,
+          "retained": 17,
+          "correct": 23,
+          "lost": 9,
+          "gained": 1
+        },
+        "agreement": 0.675,
+        "raw": 58586185728,
+        "size": 232108296,
+        "ratio": 252.40883991496796,
+        "min_ratio": 250.4504578591326,
+        "phase_mean": {
+          "pre": 0.4642595394005184,
+          "compress": 2.4125528296484844,
+          "dump": 0.002968994753609877,
+          "load": 0.003256840021640528,
+          "restore": 0.5889192771312082,
+          "decode": 0.19311205849662655
+        },
+        "time_mean": 3.6650695394520882,
+        "time_max": 6.334142375970259,
+        "time95": 5.853013919352088,
+        "max_encode": 4.837202790018637,
+        "max_restore": 0.8294357029953972,
+        "peak_gib": 22.594802379608154,
+        "vs_v13": {
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "loss": 1,
+          "gain": 1
+        }
+      },
+      "asp_keel": {
+        "n": 40,
+        "exact": {
+          "sum": 16.0,
+          "base": 21.0,
+          "performance": 76.190476,
+          "retained": 15,
+          "correct": 21,
+          "lost": 6,
+          "gained": 1
+        },
+        "contains": {
+          "sum": 19.0,
+          "base": 24.0,
+          "performance": 79.166667,
+          "retained": 18,
+          "correct": 24,
+          "lost": 6,
+          "gained": 1
+        },
+        "normalized": {
+          "sum": 18.0,
+          "base": 23.0,
+          "performance": 78.26087,
+          "retained": 17,
+          "correct": 23,
+          "lost": 6,
+          "gained": 1
+        },
+        "f1": {
+          "sum": 23.455555555555556,
+          "base": 28.819642857142856,
+          "performance": 81.387391,
+          "retained": 17,
+          "correct": 23,
+          "lost": 9,
+          "gained": 1
+        },
+        "agreement": 0.7,
+        "raw": 58586185728,
+        "size": 298218888,
+        "ratio": 196.45363887212937,
+        "min_ratio": 194.35702272761642,
+        "phase_mean": {
+          "pre": 0.4642595394005184,
+          "compress": 4.77390610447037,
+          "dump": 0.003333432608633302,
+          "load": 0.003604561381507665,
+          "restore": 0.9795847560235416,
+          "decode": 0.1783435925244703
+        },
+        "time_mean": 6.403031986409042,
+        "time_max": 9.53716126200743,
+        "time95": 9.40265609199414,
+        "max_encode": 7.81496980501106,
+        "max_restore": 1.3560639150091447,
+        "peak_gib": 25.839839458465576,
+        "vs_v13": {
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "loss": 0,
+          "gain": 0
+        }
+      },
+      "v13_r180": {
+        "n": 40,
+        "exact": {
+          "sum": 16.0,
+          "base": 21.0,
+          "performance": 76.190476,
+          "retained": 15,
+          "correct": 21,
+          "lost": 6,
+          "gained": 1
+        },
+        "contains": {
+          "sum": 19.0,
+          "base": 24.0,
+          "performance": 79.166667,
+          "retained": 18,
+          "correct": 24,
+          "lost": 6,
+          "gained": 1
+        },
+        "normalized": {
+          "sum": 18.0,
+          "base": 23.0,
+          "performance": 78.26087,
+          "retained": 17,
+          "correct": 23,
+          "lost": 6,
+          "gained": 1
+        },
+        "f1": {
+          "sum": 23.455555555555556,
+          "base": 28.819642857142856,
+          "performance": 81.387391,
+          "retained": 17,
+          "correct": 23,
+          "lost": 9,
+          "gained": 1
+        },
+        "agreement": 0.7,
+        "raw": 58586185728,
+        "size": 325074912,
+        "ratio": 180.22364558234503,
+        "min_ratio": 179.59702691959012,
+        "phase_mean": {
+          "pre": 0.4642595394005184,
+          "compress": 4.1436056125705365,
+          "dump": 0.002993593497376423,
+          "load": 0.0036683309241198002,
+          "restore": 0.43274639562732775,
+          "decode": 0.17822366462642095
+        },
+        "time_mean": 5.2254971366462994,
+        "time_max": 7.846654283988755,
+        "time95": 7.691066233097808,
+        "max_encode": 6.899278711003717,
+        "max_restore": 0.5677260109805502,
+        "peak_gib": 25.839739322662354,
+        "vs_v13": {
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "loss": 0,
+          "gain": 0
+        }
+      }
+    },
+    "retrieve": {
+      "matched": {
+        "n": 20,
+        "exact": {
+          "sum": 20.0,
+          "base": 20.0,
+          "performance": 100.0,
+          "retained": 20,
+          "correct": 20,
+          "lost": 0,
+          "gained": 0
+        },
+        "contains": {
+          "sum": 20.0,
+          "base": 20.0,
+          "performance": 100.0,
+          "retained": 20,
+          "correct": 20,
+          "lost": 0,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 20.0,
+          "base": 20.0,
+          "performance": 100.0,
+          "retained": 20,
+          "correct": 20,
+          "lost": 0,
+          "gained": 0
+        },
+        "f1": {
+          "sum": 20.0,
+          "base": 20.0,
+          "performance": 100.0,
+          "retained": 20,
+          "correct": 20,
+          "lost": 0,
+          "gained": 0
+        },
+        "agreement": 1.0,
+        "vs_v13": {
+          "delta": 3.0,
+          "delta_pp": 15.0,
+          "loss": 0,
+          "gain": 3
+        }
+      },
+      "asp_zephyr": {
+        "n": 20,
+        "exact": {
+          "sum": 13.0,
+          "base": 20.0,
+          "performance": 65.0,
+          "retained": 13,
+          "correct": 20,
+          "lost": 7,
+          "gained": 0
+        },
+        "contains": {
+          "sum": 13.0,
+          "base": 20.0,
+          "performance": 65.0,
+          "retained": 13,
+          "correct": 20,
+          "lost": 7,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 13.0,
+          "base": 20.0,
+          "performance": 65.0,
+          "retained": 13,
+          "correct": 20,
+          "lost": 7,
+          "gained": 0
+        },
+        "f1": {
+          "sum": 13.0,
+          "base": 20.0,
+          "performance": 65.0,
+          "retained": 13,
+          "correct": 20,
+          "lost": 7,
+          "gained": 0
+        },
+        "agreement": 0.65,
+        "raw": 30191910912,
+        "size": 116824388,
+        "ratio": 258.438425647905,
+        "min_ratio": 256.86628141115864,
+        "phase_mean": {
+          "pre": 0.47660295329988,
+          "compress": 2.475163371200324,
+          "dump": 0.002920112299034372,
+          "load": 0.0031775787501828745,
+          "restore": 0.6089368946966716,
+          "decode": 0.32025392285140697
+        },
+        "time_mean": 3.8870548330975,
+        "time_max": 6.087124818994198,
+        "time95": 5.558919010695536,
+        "max_encode": 4.809310370997991,
+        "max_restore": 0.842997596017085,
+        "peak_gib": 22.565454483032227,
+        "vs_v13": {
+          "delta": -4.0,
+          "delta_pp": -20.0,
+          "loss": 5,
+          "gain": 1
+        }
+      },
+      "asp_sound": {
+        "n": 20,
+        "exact": {
+          "sum": 11.0,
+          "base": 20.0,
+          "performance": 55.0,
+          "retained": 11,
+          "correct": 20,
+          "lost": 9,
+          "gained": 0
+        },
+        "contains": {
+          "sum": 11.0,
+          "base": 20.0,
+          "performance": 55.0,
+          "retained": 11,
+          "correct": 20,
+          "lost": 9,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 11.0,
+          "base": 20.0,
+          "performance": 55.0,
+          "retained": 11,
+          "correct": 20,
+          "lost": 9,
+          "gained": 0
+        },
+        "f1": {
+          "sum": 11.0,
+          "base": 20.0,
+          "performance": 55.0,
+          "retained": 11,
+          "correct": 20,
+          "lost": 9,
+          "gained": 0
+        },
+        "agreement": 0.55,
+        "raw": 30191910912,
+        "size": 102510148,
+        "ratio": 294.52606889222324,
+        "min_ratio": 277.98135982595204,
+        "phase_mean": {
+          "pre": 0.47660295329988,
+          "compress": 2.4597471930988832,
+          "dump": 0.0026583558501442894,
+          "load": 0.0030164388503180818,
+          "restore": 0.5859972328529693,
+          "decode": 0.32023948735150043
+        },
+        "time_mean": 3.8482616613036953,
+        "time_max": 6.024526547989808,
+        "time95": 5.494256911295816,
+        "max_encode": 4.783454397984315,
+        "max_restore": 0.8075081100105308,
+        "peak_gib": 22.565454483032227,
+        "vs_v13": {
+          "delta": -6.0,
+          "delta_pp": -30.0,
+          "loss": 6,
+          "gain": 0
+        }
+      },
+      "asp_keel": {
+        "n": 20,
+        "exact": {
+          "sum": 17.0,
+          "base": 20.0,
+          "performance": 85.0,
+          "retained": 17,
+          "correct": 20,
+          "lost": 3,
+          "gained": 0
+        },
+        "contains": {
+          "sum": 17.0,
+          "base": 20.0,
+          "performance": 85.0,
+          "retained": 17,
+          "correct": 20,
+          "lost": 3,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 17.0,
+          "base": 20.0,
+          "performance": 85.0,
+          "retained": 17,
+          "correct": 20,
+          "lost": 3,
+          "gained": 0
+        },
+        "f1": {
+          "sum": 17.0,
+          "base": 20.0,
+          "performance": 85.0,
+          "retained": 17,
+          "correct": 20,
+          "lost": 3,
+          "gained": 0
+        },
+        "agreement": 0.85,
+        "raw": 30191910912,
+        "size": 150527108,
+        "ratio": 200.57457632149553,
+        "min_ratio": 198.9543227487113,
+        "phase_mean": {
+          "pre": 0.47660295329988,
+          "compress": 4.870396612951299,
+          "dump": 0.0034932055452372877,
+          "load": 0.0035925729491282253,
+          "restore": 0.9921031223027967,
+          "decode": 0.32394621790153905
+        },
+        "time_mean": 6.670134684949881,
+        "time_max": 9.655145892931614,
+        "time95": 8.914005266342429,
+        "max_encode": 7.849664045963436,
+        "max_restore": 1.3709392650052905,
+        "peak_gib": 25.803635597229004,
+        "vs_v13": {
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "loss": 0,
+          "gain": 0
+        }
+      },
+      "v13_r180": {
+        "n": 20,
+        "exact": {
+          "sum": 17.0,
+          "base": 20.0,
+          "performance": 85.0,
+          "retained": 17,
+          "correct": 20,
+          "lost": 3,
+          "gained": 0
+        },
+        "contains": {
+          "sum": 17.0,
+          "base": 20.0,
+          "performance": 85.0,
+          "retained": 17,
+          "correct": 20,
+          "lost": 3,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 17.0,
+          "base": 20.0,
+          "performance": 85.0,
+          "retained": 17,
+          "correct": 20,
+          "lost": 3,
+          "gained": 0
+        },
+        "f1": {
+          "sum": 17.0,
+          "base": 20.0,
+          "performance": 85.0,
+          "retained": 17,
+          "correct": 20,
+          "lost": 3,
+          "gained": 0
+        },
+        "agreement": 0.85,
+        "raw": 30191910912,
+        "size": 167443248,
+        "ratio": 180.31130710030183,
+        "min_ratio": 179.78155455595999,
+        "phase_mean": {
+          "pre": 0.47660295329988,
+          "compress": 4.229494928751956,
+          "dump": 0.0030558288446627556,
+          "load": 0.0035933714418206362,
+          "restore": 0.4410336483095307,
+          "decode": 0.32375306509784424
+        },
+        "time_mean": 5.477533795745694,
+        "time_max": 7.942519319942221,
+        "time95": 7.333860646956601,
+        "max_encode": 6.929899290960748,
+        "max_restore": 0.5774159919819795,
+        "peak_gib": 25.803635597229004,
+        "vs_v13": {
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "loss": 0,
+          "gain": 0
+        }
+      }
+    },
+    "single": {
+      "matched": {
+        "n": 40,
+        "exact": {
+          "sum": 22.0,
+          "base": 22.0,
+          "performance": 100.0,
+          "retained": 22,
+          "correct": 22,
+          "lost": 0,
+          "gained": 0
+        },
+        "contains": {
+          "sum": 27.0,
+          "base": 27.0,
+          "performance": 100.0,
+          "retained": 27,
+          "correct": 27,
+          "lost": 0,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 25.0,
+          "base": 25.0,
+          "performance": 100.0,
+          "retained": 25,
+          "correct": 25,
+          "lost": 0,
+          "gained": 0
+        },
+        "f1": {
+          "sum": 30.8046685340803,
+          "base": 30.8046685340803,
+          "performance": 100.0,
+          "retained": 25,
+          "correct": 25,
+          "lost": 0,
+          "gained": 0
+        },
+        "agreement": 1.0,
+        "vs_v13": {
+          "delta": 2.0,
+          "delta_pp": 9.090909,
+          "loss": 1,
+          "gain": 3
+        }
+      },
+      "v13_r180": {
+        "n": 40,
+        "exact": {
+          "sum": 20.0,
+          "base": 22.0,
+          "performance": 90.909091,
+          "retained": 19,
+          "correct": 22,
+          "lost": 3,
+          "gained": 1
+        },
+        "contains": {
+          "sum": 24.0,
+          "base": 27.0,
+          "performance": 88.888889,
+          "retained": 23,
+          "correct": 27,
+          "lost": 4,
+          "gained": 1
+        },
+        "normalized": {
+          "sum": 24.0,
+          "base": 25.0,
+          "performance": 96.0,
+          "retained": 23,
+          "correct": 25,
+          "lost": 2,
+          "gained": 1
+        },
+        "f1": {
+          "sum": 30.094444444444445,
+          "base": 30.8046685340803,
+          "performance": 97.694427,
+          "retained": 23,
+          "correct": 25,
+          "lost": 4,
+          "gained": 1
+        },
+        "agreement": 0.775,
+        "raw": 58609926144,
+        "size": 325186272,
+        "ratio": 180.2349336075294,
+        "min_ratio": 179.59207215236387,
+        "phase_mean": {
+          "pre": 0.5084699076716788,
+          "compress": 4.194295203674119,
+          "dump": 0.002979880826023873,
+          "load": 0.003762707575515378,
+          "restore": 0.4409017862955807,
+          "decode": 0.18613219815306364
+        },
+        "time_mean": 5.336541684195981,
+        "time_max": 8.251872903027106,
+        "time95": 7.802079816060721,
+        "max_encode": 7.415206906967796,
+        "max_restore": 0.6533907990087755,
+        "peak_gib": 25.8767352104187,
+        "vs_v13": {
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "loss": 0,
+          "gain": 0
+        }
+      },
+      "asp_zephyr": {
+        "n": 40,
+        "exact": {
+          "sum": 19.0,
+          "base": 22.0,
+          "performance": 86.363636,
+          "retained": 18,
+          "correct": 22,
+          "lost": 4,
+          "gained": 1
+        },
+        "contains": {
+          "sum": 22.0,
+          "base": 27.0,
+          "performance": 81.481481,
+          "retained": 21,
+          "correct": 27,
+          "lost": 6,
+          "gained": 1
+        },
+        "normalized": {
+          "sum": 21.0,
+          "base": 25.0,
+          "performance": 84.0,
+          "retained": 20,
+          "correct": 25,
+          "lost": 5,
+          "gained": 1
+        },
+        "f1": {
+          "sum": 28.487301587301587,
+          "base": 30.8046685340803,
+          "performance": 92.477222,
+          "retained": 20,
+          "correct": 25,
+          "lost": 7,
+          "gained": 2
+        },
+        "agreement": 0.7,
+        "raw": 58609926144,
+        "size": 232570632,
+        "ratio": 252.00914509274756,
+        "min_ratio": 249.89713967087545,
+        "phase_mean": {
+          "pre": 0.5084699076716788,
+          "compress": 2.4803322993931944,
+          "dump": 0.002991768828360364,
+          "load": 0.0033083751797676085,
+          "restore": 0.6355944286449813,
+          "decode": 0.18137449724017643
+        },
+        "time_mean": 3.8120712769581586,
+        "time_max": 6.545498973049689,
+        "time95": 6.181228827626909,
+        "max_encode": 5.247035920037888,
+        "max_restore": 1.0485223210416734,
+        "peak_gib": 22.617155075073242,
+        "vs_v13": {
+          "delta": -1.0,
+          "delta_pp": -4.545455,
+          "loss": 2,
+          "gain": 1
+        }
+      },
+      "asp_sound": {
+        "n": 40,
+        "exact": {
+          "sum": 19.0,
+          "base": 22.0,
+          "performance": 86.363636,
+          "retained": 18,
+          "correct": 22,
+          "lost": 4,
+          "gained": 1
+        },
+        "contains": {
+          "sum": 22.0,
+          "base": 27.0,
+          "performance": 81.481481,
+          "retained": 21,
+          "correct": 27,
+          "lost": 6,
+          "gained": 1
+        },
+        "normalized": {
+          "sum": 21.0,
+          "base": 25.0,
+          "performance": 84.0,
+          "retained": 20,
+          "correct": 25,
+          "lost": 5,
+          "gained": 1
+        },
+        "f1": {
+          "sum": 28.487301587301587,
+          "base": 30.8046685340803,
+          "performance": 92.477222,
+          "retained": 20,
+          "correct": 25,
+          "lost": 7,
+          "gained": 2
+        },
+        "agreement": 0.7,
+        "raw": 58609926144,
+        "size": 232570184,
+        "ratio": 252.0096305380229,
+        "min_ratio": 249.89713967087545,
+        "phase_mean": {
+          "pre": 0.5084699076716788,
+          "compress": 2.4645463210254093,
+          "dump": 0.0029526996571803466,
+          "load": 0.003511412521766033,
+          "restore": 0.6126439836225472,
+          "decode": 0.1815375904494431
+        },
+        "time_mean": 3.7736619149480246,
+        "time_max": 6.939336210954934,
+        "time95": 5.9385290451522454,
+        "max_encode": 5.349085991969332,
+        "max_restore": 1.0622632279992104,
+        "peak_gib": 22.617155075073242,
+        "vs_v13": {
+          "delta": -1.0,
+          "delta_pp": -4.545455,
+          "loss": 2,
+          "gain": 1
+        }
+      },
+      "asp_keel": {
+        "n": 40,
+        "exact": {
+          "sum": 20.0,
+          "base": 22.0,
+          "performance": 90.909091,
+          "retained": 19,
+          "correct": 22,
+          "lost": 3,
+          "gained": 1
+        },
+        "contains": {
+          "sum": 24.0,
+          "base": 27.0,
+          "performance": 88.888889,
+          "retained": 23,
+          "correct": 27,
+          "lost": 4,
+          "gained": 1
+        },
+        "normalized": {
+          "sum": 24.0,
+          "base": 25.0,
+          "performance": 96.0,
+          "retained": 23,
+          "correct": 25,
+          "lost": 2,
+          "gained": 1
+        },
+        "f1": {
+          "sum": 30.094444444444445,
+          "base": 30.8046685340803,
+          "performance": 97.694427,
+          "retained": 23,
+          "correct": 25,
+          "lost": 4,
+          "gained": 1
+        },
+        "agreement": 0.775,
+        "raw": 58609926144,
+        "size": 298666504,
+        "ratio": 196.23869888000564,
+        "min_ratio": 194.16563209306602,
+        "phase_mean": {
+          "pre": 0.5084699076716788,
+          "compress": 4.849552266704268,
+          "dump": 0.0032365410719648936,
+          "load": 0.0037570834188954904,
+          "restore": 1.000541085927398,
+          "decode": 0.18623266317154047
+        },
+        "time_mean": 6.551789547965745,
+        "time_max": 9.974412614945322,
+        "time95": 9.591901603428415,
+        "max_encode": 8.09946003195364,
+        "max_restore": 1.406321576971095,
+        "peak_gib": 25.8767352104187,
+        "vs_v13": {
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "loss": 0,
+          "gain": 0
+        }
+      }
+    },
+    "trace": {
+      "matched": {
+        "n": 20,
+        "exact": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "contains": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "f1": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "agreement": 1.0,
+        "vs_v13": {
+          "delta": 0.0,
+          "delta_pp": null,
+          "loss": 0,
+          "gain": 0
+        }
+      },
+      "v13_r180": {
+        "n": 20,
+        "exact": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "contains": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "f1": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "agreement": 0.3,
+        "raw": 29757505536,
+        "size": 164945328,
+        "ratio": 180.4082958687984,
+        "min_ratio": 179.82232884594504,
+        "phase_mean": {
+          "pre": 0.4705861955037108,
+          "compress": 4.181899566354696,
+          "dump": 0.0030218906002119185,
+          "load": 0.003524054097943008,
+          "restore": 0.4356269134907052,
+          "decode": 0.2340033960470464
+        },
+        "time_mean": 5.328662016094313,
+        "time_max": 7.759135608910583,
+        "time95": 7.219595090451185,
+        "max_encode": 6.891004952951334,
+        "max_restore": 0.5644947029650211,
+        "peak_gib": 25.831955909729004,
+        "vs_v13": {
+          "delta": 0.0,
+          "delta_pp": null,
+          "loss": 0,
+          "gain": 0
+        }
+      },
+      "asp_zephyr": {
+        "n": 20,
+        "exact": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "contains": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "f1": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "agreement": 0.5,
+        "raw": 29757505536,
+        "size": 113939716,
+        "ratio": 261.1688582407911,
+        "min_ratio": 259.8208690345082,
+        "phase_mean": {
+          "pre": 0.4705861955037108,
+          "compress": 2.4483236294443484,
+          "dump": 0.0029917406005552038,
+          "load": 0.003118401698884554,
+          "restore": 0.5983528740005568,
+          "decode": 0.22983932680508587
+        },
+        "time_mean": 3.7532121680531416,
+        "time_max": 5.972836101951543,
+        "time95": 5.442310290166643,
+        "max_encode": 4.841271048935596,
+        "max_restore": 0.8292429010034539,
+        "peak_gib": 22.589382648468018,
+        "vs_v13": {
+          "delta": 0.0,
+          "delta_pp": null,
+          "loss": 0,
+          "gain": 0
+        }
+      },
+      "asp_sound": {
+        "n": 20,
+        "exact": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "contains": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "f1": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "agreement": 0.5,
+        "raw": 29757505536,
+        "size": 62034052,
+        "ratio": 479.69630511964624,
+        "min_ratio": 453.18699453891304,
+        "phase_mean": {
+          "pre": 0.4705861955037108,
+          "compress": 2.3875670078996336,
+          "dump": 0.0019738000992219895,
+          "load": 0.0025372239528223873,
+          "restore": 0.5137932207464473,
+          "decode": 0.22912444079120178
+        },
+        "time_mean": 3.6055818889930378,
+        "time_max": 5.772274586954154,
+        "time95": 5.252109867541003,
+        "max_encode": 4.753239503945224,
+        "max_restore": 0.716605098976288,
+        "peak_gib": 22.589382648468018,
+        "vs_v13": {
+          "delta": 0.0,
+          "delta_pp": null,
+          "loss": 0,
+          "gain": 0
+        }
+      },
+      "asp_keel": {
+        "n": 20,
+        "exact": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "contains": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "f1": {
+          "sum": 0.0,
+          "base": 0.0,
+          "performance": null,
+          "retained": 0,
+          "correct": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "agreement": 0.3,
+        "raw": 29757505536,
+        "size": 146951108,
+        "ratio": 202.4993614610922,
+        "min_ratio": 201.01075031629688,
+        "phase_mean": {
+          "pre": 0.4705861955037108,
+          "compress": 4.81399817459751,
+          "dump": 0.003277490453911014,
+          "load": 0.0034791270387358963,
+          "restore": 0.9856668718071887,
+          "decode": 0.23418014144117477
+        },
+        "time_mean": 6.51118800084223,
+        "time_max": 9.48790217784699,
+        "time95": 8.775870699904045,
+        "max_encode": 7.859796845936216,
+        "max_restore": 1.3247284519602545,
+        "peak_gib": 25.832027435302734,
+        "vs_v13": {
+          "delta": 0.0,
+          "delta_pp": null,
+          "loss": 0,
+          "gain": 0
+        }
+      }
+    }
+  },
+  "ci95_vs_v13": {
+    "v13_r180": [
+      0.0,
+      0.0
+    ],
+    "asp_zephyr": [
+      -17.475728155339805,
+      -1.0204081632653061
+    ],
+    "asp_sound": [
+      -16.27906976744186,
+      -0.9615384615384616
+    ],
+    "asp_keel": [
+      0.0,
+      0.0
+    ]
+  },
+  "by_length": {
+    "4-8": {
+      "matched": {
+        "n": 67,
+        "exact": {
+          "sum": 34.0,
+          "base": 34.0,
+          "performance": 100.0,
+          "retained": 34,
+          "correct": 34,
+          "lost": 0,
+          "gained": 0
+        },
+        "contains": {
+          "sum": 39.0,
+          "base": 39.0,
+          "performance": 100.0,
+          "retained": 39,
+          "correct": 39,
+          "lost": 0,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 36.0,
+          "base": 36.0,
+          "performance": 100.0,
+          "retained": 36,
+          "correct": 36,
+          "lost": 0,
+          "gained": 0
+        },
+        "f1": {
+          "sum": 44.08562091503268,
+          "base": 44.08562091503268,
+          "performance": 100.0,
+          "retained": 36,
+          "correct": 36,
+          "lost": 0,
+          "gained": 0
+        },
+        "agreement": 1.0,
+        "vs_v13": {
+          "delta": 6.0,
+          "delta_pp": 17.647059,
+          "loss": 2,
+          "gain": 8
+        }
+      },
+      "v13_r180": {
+        "n": 67,
+        "exact": {
+          "sum": 28.0,
+          "base": 34.0,
+          "performance": 82.352941,
+          "retained": 26,
+          "correct": 34,
+          "lost": 8,
+          "gained": 2
+        },
+        "contains": {
+          "sum": 30.0,
+          "base": 39.0,
+          "performance": 76.923077,
+          "retained": 29,
+          "correct": 39,
+          "lost": 10,
+          "gained": 1
+        },
+        "normalized": {
+          "sum": 31.0,
+          "base": 36.0,
+          "performance": 86.111111,
+          "retained": 29,
+          "correct": 36,
+          "lost": 7,
+          "gained": 2
+        },
+        "f1": {
+          "sum": 38.04206349206349,
+          "base": 44.08562091503268,
+          "performance": 86.291318,
+          "retained": 29,
+          "correct": 36,
+          "lost": 10,
+          "gained": 2
+        },
+        "agreement": 0.6567164179104478,
+        "raw": 59638874112,
+        "size": 328533876,
+        "ratio": 181.53036404684187,
+        "min_ratio": 180.78494372515956,
+        "phase_mean": {
+          "pre": 0.2725318845521325,
+          "compress": 2.7947914675164816,
+          "dump": 0.002001491958212886,
+          "load": 0.0028803874912268633,
+          "restore": 0.3399502358194302,
+          "decode": 0.14335216253512859
+        },
+        "time_mean": 3.5555076298726127,
+        "time_max": 4.805787082063034,
+        "time95": 4.17943482127157,
+        "max_encode": 4.071613062056713,
+        "max_restore": 0.46844949101796374,
+        "peak_gib": 21.070258617401123,
+        "vs_v13": {
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "loss": 0,
+          "gain": 0
+        }
+      },
+      "asp_zephyr": {
+        "n": 67,
+        "exact": {
+          "sum": 27.0,
+          "base": 34.0,
+          "performance": 79.411765,
+          "retained": 25,
+          "correct": 34,
+          "lost": 9,
+          "gained": 2
+        },
+        "contains": {
+          "sum": 29.0,
+          "base": 39.0,
+          "performance": 74.358974,
+          "retained": 28,
+          "correct": 39,
+          "lost": 11,
+          "gained": 1
+        },
+        "normalized": {
+          "sum": 29.0,
+          "base": 36.0,
+          "performance": 80.555556,
+          "retained": 27,
+          "correct": 36,
+          "lost": 9,
+          "gained": 2
+        },
+        "f1": {
+          "sum": 35.81587301587302,
+          "base": 44.08562091503268,
+          "performance": 81.241621,
+          "retained": 27,
+          "correct": 36,
+          "lost": 12,
+          "gained": 2
+        },
+        "agreement": 0.6865671641791045,
+        "raw": 59638874112,
+        "size": 229702471,
+        "ratio": 259.6353180371316,
+        "min_ratio": 254.08020953244375,
+        "phase_mean": {
+          "pre": 0.2725318845521325,
+          "compress": 1.322671450214954,
+          "dump": 0.002052304732835671,
+          "load": 0.002657093032117266,
+          "restore": 0.4540128440286881,
+          "decode": 0.14288603716248424
+        },
+        "time_mean": 2.1968116137232117,
+        "time_max": 3.142971113033127,
+        "time95": 2.776791925053112,
+        "max_encode": 2.2109801140031777,
+        "max_restore": 0.7115806210204028,
+        "peak_gib": 19.258214473724365,
+        "vs_v13": {
+          "delta": -1.0,
+          "delta_pp": -2.941176,
+          "loss": 3,
+          "gain": 2
+        }
+      },
+      "asp_sound": {
+        "n": 67,
+        "exact": {
+          "sum": 27.0,
+          "base": 34.0,
+          "performance": 79.411765,
+          "retained": 25,
+          "correct": 34,
+          "lost": 9,
+          "gained": 2
+        },
+        "contains": {
+          "sum": 29.0,
+          "base": 39.0,
+          "performance": 74.358974,
+          "retained": 28,
+          "correct": 39,
+          "lost": 11,
+          "gained": 1
+        },
+        "normalized": {
+          "sum": 29.0,
+          "base": 36.0,
+          "performance": 80.555556,
+          "retained": 27,
+          "correct": 36,
+          "lost": 9,
+          "gained": 2
+        },
+        "f1": {
+          "sum": 35.31587301587302,
+          "base": 44.08562091503268,
+          "performance": 80.107464,
+          "retained": 27,
+          "correct": 36,
+          "lost": 13,
+          "gained": 2
+        },
+        "agreement": 0.6268656716417911,
+        "raw": 59638874112,
+        "size": 202757063,
+        "ratio": 294.1395640160757,
+        "min_ratio": 254.08020953244375,
+        "phase_mean": {
+          "pre": 0.2725318845521325,
+          "compress": 1.296245054841396,
+          "dump": 0.0019066157279911437,
+          "load": 0.002531824987068939,
+          "restore": 0.4190771186832033,
+          "decode": 0.14322435031141112
+        },
+        "time_mean": 2.135516849103203,
+        "time_max": 2.903759176027961,
+        "time95": 2.713112720492063,
+        "max_encode": 2.11401423800271,
+        "max_restore": 0.5278303640079685,
+        "peak_gib": 19.258214473724365,
+        "vs_v13": {
+          "delta": -1.0,
+          "delta_pp": -2.941176,
+          "loss": 4,
+          "gain": 3
+        }
+      },
+      "asp_keel": {
+        "n": 67,
+        "exact": {
+          "sum": 28.0,
+          "base": 34.0,
+          "performance": 82.352941,
+          "retained": 26,
+          "correct": 34,
+          "lost": 8,
+          "gained": 2
+        },
+        "contains": {
+          "sum": 30.0,
+          "base": 39.0,
+          "performance": 76.923077,
+          "retained": 29,
+          "correct": 39,
+          "lost": 10,
+          "gained": 1
+        },
+        "normalized": {
+          "sum": 31.0,
+          "base": 36.0,
+          "performance": 86.111111,
+          "retained": 29,
+          "correct": 36,
+          "lost": 7,
+          "gained": 2
+        },
+        "f1": {
+          "sum": 38.04206349206349,
+          "base": 44.08562091503268,
+          "performance": 86.291318,
+          "retained": 29,
+          "correct": 36,
+          "lost": 10,
+          "gained": 2
+        },
+        "agreement": 0.6567164179104478,
+        "raw": 59638874112,
+        "size": 294088263,
+        "ratio": 202.792432120965,
+        "min_ratio": 198.21881819685203,
+        "phase_mean": {
+          "pre": 0.2725318845521325,
+          "compress": 3.2096359853601473,
+          "dump": 0.00220354694313606,
+          "load": 0.002810584383829038,
+          "restore": 0.757193996359893,
+          "decode": 0.1433778186094141
+        },
+        "time_mean": 4.387753816208552,
+        "time_max": 5.189581940998323,
+        "time95": 5.08912035372341,
+        "max_encode": 4.156500590033829,
+        "max_restore": 0.9152279469999485,
+        "peak_gib": 21.070297241210938,
+        "vs_v13": {
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "loss": 0,
+          "gain": 0
+        }
+      }
+    },
+    "12-16": {
+      "matched": {
+        "n": 66,
+        "exact": {
+          "sum": 29.0,
+          "base": 29.0,
+          "performance": 100.0,
+          "retained": 29,
+          "correct": 29,
+          "lost": 0,
+          "gained": 0
+        },
+        "contains": {
+          "sum": 33.0,
+          "base": 33.0,
+          "performance": 100.0,
+          "retained": 33,
+          "correct": 33,
+          "lost": 0,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 32.0,
+          "base": 32.0,
+          "performance": 100.0,
+          "retained": 32,
+          "correct": 32,
+          "lost": 0,
+          "gained": 0
+        },
+        "f1": {
+          "sum": 35.09583333333333,
+          "base": 35.09583333333333,
+          "performance": 100.0,
+          "retained": 32,
+          "correct": 32,
+          "lost": 0,
+          "gained": 0
+        },
+        "agreement": 1.0,
+        "vs_v13": {
+          "delta": 3.0,
+          "delta_pp": 10.344828,
+          "loss": 2,
+          "gain": 5
+        }
+      },
+      "asp_keel": {
+        "n": 66,
+        "exact": {
+          "sum": 26.0,
+          "base": 29.0,
+          "performance": 89.655172,
+          "retained": 24,
+          "correct": 29,
+          "lost": 5,
+          "gained": 2
+        },
+        "contains": {
+          "sum": 29.0,
+          "base": 33.0,
+          "performance": 87.878788,
+          "retained": 28,
+          "correct": 33,
+          "lost": 5,
+          "gained": 1
+        },
+        "normalized": {
+          "sum": 29.0,
+          "base": 32.0,
+          "performance": 90.625,
+          "retained": 27,
+          "correct": 32,
+          "lost": 5,
+          "gained": 2
+        },
+        "f1": {
+          "sum": 31.366666666666667,
+          "base": 35.09583333333333,
+          "performance": 89.374332,
+          "retained": 27,
+          "correct": 32,
+          "lost": 6,
+          "gained": 2
+        },
+        "agreement": 0.6666666666666666,
+        "raw": 137106063360,
+        "size": 695801114,
+        "ratio": 197.04777787981524,
+        "min_ratio": 194.05284522854726,
+        "phase_mean": {
+          "pre": 0.6968202139074547,
+          "compress": 6.5573530775463125,
+          "dump": 0.00440431449819836,
+          "load": 0.004347394832593361,
+          "restore": 1.2603383262140788,
+          "decode": 0.23742905646566104
+        },
+        "time_mean": 8.7606923834643,
+        "time_max": 9.974412614945322,
+        "time95": 9.588737907761242,
+        "max_encode": 8.09946003195364,
+        "max_restore": 1.406321576971095,
+        "peak_gib": 25.8767352104187,
+        "vs_v13": {
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "loss": 0,
+          "gain": 0
+        }
+      },
+      "v13_r180": {
+        "n": 66,
+        "exact": {
+          "sum": 26.0,
+          "base": 29.0,
+          "performance": 89.655172,
+          "retained": 24,
+          "correct": 29,
+          "lost": 5,
+          "gained": 2
+        },
+        "contains": {
+          "sum": 29.0,
+          "base": 33.0,
+          "performance": 87.878788,
+          "retained": 28,
+          "correct": 33,
+          "lost": 5,
+          "gained": 1
+        },
+        "normalized": {
+          "sum": 29.0,
+          "base": 32.0,
+          "performance": 90.625,
+          "retained": 27,
+          "correct": 32,
+          "lost": 5,
+          "gained": 2
+        },
+        "f1": {
+          "sum": 31.366666666666667,
+          "base": 35.09583333333333,
+          "performance": 89.374332,
+          "retained": 27,
+          "correct": 32,
+          "lost": 6,
+          "gained": 2
+        },
+        "agreement": 0.6666666666666666,
+        "raw": 137106063360,
+        "size": 762895288,
+        "ratio": 179.71806290668817,
+        "min_ratio": 179.5288800162144,
+        "phase_mean": {
+          "pre": 0.6968202139074547,
+          "compress": 5.69090230171357,
+          "dump": 0.0040261454979014216,
+          "load": 0.004404597344215621,
+          "restore": 0.5361053306657017,
+          "decode": 0.23736462013700724
+        },
+        "time_mean": 7.1696232092658505,
+        "time_max": 8.251872903027106,
+        "time95": 7.836188205998042,
+        "max_encode": 7.415206906967796,
+        "max_restore": 0.6533907990087755,
+        "peak_gib": 25.8767352104187,
+        "vs_v13": {
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "loss": 0,
+          "gain": 0
+        }
+      },
+      "asp_zephyr": {
+        "n": 66,
+        "exact": {
+          "sum": 22.0,
+          "base": 29.0,
+          "performance": 75.862069,
+          "retained": 21,
+          "correct": 29,
+          "lost": 8,
+          "gained": 1
+        },
+        "contains": {
+          "sum": 26.0,
+          "base": 33.0,
+          "performance": 78.787879,
+          "retained": 25,
+          "correct": 33,
+          "lost": 8,
+          "gained": 1
+        },
+        "normalized": {
+          "sum": 24.0,
+          "base": 32.0,
+          "performance": 75.0,
+          "retained": 23,
+          "correct": 32,
+          "lost": 9,
+          "gained": 1
+        },
+        "f1": {
+          "sum": 29.366666666666667,
+          "base": 35.09583333333333,
+          "performance": 83.67565,
+          "retained": 23,
+          "correct": 32,
+          "lost": 10,
+          "gained": 1
+        },
+        "agreement": 0.5909090909090909,
+        "raw": 137106063360,
+        "size": 539511450,
+        "ratio": 254.13003442280976,
+        "min_ratio": 249.72899285597205,
+        "phase_mean": {
+          "pre": 0.6968202139074547,
+          "compress": 3.6926185782561363,
+          "dump": 0.003946342031033992,
+          "load": 0.003752415316271116,
+          "restore": 0.779572760972907,
+          "decode": 0.24081217468042407
+        },
+        "time_mean": 5.417522485164227,
+        "time_max": 6.545498973049689,
+        "time95": 6.150252330946387,
+        "max_encode": 5.247035920037888,
+        "max_restore": 1.0485223210416734,
+        "peak_gib": 22.617155075073242,
+        "vs_v13": {
+          "delta": -4.0,
+          "delta_pp": -13.793103,
+          "loss": 5,
+          "gain": 1
+        }
+      },
+      "asp_sound": {
+        "n": 66,
+        "exact": {
+          "sum": 22.0,
+          "base": 29.0,
+          "performance": 75.862069,
+          "retained": 21,
+          "correct": 29,
+          "lost": 8,
+          "gained": 1
+        },
+        "contains": {
+          "sum": 26.0,
+          "base": 33.0,
+          "performance": 78.787879,
+          "retained": 25,
+          "correct": 33,
+          "lost": 8,
+          "gained": 1
+        },
+        "normalized": {
+          "sum": 24.0,
+          "base": 32.0,
+          "performance": 75.0,
+          "retained": 23,
+          "correct": 32,
+          "lost": 9,
+          "gained": 1
+        },
+        "f1": {
+          "sum": 28.866666666666667,
+          "base": 35.09583333333333,
+          "performance": 82.250979,
+          "retained": 23,
+          "correct": 32,
+          "lost": 11,
+          "gained": 2
+        },
+        "agreement": 0.6212121212121212,
+        "raw": 137106063360,
+        "size": 465257434,
+        "ratio": 294.6886032131622,
+        "min_ratio": 249.72899285597205,
+        "phase_mean": {
+          "pre": 0.6968202139074547,
+          "compress": 3.6659183088790583,
+          "dump": 0.0034957266091651313,
+          "load": 0.003590842163909904,
+          "restore": 0.7428135444281383,
+          "decode": 0.2401619219551018
+        },
+        "time_mean": 5.352800557942828,
+        "time_max": 6.939336210954934,
+        "time95": 5.9484784972446505,
+        "max_encode": 5.349085991969332,
+        "max_restore": 1.0622632279992104,
+        "peak_gib": 22.617155075073242,
+        "vs_v13": {
+          "delta": -4.0,
+          "delta_pp": -13.793103,
+          "loss": 5,
+          "gain": 1
+        }
+      }
+    },
+    "8-12": {
+      "matched": {
+        "n": 67,
+        "exact": {
+          "sum": 35.0,
+          "base": 35.0,
+          "performance": 100.0,
+          "retained": 35,
+          "correct": 35,
+          "lost": 0,
+          "gained": 0
+        },
+        "contains": {
+          "sum": 39.0,
+          "base": 39.0,
+          "performance": 100.0,
+          "retained": 39,
+          "correct": 39,
+          "lost": 0,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 35.0,
+          "base": 35.0,
+          "performance": 100.0,
+          "retained": 35,
+          "correct": 35,
+          "lost": 0,
+          "gained": 0
+        },
+        "f1": {
+          "sum": 39.84285714285714,
+          "base": 39.84285714285714,
+          "performance": 100.0,
+          "retained": 35,
+          "correct": 35,
+          "lost": 0,
+          "gained": 0
+        },
+        "agreement": 1.0,
+        "vs_v13": {
+          "delta": 5.0,
+          "delta_pp": 14.285714,
+          "loss": 1,
+          "gain": 6
+        }
+      },
+      "asp_sound": {
+        "n": 67,
+        "exact": {
+          "sum": 27.0,
+          "base": 35.0,
+          "performance": 77.142857,
+          "retained": 26,
+          "correct": 35,
+          "lost": 9,
+          "gained": 1
+        },
+        "contains": {
+          "sum": 32.0,
+          "base": 39.0,
+          "performance": 82.051282,
+          "retained": 32,
+          "correct": 39,
+          "lost": 7,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 27.0,
+          "base": 35.0,
+          "performance": 77.142857,
+          "retained": 26,
+          "correct": 35,
+          "lost": 9,
+          "gained": 1
+        },
+        "f1": {
+          "sum": 32.7047619047619,
+          "base": 39.84285714285714,
+          "performance": 82.084379,
+          "retained": 26,
+          "correct": 35,
+          "lost": 12,
+          "gained": 2
+        },
+        "agreement": 0.5671641791044776,
+        "raw": 98784165888,
+        "size": 341899783,
+        "ratio": 288.92725529457266,
+        "min_ratio": 250.41921666918074,
+        "phase_mean": {
+          "pre": 0.4662150947191169,
+          "compress": 2.348845493176139,
+          "dump": 0.002637449510346876,
+          "load": 0.0031301329423214738,
+          "restore": 0.5656865187164799,
+          "decode": 0.20236635255217275
+        },
+        "time_mean": 3.5888810416165766,
+        "time_max": 4.99509035598021,
+        "time95": 4.257986771216383,
+        "max_encode": 3.814707317040302,
+        "max_restore": 0.903411918960046,
+        "peak_gib": 20.946877002716064,
+        "vs_v13": {
+          "delta": -3.0,
+          "delta_pp": -8.571429,
+          "loss": 3,
+          "gain": 0
+        }
+      },
+      "asp_keel": {
+        "n": 67,
+        "exact": {
+          "sum": 30.0,
+          "base": 35.0,
+          "performance": 85.714286,
+          "retained": 29,
+          "correct": 35,
+          "lost": 6,
+          "gained": 1
+        },
+        "contains": {
+          "sum": 33.0,
+          "base": 39.0,
+          "performance": 84.615385,
+          "retained": 33,
+          "correct": 39,
+          "lost": 6,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 30.0,
+          "base": 35.0,
+          "performance": 85.714286,
+          "retained": 29,
+          "correct": 35,
+          "lost": 6,
+          "gained": 1
+        },
+        "f1": {
+          "sum": 34.30793650793651,
+          "base": 39.84285714285714,
+          "performance": 86.108123,
+          "retained": 29,
+          "correct": 35,
+          "lost": 9,
+          "gained": 1
+        },
+        "agreement": 0.6119402985074627,
+        "raw": 98784165888,
+        "size": 498122759,
+        "ratio": 198.31289396676613,
+        "min_ratio": 195.1552577936496,
+        "phase_mean": {
+          "pre": 0.4662150947191169,
+          "compress": 4.716252156912954,
+          "dump": 0.0032881895226162315,
+          "load": 0.003569188757118449,
+          "restore": 0.9583012607485515,
+          "decode": 0.183118985214361
+        },
+        "time_mean": 6.330744875874718,
+        "time_max": 7.442468157969415,
+        "time95": 7.203632632322842,
+        "max_encode": 6.092032330983784,
+        "max_restore": 1.14104335202137,
+        "peak_gib": 23.515092849731445,
+        "vs_v13": {
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "loss": 0,
+          "gain": 0
+        }
+      },
+      "v13_r180": {
+        "n": 67,
+        "exact": {
+          "sum": 30.0,
+          "base": 35.0,
+          "performance": 85.714286,
+          "retained": 29,
+          "correct": 35,
+          "lost": 6,
+          "gained": 1
+        },
+        "contains": {
+          "sum": 33.0,
+          "base": 39.0,
+          "performance": 84.615385,
+          "retained": 33,
+          "correct": 39,
+          "lost": 6,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 30.0,
+          "base": 35.0,
+          "performance": 85.714286,
+          "retained": 29,
+          "correct": 35,
+          "lost": 6,
+          "gained": 1
+        },
+        "f1": {
+          "sum": 34.30793650793651,
+          "base": 39.84285714285714,
+          "performance": 86.108123,
+          "retained": 29,
+          "correct": 35,
+          "lost": 9,
+          "gained": 1
+        },
+        "agreement": 0.6119402985074627,
+        "raw": 98784165888,
+        "size": 548139188,
+        "ratio": 180.2173025585611,
+        "min_ratio": 179.96229387148102,
+        "phase_mean": {
+          "pre": 0.4662150947191169,
+          "compress": 4.086305018044389,
+          "dump": 0.0030104067739544077,
+          "load": 0.00359970359427076,
+          "restore": 0.4356638391079979,
+          "decode": 0.1829834396433113
+        },
+        "time_mean": 5.177777501883041,
+        "time_max": 6.017404984042514,
+        "time95": 5.8738824090571145,
+        "max_encode": 5.267457163077779,
+        "max_restore": 0.48093285801587626,
+        "peak_gib": 23.514986515045166,
+        "vs_v13": {
+          "delta": 0.0,
+          "delta_pp": 0.0,
+          "loss": 0,
+          "gain": 0
+        }
+      },
+      "asp_zephyr": {
+        "n": 67,
+        "exact": {
+          "sum": 26.0,
+          "base": 35.0,
+          "performance": 74.285714,
+          "retained": 25,
+          "correct": 35,
+          "lost": 10,
+          "gained": 1
+        },
+        "contains": {
+          "sum": 31.0,
+          "base": 39.0,
+          "performance": 79.487179,
+          "retained": 31,
+          "correct": 39,
+          "lost": 8,
+          "gained": 0
+        },
+        "normalized": {
+          "sum": 26.0,
+          "base": 35.0,
+          "performance": 74.285714,
+          "retained": 25,
+          "correct": 35,
+          "lost": 10,
+          "gained": 1
+        },
+        "f1": {
+          "sum": 32.2047619047619,
+          "base": 39.84285714285714,
+          "performance": 80.829449,
+          "retained": 25,
+          "correct": 35,
+          "lost": 12,
+          "gained": 2
+        },
+        "agreement": 0.582089552238806,
+        "raw": 98784165888,
+        "size": 387543687,
+        "ratio": 254.89814232995104,
+        "min_ratio": 250.4167472879583,
+        "phase_mean": {
+          "pre": 0.4662150947191169,
+          "compress": 2.354140068579868,
+          "dump": 0.0028934288238272516,
+          "load": 0.003172198552881548,
+          "restore": 0.5790368087438574,
+          "decode": 0.20277548293624795
+        },
+        "time_mean": 3.6082330823557993,
+        "time_max": 4.490055380971171,
+        "time95": 4.324870357010513,
+        "max_encode": 3.537985102040693,
+        "max_restore": 0.8330102700274438,
+        "peak_gib": 20.946877002716064,
+        "vs_v13": {
+          "delta": -4.0,
+          "delta_pp": -11.428571,
+          "loss": 5,
+          "gain": 1
+        }
+      }
+    }
+  }
+}

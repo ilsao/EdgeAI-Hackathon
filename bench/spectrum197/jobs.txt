@@ -1,0 +1,29 @@
+1026569 guard_dev logs/slurm/slurm-1026569.out logs/slurm/slurm-1026569-rank%t.{out,err}
+1026570 0 guard_dev 1026569 logs/slurm/slurm-1026570_%a.out
+1026575 0 forest logs/slurm/slurm-1026575_%a.out
+1026598 neighbors train 8 logs/slurm/slurm-1026598.out logs/slurm/slurm-1026598-rank%t.{out,err}
+1026599 0 neighbors fit 1026598 logs/slurm/slurm-1026599_%a.out
+1026601 knn_dev test 1026598 logs/slurm/slurm-1026601.out logs/slurm/slurm-1026601-rank%t.{out,err}
+1026602 0 knn_dev report 1026601 logs/slurm/slurm-1026602_%a.out
+1026605 retrieval_dev logs/slurm/slurm-1026605.out logs/slurm/slurm-1026605-rank%t.{out,err}
+1026606 0 retrieval_dev 1026605 logs/slurm/slurm-1026606_%a.out
+1026611 0 test_multi logs/slurm/slurm-1026611_%a.out
+1026631 scale_dev logs/slurm/slurm-1026631.out logs/slurm/slurm-1026631-rank%t.{out,err}
+1026632 0 scale_dev 1026631 logs/slurm/slurm-1026632_%a.out
+1026640 lens_dev logs/slurm/slurm-1026640.out logs/slurm/slurm-1026640-rank%t.{out,err}
+1026641 0 lens_dev 1026640 logs/slurm/slurm-1026641_%a.out
+1026669 edge_dev logs/slurm/slurm-1026669.out logs/slurm/slurm-1026669-rank%t.{out,err}
+1026670 0 edge_dev 1026669 logs/slurm/slurm-1026670_%a.out
+1026684 phase_dev logs/slurm/slurm-1026684.out logs/slurm/slurm-1026684-rank%t.{out,err}
+1026685 0 phase_dev 1026684 logs/slurm/slurm-1026685_%a.out
+1026686 0 choose logs/slurm/slurm-1026686_%a.out
+1026696 0 test_latent logs/slurm/slurm-1026696_%a.out
+1026700 0 decision logs/slurm/slurm-1026700_%a.out
+1026711 0 verify spectrum197 logs/slurm/slurm-1026711_%a.out
+1026712 0 parity logs/slurm/slurm-1026712_%a.out
+1026713 0 seal logs/slurm/slurm-1026713_%a.out
+1026714 eval logs/slurm/slurm-1026714.out logs/slurm/slurm-1026714-rank%t.{out,err}
+1026715 0 gather185 1026714 1026714 logs/slurm/slurm-1026715_%a.out
+1026716 0 paired_best logs/slurm/slurm-1026716_%a.out
+1026717 0 compare192 logs/slurm/slurm-1026717_%a.out
+1026718 0 transitions logs/slurm/slurm-1026718_%a.out

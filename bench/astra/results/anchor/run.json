@@ -1,0 +1,10 @@
+{
+  "tag": "anchor",
+  "kind": "stats",
+  "parts": 1,
+  "ranks": [
+    7
+  ],
+  "priority": 1,
+  "op": "anchor"
+}

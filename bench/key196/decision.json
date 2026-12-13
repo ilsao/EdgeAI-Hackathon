@@ -1,0 +1,6 @@
+{
+  "stream": "copy",
+  "direct": "stop.balance",
+  "delayed": "equal",
+  "credit": null
+}

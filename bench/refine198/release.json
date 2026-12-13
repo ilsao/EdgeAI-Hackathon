@@ -1,0 +1,18 @@
+{
+  "direct": "prior",
+  "delayed": "consistent",
+  "stream": "spectrum197",
+  "head": true,
+  "assets": "ebc6400ddb664915236027547d83373d6174120b27e9fc2bc0e3fe48cb431399",
+  "train": "1026875",
+  "fit": "1026879",
+  "policy": "single predeclared candidate; compare fixed validation after lock; keep spectrum197 if it fails",
+  "traces": [
+    "results/planes.json",
+    "results/cross-fit.json",
+    "results/cross.json",
+    "results/diagnostic.json",
+    "results/null.json",
+    "results/select.json"
+  ]
+}

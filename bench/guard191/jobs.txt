@@ -1,0 +1,3 @@
+1025771 transfer_dev logs/slurm/slurm-1025771.out logs/slurm/slurm-1025771-rank%t.{out,err}
+1025772 0 transfer_dev 1025771 logs/slurm/slurm-1025772_%a.out
+1025778 0 choose_guard 1025771 logs/slurm/slurm-1025778_%a.out

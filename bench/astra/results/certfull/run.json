@@ -1,0 +1,50 @@
+{
+  "tag": "certfull",
+  "kind": "formal",
+  "parts": 16,
+  "ranks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "priority": 34,
+  "split": "lb",
+  "prompt": true,
+  "names": [
+    "v13_r180",
+    "asp_zephyr",
+    "asp_sound",
+    "asp_keel"
+  ],
+  "release": {
+    "v13_r180": {
+      "compress.py": "fd57ddd76e689ad2fda6238c79c529c29a5c906d03afff80f0bce02ea03415a6",
+      "assets.pt": "ae070b99e1df22648ecc7b55dc50eff9c12fe6e9071aec583c7d885007496a19"
+    },
+    "asp_zephyr": {
+      "compress.py": "91f0473530774b16e3f6fc4fcf4cef7aa12afdc62e8da0f058dbc4ab9ee06323",
+      "assets.pt": "da5ea84cdc3feb4881dbfbc00c24bde8e34e56eeab0a7ab680a92ea37e550263"
+    },
+    "asp_sound": {
+      "compress.py": "f514c2c4a0e613d9aca4c8e4796398ce74103c60590cb2ab5a7745fc924f41af",
+      "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+    },
+    "asp_keel": {
+      "compress.py": "edb7492198b8744f37231d738601bad2c61a098602bc7015d93226d99e745fde",
+      "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+    }
+  }
+}

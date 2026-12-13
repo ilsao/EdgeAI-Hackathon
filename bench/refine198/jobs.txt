@@ -1,0 +1,21 @@
+1026737 planes_dev logs/slurm/slurm-1026737.out logs/slurm/slurm-1026737-rank%t.{out,err}
+1026738 0 planes_dev 1026737 logs/slurm/slurm-1026738_%a.out
+1026875 cross_train 8 logs/slurm/slurm-1026875.out logs/slurm/slurm-1026875-rank%t.{out,err}
+1026879 0 cross_fit 1026875 logs/slurm/slurm-1026879_%a.out
+1026883 cross_dev test 1026875 logs/slurm/slurm-1026883.out logs/slurm/slurm-1026883-rank%t.{out,err}
+1026884 0 cross_dev report 1026883 logs/slurm/slurm-1026884_%a.out
+1026886 null_dev logs/slurm/slurm-1026886.out logs/slurm/slurm-1026886-rank%t.{out,err}
+1026887 0 null_dev 1026886 logs/slurm/slurm-1026887_%a.out
+1026895 diagnostic test 1026875 logs/slurm/slurm-1026895.out logs/slurm/slurm-1026895-rank%t.{out,err}
+1026896 0 diagnostic report 1026895 logs/slurm/slurm-1026896_%a.out
+1026904 select_dev test 1026875 logs/slurm/slurm-1026904.out logs/slurm/slurm-1026904-rank%t.{out,err}
+1026905 0 select_dev report 1026904 logs/slurm/slurm-1026905_%a.out
+1026922 0 verify refine198 logs/slurm/slurm-1026922_%a.out
+1026926 0 parity logs/slurm/slurm-1026926_%a.out
+1026927 0 seal logs/slurm/slurm-1026927_%a.out
+1026928 eval logs/slurm/slurm-1026928.out logs/slurm/slurm-1026928-rank%t.{out,err}
+1026929 0 gather185 1026928 1026928 logs/slurm/slurm-1026929_%a.out
+1026930 0 paired_best logs/slurm/slurm-1026930_%a.out
+1026931 0 compare192 logs/slurm/slurm-1026931_%a.out
+1026932 0 transitions logs/slurm/slurm-1026932_%a.out
+1026942 0 criteria logs/slurm/slurm-1026942_%a.out

@@ -1,0 +1,5 @@
+1027631 step 019 screen202 (latent203) logs/slurm/slurm-1027631-019-screen202-rank%t.out
+1027631 step 020 panel202 (latent203) logs/slurm/slurm-1027631-020-panel202-rank%t.out
+1027631 step 021 novels202 (latent203) logs/slurm/slurm-1027631-021-novels202-rank%t.out
+1027631 step 022 blocks202 (latent203) logs/slurm/slurm-1027631-022-blocks202-rank%t.out
+1027631 step 023 review202 (latent203) logs/slurm/slurm-1027631-023-review202-rank%t.out

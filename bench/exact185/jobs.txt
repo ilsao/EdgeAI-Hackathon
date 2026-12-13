@@ -1,0 +1,20 @@
+1025475 edgefit 6 logs/slurm/slurm-1025475.out logs/slurm/slurm-1025475-rank%t.{out,err}
+1025476 0 edgefit fit 1025475 logs/slurm/slurm-1025476_%a.out
+1025479 accounting 1025475 logs/slurm/slurm-1025479.out logs/slurm/slurm-1025479-rank%t.{out,err}
+1025480 0 accounting report 1025479 logs/slurm/slurm-1025480_%a.out
+1025486 trial 1025475 first 5 logs/slurm/slurm-1025486.out logs/slurm/slurm-1025486-rank%t.{out,err}
+1025487 0 trial report first 1025486 logs/slurm/slurm-1025487_%a.out
+1025488 trial 1025475 full 15 logs/slurm/slurm-1025488.out logs/slurm/slurm-1025488-rank%t.{out,err}
+1025489 0 trial report full 1025488 logs/slurm/slurm-1025489_%a.out
+1025491 0 package 1025475 logs/slurm/slurm-1025491_%a.out
+1025493 allpack logs/slurm/slurm-1025493.out logs/slurm/slurm-1025493-rank%t.{out,err}
+1025494 0 allpack 1025493 logs/slurm/slurm-1025494_%a.out
+1025495 0 seal logs/slurm/slurm-1025495_%a.out
+1025496 eval logs/slurm/slurm-1025496.out logs/slurm/slurm-1025496-rank%t.{out,err}
+1025497 0 gather185 1025496 1025496 logs/slurm/slurm-1025497_%a.out
+1025493 imported bench/transfer/trial.py by mistake. Renamed local trial.py to roundtrip185.py and reran, dependent 1025494-1025497 cancelled.
+1025499 allpack logs/slurm/slurm-1025499.out logs/slurm/slurm-1025499-rank%t.{out,err}
+1025500 0 allpack 1025499 logs/slurm/slurm-1025500_%a.out
+1025501 0 seal logs/slurm/slurm-1025501_%a.out
+1025502 eval logs/slurm/slurm-1025502.out logs/slurm/slurm-1025502-rank%t.{out,err}
+1025503 0 gather185 1025502 1025502 logs/slurm/slurm-1025503_%a.out

@@ -1,0 +1,27 @@
+{
+  "eligible": [],
+  "checks": {
+    "abs": {
+      "overall_kl": true,
+      "agreement": true,
+      "choices": true,
+      "floor": true,
+      "size": false
+    },
+    "rms": {
+      "overall_kl": true,
+      "agreement": true,
+      "choices": true,
+      "floor": true,
+      "size": false
+    },
+    "blend": {
+      "overall_kl": true,
+      "agreement": true,
+      "choices": true,
+      "floor": true,
+      "size": false
+    }
+  },
+  "selected": null
+}

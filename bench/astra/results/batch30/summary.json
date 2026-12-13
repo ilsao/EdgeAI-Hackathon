@@ -1,0 +1,319 @@
+{
+  "n": 30,
+  "files": {
+    "v13_r180": {
+      "compress.py": "fd57ddd76e689ad2fda6238c79c529c29a5c906d03afff80f0bce02ea03415a6",
+      "assets.pt": "ae070b99e1df22648ecc7b55dc50eff9c12fe6e9071aec583c7d885007496a19"
+    },
+    "asp_zephyr": {
+      "compress.py": "91f0473530774b16e3f6fc4fcf4cef7aa12afdc62e8da0f058dbc4ab9ee06323",
+      "assets.pt": "da5ea84cdc3feb4881dbfbc00c24bde8e34e56eeab0a7ab680a92ea37e550263"
+    },
+    "asp_sound": {
+      "compress.py": "f514c2c4a0e613d9aca4c8e4796398ce74103c60590cb2ab5a7745fc924f41af",
+      "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+    },
+    "asp_keel": {
+      "compress.py": "edb7492198b8744f37231d738601bad2c61a098602bc7015d93226d99e745fde",
+      "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+    }
+  },
+  "runs": [
+    {
+      "job": "1031660",
+      "part": 0,
+      "name": "v13_r180",
+      "mode": "delayed",
+      "files": {
+        "v13_r180": {
+          "compress.py": "fd57ddd76e689ad2fda6238c79c529c29a5c906d03afff80f0bce02ea03415a6",
+          "assets.pt": "ae070b99e1df22648ecc7b55dc50eff9c12fe6e9071aec583c7d885007496a19"
+        },
+        "asp_zephyr": {
+          "compress.py": "91f0473530774b16e3f6fc4fcf4cef7aa12afdc62e8da0f058dbc4ab9ee06323",
+          "assets.pt": "da5ea84cdc3feb4881dbfbc00c24bde8e34e56eeab0a7ab680a92ea37e550263"
+        },
+        "asp_sound": {
+          "compress.py": "f514c2c4a0e613d9aca4c8e4796398ce74103c60590cb2ab5a7745fc924f41af",
+          "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+        },
+        "asp_keel": {
+          "compress.py": "edb7492198b8744f37231d738601bad2c61a098602bc7015d93226d99e745fde",
+          "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+        }
+      },
+      "device": "NVIDIA H200",
+      "source": "9bda42e089b2c3b1a54f106563defc6e80ee27056187e5d7644459ab641055f4",
+      "wall": 284.20625406398904,
+      "init": [
+        3.7695620709564537,
+        4.092176259960979
+      ],
+      "sha": "f292384a4f658eae89199192a1cd3885457a2694b702dbb7c156af30df25eb5a",
+      "max_seconds": 32.675119286053814,
+      "over60": 0,
+      "peak_gib": 25.886118412017822,
+      "total": 260.9580900820438,
+      "steps512": 5
+    },
+    {
+      "job": "1031661",
+      "part": 1,
+      "name": "asp_zephyr",
+      "mode": "delayed",
+      "files": {
+        "v13_r180": {
+          "compress.py": "fd57ddd76e689ad2fda6238c79c529c29a5c906d03afff80f0bce02ea03415a6",
+          "assets.pt": "ae070b99e1df22648ecc7b55dc50eff9c12fe6e9071aec583c7d885007496a19"
+        },
+        "asp_zephyr": {
+          "compress.py": "91f0473530774b16e3f6fc4fcf4cef7aa12afdc62e8da0f058dbc4ab9ee06323",
+          "assets.pt": "da5ea84cdc3feb4881dbfbc00c24bde8e34e56eeab0a7ab680a92ea37e550263"
+        },
+        "asp_sound": {
+          "compress.py": "f514c2c4a0e613d9aca4c8e4796398ce74103c60590cb2ab5a7745fc924f41af",
+          "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+        },
+        "asp_keel": {
+          "compress.py": "edb7492198b8744f37231d738601bad2c61a098602bc7015d93226d99e745fde",
+          "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+        }
+      },
+      "device": "NVIDIA H200",
+      "source": "9bda42e089b2c3b1a54f106563defc6e80ee27056187e5d7644459ab641055f4",
+      "wall": 235.97000518301502,
+      "init": [
+        4.4024661389994435,
+        4.423471672984306
+      ],
+      "sha": "5d6bdd52598d8a6438ea37eabc755ac3b70301346f32eff19deb629c6cc6a6a0",
+      "max_seconds": 30.632288216031156,
+      "over60": 0,
+      "peak_gib": 22.597473621368408,
+      "total": 211.6853009533952,
+      "steps512": 5
+    },
+    {
+      "job": "1031662",
+      "part": 2,
+      "name": "asp_sound",
+      "mode": "delayed",
+      "files": {
+        "v13_r180": {
+          "compress.py": "fd57ddd76e689ad2fda6238c79c529c29a5c906d03afff80f0bce02ea03415a6",
+          "assets.pt": "ae070b99e1df22648ecc7b55dc50eff9c12fe6e9071aec583c7d885007496a19"
+        },
+        "asp_zephyr": {
+          "compress.py": "91f0473530774b16e3f6fc4fcf4cef7aa12afdc62e8da0f058dbc4ab9ee06323",
+          "assets.pt": "da5ea84cdc3feb4881dbfbc00c24bde8e34e56eeab0a7ab680a92ea37e550263"
+        },
+        "asp_sound": {
+          "compress.py": "f514c2c4a0e613d9aca4c8e4796398ce74103c60590cb2ab5a7745fc924f41af",
+          "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+        },
+        "asp_keel": {
+          "compress.py": "edb7492198b8744f37231d738601bad2c61a098602bc7015d93226d99e745fde",
+          "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+        }
+      },
+      "device": "NVIDIA H200",
+      "source": "9bda42e089b2c3b1a54f106563defc6e80ee27056187e5d7644459ab641055f4",
+      "wall": 232.0645540879923,
+      "init": [
+        3.498443433025386,
+        3.4673680210253224
+      ],
+      "sha": "bf6a93b55ffa5ee5846dc03a2c0f91366d7df61b998f5de85a2a69d7bddb265b",
+      "max_seconds": 30.306822185986675,
+      "over60": 0,
+      "peak_gib": 22.597444534301758,
+      "total": 209.60988024697872,
+      "steps512": 5
+    },
+    {
+      "job": "1031663",
+      "part": 3,
+      "name": "asp_keel",
+      "mode": "delayed",
+      "files": {
+        "v13_r180": {
+          "compress.py": "fd57ddd76e689ad2fda6238c79c529c29a5c906d03afff80f0bce02ea03415a6",
+          "assets.pt": "ae070b99e1df22648ecc7b55dc50eff9c12fe6e9071aec583c7d885007496a19"
+        },
+        "asp_zephyr": {
+          "compress.py": "91f0473530774b16e3f6fc4fcf4cef7aa12afdc62e8da0f058dbc4ab9ee06323",
+          "assets.pt": "da5ea84cdc3feb4881dbfbc00c24bde8e34e56eeab0a7ab680a92ea37e550263"
+        },
+        "asp_sound": {
+          "compress.py": "f514c2c4a0e613d9aca4c8e4796398ce74103c60590cb2ab5a7745fc924f41af",
+          "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+        },
+        "asp_keel": {
+          "compress.py": "edb7492198b8744f37231d738601bad2c61a098602bc7015d93226d99e745fde",
+          "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+        }
+      },
+      "device": "NVIDIA H200",
+      "source": "9bda42e089b2c3b1a54f106563defc6e80ee27056187e5d7644459ab641055f4",
+      "wall": 307.65706732397666,
+      "init": [
+        3.7314730010111816,
+        3.51874793600291
+      ],
+      "sha": "0415628e2ae9b650c82c7e7ddd258c729974dfc3d1fd7092e1b2e08e03805f2b",
+      "max_seconds": 33.84668703103671,
+      "over60": 0,
+      "peak_gib": 25.957804203033447,
+      "total": 284.5366058734362,
+      "steps512": 5
+    },
+    {
+      "job": "1031664",
+      "part": 4,
+      "name": "v13_r180",
+      "mode": "complete",
+      "files": {
+        "v13_r180": {
+          "compress.py": "fd57ddd76e689ad2fda6238c79c529c29a5c906d03afff80f0bce02ea03415a6",
+          "assets.pt": "ae070b99e1df22648ecc7b55dc50eff9c12fe6e9071aec583c7d885007496a19"
+        },
+        "asp_zephyr": {
+          "compress.py": "91f0473530774b16e3f6fc4fcf4cef7aa12afdc62e8da0f058dbc4ab9ee06323",
+          "assets.pt": "da5ea84cdc3feb4881dbfbc00c24bde8e34e56eeab0a7ab680a92ea37e550263"
+        },
+        "asp_sound": {
+          "compress.py": "f514c2c4a0e613d9aca4c8e4796398ce74103c60590cb2ab5a7745fc924f41af",
+          "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+        },
+        "asp_keel": {
+          "compress.py": "edb7492198b8744f37231d738601bad2c61a098602bc7015d93226d99e745fde",
+          "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+        }
+      },
+      "device": "NVIDIA H200",
+      "source": "9bda42e089b2c3b1a54f106563defc6e80ee27056187e5d7644459ab641055f4",
+      "wall": 282.36824340498424,
+      "init": [
+        3.4555040070263203,
+        3.4434803450130858
+      ],
+      "sha": "f05ffb0b850d03b55aea1abb5edfdda717381fe4654b3e27083afeb40e39d178",
+      "max_seconds": 33.00785947003169,
+      "over60": 0,
+      "peak_gib": 25.894464015960693,
+      "total": 260.3208775827661,
+      "steps512": 5
+    },
+    {
+      "job": "1031665",
+      "part": 5,
+      "name": "asp_zephyr",
+      "mode": "complete",
+      "files": {
+        "v13_r180": {
+          "compress.py": "fd57ddd76e689ad2fda6238c79c529c29a5c906d03afff80f0bce02ea03415a6",
+          "assets.pt": "ae070b99e1df22648ecc7b55dc50eff9c12fe6e9071aec583c7d885007496a19"
+        },
+        "asp_zephyr": {
+          "compress.py": "91f0473530774b16e3f6fc4fcf4cef7aa12afdc62e8da0f058dbc4ab9ee06323",
+          "assets.pt": "da5ea84cdc3feb4881dbfbc00c24bde8e34e56eeab0a7ab680a92ea37e550263"
+        },
+        "asp_sound": {
+          "compress.py": "f514c2c4a0e613d9aca4c8e4796398ce74103c60590cb2ab5a7745fc924f41af",
+          "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+        },
+        "asp_keel": {
+          "compress.py": "edb7492198b8744f37231d738601bad2c61a098602bc7015d93226d99e745fde",
+          "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+        }
+      },
+      "device": "NVIDIA H200",
+      "source": "9bda42e089b2c3b1a54f106563defc6e80ee27056187e5d7644459ab641055f4",
+      "wall": 241.73225099701085,
+      "init": [
+        3.5337434409884736,
+        3.505143574991962
+      ],
+      "sha": "5f2c3d7a137c9bfc8fcceba5b1b6390963e70bfd64a1dd212c45139b12001659",
+      "max_seconds": 34.60573676900822,
+      "over60": 0,
+      "peak_gib": 22.588003158569336,
+      "total": 219.40301077082404,
+      "steps512": 5
+    },
+    {
+      "job": "1031666",
+      "part": 6,
+      "name": "asp_sound",
+      "mode": "complete",
+      "files": {
+        "v13_r180": {
+          "compress.py": "fd57ddd76e689ad2fda6238c79c529c29a5c906d03afff80f0bce02ea03415a6",
+          "assets.pt": "ae070b99e1df22648ecc7b55dc50eff9c12fe6e9071aec583c7d885007496a19"
+        },
+        "asp_zephyr": {
+          "compress.py": "91f0473530774b16e3f6fc4fcf4cef7aa12afdc62e8da0f058dbc4ab9ee06323",
+          "assets.pt": "da5ea84cdc3feb4881dbfbc00c24bde8e34e56eeab0a7ab680a92ea37e550263"
+        },
+        "asp_sound": {
+          "compress.py": "f514c2c4a0e613d9aca4c8e4796398ce74103c60590cb2ab5a7745fc924f41af",
+          "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+        },
+        "asp_keel": {
+          "compress.py": "edb7492198b8744f37231d738601bad2c61a098602bc7015d93226d99e745fde",
+          "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+        }
+      },
+      "device": "NVIDIA H200",
+      "source": "9bda42e089b2c3b1a54f106563defc6e80ee27056187e5d7644459ab641055f4",
+      "wall": 242.94217402895447,
+      "init": [
+        3.730330981023144,
+        3.7261547159869224
+      ],
+      "sha": "3bb24616ee347f6ba247102c26b290d1b67722e7fbf62ca5cfa4ac0c8ba2bb08",
+      "max_seconds": 34.70679713302525,
+      "over60": 0,
+      "peak_gib": 22.587974071502686,
+      "total": 220.06500765000237,
+      "steps512": 5
+    },
+    {
+      "job": "1031667",
+      "part": 7,
+      "name": "asp_keel",
+      "mode": "complete",
+      "files": {
+        "v13_r180": {
+          "compress.py": "fd57ddd76e689ad2fda6238c79c529c29a5c906d03afff80f0bce02ea03415a6",
+          "assets.pt": "ae070b99e1df22648ecc7b55dc50eff9c12fe6e9071aec583c7d885007496a19"
+        },
+        "asp_zephyr": {
+          "compress.py": "91f0473530774b16e3f6fc4fcf4cef7aa12afdc62e8da0f058dbc4ab9ee06323",
+          "assets.pt": "da5ea84cdc3feb4881dbfbc00c24bde8e34e56eeab0a7ab680a92ea37e550263"
+        },
+        "asp_sound": {
+          "compress.py": "f514c2c4a0e613d9aca4c8e4796398ce74103c60590cb2ab5a7745fc924f41af",
+          "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+        },
+        "asp_keel": {
+          "compress.py": "edb7492198b8744f37231d738601bad2c61a098602bc7015d93226d99e745fde",
+          "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+        }
+      },
+      "device": "NVIDIA H200",
+      "source": "9bda42e089b2c3b1a54f106563defc6e80ee27056187e5d7644459ab641055f4",
+      "wall": 244.50917686294997,
+      "init": [
+        3.848196344973985,
+        3.746054978983011
+      ],
+      "sha": "518f631ab5a90cac6804afbd4696ab194d32e748e60a56cfbae838226bbd1eff",
+      "max_seconds": 34.87743245594902,
+      "over60": 0,
+      "peak_gib": 22.587974071502686,
+      "total": 221.50579951284453,
+      "steps512": 5
+    }
+  ]
+}

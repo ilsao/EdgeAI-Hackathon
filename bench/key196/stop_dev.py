@@ -1,0 +1,185 @@
+"""Check whether both leading tokens predict a complete response."""
+
+import json
+import sys
+
+import splits
+import torch
+from contrast_dev import examples
+from detail_dev import loc as old_loc
+from direct193 import realize
+from fd import f, load, scores_row, size
+from gain_dev import HERE, loc
+from margin_dev import contrast_gaps as context_estimates
+from mc import DATA
+from replay_dev import loc as matched_loc
+from shared185 import OLD
+from transformers import DynamicCache
+from views_dev import view_gaps
+
+
+def stop_prob(model, kv, ids, index):
+    n = ids.numel()
+    pos = ids.new_tensor([n])
+    stops = model.generation_config.eos_token_id
+    stop_ids = list(stops) if isinstance(stops, (tuple, list)) else [stops]
+    all_seen = torch.ones((1, 32, 1, n + 1), device=ids.device, dtype=torch.bool)
+    out = model(
+        input_ids=index.view(1, 1),
+        attention_mask={"full_attention": all_seen},
+        position_ids=pos[None],
+        cache_position=pos,
+        past_key_values=DynamicCache.from_legacy_cache(kv),
+        use_cache=True,
+        logits_to_keep=1,
+    )
+    return out.logits[0, 0].float().softmax(-1)[stop_ids].sum()
+
+
+def contrast_gaps(model, kv, ids, first):
+    top, idx = first.topk(2)
+    gap = top[0] - top[1]
+    estimates = context_estimates(model, kv, ids, first)
+    prior = estimates["prior"]
+    stable = estimates["stable"]
+    stop = torch.stack([stop_prob(model, kv, ids, z) for z in idx])
+    conf = stop.min()
+    condition = conf > 0.5
+    multiview = gap - 0.25 * view_gaps(model, kv, ids, idx).mean()
+    length = (stop[0].clamp_min(0.5) / stop[1].clamp_min(0.5)).log()
+    return {
+        "prior": prior,
+        "short": torch.where(condition, multiview, prior),
+        "balance": torch.where(condition, multiview, stable),
+        "joint": torch.where(condition, multiview + length, stable),
+        "mix": conf * multiview + (1 - conf) * stable,
+    }
+
+
+@torch.inference_mode()
+def run():
+    model, tok = load()
+    obj = f.codec(OLD.parent / "replay195/compress.py", 1, model, tok)
+    g = obj.finalize.__globals__
+    old = g["contrast"]
+    rows = splits.fixed_batch("dev")
+    output = []
+    for tag, ix, j, ids, limit in examples(rows):
+        n = ids.numel()
+        _, kv, q = f.prefill(model, ids, 32)
+        first = g["exact_step"](model, kv, ids[:, -1:])
+        top, _idx = first.topk(2)
+        rec = {"tag": tag, "ix": ix, "j": j, "n": n, "choices": {}}
+        if float(top[0] - top[1]) <= 1.5:
+            estimates = contrast_gaps(model, kv, ids, first)
+            choices = {k: bool(z < 0) for k, z in estimates.items()}
+            assert choices["prior"] == (old(model, kv, ids, first) is not None)
+            rec["choices"] = choices
+            if len(set(choices.values())) > 1:
+                if tag == "prompt":
+                    row = scores_row(tag, ix, ids)
+                    obj.importance = lambda *args, row=row: row["scores"].cuda()
+                answers = []
+                costs = []
+                for yes in [False, True]:
+
+                    def alternate(model, kv, ids, first, yes=yes):
+                        return int(first.topk(2).indices[1]) if yes else None
+
+                    g["contrast"] = alternate
+                    packet = obj.compress(
+                        kv, q, {"input_ids": ids, "context_length": n}
+                    )
+                    layers = obj.decompress(packet)
+                    assert size(packet) * 1851 <= n * 1474560
+                    costs.append(size(packet))
+                    y = realize(model, layers, ids, limit)
+                    answers.append(tok.decode(y, skip_special_tokens=True))
+                    del layers, packet
+                rec.update(answers=answers, cost=costs)
+                g["contrast"] = old
+                print(tag, len(output), n, flush=True)
+        del kv, q
+        assert not f.hooks(model)
+        output.append(rec)
+    del obj, model, tok, g
+    ref = f.source(rows, ("answers", "all_classes"))
+    saved = json.loads(old_loc("1025978", f.shard).read_bytes())
+    matched = json.loads(matched_loc("1026178", f.shard).read_bytes())
+    for r, prev in zip(output, saved, strict=True):
+        i = r["ix"]
+        assert all(r[k] == prev[k] for k in ("tag", "ix", "j", "n"))
+        base, _, prior = prev["score"]
+        if r["tag"] == "prompt":
+            assert matched[i]["id"] == rows[i]["id"] == prev["id"]
+            prior = matched[i]["score"]["matched"]
+            assert base == matched[i]["base"]
+        r["prior"] = prior
+        r["base"] = base
+        if "answers" not in r:
+            r["score"] = [prior, prior]
+            continue
+        answers = r.pop("answers")
+        if r["tag"] == "race":
+            target = torch.load(DATA / f"dev{i}.pt", weights_only=True)[r["j"]][1]
+            r["score"] = [int(a.strip().upper() == target) for a in answers]
+        else:
+            sample = rows[i]
+            src = ref[sample["id"]]
+            spec = {**sample, "answers": src["answers"], "classes": src["all_classes"]}
+            r["score"] = [float(f.score(spec, a)) for a in answers]
+    loc(f.job, f.shard).write_text(json.dumps(output, allow_nan=False))
+
+
+def report(job):
+    rows = [
+        dict(r, shard=i)
+        for i in range(16)
+        for r in json.loads(loc(job, i).read_bytes())
+    ]
+    report = {"job": job}
+    for tag, count in [("race", 1200), ("prompt", 240)]:
+        data = [r for r in rows if r["tag"] == tag]
+        assert (
+            len(data)
+            == len(
+                {
+                    ((r["shard"] if tag == "prompt" else 0), r["ix"], r["j"])
+                    for r in data
+                }
+            )
+            == count
+        )
+        base = sum(r["base"] for r in data)
+
+        def get(r, name):
+            return r["score"][int(r["choices"].get(name, False))]
+
+        res = {}
+        for name in next(r["choices"] for r in data if r["choices"]):
+            changes = [get(r, name) - get(r, "prior") for r in data]
+            res[name] = {
+                "total": sum(get(r, name) for r in data),
+                "perf": 100 * sum(get(r, name) for r in data) / base,
+                "affected": sum(
+                    r["choices"].get(name) != r["choices"].get("prior") for r in data
+                ),
+                "improved": sum(x > 0 for x in changes),
+                "worse": sum(x < 0 for x in changes),
+                "delta": sum(changes),
+            }
+        report[tag] = {
+            "base": base,
+            "n": len(data),
+            "arms": res,
+            "drift": sum(get(r, "prior") != r["prior"] for r in data),
+        }
+    print(report)
+    (HERE / "results/stop.json").write_text(json.dumps(report, indent=2) + "\n")
+
+
+if __name__ == "__main__":
+    if len(sys.argv) == 1:
+        run()
+    else:
+        report(sys.argv[1])

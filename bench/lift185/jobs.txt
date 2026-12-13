@@ -1,0 +1,60 @@
+1024213 0-15 cost185 run 6 logs/slurm/slurm-1024213_%a.out
+1024214 0 cost185 report 1024213 logs/slurm/slurm-1024214_%a.out
+1024213 calibration diagnostics indexed the FP16 scales instead of the packed boundary. 1024214 invalidated. Rerun with corrected field indexing.
+1024243 0-15 cost185 run 6 logs/slurm/slurm-1024243_%a.out
+1024244 0 cost185 report 1024243 logs/slurm/slurm-1024244_%a.out
+1024213_1 stale trial stopped before completion after identical field error on all other shards
+1024258 0-15 dev.sbatch cache185 5 and subsequent development stages. logs/slurm/slurm-1024258_%a.out
+Cancelled pending 1024258 1024244 1024243 as Slurm failed to remove dependency on long-running node cleanup. 1024214 also cancelled.
+1024264 0-15%15 cost185 run 6 logs/slurm/slurm-1024264_%a.out
+1024265 0 cost185 report 1024264 logs/slurm/slurm-1024265_%a.out
+1024266 0-15%15 dev.sbatch cache185 5 and subsequent development stages logs/slurm/slurm-1024266_%a.out
+1024266 stage 1 cross185 1024266 cross 3 logs/slurm/slurm-1024266_%a.out
+1024266 stage 2 smoke185 1024266 logs/slurm/slurm-1024266_%a.out
+1024266 stage 3 probe185 1024266 head 4 logs/slurm/slurm-1024266_%a.out
+1024266 stage 4 dev185 1024266 cross logs/slurm/slurm-1024266_%a.out
+1024266 stage 5 direct185 1024266 pursuit 5 logs/slurm/slurm-1024266_%a.out
+1024266 stage 6 dev185 1024266 head pursuit logs/slurm/slurm-1024266_%a.out
+1024266 stage 7 tune185 1024266 direction 5 logs/slurm/slurm-1024266_%a.out
+1024266 stage 8 dev185 1024266 direction logs/slurm/slurm-1024266_%a.out
+1024266 stage 9 dev185 plus 1024266 plus 4 logs/slurm/slurm-1024266_%a.out
+1024266 stage 10 dev185 1024266 plus logs/slurm/slurm-1024266_%a.out
+1024266 stage 11 dev185 calibrate 20 logs/slurm/slurm-1024266_%a.out
+1024266 stage 12 dev185 calibrate 20 logs/slurm/slurm-1024266_%a.out
+1024266 stage 11 collided with bench/distill/train.py. Stage 12 retries missing outputs only with local logits.
+1024266_4 on 25a-hgpn151 cancelled after confirmed CUDA UVM uninterruptible sleep at uvm_gpu_retain_by_uuid. Preserve stage 0 and 1 files.
+1024425 4 repair.sbatch 1024266 original stages 2,3,5,7,9,12 on healthy node after 1024266_0 exits. logs/slurm/slurm-1024425_4.out
+1024451 0 build185 pilot logs/slurm/slurm-1024451_%a.out
+1024266 15-shard throttle restored to 16 after Slurm released previous allocation.
+1024470 0-15%14 budget185 1024266 allocation 4 logs/slurm/slurm-1024470_%a.out
+1024471 0 pilot185 1024470 allocation logs/slurm/slurm-1024471_%a.out
+1024472 0 train185 report 1024266 logs/slurm/slurm-1024472_%a.out
+1024473 0 dev185 1024266 wire head pursuit direction plus logs/slurm/slurm-1024473_%a.out
+1024510 dev.sbatch 0-15 budget185 1024266 teacher 5 logs/slurm/slurm-1024510_%a.out
+1024510 stage 1 refine185 1024266 refine 4 logs/slurm/slurm-1024510_%a.out
+1024510 stage 2 dev185 1024510 teacher logs/slurm/slurm-1024510_%a.out
+1024470 all 16 outputs present, 1024471 may summarize. 1024510 throttle reduced to 13 for 25a-hgpn014 cleanup. Updating the existing array exclusion list failed (Unspecified error). Attempt to submit 16 shards across h200_256gpu,16gpus,8gpus failed QOSMaxSubmitJobPerUserLimit. 1024510 uses h200_256gpu.
+1024470 shards 4,5,6 on 25a-hgpn014 in zombie state after saved results. Cancel teardown tasks and blocked pending dependencies 1024471 1024510. Reissue summary.
+1024533 0 pilot185 1024470 allocation logs/slurm/slurm-1024533_%a.out
+1024571 dev.sbatch 0-15 budget185 1024266 teacher 5 logs/slurm/slurm-1024571_%a.out
+1024571 stage 1 refine185 1024266 refine 4 logs/slurm/slurm-1024571_%a.out
+1024571 stage 2 dev185 1024571 teacher logs/slurm/slurm-1024571_%a.out
+1024571 stage 1 failed before trials due to torch inference_mode wrapper namespace. Retry via finalize.
+1024571 stage 3 refine185 1024266 refine 4 logs/slurm/slurm-1024571_%a.out
+1024571 stage 4 study185 1024266 paired 5 logs/slurm/slurm-1024571_%a.out
+1024571 stage 5 dev185 1024571 refine logs/slurm/slurm-1024571_%a.out
+1024571 stage 6 online185 1024266 surrogate 5 logs/slurm/slurm-1024571_%a.out
+1024571 stage 7 dev185 1024571 paired logs/slurm/slurm-1024571_%a.out
+1024571 stage 8 dev185 1024571 surrogate logs/slurm/slurm-1024571_%a.out
+1024571 stage 9 cache185 15 logs/slurm/slurm-1024571_%a.out
+1024571 stage 10 full185 run logs/slurm/slurm-1024571_%a.out
+1024571 stage 11 prepare185 finish 1024571 logs/slurm/slurm-1024571_%a.out
+1024571 stage 12 prepare185 exit logs/slurm/slurm-1024571_%a.out
+1024571 first build stopped by ruff RUF059. Preserve selected parameters and remove unused function argument.
+1024703 0 build185 final logs/slurm/slurm-1024703_%a.out
+1024704 0 prepare185 verify 1024571 logs/slurm/slurm-1024704_%a.out
+1024707 eval.sbatch h200_256gpu,8gpus 0-7 both logs/slurm/slurm-1024707_%a.out
+1024708 eval.sbatch h200_256gpu,16gpus 8-15 both logs/slurm/slurm-1024708_%a.out
+1024710 0 gather185 1024707 1024708 logs/slurm/slurm-1024710_%a.out
+1024724 0 risk185 logs/slurm/slurm-1024724_%a.out
+Interim development summaries of 15 shards are archived at /work/$USER/edgeai-kv/lift185/1024266/interim. The repository contains the final 16-shard summaries.

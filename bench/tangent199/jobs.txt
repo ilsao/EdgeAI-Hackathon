@@ -1,0 +1,22 @@
+1027065 probe test 4 logs/slurm/slurm-1027065.out logs/slurm/slurm-1027065-rank%t.{out,err}
+1027066 0 probe report 1027065 logs/slurm/slurm-1027066_%a.out
+1027081 veto test 1026875 logs/slurm/slurm-1027081.out logs/slurm/slurm-1027081-rank%t.{out,err}
+1027082 0 veto report 1027081 logs/slurm/slurm-1027082_%a.out
+1027098 marginal train 12 12 logs/slurm/slurm-1027098.out logs/slurm/slurm-1027098-rank%t.{out,err}
+1027099 0 marginal fit 1027098 logs/slurm/slurm-1027099_%a.out
+1027103 allocation test 1027098 24 8 logs/slurm/slurm-1027103.out logs/slurm/slurm-1027103-rank%t.{out,err}
+1027104 0 allocation report 1027103 logs/slurm/slurm-1027104_%a.out
+1027114 0 decision logs/slurm/slurm-1027114_%a.out (25a-lgn02 sbatch timeout, job ID recovered from Slurm and confirmed in stdout)
+1027131 confirm test 1027098 1027103 logs/slurm/slurm-1027131.out logs/slurm/slurm-1027131-rank%t.{out,err}
+1027132 0 confirm report 1027131 logs/slurm/slurm-1027132_%a.out
+1027136 0 lock_choice logs/slurm/slurm-1027136_%a.out
+1027142 0 verify tangent199 logs/slurm/slurm-1027142_%a.out
+1027143 0 parity logs/slurm/slurm-1027143_%a.out
+1027144 0 seal logs/slurm/slurm-1027144_%a.out
+1027145 eval logs/slurm/slurm-1027145.out logs/slurm/slurm-1027145-rank%t.{out,err}
+1027146 0 gather185 1027145 1027145 logs/slurm/slurm-1027146_%a.out
+1027147 0 paired_best logs/slurm/slurm-1027147_%a.out
+1027148 0 compare192 logs/slurm/slurm-1027148_%a.out
+1027149 0 transitions logs/slurm/slurm-1027149_%a.out
+1027150 0 compare_reference logs/slurm/slurm-1027150_%a.out
+1027151 0 criteria logs/slurm/slurm-1027151_%a.out

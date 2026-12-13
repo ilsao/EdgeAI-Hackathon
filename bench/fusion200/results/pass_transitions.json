@@ -1,0 +1,326 @@
+{
+  "job": "1027631",
+  "locks": {
+    "fit176": {
+      "compress.py": "37527785f4cc225ef0a0e8f05066cb0f6fcdd37fd2e16120824bb685d166a900",
+      "assets.pt": "ae070b99e1df22648ecc7b55dc50eff9c12fe6e9071aec583c7d885007496a19"
+    },
+    "spectrum197": {
+      "compress.py": "b2c4df3c70161f2d18656fbf1bc43c83e130bf61593576b57715b5b92ddda338",
+      "assets.pt": "73b92cf184354be055280a8af7b0b9ebbc91e6e15999260a2e2f6ec4666f1e26"
+    },
+    "fusion200": {
+      "compress.py": "32c1f65b3d59a3bc9645177dbc6b3f41bef54d1e9cc9c287047bdb968d5f8727",
+      "assets.pt": "ebc6400ddb664915236027547d83373d6174120b27e9fc2bc0e3fe48cb431399"
+    }
+  },
+  "n": 20000,
+  "metrics": {
+    "lb": {
+      "0": {
+        "valid": 20000,
+        "below95": {
+          "fit176": 0.01205,
+          "spectrum197": 0.0009,
+          "fusion200": 0.0009
+        },
+        "fit176": {
+          "fail_to_pass": 0.012,
+          "pass_to_fail": 0.00085,
+          "net_pass_pp": 1.115,
+          "both_fail": 5e-05
+        },
+        "spectrum197": {
+          "fail_to_pass": 0.0,
+          "pass_to_fail": 0.0,
+          "net_pass_pp": 0.0,
+          "both_fail": 0.0009
+        }
+      },
+      "8": {
+        "valid": 20000,
+        "below95": {
+          "fit176": 0.1337,
+          "spectrum197": 0.10265,
+          "fusion200": 0.1
+        },
+        "fit176": {
+          "fail_to_pass": 0.0705,
+          "pass_to_fail": 0.0368,
+          "net_pass_pp": 3.369999999999999,
+          "both_fail": 0.0632
+        },
+        "spectrum197": {
+          "fail_to_pass": 0.00745,
+          "pass_to_fail": 0.0048,
+          "net_pass_pp": 0.26500000000000007,
+          "both_fail": 0.0952
+        }
+      },
+      "15": {
+        "valid": 20000,
+        "below95": {
+          "fit176": 0.2297,
+          "spectrum197": 0.18525,
+          "fusion200": 0.18025
+        },
+        "fit176": {
+          "fail_to_pass": 0.10525,
+          "pass_to_fail": 0.0558,
+          "net_pass_pp": 4.944999999999999,
+          "both_fail": 0.12445
+        },
+        "spectrum197": {
+          "fail_to_pass": 0.01775,
+          "pass_to_fail": 0.01275,
+          "net_pass_pp": 0.49999999999999994,
+          "both_fail": 0.1675
+        }
+      },
+      "22": {
+        "valid": 20000,
+        "below95": {
+          "fit176": 0.31505,
+          "spectrum197": 0.25765,
+          "fusion200": 0.25245
+        },
+        "fit176": {
+          "fail_to_pass": 0.12955,
+          "pass_to_fail": 0.06695,
+          "net_pass_pp": 6.260000000000001,
+          "both_fail": 0.1855
+        },
+        "spectrum197": {
+          "fail_to_pass": 0.0259,
+          "pass_to_fail": 0.0207,
+          "net_pass_pp": 0.52,
+          "both_fail": 0.23175
+        }
+      },
+      "30": {
+        "valid": 20000,
+        "below95": {
+          "fit176": 0.3964,
+          "spectrum197": 0.3363,
+          "fusion200": 0.32845
+        },
+        "fit176": {
+          "fail_to_pass": 0.14405,
+          "pass_to_fail": 0.0761,
+          "net_pass_pp": 6.795000000000001,
+          "both_fail": 0.25235
+        },
+        "spectrum197": {
+          "fail_to_pass": 0.0342,
+          "pass_to_fail": 0.02635,
+          "net_pass_pp": 0.7850000000000003,
+          "both_fail": 0.3021
+        }
+      }
+    },
+    "contains": {
+      "0": {
+        "valid": 20000,
+        "below95": {
+          "fit176": 0.26935,
+          "spectrum197": 0.0881,
+          "fusion200": 0.0881
+        },
+        "fit176": {
+          "fail_to_pass": 0.24545,
+          "pass_to_fail": 0.0642,
+          "net_pass_pp": 18.125000000000004,
+          "both_fail": 0.0239
+        },
+        "spectrum197": {
+          "fail_to_pass": 0.0,
+          "pass_to_fail": 0.0,
+          "net_pass_pp": 0.0,
+          "both_fail": 0.0881
+        }
+      },
+      "8": {
+        "valid": 20000,
+        "below95": {
+          "fit176": 0.3739,
+          "spectrum197": 0.2878,
+          "fusion200": 0.29425
+        },
+        "fit176": {
+          "fail_to_pass": 0.16145,
+          "pass_to_fail": 0.0818,
+          "net_pass_pp": 7.965000000000002,
+          "both_fail": 0.21245
+        },
+        "spectrum197": {
+          "fail_to_pass": 0.0047,
+          "pass_to_fail": 0.01115,
+          "net_pass_pp": -0.645,
+          "both_fail": 0.2831
+        }
+      },
+      "15": {
+        "valid": 20000,
+        "below95": {
+          "fit176": 0.43595,
+          "spectrum197": 0.402,
+          "fusion200": 0.40755
+        },
+        "fit176": {
+          "fail_to_pass": 0.12135,
+          "pass_to_fail": 0.09295,
+          "net_pass_pp": 2.8399999999999994,
+          "both_fail": 0.3146
+        },
+        "spectrum197": {
+          "fail_to_pass": 0.01185,
+          "pass_to_fail": 0.0174,
+          "net_pass_pp": -0.5549999999999999,
+          "both_fail": 0.39015
+        }
+      },
+      "22": {
+        "valid": 20000,
+        "below95": {
+          "fit176": 0.4766,
+          "spectrum197": 0.485,
+          "fusion200": 0.4868
+        },
+        "fit176": {
+          "fail_to_pass": 0.09145,
+          "pass_to_fail": 0.10165,
+          "net_pass_pp": -1.02,
+          "both_fail": 0.38515
+        },
+        "spectrum197": {
+          "fail_to_pass": 0.02035,
+          "pass_to_fail": 0.02215,
+          "net_pass_pp": -0.17999999999999994,
+          "both_fail": 0.46465
+        }
+      },
+      "30": {
+        "valid": 20000,
+        "below95": {
+          "fit176": 0.51235,
+          "spectrum197": 0.555,
+          "fusion200": 0.554
+        },
+        "fit176": {
+          "fail_to_pass": 0.0733,
+          "pass_to_fail": 0.11495,
+          "net_pass_pp": -4.164999999999999,
+          "both_fail": 0.43905
+        },
+        "spectrum197": {
+          "fail_to_pass": 0.02805,
+          "pass_to_fail": 0.02705,
+          "net_pass_pp": 0.09999999999999974,
+          "both_fail": 0.52695
+        }
+      }
+    },
+    "exact": {
+      "0": {
+        "valid": 19998,
+        "below95": {
+          "fit176": 0.0,
+          "spectrum197": 0.0,
+          "fusion200": 0.0
+        },
+        "fit176": {
+          "fail_to_pass": 0.0,
+          "pass_to_fail": 0.0,
+          "net_pass_pp": 0.0,
+          "both_fail": 0.0
+        },
+        "spectrum197": {
+          "fail_to_pass": 0.0,
+          "pass_to_fail": 0.0,
+          "net_pass_pp": 0.0,
+          "both_fail": 0.0
+        }
+      },
+      "8": {
+        "valid": 19998,
+        "below95": {
+          "fit176": 0.034403440344034406,
+          "spectrum197": 0.03365336533653365,
+          "fusion200": 0.03365336533653365
+        },
+        "fit176": {
+          "fail_to_pass": 0.011801180118011801,
+          "pass_to_fail": 0.01105110511051105,
+          "net_pass_pp": 0.07500750075007512,
+          "both_fail": 0.022602260226022602
+        },
+        "spectrum197": {
+          "fail_to_pass": 0.0,
+          "pass_to_fail": 0.0,
+          "net_pass_pp": 0.0,
+          "both_fail": 0.03365336533653365
+        }
+      },
+      "15": {
+        "valid": 19998,
+        "below95": {
+          "fit176": 0.056255625562556255,
+          "spectrum197": 0.0558055805580558,
+          "fusion200": 0.0558055805580558
+        },
+        "fit176": {
+          "fail_to_pass": 0.01935193519351935,
+          "pass_to_fail": 0.018901890189018902,
+          "net_pass_pp": 0.045004500450044824,
+          "both_fail": 0.0369036903690369
+        },
+        "spectrum197": {
+          "fail_to_pass": 0.0,
+          "pass_to_fail": 0.0,
+          "net_pass_pp": 0.0,
+          "both_fail": 0.0558055805580558
+        }
+      },
+      "22": {
+        "valid": 19998,
+        "below95": {
+          "fit176": 0.0706070607060706,
+          "spectrum197": 0.06975697569756975,
+          "fusion200": 0.06975697569756975
+        },
+        "fit176": {
+          "fail_to_pass": 0.024752475247524754,
+          "pass_to_fail": 0.023902390239023904,
+          "net_pass_pp": 0.08500850085008498,
+          "both_fail": 0.04585458545854586
+        },
+        "spectrum197": {
+          "fail_to_pass": 0.0,
+          "pass_to_fail": 0.0,
+          "net_pass_pp": 0.0,
+          "both_fail": 0.06975697569756975
+        }
+      },
+      "30": {
+        "valid": 19998,
+        "below95": {
+          "fit176": 0.08455845584558457,
+          "spectrum197": 0.08310831083108311,
+          "fusion200": 0.08310831083108311
+        },
+        "fit176": {
+          "fail_to_pass": 0.029552955295529554,
+          "pass_to_fail": 0.028102810281028102,
+          "net_pass_pp": 0.14501450145014522,
+          "both_fail": 0.05500550055005501
+        },
+        "spectrum197": {
+          "fail_to_pass": 0.0,
+          "pass_to_fail": 0.0,
+          "net_pass_pp": 0.0,
+          "both_fail": 0.08310831083108311
+        }
+      }
+    }
+  }
+}

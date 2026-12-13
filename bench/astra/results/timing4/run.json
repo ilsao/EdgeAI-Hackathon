@@ -1,0 +1,98 @@
+{
+  "tag": "timing4",
+  "kind": "stress",
+  "parts": 8,
+  "ranks": [
+    15,
+    3,
+    7,
+    5,
+    1,
+    0,
+    9,
+    12
+  ],
+  "priority": 188,
+  "names": [
+    "asp_keel",
+    "asp_zephyr",
+    "asp_wind",
+    "asp_glide",
+    "asp_flight",
+    "asp_horizon",
+    "asp_sound",
+    "asp_pelagic"
+  ],
+  "locks": {
+    "asp_keel": {
+      "compress.py": "edb7492198b8744f37231d738601bad2c61a098602bc7015d93226d99e745fde",
+      "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+    },
+    "asp_zephyr": {
+      "compress.py": "91f0473530774b16e3f6fc4fcf4cef7aa12afdc62e8da0f058dbc4ab9ee06323",
+      "assets.pt": "da5ea84cdc3feb4881dbfbc00c24bde8e34e56eeab0a7ab680a92ea37e550263"
+    },
+    "asp_wind": {
+      "compress.py": "528b096edf06b49d374accc61a8964bd5a5cb4e26428b7f8179b46ff0548103f",
+      "assets.pt": "da5ea84cdc3feb4881dbfbc00c24bde8e34e56eeab0a7ab680a92ea37e550263"
+    },
+    "asp_glide": {
+      "compress.py": "08c0b0652a9c15ed0d54d9adaf6b3e9149e81e5254d5cb90168faf14e8383da4",
+      "assets.pt": "da5ea84cdc3feb4881dbfbc00c24bde8e34e56eeab0a7ab680a92ea37e550263"
+    },
+    "asp_flight": {
+      "compress.py": "45ed72846872d5b35dbbac1c4b065d5ada2072427f50cbe932b71636fc2ba03b",
+      "assets.pt": "da5ea84cdc3feb4881dbfbc00c24bde8e34e56eeab0a7ab680a92ea37e550263"
+    },
+    "asp_horizon": {
+      "compress.py": "168747b7eb3ca67f84d80635dc30c15e44f35018c2d18453c63f82cc28001a36",
+      "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+    },
+    "asp_sound": {
+      "compress.py": "f514c2c4a0e613d9aca4c8e4796398ce74103c60590cb2ab5a7745fc924f41af",
+      "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+    },
+    "asp_pelagic": {
+      "compress.py": "f062fe0673c57ecdb3cff767e5e998c36d4df31be89eaf300f2505f190509ac0",
+      "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+    }
+  },
+  "check_remap": true,
+  "cases": [
+    [
+      4096,
+      "delayed",
+      32
+    ],
+    [
+      4097,
+      "short",
+      16
+    ],
+    [
+      8193,
+      "constant",
+      16
+    ],
+    [
+      16384,
+      "random",
+      32
+    ],
+    [
+      16384,
+      "short",
+      32
+    ],
+    [
+      16384,
+      "delayed",
+      512
+    ],
+    [
+      16384,
+      "prompt",
+      512
+    ]
+  ]
+}

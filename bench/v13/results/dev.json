@@ -1,0 +1,3222 @@
+{
+  "split": "dev",
+  "n": 200,
+  "job": "1029318",
+  "report_job": "1029340",
+  "manifest": "b2edb4f70a26971a55c6dbd5bee1ffac3a448abe4d25b8ed4e20bd31196b0d38",
+  "plan_sha256": "91d7a06507cbaa50e3376e19d6e6b617f81fb57f04ffd6785e36239f87997ae9",
+  "reference": {
+    "name": "v13_r180",
+    "commit": "11033b57f74cf15ef73c2ad68400e3e7c40db18f",
+    "blobs": {
+      "compress.py": "f662345905b8f1cf0ccd74bb15fa3ce897eb60e2",
+      "assets.pt": "0202cabe6661ad32040397ba23b7b6997a374418"
+    }
+  },
+  "submission": {
+    "v13_r180": {
+      "compress.py": "fd57ddd76e689ad2fda6238c79c529c29a5c906d03afff80f0bce02ea03415a6",
+      "assets.pt": "ae070b99e1df22648ecc7b55dc50eff9c12fe6e9071aec583c7d885007496a19"
+    },
+    "v13_exact": {
+      "compress.py": "303d9f82243699b68384b59d5b76aafc62e304a90dd908feda980ead39cc0150",
+      "assets.pt": "73b92cf184354be055280a8af7b0b9ebbc91e6e15999260a2e2f6ec4666f1e26"
+    },
+    "v13_joint": {
+      "compress.py": "73b44d978d3c545ed714658f7a5a3f2746d44a25291d09b799c395742e799d8a",
+      "assets.pt": "73b92cf184354be055280a8af7b0b9ebbc91e6e15999260a2e2f6ec4666f1e26"
+    }
+  },
+  "sources": {
+    "paired.py": "6c5901937fd19e482568d2507afec25102ef139d36fc97cbe2d8c2fb74731686",
+    "reference.py": "30a26a6db62f41ada28e9094cfb9f0fb85f69af06406c5eec786dbb10983209a",
+    "../common.py": "0adc388a70a4d710d3ebfc5a7a34a4dbdaf5e83326303b2498ea8d0f433ba0b0",
+    "../distill/continuation.py": "0037474dec78af7d2b0b5f9fe7be0735a25ef7c3fd07479102cd401321d032ab",
+    "../oj_proxy/metrics.py": "885d97d257f142672cbc1711a71b21a991c9218d1c645ca795b7c185044b6a27",
+    "../oj_proxy/config.py": "a5e80488f7e07f8450bbeba3db7096dc431009e4a519a14e132ee2d00a3b8649"
+  },
+  "report_sources": {
+    "summarize.py": "4ad33b427842c201f036b4661952d0b8ca03174bc59db20bfc71b33a94ad42dc",
+    "../oj_proxy/analysis.py": "53533d117c5a5e3f200c87abf41ac7412ec3c4dfb14b16b49665deba7f044efd",
+    "../oj_proxy/report.py": "6254fab15b99df2bfe3db215a97ed6a2f2f6937226d8c27bbdb643291a3d3417",
+    "../oj_proxy/metrics.py": "885d97d257f142672cbc1711a71b21a991c9218d1c645ca795b7c185044b6a27"
+  },
+  "shards": [
+    {
+      "rank": 0,
+      "job": "1029318",
+      "sha256": "0346241862123e2155ecb010dd56e8fdc1daeee0181d38d00ccec1cd09f24390"
+    },
+    {
+      "rank": 1,
+      "job": "1029318",
+      "sha256": "4adcd17f983b0a04116c89be53bbe9c97001c70e48f8fd50a16f6b26c97b8a9a"
+    },
+    {
+      "rank": 2,
+      "job": "1029318",
+      "sha256": "ed2bad6d09bc0454be62ebe2e0985394433cc9f7c49bc9565e6f41e6f07a3a0f"
+    },
+    {
+      "rank": 3,
+      "job": "1029318",
+      "sha256": "64e55e385bda27713994e81c7c38591045329e514e4234c8a7e270d2d5f8b84f"
+    },
+    {
+      "rank": 4,
+      "job": "1029318",
+      "sha256": "31821b0633674a2e11e0176b30be4cd78f28db4b39061a5644ec1a31445156da"
+    },
+    {
+      "rank": 5,
+      "job": "1029318",
+      "sha256": "e2a14adbdac0f2b29d736814d58aabc7720580a56510cb01dbfb8440ef136b6d"
+    },
+    {
+      "rank": 6,
+      "job": "1029318",
+      "sha256": "c771a2ad9de1eefc78daaa0ae96779522ac0198a323728002004f01ca7d41e65"
+    },
+    {
+      "rank": 7,
+      "job": "1029318",
+      "sha256": "ed193c72e908e07ae2f2f1c6e82c3b13cb5cfa2a70fbfff5ee62a204be382246"
+    },
+    {
+      "rank": 8,
+      "job": "1029318",
+      "sha256": "1f6881b3d6762a5ed0340dbd2ddf25ba7c9128710eec7d06f7c56ade5231ee9f"
+    },
+    {
+      "rank": 9,
+      "job": "1029318",
+      "sha256": "fae467ae88ed1da8239a1017f1e55a72c622e1e3bdf58895d39f382a1609c500"
+    },
+    {
+      "rank": 10,
+      "job": "1029318",
+      "sha256": "02fabb7d72ebd6a8da8a54c43aa0e70ecde8da49b355895b3db77d9799d23199"
+    },
+    {
+      "rank": 11,
+      "job": "1029318",
+      "sha256": "38101f20d5ed9e028bb4392c70494bf1bfd447809bef33ec2f1b11d5edcfc9a5"
+    },
+    {
+      "rank": 12,
+      "job": "1029318",
+      "sha256": "d2aee5478bc8fe26ce04bb2e2d47f94e5d0ee60ebdcb638dba77ffc5fae0505e"
+    },
+    {
+      "rank": 13,
+      "job": "1029318",
+      "sha256": "a146e11dbb3dada906ca7a394291d410fb7b324c880e9ff1dbf975f34278d607"
+    },
+    {
+      "rank": 14,
+      "job": "1029318",
+      "sha256": "a44f5d933938a9aa3e96aaf01f51569e89c2b730dc0d396cd0a5d048e39bc4fd"
+    },
+    {
+      "rank": 15,
+      "job": "1029318",
+      "sha256": "07cb0b58fc0c86f10a8139d0170f618dbce873cfa43a8576499030df202f414f"
+    }
+  ],
+  "cost": {
+    "v13_r180": {
+      "n": 200,
+      "tokens": 2000632,
+      "raw": 295005192192,
+      "size": 1636751968,
+      "ratio": 180.238177781131,
+      "minimum": 179.55843839101357,
+      "max_size": 12615484,
+      "visible": 576182016,
+      "masked_packets": 0,
+      "visible_fraction": 1.0,
+      "encode_peak": 27549961216,
+      "decode_peak": 25214057472,
+      "peak_gib": 25.6579008102417,
+      "total_s": 1048.5075851089205,
+      "mean_time": 5.242537925544602,
+      "p95_time": 7.594692665153707,
+      "max_time": 8.686821947980206,
+      "margin_s": 51.31317805201979,
+      "timeouts": 0,
+      "stage_sum_s": {
+        "pre": 81.35068810684606,
+        "compress": 835.824409804889,
+        "dump": 1.148121872334741,
+        "load": 0.7731861670617945,
+        "restore": 87.10528447874822,
+        "decode": 42.30589467904065
+      },
+      "stage_max_s": {
+        "pre": 0.7488225490087643,
+        "compress": 6.352316751028411,
+        "dump": 0.010558024019701406,
+        "load": 0.00823659700108692,
+        "restore": 0.6280154529958963,
+        "decode": 1.4493342879868578
+      },
+      "slowest_stages_s": {
+        "pre": 0.6443720999814104,
+        "compress": 6.025544884992996,
+        "dump": 0.0077390090154949576,
+        "load": 0.006719217024510726,
+        "restore": 0.5531124489789363,
+        "decode": 1.4493342879868578
+      }
+    },
+    "v13_exact": {
+      "n": 200,
+      "tokens": 2000632,
+      "raw": 295005192192,
+      "size": 1485670120,
+      "ratio": 198.567089840913,
+      "minimum": 193.99230458441053,
+      "max_size": 11668269,
+      "visible": 576182016,
+      "masked_packets": 0,
+      "visible_fraction": 1.0,
+      "encode_peak": 27549961216,
+      "decode_peak": 25214057472,
+      "peak_gib": 25.6579008102417,
+      "total_s": 1281.003882734949,
+      "mean_time": 6.405019413674745,
+      "p95_time": 9.236332746288099,
+      "max_time": 10.229352892027237,
+      "margin_s": 49.77064710797276,
+      "timeouts": 0,
+      "stage_sum_s": {
+        "pre": 81.35068810684606,
+        "compress": 958.4256089641713,
+        "dump": 1.0657570509356447,
+        "load": 0.7810968317789957,
+        "restore": 197.0550272372202,
+        "decode": 42.325704543996835
+      },
+      "stage_max_s": {
+        "pre": 0.7488225490087643,
+        "compress": 7.20433487201808,
+        "dump": 0.009334570000646636,
+        "load": 0.00749398602056317,
+        "restore": 1.4085347389918752,
+        "decode": 1.4495885860233102
+      },
+      "slowest_stages_s": {
+        "pre": 0.6443720999814104,
+        "compress": 6.852050257002702,
+        "dump": 0.007305625011213124,
+        "load": 0.0058204760134685785,
+        "restore": 1.2702158479951322,
+        "decode": 1.4495885860233102
+      }
+    },
+    "v13_joint": {
+      "n": 200,
+      "tokens": 2000632,
+      "raw": 295005192192,
+      "size": 1411715318,
+      "ratio": 208.9693215271891,
+      "minimum": 204.4823816168305,
+      "max_size": 11071149,
+      "visible": 576182016,
+      "masked_packets": 0,
+      "visible_fraction": 1.0,
+      "encode_peak": 27549907968,
+      "decode_peak": 25214004224,
+      "peak_gib": 25.657851219177246,
+      "total_s": 1277.4275053649908,
+      "mean_time": 6.387137526824954,
+      "p95_time": 9.183864246316078,
+      "max_time": 10.227451417944394,
+      "margin_s": 49.772548582055606,
+      "timeouts": 0,
+      "stage_sum_s": {
+        "pre": 81.35068810684606,
+        "compress": 961.9293753609818,
+        "dump": 1.0377650181180798,
+        "load": 0.740047925763065,
+        "restore": 190.96802628110163,
+        "decode": 41.40160267218016
+      },
+      "stage_max_s": {
+        "pre": 0.7488225490087643,
+        "compress": 7.339913073985372,
+        "dump": 0.009873091010376811,
+        "load": 0.008939868013840169,
+        "restore": 1.3953156979987398,
+        "decode": 1.4471507479902357
+      },
+      "slowest_stages_s": {
+        "pre": 0.6443720999814104,
+        "compress": 6.87982047299738,
+        "dump": 0.007562743994640186,
+        "load": 0.00688049997552298,
+        "restore": 1.2416648530052043,
+        "decode": 1.4471507479902357
+      }
+    }
+  },
+  "timing_scope": "Per-answer stages excluding startup, validation, manual and teacher-forced diagnostics.",
+  "exact": {
+    "candidate": "v13_exact",
+    "reference": "v13_r180",
+    "n": 200,
+    "equal_kv": 200,
+    "equal_text": 200,
+    "saved_bytes": 151081848,
+    "saved_pct": 9.230589054040472,
+    "ratio_gain": 18.328912059782027,
+    "smaller": 200,
+    "larger": 0,
+    "min_saved_bytes": 402895,
+    "max_saved_bytes": 1317071
+  },
+  "analysis": {
+    "protocol": {
+      "primary": "exact",
+      "bootstrap": {
+        "seed": 192176,
+        "replicates": 5000,
+        "strata": [
+          "kind",
+          "bin"
+        ],
+        "unit": [
+          "kind",
+          "id"
+        ],
+        "ci": "paired percentile 95%"
+      },
+      "length_controlled": "Target weights renormalized to tasks observed in every available bin.",
+      "baseline": "v13_r180"
+    },
+    "modes": {
+      "delayed": {
+        "n": 200,
+        "answers": 200,
+        "versions": [
+          "v13_exact",
+          "v13_joint",
+          "v13_r180"
+        ],
+        "excluded_incomplete_versions": [],
+        "overall": {
+          "v13_exact": {
+            "n": 200,
+            "agreement": 0.64,
+            "agreement_count": 128,
+            "exact": {
+              "bf16": 90.0,
+              "score": 80.0,
+              "performance": 88.88888888888889,
+              "bf16_correct": 90,
+              "correct": 80,
+              "retained": 75,
+              "retention": 83.33333333333333,
+              "losses": 15,
+              "gains": 5
+            },
+            "contains": {
+              "bf16": 109.0,
+              "score": 95.0,
+              "performance": 87.1559633027523,
+              "bf16_correct": 109,
+              "correct": 95,
+              "retained": 91,
+              "retention": 83.4862385321101,
+              "losses": 18,
+              "gains": 4
+            },
+            "normalized": {
+              "bf16": 101.0,
+              "score": 89.0,
+              "performance": 88.11881188118812,
+              "bf16_correct": 101,
+              "correct": 89,
+              "retained": 84,
+              "retention": 83.16831683168317,
+              "losses": 17,
+              "gains": 5
+            },
+            "f1": {
+              "bf16": 113.16443833943833,
+              "score": 101.944227994228,
+              "performance": 90.08503863063841,
+              "bf16_correct": 101,
+              "correct": 89,
+              "retained": 84,
+              "retention": 83.16831683168317,
+              "losses": 23,
+              "gains": 9
+            }
+          },
+          "v13_joint": {
+            "n": 200,
+            "agreement": 0.67,
+            "agreement_count": 134,
+            "exact": {
+              "bf16": 90.0,
+              "score": 80.0,
+              "performance": 88.88888888888889,
+              "bf16_correct": 90,
+              "correct": 80,
+              "retained": 77,
+              "retention": 85.55555555555556,
+              "losses": 13,
+              "gains": 3
+            },
+            "contains": {
+              "bf16": 109.0,
+              "score": 96.0,
+              "performance": 88.07339449541284,
+              "bf16_correct": 109,
+              "correct": 96,
+              "retained": 93,
+              "retention": 85.3211009174312,
+              "losses": 16,
+              "gains": 3
+            },
+            "normalized": {
+              "bf16": 101.0,
+              "score": 89.0,
+              "performance": 88.11881188118812,
+              "bf16_correct": 101,
+              "correct": 89,
+              "retained": 86,
+              "retention": 85.14851485148515,
+              "losses": 15,
+              "gains": 3
+            },
+            "f1": {
+              "bf16": 113.16443833943833,
+              "score": 102.61565656565656,
+              "performance": 90.67835980227238,
+              "bf16_correct": 101,
+              "correct": 89,
+              "retained": 86,
+              "retention": 85.14851485148515,
+              "losses": 20,
+              "gains": 7
+            }
+          },
+          "v13_r180": {
+            "n": 200,
+            "agreement": 0.64,
+            "agreement_count": 128,
+            "exact": {
+              "bf16": 90.0,
+              "score": 80.0,
+              "performance": 88.88888888888889,
+              "bf16_correct": 90,
+              "correct": 80,
+              "retained": 75,
+              "retention": 83.33333333333333,
+              "losses": 15,
+              "gains": 5
+            },
+            "contains": {
+              "bf16": 109.0,
+              "score": 95.0,
+              "performance": 87.1559633027523,
+              "bf16_correct": 109,
+              "correct": 95,
+              "retained": 91,
+              "retention": 83.4862385321101,
+              "losses": 18,
+              "gains": 4
+            },
+            "normalized": {
+              "bf16": 101.0,
+              "score": 89.0,
+              "performance": 88.11881188118812,
+              "bf16_correct": 101,
+              "correct": 89,
+              "retained": 84,
+              "retention": 83.16831683168317,
+              "losses": 17,
+              "gains": 5
+            },
+            "f1": {
+              "bf16": 113.16443833943833,
+              "score": 101.944227994228,
+              "performance": 90.08503863063841,
+              "bf16_correct": 101,
+              "correct": 89,
+              "retained": 84,
+              "retention": 83.16831683168317,
+              "losses": 23,
+              "gains": 9
+            }
+          }
+        },
+        "by_task": {
+          "single": {
+            "v13_exact": {
+              "n": 40,
+              "agreement": 0.55,
+              "agreement_count": 22,
+              "exact": {
+                "bf16": 22.0,
+                "score": 16.0,
+                "performance": 72.72727272727273,
+                "bf16_correct": 22,
+                "correct": 16,
+                "retained": 15,
+                "retention": 68.18181818181819,
+                "losses": 7,
+                "gains": 1
+              },
+              "contains": {
+                "bf16": 30.0,
+                "score": 22.0,
+                "performance": 73.33333333333333,
+                "bf16_correct": 30,
+                "correct": 22,
+                "retained": 22,
+                "retention": 73.33333333333333,
+                "losses": 8,
+                "gains": 0
+              },
+              "normalized": {
+                "bf16": 26.0,
+                "score": 19.0,
+                "performance": 73.07692307692308,
+                "bf16_correct": 26,
+                "correct": 19,
+                "retained": 18,
+                "retention": 69.23076923076923,
+                "losses": 8,
+                "gains": 1
+              },
+              "f1": {
+                "bf16": 32.653724053724055,
+                "score": 26.52041847041847,
+                "performance": 81.21713292727449,
+                "bf16_correct": 26,
+                "correct": 19,
+                "retained": 18,
+                "retention": 69.23076923076923,
+                "losses": 13,
+                "gains": 2
+              }
+            },
+            "v13_joint": {
+              "n": 40,
+              "agreement": 0.65,
+              "agreement_count": 26,
+              "exact": {
+                "bf16": 22.0,
+                "score": 17.0,
+                "performance": 77.27272727272727,
+                "bf16_correct": 22,
+                "correct": 17,
+                "retained": 17,
+                "retention": 77.27272727272727,
+                "losses": 5,
+                "gains": 0
+              },
+              "contains": {
+                "bf16": 30.0,
+                "score": 24.0,
+                "performance": 80.0,
+                "bf16_correct": 30,
+                "correct": 24,
+                "retained": 24,
+                "retention": 80.0,
+                "losses": 6,
+                "gains": 0
+              },
+              "normalized": {
+                "bf16": 26.0,
+                "score": 20.0,
+                "performance": 76.92307692307692,
+                "bf16_correct": 26,
+                "correct": 20,
+                "retained": 20,
+                "retention": 76.92307692307692,
+                "losses": 6,
+                "gains": 0
+              },
+              "f1": {
+                "bf16": 32.653724053724055,
+                "score": 28.19184704184704,
+                "performance": 86.33577902313365,
+                "bf16_correct": 26,
+                "correct": 20,
+                "retained": 20,
+                "retention": 76.92307692307692,
+                "losses": 10,
+                "gains": 1
+              }
+            },
+            "v13_r180": {
+              "n": 40,
+              "agreement": 0.55,
+              "agreement_count": 22,
+              "exact": {
+                "bf16": 22.0,
+                "score": 16.0,
+                "performance": 72.72727272727273,
+                "bf16_correct": 22,
+                "correct": 16,
+                "retained": 15,
+                "retention": 68.18181818181819,
+                "losses": 7,
+                "gains": 1
+              },
+              "contains": {
+                "bf16": 30.0,
+                "score": 22.0,
+                "performance": 73.33333333333333,
+                "bf16_correct": 30,
+                "correct": 22,
+                "retained": 22,
+                "retention": 73.33333333333333,
+                "losses": 8,
+                "gains": 0
+              },
+              "normalized": {
+                "bf16": 26.0,
+                "score": 19.0,
+                "performance": 73.07692307692308,
+                "bf16_correct": 26,
+                "correct": 19,
+                "retained": 18,
+                "retention": 69.23076923076923,
+                "losses": 8,
+                "gains": 1
+              },
+              "f1": {
+                "bf16": 32.653724053724055,
+                "score": 26.52041847041847,
+                "performance": 81.21713292727449,
+                "bf16_correct": 26,
+                "correct": 19,
+                "retained": 18,
+                "retention": 69.23076923076923,
+                "losses": 13,
+                "gains": 2
+              }
+            }
+          },
+          "multi": {
+            "v13_exact": {
+              "n": 40,
+              "agreement": 0.775,
+              "agreement_count": 31,
+              "exact": {
+                "bf16": 21.0,
+                "score": 20.0,
+                "performance": 95.23809523809524,
+                "bf16_correct": 21,
+                "correct": 20,
+                "retained": 19,
+                "retention": 90.47619047619048,
+                "losses": 2,
+                "gains": 1
+              },
+              "contains": {
+                "bf16": 28.0,
+                "score": 26.0,
+                "performance": 92.85714285714286,
+                "bf16_correct": 28,
+                "correct": 26,
+                "retained": 25,
+                "retention": 89.28571428571429,
+                "losses": 3,
+                "gains": 1
+              },
+              "normalized": {
+                "bf16": 28.0,
+                "score": 26.0,
+                "performance": 92.85714285714286,
+                "bf16_correct": 28,
+                "correct": 26,
+                "retained": 25,
+                "retention": 89.28571428571429,
+                "losses": 3,
+                "gains": 1
+              },
+              "f1": {
+                "bf16": 30.84404761904762,
+                "score": 29.257142857142856,
+                "performance": 94.85506966691112,
+                "bf16_correct": 28,
+                "correct": 26,
+                "retained": 25,
+                "retention": 89.28571428571429,
+                "losses": 3,
+                "gains": 4
+              }
+            },
+            "v13_joint": {
+              "n": 40,
+              "agreement": 0.8,
+              "agreement_count": 32,
+              "exact": {
+                "bf16": 21.0,
+                "score": 21.0,
+                "performance": 100.0,
+                "bf16_correct": 21,
+                "correct": 21,
+                "retained": 20,
+                "retention": 95.23809523809524,
+                "losses": 1,
+                "gains": 1
+              },
+              "contains": {
+                "bf16": 28.0,
+                "score": 27.0,
+                "performance": 96.42857142857143,
+                "bf16_correct": 28,
+                "correct": 27,
+                "retained": 26,
+                "retention": 92.85714285714286,
+                "losses": 2,
+                "gains": 1
+              },
+              "normalized": {
+                "bf16": 28.0,
+                "score": 27.0,
+                "performance": 96.42857142857143,
+                "bf16_correct": 28,
+                "correct": 27,
+                "retained": 26,
+                "retention": 92.85714285714286,
+                "losses": 2,
+                "gains": 1
+              },
+              "f1": {
+                "bf16": 30.84404761904762,
+                "score": 30.257142857142856,
+                "performance": 98.09718630591686,
+                "bf16_correct": 28,
+                "correct": 27,
+                "retained": 26,
+                "retention": 92.85714285714286,
+                "losses": 2,
+                "gains": 4
+              }
+            },
+            "v13_r180": {
+              "n": 40,
+              "agreement": 0.775,
+              "agreement_count": 31,
+              "exact": {
+                "bf16": 21.0,
+                "score": 20.0,
+                "performance": 95.23809523809524,
+                "bf16_correct": 21,
+                "correct": 20,
+                "retained": 19,
+                "retention": 90.47619047619048,
+                "losses": 2,
+                "gains": 1
+              },
+              "contains": {
+                "bf16": 28.0,
+                "score": 26.0,
+                "performance": 92.85714285714286,
+                "bf16_correct": 28,
+                "correct": 26,
+                "retained": 25,
+                "retention": 89.28571428571429,
+                "losses": 3,
+                "gains": 1
+              },
+              "normalized": {
+                "bf16": 28.0,
+                "score": 26.0,
+                "performance": 92.85714285714286,
+                "bf16_correct": 28,
+                "correct": 26,
+                "retained": 25,
+                "retention": 89.28571428571429,
+                "losses": 3,
+                "gains": 1
+              },
+              "f1": {
+                "bf16": 30.84404761904762,
+                "score": 29.257142857142856,
+                "performance": 94.85506966691112,
+                "bf16_correct": 28,
+                "correct": 26,
+                "retained": 25,
+                "retention": 89.28571428571429,
+                "losses": 3,
+                "gains": 4
+              }
+            }
+          },
+          "extract": {
+            "v13_exact": {
+              "n": 30,
+              "agreement": 0.5,
+              "agreement_count": 15,
+              "exact": {
+                "bf16": 8.0,
+                "score": 7.0,
+                "performance": 87.5,
+                "bf16_correct": 8,
+                "correct": 7,
+                "retained": 5,
+                "retention": 62.5,
+                "losses": 3,
+                "gains": 2
+              },
+              "contains": {
+                "bf16": 8.0,
+                "score": 7.0,
+                "performance": 87.5,
+                "bf16_correct": 8,
+                "correct": 7,
+                "retained": 5,
+                "retention": 62.5,
+                "losses": 3,
+                "gains": 2
+              },
+              "normalized": {
+                "bf16": 8.0,
+                "score": 7.0,
+                "performance": 87.5,
+                "bf16_correct": 8,
+                "correct": 7,
+                "retained": 5,
+                "retention": 62.5,
+                "losses": 3,
+                "gains": 2
+              },
+              "f1": {
+                "bf16": 8.5,
+                "score": 7.5,
+                "performance": 88.23529411764706,
+                "bf16_correct": 8,
+                "correct": 7,
+                "retained": 5,
+                "retention": 62.5,
+                "losses": 3,
+                "gains": 2
+              }
+            },
+            "v13_joint": {
+              "n": 30,
+              "agreement": 0.4666666666666667,
+              "agreement_count": 14,
+              "exact": {
+                "bf16": 8.0,
+                "score": 5.0,
+                "performance": 62.5,
+                "bf16_correct": 8,
+                "correct": 5,
+                "retained": 4,
+                "retention": 50.0,
+                "losses": 4,
+                "gains": 1
+              },
+              "contains": {
+                "bf16": 8.0,
+                "score": 5.0,
+                "performance": 62.5,
+                "bf16_correct": 8,
+                "correct": 5,
+                "retained": 4,
+                "retention": 50.0,
+                "losses": 4,
+                "gains": 1
+              },
+              "normalized": {
+                "bf16": 8.0,
+                "score": 5.0,
+                "performance": 62.5,
+                "bf16_correct": 8,
+                "correct": 5,
+                "retained": 4,
+                "retention": 50.0,
+                "losses": 4,
+                "gains": 1
+              },
+              "f1": {
+                "bf16": 8.5,
+                "score": 5.5,
+                "performance": 64.70588235294117,
+                "bf16_correct": 8,
+                "correct": 5,
+                "retained": 4,
+                "retention": 50.0,
+                "losses": 4,
+                "gains": 1
+              }
+            },
+            "v13_r180": {
+              "n": 30,
+              "agreement": 0.5,
+              "agreement_count": 15,
+              "exact": {
+                "bf16": 8.0,
+                "score": 7.0,
+                "performance": 87.5,
+                "bf16_correct": 8,
+                "correct": 7,
+                "retained": 5,
+                "retention": 62.5,
+                "losses": 3,
+                "gains": 2
+              },
+              "contains": {
+                "bf16": 8.0,
+                "score": 7.0,
+                "performance": 87.5,
+                "bf16_correct": 8,
+                "correct": 7,
+                "retained": 5,
+                "retention": 62.5,
+                "losses": 3,
+                "gains": 2
+              },
+              "normalized": {
+                "bf16": 8.0,
+                "score": 7.0,
+                "performance": 87.5,
+                "bf16_correct": 8,
+                "correct": 7,
+                "retained": 5,
+                "retention": 62.5,
+                "losses": 3,
+                "gains": 2
+              },
+              "f1": {
+                "bf16": 8.5,
+                "score": 7.5,
+                "performance": 88.23529411764706,
+                "bf16_correct": 8,
+                "correct": 7,
+                "retained": 5,
+                "retention": 62.5,
+                "losses": 3,
+                "gains": 2
+              }
+            }
+          },
+          "mc": {
+            "v13_exact": {
+              "n": 30,
+              "agreement": 0.9666666666666667,
+              "agreement_count": 29,
+              "exact": {
+                "bf16": 21.0,
+                "score": 21.0,
+                "performance": 100.0,
+                "bf16_correct": 21,
+                "correct": 21,
+                "retained": 21,
+                "retention": 100.0,
+                "losses": 0,
+                "gains": 0
+              },
+              "contains": {
+                "bf16": 25.0,
+                "score": 24.0,
+                "performance": 96.0,
+                "bf16_correct": 25,
+                "correct": 24,
+                "retained": 24,
+                "retention": 96.0,
+                "losses": 1,
+                "gains": 0
+              },
+              "normalized": {
+                "bf16": 21.0,
+                "score": 21.0,
+                "performance": 100.0,
+                "bf16_correct": 21,
+                "correct": 21,
+                "retained": 21,
+                "retention": 100.0,
+                "losses": 0,
+                "gains": 0
+              },
+              "f1": {
+                "bf16": 22.166666666666668,
+                "score": 22.166666666666668,
+                "performance": 100.00000000000001,
+                "bf16_correct": 21,
+                "correct": 21,
+                "retained": 21,
+                "retention": 100.0,
+                "losses": 0,
+                "gains": 0
+              }
+            },
+            "v13_joint": {
+              "n": 30,
+              "agreement": 0.9333333333333333,
+              "agreement_count": 28,
+              "exact": {
+                "bf16": 21.0,
+                "score": 21.0,
+                "performance": 100.0,
+                "bf16_correct": 21,
+                "correct": 21,
+                "retained": 21,
+                "retention": 100.0,
+                "losses": 0,
+                "gains": 0
+              },
+              "contains": {
+                "bf16": 25.0,
+                "score": 24.0,
+                "performance": 96.0,
+                "bf16_correct": 25,
+                "correct": 24,
+                "retained": 24,
+                "retention": 96.0,
+                "losses": 1,
+                "gains": 0
+              },
+              "normalized": {
+                "bf16": 21.0,
+                "score": 21.0,
+                "performance": 100.0,
+                "bf16_correct": 21,
+                "correct": 21,
+                "retained": 21,
+                "retention": 100.0,
+                "losses": 0,
+                "gains": 0
+              },
+              "f1": {
+                "bf16": 22.166666666666668,
+                "score": 22.166666666666668,
+                "performance": 100.00000000000001,
+                "bf16_correct": 21,
+                "correct": 21,
+                "retained": 21,
+                "retention": 100.0,
+                "losses": 0,
+                "gains": 0
+              }
+            },
+            "v13_r180": {
+              "n": 30,
+              "agreement": 0.9666666666666667,
+              "agreement_count": 29,
+              "exact": {
+                "bf16": 21.0,
+                "score": 21.0,
+                "performance": 100.0,
+                "bf16_correct": 21,
+                "correct": 21,
+                "retained": 21,
+                "retention": 100.0,
+                "losses": 0,
+                "gains": 0
+              },
+              "contains": {
+                "bf16": 25.0,
+                "score": 24.0,
+                "performance": 96.0,
+                "bf16_correct": 25,
+                "correct": 24,
+                "retained": 24,
+                "retention": 96.0,
+                "losses": 1,
+                "gains": 0
+              },
+              "normalized": {
+                "bf16": 21.0,
+                "score": 21.0,
+                "performance": 100.0,
+                "bf16_correct": 21,
+                "correct": 21,
+                "retained": 21,
+                "retention": 100.0,
+                "losses": 0,
+                "gains": 0
+              },
+              "f1": {
+                "bf16": 22.166666666666668,
+                "score": 22.166666666666668,
+                "performance": 100.00000000000001,
+                "bf16_correct": 21,
+                "correct": 21,
+                "retained": 21,
+                "retention": 100.0,
+                "losses": 0,
+                "gains": 0
+              }
+            }
+          },
+          "integrate": {
+            "v13_exact": {
+              "n": 20,
+              "agreement": 0.35,
+              "agreement_count": 7,
+              "exact": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "contains": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "normalized": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "f1": {
+                "bf16": 1.0,
+                "score": 0.5,
+                "performance": 50.0,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 1,
+                "gains": 0
+              }
+            },
+            "v13_joint": {
+              "n": 20,
+              "agreement": 0.35,
+              "agreement_count": 7,
+              "exact": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "contains": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "normalized": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "f1": {
+                "bf16": 1.0,
+                "score": 0.5,
+                "performance": 50.0,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 1,
+                "gains": 0
+              }
+            },
+            "v13_r180": {
+              "n": 20,
+              "agreement": 0.35,
+              "agreement_count": 7,
+              "exact": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "contains": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "normalized": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "f1": {
+                "bf16": 1.0,
+                "score": 0.5,
+                "performance": 50.0,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 1,
+                "gains": 0
+              }
+            }
+          },
+          "trace": {
+            "v13_exact": {
+              "n": 20,
+              "agreement": 0.4,
+              "agreement_count": 8,
+              "exact": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "contains": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "normalized": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "f1": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              }
+            },
+            "v13_joint": {
+              "n": 20,
+              "agreement": 0.55,
+              "agreement_count": 11,
+              "exact": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "contains": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "normalized": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "f1": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              }
+            },
+            "v13_r180": {
+              "n": 20,
+              "agreement": 0.4,
+              "agreement_count": 8,
+              "exact": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "contains": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "normalized": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "f1": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              }
+            }
+          },
+          "retrieve": {
+            "v13_exact": {
+              "n": 20,
+              "agreement": 0.8,
+              "agreement_count": 16,
+              "exact": {
+                "bf16": 18.0,
+                "score": 16.0,
+                "performance": 88.88888888888889,
+                "bf16_correct": 18,
+                "correct": 16,
+                "retained": 15,
+                "retention": 83.33333333333333,
+                "losses": 3,
+                "gains": 1
+              },
+              "contains": {
+                "bf16": 18.0,
+                "score": 16.0,
+                "performance": 88.88888888888889,
+                "bf16_correct": 18,
+                "correct": 16,
+                "retained": 15,
+                "retention": 83.33333333333333,
+                "losses": 3,
+                "gains": 1
+              },
+              "normalized": {
+                "bf16": 18.0,
+                "score": 16.0,
+                "performance": 88.88888888888889,
+                "bf16_correct": 18,
+                "correct": 16,
+                "retained": 15,
+                "retention": 83.33333333333333,
+                "losses": 3,
+                "gains": 1
+              },
+              "f1": {
+                "bf16": 18.0,
+                "score": 16.0,
+                "performance": 88.88888888888889,
+                "bf16_correct": 18,
+                "correct": 16,
+                "retained": 15,
+                "retention": 83.33333333333333,
+                "losses": 3,
+                "gains": 1
+              }
+            },
+            "v13_joint": {
+              "n": 20,
+              "agreement": 0.8,
+              "agreement_count": 16,
+              "exact": {
+                "bf16": 18.0,
+                "score": 16.0,
+                "performance": 88.88888888888889,
+                "bf16_correct": 18,
+                "correct": 16,
+                "retained": 15,
+                "retention": 83.33333333333333,
+                "losses": 3,
+                "gains": 1
+              },
+              "contains": {
+                "bf16": 18.0,
+                "score": 16.0,
+                "performance": 88.88888888888889,
+                "bf16_correct": 18,
+                "correct": 16,
+                "retained": 15,
+                "retention": 83.33333333333333,
+                "losses": 3,
+                "gains": 1
+              },
+              "normalized": {
+                "bf16": 18.0,
+                "score": 16.0,
+                "performance": 88.88888888888889,
+                "bf16_correct": 18,
+                "correct": 16,
+                "retained": 15,
+                "retention": 83.33333333333333,
+                "losses": 3,
+                "gains": 1
+              },
+              "f1": {
+                "bf16": 18.0,
+                "score": 16.0,
+                "performance": 88.88888888888889,
+                "bf16_correct": 18,
+                "correct": 16,
+                "retained": 15,
+                "retention": 83.33333333333333,
+                "losses": 3,
+                "gains": 1
+              }
+            },
+            "v13_r180": {
+              "n": 20,
+              "agreement": 0.8,
+              "agreement_count": 16,
+              "exact": {
+                "bf16": 18.0,
+                "score": 16.0,
+                "performance": 88.88888888888889,
+                "bf16_correct": 18,
+                "correct": 16,
+                "retained": 15,
+                "retention": 83.33333333333333,
+                "losses": 3,
+                "gains": 1
+              },
+              "contains": {
+                "bf16": 18.0,
+                "score": 16.0,
+                "performance": 88.88888888888889,
+                "bf16_correct": 18,
+                "correct": 16,
+                "retained": 15,
+                "retention": 83.33333333333333,
+                "losses": 3,
+                "gains": 1
+              },
+              "normalized": {
+                "bf16": 18.0,
+                "score": 16.0,
+                "performance": 88.88888888888889,
+                "bf16_correct": 18,
+                "correct": 16,
+                "retained": 15,
+                "retention": 83.33333333333333,
+                "losses": 3,
+                "gains": 1
+              },
+              "f1": {
+                "bf16": 18.0,
+                "score": 16.0,
+                "performance": 88.88888888888889,
+                "bf16_correct": 18,
+                "correct": 16,
+                "retained": 15,
+                "retention": 83.33333333333333,
+                "losses": 3,
+                "gains": 1
+              }
+            }
+          }
+        },
+        "by_length": {
+          "4-8k": {
+            "v13_exact": {
+              "n": 67,
+              "agreement": 0.5522388059701493,
+              "agreement_count": 37,
+              "exact": {
+                "bf16": 30.0,
+                "score": 27.0,
+                "performance": 90.0,
+                "bf16_correct": 30,
+                "correct": 27,
+                "retained": 25,
+                "retention": 83.33333333333333,
+                "losses": 5,
+                "gains": 2
+              },
+              "contains": {
+                "bf16": 39.0,
+                "score": 33.0,
+                "performance": 84.61538461538461,
+                "bf16_correct": 39,
+                "correct": 33,
+                "retained": 32,
+                "retention": 82.05128205128206,
+                "losses": 7,
+                "gains": 1
+              },
+              "normalized": {
+                "bf16": 33.0,
+                "score": 29.0,
+                "performance": 87.87878787878788,
+                "bf16_correct": 33,
+                "correct": 29,
+                "retained": 27,
+                "retention": 81.81818181818181,
+                "losses": 6,
+                "gains": 2
+              },
+              "f1": {
+                "bf16": 38.462698412698415,
+                "score": 34.342352092352094,
+                "performance": 89.28742264482932,
+                "bf16_correct": 33,
+                "correct": 29,
+                "retained": 27,
+                "retention": 81.81818181818181,
+                "losses": 8,
+                "gains": 3
+              }
+            },
+            "v13_joint": {
+              "n": 67,
+              "agreement": 0.6119402985074627,
+              "agreement_count": 41,
+              "exact": {
+                "bf16": 30.0,
+                "score": 27.0,
+                "performance": 90.0,
+                "bf16_correct": 30,
+                "correct": 27,
+                "retained": 26,
+                "retention": 86.66666666666667,
+                "losses": 4,
+                "gains": 1
+              },
+              "contains": {
+                "bf16": 39.0,
+                "score": 33.0,
+                "performance": 84.61538461538461,
+                "bf16_correct": 39,
+                "correct": 33,
+                "retained": 32,
+                "retention": 82.05128205128206,
+                "losses": 7,
+                "gains": 1
+              },
+              "normalized": {
+                "bf16": 33.0,
+                "score": 29.0,
+                "performance": 87.87878787878788,
+                "bf16_correct": 33,
+                "correct": 29,
+                "retained": 28,
+                "retention": 84.84848484848484,
+                "losses": 5,
+                "gains": 1
+              },
+              "f1": {
+                "bf16": 38.462698412698415,
+                "score": 34.91378066378066,
+                "performance": 90.77309212463865,
+                "bf16_correct": 33,
+                "correct": 29,
+                "retained": 28,
+                "retention": 84.84848484848484,
+                "losses": 7,
+                "gains": 2
+              }
+            },
+            "v13_r180": {
+              "n": 67,
+              "agreement": 0.5522388059701493,
+              "agreement_count": 37,
+              "exact": {
+                "bf16": 30.0,
+                "score": 27.0,
+                "performance": 90.0,
+                "bf16_correct": 30,
+                "correct": 27,
+                "retained": 25,
+                "retention": 83.33333333333333,
+                "losses": 5,
+                "gains": 2
+              },
+              "contains": {
+                "bf16": 39.0,
+                "score": 33.0,
+                "performance": 84.61538461538461,
+                "bf16_correct": 39,
+                "correct": 33,
+                "retained": 32,
+                "retention": 82.05128205128206,
+                "losses": 7,
+                "gains": 1
+              },
+              "normalized": {
+                "bf16": 33.0,
+                "score": 29.0,
+                "performance": 87.87878787878788,
+                "bf16_correct": 33,
+                "correct": 29,
+                "retained": 27,
+                "retention": 81.81818181818181,
+                "losses": 6,
+                "gains": 2
+              },
+              "f1": {
+                "bf16": 38.462698412698415,
+                "score": 34.342352092352094,
+                "performance": 89.28742264482932,
+                "bf16_correct": 33,
+                "correct": 29,
+                "retained": 27,
+                "retention": 81.81818181818181,
+                "losses": 8,
+                "gains": 3
+              }
+            }
+          },
+          "8-12k": {
+            "v13_exact": {
+              "n": 67,
+              "agreement": 0.7611940298507462,
+              "agreement_count": 51,
+              "exact": {
+                "bf16": 29.0,
+                "score": 27.0,
+                "performance": 93.10344827586206,
+                "bf16_correct": 29,
+                "correct": 27,
+                "retained": 27,
+                "retention": 93.10344827586206,
+                "losses": 2,
+                "gains": 0
+              },
+              "contains": {
+                "bf16": 35.0,
+                "score": 33.0,
+                "performance": 94.28571428571429,
+                "bf16_correct": 35,
+                "correct": 33,
+                "retained": 33,
+                "retention": 94.28571428571429,
+                "losses": 2,
+                "gains": 0
+              },
+              "normalized": {
+                "bf16": 34.0,
+                "score": 31.0,
+                "performance": 91.17647058823529,
+                "bf16_correct": 34,
+                "correct": 31,
+                "retained": 31,
+                "retention": 91.17647058823529,
+                "losses": 3,
+                "gains": 0
+              },
+              "f1": {
+                "bf16": 36.774358974358975,
+                "score": 35.04632034632034,
+                "performance": 95.3009687286636,
+                "bf16_correct": 34,
+                "correct": 31,
+                "retained": 31,
+                "retention": 91.17647058823529,
+                "losses": 5,
+                "gains": 0
+              }
+            },
+            "v13_joint": {
+              "n": 67,
+              "agreement": 0.7761194029850746,
+              "agreement_count": 52,
+              "exact": {
+                "bf16": 29.0,
+                "score": 26.0,
+                "performance": 89.65517241379311,
+                "bf16_correct": 29,
+                "correct": 26,
+                "retained": 26,
+                "retention": 89.65517241379311,
+                "losses": 3,
+                "gains": 0
+              },
+              "contains": {
+                "bf16": 35.0,
+                "score": 33.0,
+                "performance": 94.28571428571429,
+                "bf16_correct": 35,
+                "correct": 33,
+                "retained": 33,
+                "retention": 94.28571428571429,
+                "losses": 2,
+                "gains": 0
+              },
+              "normalized": {
+                "bf16": 34.0,
+                "score": 30.0,
+                "performance": 88.23529411764706,
+                "bf16_correct": 34,
+                "correct": 30,
+                "retained": 30,
+                "retention": 88.23529411764706,
+                "losses": 4,
+                "gains": 0
+              },
+              "f1": {
+                "bf16": 36.774358974358975,
+                "score": 34.146320346320344,
+                "performance": 92.85361131686608,
+                "bf16_correct": 34,
+                "correct": 30,
+                "retained": 30,
+                "retention": 88.23529411764706,
+                "losses": 5,
+                "gains": 0
+              }
+            },
+            "v13_r180": {
+              "n": 67,
+              "agreement": 0.7611940298507462,
+              "agreement_count": 51,
+              "exact": {
+                "bf16": 29.0,
+                "score": 27.0,
+                "performance": 93.10344827586206,
+                "bf16_correct": 29,
+                "correct": 27,
+                "retained": 27,
+                "retention": 93.10344827586206,
+                "losses": 2,
+                "gains": 0
+              },
+              "contains": {
+                "bf16": 35.0,
+                "score": 33.0,
+                "performance": 94.28571428571429,
+                "bf16_correct": 35,
+                "correct": 33,
+                "retained": 33,
+                "retention": 94.28571428571429,
+                "losses": 2,
+                "gains": 0
+              },
+              "normalized": {
+                "bf16": 34.0,
+                "score": 31.0,
+                "performance": 91.17647058823529,
+                "bf16_correct": 34,
+                "correct": 31,
+                "retained": 31,
+                "retention": 91.17647058823529,
+                "losses": 3,
+                "gains": 0
+              },
+              "f1": {
+                "bf16": 36.774358974358975,
+                "score": 35.04632034632034,
+                "performance": 95.3009687286636,
+                "bf16_correct": 34,
+                "correct": 31,
+                "retained": 31,
+                "retention": 91.17647058823529,
+                "losses": 5,
+                "gains": 0
+              }
+            }
+          },
+          "12-16k": {
+            "v13_exact": {
+              "n": 66,
+              "agreement": 0.6060606060606061,
+              "agreement_count": 40,
+              "exact": {
+                "bf16": 31.0,
+                "score": 26.0,
+                "performance": 83.87096774193549,
+                "bf16_correct": 31,
+                "correct": 26,
+                "retained": 23,
+                "retention": 74.19354838709677,
+                "losses": 8,
+                "gains": 3
+              },
+              "contains": {
+                "bf16": 35.0,
+                "score": 29.0,
+                "performance": 82.85714285714286,
+                "bf16_correct": 35,
+                "correct": 29,
+                "retained": 26,
+                "retention": 74.28571428571429,
+                "losses": 9,
+                "gains": 3
+              },
+              "normalized": {
+                "bf16": 34.0,
+                "score": 29.0,
+                "performance": 85.29411764705883,
+                "bf16_correct": 34,
+                "correct": 29,
+                "retained": 26,
+                "retention": 76.47058823529412,
+                "losses": 8,
+                "gains": 3
+              },
+              "f1": {
+                "bf16": 37.92738095238095,
+                "score": 32.55555555555556,
+                "performance": 85.8365506345669,
+                "bf16_correct": 34,
+                "correct": 29,
+                "retained": 26,
+                "retention": 76.47058823529412,
+                "losses": 10,
+                "gains": 6
+              }
+            },
+            "v13_joint": {
+              "n": 66,
+              "agreement": 0.6212121212121212,
+              "agreement_count": 41,
+              "exact": {
+                "bf16": 31.0,
+                "score": 27.0,
+                "performance": 87.09677419354838,
+                "bf16_correct": 31,
+                "correct": 27,
+                "retained": 25,
+                "retention": 80.64516129032258,
+                "losses": 6,
+                "gains": 2
+              },
+              "contains": {
+                "bf16": 35.0,
+                "score": 30.0,
+                "performance": 85.71428571428571,
+                "bf16_correct": 35,
+                "correct": 30,
+                "retained": 28,
+                "retention": 80.0,
+                "losses": 7,
+                "gains": 2
+              },
+              "normalized": {
+                "bf16": 34.0,
+                "score": 30.0,
+                "performance": 88.23529411764706,
+                "bf16_correct": 34,
+                "correct": 30,
+                "retained": 28,
+                "retention": 82.3529411764706,
+                "losses": 6,
+                "gains": 2
+              },
+              "f1": {
+                "bf16": 37.92738095238095,
+                "score": 33.55555555555556,
+                "performance": 88.47316823085053,
+                "bf16_correct": 34,
+                "correct": 30,
+                "retained": 28,
+                "retention": 82.3529411764706,
+                "losses": 8,
+                "gains": 5
+              }
+            },
+            "v13_r180": {
+              "n": 66,
+              "agreement": 0.6060606060606061,
+              "agreement_count": 40,
+              "exact": {
+                "bf16": 31.0,
+                "score": 26.0,
+                "performance": 83.87096774193549,
+                "bf16_correct": 31,
+                "correct": 26,
+                "retained": 23,
+                "retention": 74.19354838709677,
+                "losses": 8,
+                "gains": 3
+              },
+              "contains": {
+                "bf16": 35.0,
+                "score": 29.0,
+                "performance": 82.85714285714286,
+                "bf16_correct": 35,
+                "correct": 29,
+                "retained": 26,
+                "retention": 74.28571428571429,
+                "losses": 9,
+                "gains": 3
+              },
+              "normalized": {
+                "bf16": 34.0,
+                "score": 29.0,
+                "performance": 85.29411764705883,
+                "bf16_correct": 34,
+                "correct": 29,
+                "retained": 26,
+                "retention": 76.47058823529412,
+                "losses": 8,
+                "gains": 3
+              },
+              "f1": {
+                "bf16": 37.92738095238095,
+                "score": 32.55555555555556,
+                "performance": 85.8365506345669,
+                "bf16_correct": 34,
+                "correct": 29,
+                "retained": 26,
+                "retention": 76.47058823529412,
+                "losses": 10,
+                "gains": 6
+              }
+            }
+          }
+        },
+        "paired_counts": {
+          "v13_exact_minus_v13_r180": {
+            "exact": {
+              "gains": 0,
+              "losses": 0,
+              "ties": 200
+            },
+            "contains": {
+              "gains": 0,
+              "losses": 0,
+              "ties": 200
+            },
+            "normalized": {
+              "gains": 0,
+              "losses": 0,
+              "ties": 200
+            },
+            "f1": {
+              "gains": 0,
+              "losses": 0,
+              "ties": 200
+            }
+          },
+          "v13_joint_minus_v13_r180": {
+            "exact": {
+              "gains": 4,
+              "losses": 4,
+              "ties": 192
+            },
+            "contains": {
+              "gains": 4,
+              "losses": 3,
+              "ties": 193
+            },
+            "normalized": {
+              "gains": 4,
+              "losses": 4,
+              "ties": 192
+            },
+            "f1": {
+              "gains": 5,
+              "losses": 5,
+              "ties": 190
+            }
+          }
+        },
+        "distributions": {
+          "observed": {
+            "weights": {
+              "extract": 0.15,
+              "integrate": 0.1,
+              "mc": 0.15,
+              "multi": 0.2,
+              "retrieve": 0.1,
+              "single": 0.2,
+              "trace": 0.1
+            },
+            "metrics": {
+              "exact": {
+                "bf16_mean": 0.45000000000000007,
+                "performance": {
+                  "v13_exact": 88.88888888888887,
+                  "v13_joint": 88.88888888888889,
+                  "v13_r180": 88.88888888888887
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "v13_exact_minus_v13_r180": {
+                    "estimate_pp": 0.0,
+                    "ci95_pp": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "v13_joint_minus_v13_r180": {
+                    "estimate_pp": 1.233581138472396e-14,
+                    "ci95_pp": [
+                      -6.097560975609761,
+                      5.747126436781613
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "v13_exact": [
+                    79.79797979797979,
+                    97.87234042553192
+                  ],
+                  "v13_joint": [
+                    80.99880952380953,
+                    96.74000701262274
+                  ],
+                  "v13_r180": [
+                    79.79797979797979,
+                    97.87234042553192
+                  ]
+                },
+                "ranking": [
+                  [
+                    "v13_joint",
+                    "v13_exact",
+                    "v13_r180"
+                  ]
+                ]
+              },
+              "contains": {
+                "bf16_mean": 0.545,
+                "performance": {
+                  "v13_exact": 87.1559633027523,
+                  "v13_joint": 88.07339449541286,
+                  "v13_r180": 87.1559633027523
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "v13_exact_minus_v13_r180": {
+                    "estimate_pp": 0.0,
+                    "ci95_pp": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "v13_joint_minus_v13_r180": {
+                    "estimate_pp": 0.9174311926605411,
+                    "ci95_pp": [
+                      -3.6697247706422047,
+                      5.505861365953104
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "v13_exact": [
+                    79.4392523364486,
+                    94.54594861660077
+                  ],
+                  "v13_joint": [
+                    80.86956521739133,
+                    94.899247577819
+                  ],
+                  "v13_r180": [
+                    79.4392523364486,
+                    94.54594861660077
+                  ]
+                },
+                "ranking": [
+                  [
+                    "v13_joint"
+                  ],
+                  [
+                    "v13_exact",
+                    "v13_r180"
+                  ]
+                ]
+              },
+              "normalized": {
+                "bf16_mean": 0.505,
+                "performance": {
+                  "v13_exact": 88.11881188118814,
+                  "v13_joint": 88.11881188118814,
+                  "v13_r180": 88.11881188118814
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "v13_exact_minus_v13_r180": {
+                    "estimate_pp": 0.0,
+                    "ci95_pp": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "v13_joint_minus_v13_r180": {
+                    "estimate_pp": 0.0,
+                    "ci95_pp": [
+                      -5.434782608695656,
+                      5.102040816326535
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "v13_exact": [
+                    79.77204931888237,
+                    96.62921348314607
+                  ],
+                  "v13_joint": [
+                    80.61224489795919,
+                    95.65217391304347
+                  ],
+                  "v13_r180": [
+                    79.77204931888237,
+                    96.62921348314607
+                  ]
+                },
+                "ranking": [
+                  [
+                    "v13_exact",
+                    "v13_joint",
+                    "v13_r180"
+                  ]
+                ]
+              },
+              "f1": {
+                "bf16_mean": 0.5658221916971917,
+                "performance": {
+                  "v13_exact": 90.0850386306384,
+                  "v13_joint": 90.67835980227237,
+                  "v13_r180": 90.0850386306384
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "v13_exact_minus_v13_r180": {
+                    "estimate_pp": 0.0,
+                    "ci95_pp": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "v13_joint_minus_v13_r180": {
+                    "estimate_pp": 0.5933211716339789,
+                    "ci95_pp": [
+                      -3.7924312538074676,
+                      4.948304716248721
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "v13_exact": [
+                    83.40320218785678,
+                    96.5361166203322
+                  ],
+                  "v13_joint": [
+                    84.58852950714241,
+                    96.60259400413604
+                  ],
+                  "v13_r180": [
+                    83.40320218785678,
+                    96.5361166203322
+                  ]
+                },
+                "ranking": [
+                  [
+                    "v13_joint"
+                  ],
+                  [
+                    "v13_exact",
+                    "v13_r180"
+                  ]
+                ]
+              }
+            }
+          },
+          "target": {
+            "weights": {
+              "single": 0.2,
+              "multi": 0.2,
+              "extract": 0.15,
+              "mc": 0.15,
+              "integrate": 0.1,
+              "trace": 0.1,
+              "retrieve": 0.1
+            },
+            "metrics": {
+              "exact": {
+                "bf16_mean": 0.45,
+                "performance": {
+                  "v13_exact": 88.88888888888889,
+                  "v13_joint": 88.88888888888889,
+                  "v13_r180": 88.88888888888889
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "v13_exact_minus_v13_r180": {
+                    "estimate_pp": 0.0,
+                    "ci95_pp": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "v13_joint_minus_v13_r180": {
+                    "estimate_pp": 0.0,
+                    "ci95_pp": [
+                      -6.097560975609761,
+                      5.747126436781601
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "v13_exact": [
+                    79.7979797979798,
+                    97.8723404255319
+                  ],
+                  "v13_joint": [
+                    80.99880952380953,
+                    96.74000701262274
+                  ],
+                  "v13_r180": [
+                    79.7979797979798,
+                    97.8723404255319
+                  ]
+                },
+                "ranking": [
+                  [
+                    "v13_exact",
+                    "v13_joint",
+                    "v13_r180"
+                  ]
+                ]
+              },
+              "contains": {
+                "bf16_mean": 0.545,
+                "performance": {
+                  "v13_exact": 87.15596330275228,
+                  "v13_joint": 88.07339449541286,
+                  "v13_r180": 87.15596330275228
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "v13_exact_minus_v13_r180": {
+                    "estimate_pp": 0.0,
+                    "ci95_pp": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "v13_joint_minus_v13_r180": {
+                    "estimate_pp": 0.9174311926605512,
+                    "ci95_pp": [
+                      -3.6697247706422047,
+                      5.505861365953095
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "v13_exact": [
+                    79.4392523364486,
+                    94.54594861660077
+                  ],
+                  "v13_joint": [
+                    80.86956521739133,
+                    94.89924757781898
+                  ],
+                  "v13_r180": [
+                    79.4392523364486,
+                    94.54594861660077
+                  ]
+                },
+                "ranking": [
+                  [
+                    "v13_joint"
+                  ],
+                  [
+                    "v13_exact",
+                    "v13_r180"
+                  ]
+                ]
+              },
+              "normalized": {
+                "bf16_mean": 0.505,
+                "performance": {
+                  "v13_exact": 88.11881188118812,
+                  "v13_joint": 88.11881188118812,
+                  "v13_r180": 88.11881188118812
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "v13_exact_minus_v13_r180": {
+                    "estimate_pp": 0.0,
+                    "ci95_pp": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "v13_joint_minus_v13_r180": {
+                    "estimate_pp": 0.0,
+                    "ci95_pp": [
+                      -5.434782608695645,
+                      5.102040816326535
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "v13_exact": [
+                    79.77204931888235,
+                    96.62921348314609
+                  ],
+                  "v13_joint": [
+                    80.61224489795919,
+                    95.65217391304346
+                  ],
+                  "v13_r180": [
+                    79.77204931888235,
+                    96.62921348314609
+                  ]
+                },
+                "ranking": [
+                  [
+                    "v13_exact",
+                    "v13_joint",
+                    "v13_r180"
+                  ]
+                ]
+              },
+              "f1": {
+                "bf16_mean": 0.5658221916971916,
+                "performance": {
+                  "v13_exact": 90.08503863063841,
+                  "v13_joint": 90.6783598022724,
+                  "v13_r180": 90.08503863063841
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "v13_exact_minus_v13_r180": {
+                    "estimate_pp": 0.0,
+                    "ci95_pp": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "v13_joint_minus_v13_r180": {
+                    "estimate_pp": 0.5933211716339791,
+                    "ci95_pp": [
+                      -3.7924312538074587,
+                      4.94830471624873
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "v13_exact": [
+                    83.40320218785679,
+                    96.53611662033222
+                  ],
+                  "v13_joint": [
+                    84.58852950714241,
+                    96.60259400413607
+                  ],
+                  "v13_r180": [
+                    83.40320218785679,
+                    96.53611662033222
+                  ]
+                },
+                "ranking": [
+                  [
+                    "v13_joint"
+                  ],
+                  [
+                    "v13_exact",
+                    "v13_r180"
+                  ]
+                ]
+              }
+            }
+          },
+          "no_retrieval": {
+            "weights": {
+              "single": 0.2222222222222222,
+              "multi": 0.2222222222222222,
+              "extract": 0.16666666666666666,
+              "mc": 0.16666666666666666,
+              "integrate": 0.1111111111111111,
+              "trace": 0.1111111111111111
+            },
+            "metrics": {
+              "exact": {
+                "bf16_mean": 0.39999999999999997,
+                "performance": {
+                  "v13_exact": 88.8888888888889,
+                  "v13_joint": 88.88888888888889,
+                  "v13_r180": 88.8888888888889
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "v13_exact_minus_v13_r180": {
+                    "estimate_pp": 0.0,
+                    "ci95_pp": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "v13_joint_minus_v13_r180": {
+                    "estimate_pp": -1.3877787807814458e-14,
+                    "ci95_pp": [
+                      -6.944444444444449,
+                      6.495103257398319
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "v13_exact": [
+                    78.87323943661973,
+                    98.63013698630137
+                  ],
+                  "v13_joint": [
+                    80.28122683469236,
+                    97.1830985915493
+                  ],
+                  "v13_r180": [
+                    78.87323943661973,
+                    98.63013698630137
+                  ]
+                },
+                "ranking": [
+                  [
+                    "v13_exact",
+                    "v13_r180",
+                    "v13_joint"
+                  ]
+                ]
+              },
+              "contains": {
+                "bf16_mean": 0.5055555555555555,
+                "performance": {
+                  "v13_exact": 86.81318681318682,
+                  "v13_joint": 87.91208791208791,
+                  "v13_r180": 86.81318681318682
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "v13_exact_minus_v13_r180": {
+                    "estimate_pp": 0.0,
+                    "ci95_pp": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "v13_joint_minus_v13_r180": {
+                    "estimate_pp": 1.098901098901095,
+                    "ci95_pp": [
+                      -3.4100705329153707,
+                      5.747126436781588
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "v13_exact": [
+                    78.4090909090909,
+                    95.0
+                  ],
+                  "v13_joint": [
+                    80.23255813953487,
+                    94.80619895568346
+                  ],
+                  "v13_r180": [
+                    78.4090909090909,
+                    95.0
+                  ]
+                },
+                "ranking": [
+                  [
+                    "v13_joint"
+                  ],
+                  [
+                    "v13_exact",
+                    "v13_r180"
+                  ]
+                ]
+              },
+              "normalized": {
+                "bf16_mean": 0.461111111111111,
+                "performance": {
+                  "v13_exact": 87.95180722891567,
+                  "v13_joint": 87.95180722891567,
+                  "v13_r180": 87.95180722891567
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "v13_exact_minus_v13_r180": {
+                    "estimate_pp": 0.0,
+                    "ci95_pp": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "v13_joint_minus_v13_r180": {
+                    "estimate_pp": 0.0,
+                    "ci95_pp": [
+                      -6.0240963855421725,
+                      5.74712643678159
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "v13_exact": [
+                    78.75,
+                    97.2972972972973
+                  ],
+                  "v13_joint": [
+                    80.0,
+                    95.74543002697033
+                  ],
+                  "v13_r180": [
+                    78.75,
+                    97.2972972972973
+                  ]
+                },
+                "ranking": [
+                  [
+                    "v13_exact",
+                    "v13_joint",
+                    "v13_r180"
+                  ]
+                ]
+              },
+              "f1": {
+                "bf16_mean": 0.5286913241079907,
+                "performance": {
+                  "v13_exact": 90.31128591089549,
+                  "v13_joint": 91.01683157810541,
+                  "v13_r180": 90.31128591089549
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "v13_exact_minus_v13_r180": {
+                    "estimate_pp": 0.0,
+                    "ci95_pp": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "v13_joint_minus_v13_r180": {
+                    "estimate_pp": 0.7055456672099221,
+                    "ci95_pp": [
+                      -3.7567925372898774,
+                      5.152728717125918
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "v13_exact": [
+                    83.5339426040629,
+                    97.00380121925363
+                  ],
+                  "v13_joint": [
+                    84.79191093001359,
+                    96.81273435491482
+                  ],
+                  "v13_r180": [
+                    83.5339426040629,
+                    97.00380121925363
+                  ]
+                },
+                "ranking": [
+                  [
+                    "v13_joint"
+                  ],
+                  [
+                    "v13_exact",
+                    "v13_r180"
+                  ]
+                ]
+              }
+            }
+          },
+          "qa_heavy": {
+            "weights": {
+              "single": 0.4,
+              "multi": 0.4,
+              "integrate": 0.2
+            },
+            "metrics": {
+              "exact": {
+                "bf16_mean": 0.43000000000000005,
+                "performance": {
+                  "v13_exact": 83.72093023255815,
+                  "v13_joint": 88.3720930232558,
+                  "v13_r180": 83.72093023255815
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "v13_exact_minus_v13_r180": {
+                    "estimate_pp": 0.0,
+                    "ci95_pp": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "v13_joint_minus_v13_r180": {
+                    "estimate_pp": 4.651162790697665,
+                    "ci95_pp": [
+                      -4.761904761904752,
+                      13.725490196078432
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "v13_exact": [
+                    70.27027027027026,
+                    97.56097560975608
+                  ],
+                  "v13_joint": [
+                    76.74418604651164,
+                    99.99999999999999
+                  ],
+                  "v13_r180": [
+                    70.27027027027026,
+                    97.56097560975608
+                  ]
+                },
+                "ranking": [
+                  [
+                    "v13_joint"
+                  ],
+                  [
+                    "v13_exact",
+                    "v13_r180"
+                  ]
+                ]
+              },
+              "contains": {
+                "bf16_mean": 0.5800000000000001,
+                "performance": {
+                  "v13_exact": 82.75862068965517,
+                  "v13_joint": 87.9310344827586,
+                  "v13_r180": 82.75862068965517
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "v13_exact_minus_v13_r180": {
+                    "estimate_pp": 0.0,
+                    "ci95_pp": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "v13_joint_minus_v13_r180": {
+                    "estimate_pp": 5.172413793103443,
+                    "ci95_pp": [
+                      0.0,
+                      11.29108338405356
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "v13_exact": [
+                    72.22222222222221,
+                    92.72727272727272
+                  ],
+                  "v13_joint": [
+                    78.43137254901961,
+                    96.6101694915254
+                  ],
+                  "v13_r180": [
+                    72.22222222222221,
+                    92.72727272727272
+                  ]
+                },
+                "ranking": [
+                  [
+                    "v13_joint"
+                  ],
+                  [
+                    "v13_exact",
+                    "v13_r180"
+                  ]
+                ]
+              },
+              "normalized": {
+                "bf16_mean": 0.54,
+                "performance": {
+                  "v13_exact": 83.33333333333333,
+                  "v13_joint": 87.03703703703704,
+                  "v13_r180": 83.33333333333333
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "v13_exact_minus_v13_r180": {
+                    "estimate_pp": 0.0,
+                    "ci95_pp": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "v13_joint_minus_v13_r180": {
+                    "estimate_pp": 3.703703703703707,
+                    "ci95_pp": [
+                      -3.7735849056603805,
+                      11.1111111111111
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "v13_exact": [
+                    71.42857142857142,
+                    94.64520676691725
+                  ],
+                  "v13_joint": [
+                    76.92307692307692,
+                    96.29629629629629
+                  ],
+                  "v13_r180": [
+                    71.42857142857142,
+                    94.64520676691725
+                  ]
+                },
+                "ranking": [
+                  [
+                    "v13_joint"
+                  ],
+                  [
+                    "v13_exact",
+                    "v13_r180"
+                  ]
+                ]
+              },
+              "f1": {
+                "bf16_mean": 0.6449777167277166,
+                "performance": {
+                  "v13_exact": 87.25504752797441,
+                  "v13_joint": 91.39694034402706,
+                  "v13_r180": 87.25504752797441
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "v13_exact_minus_v13_r180": {
+                    "estimate_pp": 0.0,
+                    "ci95_pp": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "v13_joint_minus_v13_r180": {
+                    "estimate_pp": 4.141892816052647,
+                    "ci95_pp": [
+                      -0.2249878287879993,
+                      9.46615671339087
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "v13_exact": [
+                    79.53974679002648,
+                    94.27362075172934
+                  ],
+                  "v13_joint": [
+                    84.61013267697993,
+                    97.29285813954998
+                  ],
+                  "v13_r180": [
+                    79.53974679002648,
+                    94.27362075172934
+                  ]
+                },
+                "ranking": [
+                  [
+                    "v13_joint"
+                  ],
+                  [
+                    "v13_exact",
+                    "v13_r180"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        "length_controlled": {
+          "sizes": {
+            "4-8k": {
+              "single": 14,
+              "multi": 13,
+              "extract": 10,
+              "mc": 10,
+              "integrate": 6,
+              "trace": 7,
+              "retrieve": 7
+            },
+            "8-12k": {
+              "single": 13,
+              "multi": 14,
+              "extract": 10,
+              "mc": 10,
+              "integrate": 7,
+              "trace": 6,
+              "retrieve": 7
+            },
+            "12-16k": {
+              "single": 13,
+              "multi": 13,
+              "extract": 10,
+              "mc": 10,
+              "integrate": 7,
+              "trace": 7,
+              "retrieve": 6
+            }
+          },
+          "weights": {
+            "single": 0.2,
+            "multi": 0.2,
+            "extract": 0.15,
+            "mc": 0.15,
+            "integrate": 0.1,
+            "trace": 0.1,
+            "retrieve": 0.1
+          },
+          "exact": {
+            "4-8k": {
+              "bf16_mean": 0.44197802197802194,
+              "performance": {
+                "v13_exact": 90.3033316757832,
+                "v13_joint": 90.14172053704625,
+                "v13_r180": 90.3033316757832
+              }
+            },
+            "8-12k": {
+              "bf16_mean": 0.4284065934065934,
+              "performance": {
+                "v13_exact": 92.817750416827,
+                "v13_joint": 89.48313453892524,
+                "v13_r180": 92.817750416827
+              }
+            },
+            "12-16k": {
+              "bf16_mean": 0.4787179487179487,
+              "performance": {
+                "v13_exact": 83.74397429030529,
+                "v13_joint": 87.30583824317088,
+                "v13_r180": 83.74397429030529
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "tf": {
+    "v13_r180": {
+      "n": 1139,
+      "top": 1040,
+      "top1_pct": 91.3081650570676,
+      "kl_sum": 283.6923449513009,
+      "dnll_sum": 309.14868728773604,
+      "kl_per_token": 0.24907141786769177,
+      "dnll_per_token": 0.27142114775042675
+    },
+    "v13_exact": {
+      "n": 1139,
+      "top": 1040,
+      "top1_pct": 91.3081650570676,
+      "kl_sum": 283.6923449513009,
+      "dnll_sum": 309.14868728773604,
+      "kl_per_token": 0.24907141786769177,
+      "dnll_per_token": 0.27142114775042675
+    },
+    "v13_joint": {
+      "n": 1139,
+      "top": 1045,
+      "top1_pct": 91.74714661984197,
+      "kl_sum": 295.6089098462318,
+      "dnll_sum": 322.15004943736244,
+      "kl_per_token": 0.2595337224286495,
+      "dnll_per_token": 0.28283586429970364
+    }
+  },
+  "manual": {
+    "n": 200,
+    "denominators": {
+      "bf16": "full prefill",
+      "matched": "delayed question"
+    },
+    "agreement_vs_full": {
+      "bf16": 1.0,
+      "matched": 0.96,
+      "v13_r180": 0.65,
+      "v13_exact": 0.65,
+      "v13_joint": 0.67
+    },
+    "retention_scope": "Perfect answers retained. F1 credit_retention uses shared partial credit.",
+    "bf16": {
+      "matched": {
+        "contains": {
+          "bf16": 110.0,
+          "score": 112.0,
+          "performance": 101.81818181818181,
+          "bf16_correct": 110,
+          "correct": 112,
+          "retained": 110,
+          "retention": 100.0,
+          "losses": 0,
+          "gains": 2
+        },
+        "exact": {
+          "bf16": 91.0,
+          "score": 94.0,
+          "performance": 103.2967032967033,
+          "bf16_correct": 91,
+          "correct": 94,
+          "retained": 91,
+          "retention": 100.0,
+          "losses": 0,
+          "gains": 3
+        },
+        "f1": {
+          "bf16": 108.13229548229548,
+          "score": 110.63229548229548,
+          "performance": 102.3119827326789,
+          "bf16_correct": 97,
+          "correct": 100,
+          "retained": 97,
+          "retention": 100.0,
+          "losses": 0,
+          "gains": 3,
+          "score_gain": 2.5,
+          "score_loss": 0.0,
+          "credit_retention": 99.99999999999999
+        }
+      },
+      "v13_r180": {
+        "contains": {
+          "bf16": 110.0,
+          "score": 97.0,
+          "performance": 88.18181818181819,
+          "bf16_correct": 110,
+          "correct": 97,
+          "retained": 93,
+          "retention": 84.54545454545455,
+          "losses": 17,
+          "gains": 4
+        },
+        "exact": {
+          "bf16": 91.0,
+          "score": 81.0,
+          "performance": 89.01098901098901,
+          "bf16_correct": 91,
+          "correct": 81,
+          "retained": 76,
+          "retention": 83.51648351648352,
+          "losses": 15,
+          "gains": 5
+        },
+        "f1": {
+          "bf16": 108.13229548229548,
+          "score": 98.15339105339105,
+          "performance": 90.77157810772798,
+          "bf16_correct": 97,
+          "correct": 85,
+          "retained": 80,
+          "retention": 82.47422680412372,
+          "losses": 23,
+          "gains": 8,
+          "score_gain": 4.690476190476191,
+          "score_loss": -14.66938061938062,
+          "credit_retention": 86.43385812355899
+        }
+      },
+      "v13_exact": {
+        "contains": {
+          "bf16": 110.0,
+          "score": 97.0,
+          "performance": 88.18181818181819,
+          "bf16_correct": 110,
+          "correct": 97,
+          "retained": 93,
+          "retention": 84.54545454545455,
+          "losses": 17,
+          "gains": 4
+        },
+        "exact": {
+          "bf16": 91.0,
+          "score": 81.0,
+          "performance": 89.01098901098901,
+          "bf16_correct": 91,
+          "correct": 81,
+          "retained": 76,
+          "retention": 83.51648351648352,
+          "losses": 15,
+          "gains": 5
+        },
+        "f1": {
+          "bf16": 108.13229548229548,
+          "score": 98.15339105339105,
+          "performance": 90.77157810772798,
+          "bf16_correct": 97,
+          "correct": 85,
+          "retained": 80,
+          "retention": 82.47422680412372,
+          "losses": 23,
+          "gains": 8,
+          "score_gain": 4.690476190476191,
+          "score_loss": -14.66938061938062,
+          "credit_retention": 86.43385812355899
+        }
+      },
+      "v13_joint": {
+        "contains": {
+          "bf16": 110.0,
+          "score": 96.0,
+          "performance": 87.27272727272727,
+          "bf16_correct": 110,
+          "correct": 96,
+          "retained": 93,
+          "retention": 84.54545454545455,
+          "losses": 17,
+          "gains": 3
+        },
+        "exact": {
+          "bf16": 91.0,
+          "score": 80.0,
+          "performance": 87.91208791208791,
+          "bf16_correct": 91,
+          "correct": 80,
+          "retained": 77,
+          "retention": 84.61538461538461,
+          "losses": 14,
+          "gains": 3
+        },
+        "f1": {
+          "bf16": 108.13229548229548,
+          "score": 97.33391053391054,
+          "performance": 90.01372818340572,
+          "bf16_correct": 97,
+          "correct": 84,
+          "retained": 81,
+          "retention": 83.50515463917526,
+          "losses": 21,
+          "gains": 7,
+          "score_gain": 3.604761904761905,
+          "score_loss": -14.403146853146854,
+          "credit_retention": 86.6800692717144
+        }
+      }
+    },
+    "matched": {
+      "bf16": {
+        "contains": {
+          "bf16": 112.0,
+          "score": 110.0,
+          "performance": 98.21428571428571,
+          "bf16_correct": 112,
+          "correct": 110,
+          "retained": 110,
+          "retention": 98.21428571428571,
+          "losses": 2,
+          "gains": 0
+        },
+        "exact": {
+          "bf16": 94.0,
+          "score": 91.0,
+          "performance": 96.80851063829788,
+          "bf16_correct": 94,
+          "correct": 91,
+          "retained": 91,
+          "retention": 96.80851063829788,
+          "losses": 3,
+          "gains": 0
+        },
+        "f1": {
+          "bf16": 110.63229548229548,
+          "score": 108.13229548229548,
+          "performance": 97.74026201924005,
+          "bf16_correct": 100,
+          "correct": 97,
+          "retained": 97,
+          "retention": 97.0,
+          "losses": 3,
+          "gains": 0,
+          "score_gain": 0.0,
+          "score_loss": -2.5,
+          "credit_retention": 97.74026201924005
+        }
+      },
+      "v13_r180": {
+        "contains": {
+          "bf16": 112.0,
+          "score": 97.0,
+          "performance": 86.60714285714286,
+          "bf16_correct": 112,
+          "correct": 97,
+          "retained": 94,
+          "retention": 83.92857142857143,
+          "losses": 18,
+          "gains": 3
+        },
+        "exact": {
+          "bf16": 94.0,
+          "score": 81.0,
+          "performance": 86.17021276595744,
+          "bf16_correct": 94,
+          "correct": 81,
+          "retained": 77,
+          "retention": 81.91489361702128,
+          "losses": 17,
+          "gains": 4
+        },
+        "f1": {
+          "bf16": 110.63229548229548,
+          "score": 98.15339105339105,
+          "performance": 88.72037828149246,
+          "bf16_correct": 100,
+          "correct": 85,
+          "retained": 81,
+          "retention": 81.0,
+          "losses": 25,
+          "gains": 7,
+          "score_gain": 3.6904761904761907,
+          "score_loss": -16.169380619380618,
+          "credit_retention": 85.38457459560874
+        }
+      },
+      "v13_exact": {
+        "contains": {
+          "bf16": 112.0,
+          "score": 97.0,
+          "performance": 86.60714285714286,
+          "bf16_correct": 112,
+          "correct": 97,
+          "retained": 94,
+          "retention": 83.92857142857143,
+          "losses": 18,
+          "gains": 3
+        },
+        "exact": {
+          "bf16": 94.0,
+          "score": 81.0,
+          "performance": 86.17021276595744,
+          "bf16_correct": 94,
+          "correct": 81,
+          "retained": 77,
+          "retention": 81.91489361702128,
+          "losses": 17,
+          "gains": 4
+        },
+        "f1": {
+          "bf16": 110.63229548229548,
+          "score": 98.15339105339105,
+          "performance": 88.72037828149246,
+          "bf16_correct": 100,
+          "correct": 85,
+          "retained": 81,
+          "retention": 81.0,
+          "losses": 25,
+          "gains": 7,
+          "score_gain": 3.6904761904761907,
+          "score_loss": -16.169380619380618,
+          "credit_retention": 85.38457459560874
+        }
+      },
+      "v13_joint": {
+        "contains": {
+          "bf16": 112.0,
+          "score": 96.0,
+          "performance": 85.71428571428571,
+          "bf16_correct": 112,
+          "correct": 96,
+          "retained": 94,
+          "retention": 83.92857142857143,
+          "losses": 18,
+          "gains": 2
+        },
+        "exact": {
+          "bf16": 94.0,
+          "score": 80.0,
+          "performance": 85.1063829787234,
+          "bf16_correct": 94,
+          "correct": 80,
+          "retained": 78,
+          "retention": 82.97872340425532,
+          "losses": 16,
+          "gains": 2
+        },
+        "f1": {
+          "bf16": 110.63229548229548,
+          "score": 97.33391053391054,
+          "performance": 87.97965377974728,
+          "bf16_correct": 100,
+          "correct": 84,
+          "retained": 82,
+          "retention": 82.0,
+          "losses": 23,
+          "gains": 6,
+          "score_gain": 2.604761904761905,
+          "score_loss": -15.903146853146854,
+          "credit_retention": 85.62522201693642
+        }
+      }
+    }
+  }
+}

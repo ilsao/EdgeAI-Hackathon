@@ -1,0 +1,47 @@
+1026280 ablation logs/slurm/slurm-1026280.out logs/slurm/slurm-1026280-rank%t.{out,err}
+1026281 0 ablation 1026280 logs/slurm/slurm-1026281_%a.out
+1026286 gain_dev logs/slurm/slurm-1026286.out logs/slurm/slurm-1026286-rank%t.{out,err}
+1026287 0 gain_dev 1026286 logs/slurm/slurm-1026287_%a.out
+1026297 diffuse_dev logs/slurm/slurm-1026297.out logs/slurm/slurm-1026297-rank%t.{out,err}
+1026298 0 diffuse_dev 1026297 logs/slurm/slurm-1026298_%a.out
+1026314 pqmap train 8 logs/slurm/slurm-1026314.out logs/slurm/slurm-1026314-rank%t.{out,err}
+1026316 0 pqmap fit 1026314 logs/slurm/slurm-1026316_%a.out
+1026318 map_dev test 1026314 logs/slurm/slurm-1026318.out logs/slurm/slurm-1026318-rank%t.{out,err}
+1026319 0 map_dev report 1026318 logs/slurm/slurm-1026319_%a.out
+1026326 0 test_seed logs/slurm/slurm-1026326_%a.out
+1026332 margin_dev logs/slurm/slurm-1026332.out logs/slurm/slurm-1026332-rank%t.{out,err}
+1026333 0 margin_dev 1026332 logs/slurm/slurm-1026333_%a.out
+1026338 0 neighbor logs/slurm/slurm-1026338_%a.out
+1026347 sign_dev logs/slurm/slurm-1026347.out logs/slurm/slurm-1026347-rank%t.{out,err}
+1026348 0 sign_dev 1026347 logs/slurm/slurm-1026348_%a.out
+1026358 0 test_seed logs/slurm/slurm-1026358_%a.out
+1026358 held, cancelled before allocation. 25a-lgn02 scontrol update refused for job 1026347 (Unspecified error); run after sign_dev.
+1026361 0 test_seed logs/slurm/slurm-1026361_%a.out
+1026347 failed KeyError sample_queries in dev wrapper. 1026348 dependency cancelled. Inlined the same helper for the rerun.
+1026369 sign_dev logs/slurm/slurm-1026369.out logs/slurm/slurm-1026369-rank%t.{out,err}
+1026370 0 sign_dev 1026369 logs/slurm/slurm-1026370_%a.out
+1026379 0 test_copy logs/slurm/slurm-1026379_%a.out
+1026382 stop_dev logs/slurm/slurm-1026382.out logs/slurm/slurm-1026382-rank%t.{out,err}
+1026383 0 stop_dev 1026382 logs/slurm/slurm-1026383_%a.out
+1026385 0 choose logs/slurm/slurm-1026385_%a.out
+1026392 credit_dev logs/slurm/slurm-1026392.out logs/slurm/slurm-1026392-rank%t.{out,err}
+1026393 0 credit_dev 1026392 logs/slurm/slurm-1026393_%a.out
+1026395 0 decision logs/slurm/slurm-1026395_%a.out
+1026396 0 verify key196 logs/slurm/slurm-1026396_%a.out
+1026397 0 parity logs/slurm/slurm-1026397_%a.out
+1026398 0 seal logs/slurm/slurm-1026398_%a.out
+1026399 eval logs/slurm/slurm-1026399.out logs/slurm/slurm-1026399-rank%t.{out,err}
+1026400 0 gather185 1026399 1026399 logs/slurm/slurm-1026400_%a.out
+1026401 0 paired_best logs/slurm/slurm-1026401_%a.out
+1026402 0 compare192 logs/slurm/slurm-1026402_%a.out
+1026403 0 transitions logs/slurm/slurm-1026403_%a.out
+1026397 on 25a-hgpn124 OOM due to another 120.04 GiB process. Dependencies 1026398-1026403 cancelled, repeat parity elsewhere with unchanged hashes.
+1026413 0 parity logs/slurm/slurm-1026413_%a.out
+1026414 0 seal logs/slurm/slurm-1026414_%a.out
+1026415 eval logs/slurm/slurm-1026415.out logs/slurm/slurm-1026415-rank%t.{out,err}
+1026416 0 gather185 1026415 1026415 logs/slurm/slurm-1026416_%a.out
+1026417 0 paired_best logs/slurm/slurm-1026417_%a.out
+1026418 0 compare192 logs/slurm/slurm-1026418_%a.out
+1026419 0 transitions logs/slurm/slurm-1026419_%a.out
+1026418 stale comparison ID 1025997. Post-lock score-only comparison uses replay195 audit manifest, no rerun of validation.
+1026559 0 compare_previous logs/slurm/slurm-1026559_%a.out

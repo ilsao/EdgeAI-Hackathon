@@ -1,0 +1,17 @@
+{
+  "delayed": "equal",
+  "direct": "rescue",
+  "boundary": true,
+  "mask_order": 1,
+  "cases": 12,
+  "byte_delta": {
+    "edge": 62544,
+    "bitmap": 110000
+  },
+  "positive": {
+    "edge": 12,
+    "bitmap": 12
+  },
+  "contrast": true,
+  "run": "1025978"
+}

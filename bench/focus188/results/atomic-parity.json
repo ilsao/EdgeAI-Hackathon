@@ -1,0 +1,39 @@
+{
+  "job": "1025685",
+  "lock": {
+    "compress.py": "128c06296dd3ff1406d6353284c8a72b4c42f1e70e6bfa4e28ab66df81f6d410",
+    "assets.pt": "73b92cf184354be055280a8af7b0b9ebbc91e6e15999260a2e2f6ec4666f1e26"
+  },
+  "cases": [
+    {
+      "tag": "race",
+      "n": 4501,
+      "direct": false,
+      "ratio": 185.72921682203813,
+      "equal": false,
+      "different_elements": 1243
+    },
+    {
+      "tag": "delayed",
+      "n": 5177,
+      "direct": false,
+      "ratio": 185.68262605118156,
+      "equal": false,
+      "different_elements": 882
+    },
+    {
+      "tag": "prompt",
+      "n": 5286,
+      "direct": true,
+      "ratio": 220.93003077336468,
+      "equal": true
+    },
+    {
+      "tag": "prompt",
+      "n": 15397,
+      "direct": true,
+      "ratio": 201.51074316260687,
+      "equal": true
+    }
+  ]
+}

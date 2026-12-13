@@ -1,0 +1,31 @@
+{
+  "tag": "guard10",
+  "kind": "formal",
+  "parts": 16,
+  "ranks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "priority": 183,
+  "split": "regress",
+  "names": [
+    "asp_glide",
+    "asp_flight",
+    "asp_wind"
+  ],
+  "regress": true
+}

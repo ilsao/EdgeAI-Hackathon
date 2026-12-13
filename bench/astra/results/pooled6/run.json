@@ -1,0 +1,23 @@
+{
+  "tag": "pooled6",
+  "kind": "stats",
+  "parts": 1,
+  "ranks": [
+    4
+  ],
+  "priority": 1,
+  "op": "pooled",
+  "lb": [
+    "classic6"
+  ],
+  "reg": [
+    "guard9"
+  ],
+  "names": [
+    "v13_r180",
+    "asp_voyage",
+    "asp_horizon",
+    "asp_pelagic",
+    "asp_sound"
+  ]
+}

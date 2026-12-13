@@ -1,0 +1,12 @@
+{
+  "delayed": "value",
+  "direct": "reference",
+  "assets": "ebc6400ddb664915236027547d83373d6174120b27e9fc2bc0e3fe48cb431399",
+  "floor": 175,
+  "traces": [
+    "results/blocks.json",
+    "results/novels.json",
+    "results/projection.json"
+  ],
+  "policy": "Use the eligible residual arm, and the highest-scoring accelerated development option without a regression, breaking ties by output agreement and then stress duration."
+}

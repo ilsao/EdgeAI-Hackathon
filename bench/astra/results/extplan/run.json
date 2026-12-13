@@ -1,0 +1,10 @@
+{
+  "tag": "extplan",
+  "kind": "stats",
+  "parts": 1,
+  "ranks": [
+    4
+  ],
+  "priority": 1,
+  "op": "external"
+}

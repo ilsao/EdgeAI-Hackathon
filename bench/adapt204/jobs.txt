@@ -1,0 +1,7 @@
+1027631 step 025 screen202 (adapt204) logs/slurm/slurm-1027631-025-screen202-rank%t.out
+1027631 step 026 panel202 (adapt204) logs/slurm/slurm-1027631-026-panel202-rank%t.out
+1027631 step 027 novels202 (adapt204) logs/slurm/slurm-1027631-027-novels202-rank%t.out
+1027631 step 028 blocks202 (adapt204) logs/slurm/slurm-1027631-028-blocks202-rank%t.out
+1027631 step 029 review202 (adapt204) logs/slurm/slurm-1027631-029-review202-rank%t.out
+1027631 step 031 blocks202 (repair204) logs/slurm/slurm-1027631-031-blocks202-rank%t.out
+1027631 step 032 review202 (merge204) logs/slurm/slurm-1027631-032-review202-rank%t.out

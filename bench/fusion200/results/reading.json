@@ -1,0 +1,170 @@
+{
+  "job": "1027471",
+  "prefixes": 112,
+  "n": 1120,
+  "peak": 24.57240629196167,
+  "arms": {
+    "bf16": {
+      "correct": 353,
+      "styles": [
+        4,
+        349
+      ],
+      "performance": 100.0,
+      "invalid": 594,
+      "match": 526,
+      "ratio": 1.0,
+      "spectrum": {
+        "gained": 35,
+        "lost": 40,
+        "paired95": [
+          -7.017543859649122,
+          3.631284916201117
+        ]
+      },
+      "consistent": {
+        "gained": 35,
+        "lost": 38,
+        "paired95": [
+          -6.21301775147929,
+          3.8781163434903045
+        ]
+      }
+    },
+    "spectrum": {
+      "correct": 358,
+      "styles": [
+        6,
+        352
+      ],
+      "performance": 101.41643059490085,
+      "invalid": 576,
+      "match": 442,
+      "ratio": 193.06618742764263,
+      "spectrum": {
+        "gained": 0,
+        "lost": 0,
+        "paired95": [
+          0.0,
+          0.0
+        ]
+      },
+      "consistent": {
+        "gained": 6,
+        "lost": 4,
+        "paired95": [
+          -1.876675603217158,
+          2.586206896551724
+        ]
+      }
+    },
+    "consistent": {
+      "correct": 356,
+      "styles": [
+        5,
+        351
+      ],
+      "performance": 100.84985835694052,
+      "invalid": 577,
+      "match": 440,
+      "ratio": 193.06618742764263,
+      "spectrum": {
+        "gained": 4,
+        "lost": 6,
+        "paired95": [
+          -2.586206896551724,
+          1.876675603217158
+        ]
+      },
+      "consistent": {
+        "gained": 0,
+        "lost": 0,
+        "paired95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "fold": {
+      "correct": 359,
+      "styles": [
+        5,
+        354
+      ],
+      "performance": 101.69971671388103,
+      "invalid": 577,
+      "match": 443,
+      "ratio": 193.06414202714342,
+      "spectrum": {
+        "gained": 7,
+        "lost": 6,
+        "paired95": [
+          -1.7543859649122806,
+          2.8328611898016995
+        ]
+      },
+      "consistent": {
+        "gained": 7,
+        "lost": 4,
+        "paired95": [
+          -0.833391364902507,
+          2.5641025641025643
+        ]
+      }
+    },
+    "offset": {
+      "correct": 356,
+      "styles": [
+        5,
+        351
+      ],
+      "performance": 100.84985835694052,
+      "invalid": 584,
+      "match": 441,
+      "ratio": 193.03809387482772,
+      "spectrum": {
+        "gained": 6,
+        "lost": 8,
+        "paired95": [
+          -2.6785714285714284,
+          1.4705882352941178
+        ]
+      },
+      "consistent": {
+        "gained": 9,
+        "lost": 9,
+        "paired95": [
+          -2.395329341317365,
+          2.3391812865497075
+        ]
+      }
+    },
+    "scope": {
+      "correct": 353,
+      "styles": [
+        5,
+        348
+      ],
+      "performance": 100.0,
+      "invalid": 580,
+      "match": 440,
+      "ratio": 193.0376849103055,
+      "spectrum": {
+        "gained": 4,
+        "lost": 9,
+        "paired95": [
+          -3.5327890534821083,
+          0.8219742586180934
+        ]
+      },
+      "consistent": {
+        "gained": 5,
+        "lost": 8,
+        "paired95": [
+          -2.9071178595619775,
+          1.1363636363636365
+        ]
+      }
+    }
+  }
+}

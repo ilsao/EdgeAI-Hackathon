@@ -1,0 +1,108 @@
+{
+  "version": "pool185",
+  "sha256": {
+    "assets.pt": "8cb0e9169f84a24c9b8aa46e309750690403b3eea53d17c0b2e291c0abf88929",
+    "compress.py": "c50ae0656c952f56e89b336d5d8d9fc07e538323f2bcef1c84f73ef1776ca49f"
+  },
+  "selection": {
+    "direct": "prefix",
+    "delayed": "keys",
+    "prompt_order": {
+      "prefix": [
+        -0.0,
+        98.84362010933498,
+        0.6708333333333333
+      ],
+      "short": [
+        -0.0,
+        98.83129189584402,
+        0.6
+      ]
+    },
+    "delayed_order": {
+      "peak": [
+        0,
+        96.28084814726866
+      ],
+      "single": [
+        0,
+        96.29014881007663
+      ],
+      "keys": [
+        1,
+        95.71234485026103
+      ],
+      "high": [
+        0,
+        95.81576010963492
+      ]
+    },
+    "digests": {
+      "split": "dde7fccf0017feb8fc513d38d1ca4f5de9d5d2c4fab1712bfdee9a216c6355d6",
+      "actual-risk": "f849cebeafc29e25f9778d82d5b099b60f7ab442bd1bb2a7c17e09cd223cc923",
+      "prefix": "ee11f87102502869945fc3d48c65a8636cbe8b7c1843a51a4a515916dba3c76a",
+      "prefix-risk": "461ad896a00b8d20afb2ba286a2d557ba3d61df61b3f150c0825fd54a9ab96e8",
+      "short": "33cb70aad7506ef93eaf83404661f6a621e610a846c2ae505b796ace754f8430",
+      "short-risk": "8e763daf579247d064ca6b8513250e0b9ff8622ee4f6704609b828fed98efc1c",
+      "dev-shards": "45681bc60e7251ed34a8a3bfcb8d7fbce4d447ce127bfd4d90add832518f2deb"
+    }
+  },
+  "files": {
+    "audit.py": "578c4b5efcfef425230ac1a139423aa3cea3e0b3ae6177d13831660af9f3b82f",
+    "book.py": "6103045414d2d096b760cb8f6b5ab61563672b16e7404cc32316d14aeeb27914",
+    "check.sbatch": "0b0c64921712ed9fef3e8c20b3a27c22cc8726376ed585b2844549b1a14dc3f8",
+    "compare185.py": "ace0e9008ce1714fc9ce5244761b3daa7370ea19ed22e0738fa97e7180aa2a5f",
+    "correct.py": "f3407162236a529903035fac5bdd809623a37977f2ca41ac655430f2a02f0307",
+    "covar.py": "646f605ec2106ec5c00bd5d3cf8597f11bb0a4a74c89b048808b2fd2283aac3a",
+    "eval.sbatch": "dd06ed009bc4255d8d1d0b5314a06f4855d4a4b439782b275e9fffa9d4f55ad6",
+    "external.py": "80dc1ad0932387f52dbf412cbc939959666e9b46eba76c2f5a88ab46b6f59ec5",
+    "gather185.py": "b6b5b49b7f764ef75c5fd406e40f0083c57f084c11700e6117fa67e0700d6e43",
+    "group.sbatch": "98ad6fe098d73b0ac0d7b56e4dd2ebb594c4fb6cec851f3c164f84df194bb4d0",
+    "history.py": "eb30814c97dffbd970e01734e276b0eb761dba304d9ac082a2936ad79e9477cd",
+    "job.sbatch": "9ef0d06c1be453449a027dd4cbe4641ae0ee0e395a043edf86b618187ae4fffc",
+    "latent.py": "723a9cbff571d40511e8d35badf6beaa1d21ab10965a610a04c8beaa239a9390",
+    "lb_report.py": "299d8c6808378917bcedab0f5e8f69dc8a553438f3f6e1ecd3545ce868b8a96e",
+    "long.py": "0fdf1b0719154ab75012bf79ec7eed5246b15b480cb68fc3b5df319c17feff62",
+    "member.sh": "31a91ec28b881ad8a62fa88c9fe8794c6a47fd757ac803694b07f8d557bb4798",
+    "output.py": "e59ec3c49ca90e344ffb01756dd1f95c3ede46db7c654a38eb0a50252adc4085",
+    "packaging185.py": "bf936bf6148ea92101ba8264b22948564eef191eeff82d27554986b41fc32334",
+    "parity.py": "d1bb389d97cba24d27c14bd8ed8a7e71dc036b5a28ba99c9f40dde662f5f2871",
+    "peer.py": "c753828f068d58fed092323c894874b2a9bb2dc382ad405e2bbbfc336eee43cd",
+    "pooldev.py": "61680639ed6d99c254153872970af0d029437093797fc26972a3498a7c57518b",
+    "prepare.py": "2c1247d371acdac495ea51fa3751d0bcafdb9b0d68816b25b968299dd0ae0470",
+    "ranking.py": "404dc992355f559a3c49b74801f6deafda2b00ba3679435ac208165767d9ab7d",
+    "repair.py": "89f0601f881e9c80594968f2716889900cd95b19c56a1b25174e6541dbcd9425",
+    "risk185.py": "aadc1fa690d9308207d7541a67c17079b1bfa6672b19de82cd190dae590c5621",
+    "score.py": "905a72fff6c7ec18e86d9b68810e8478b673d6f8bd1f846da5b5fb62e206370c",
+    "seal.py": "4b32aabf63ec3bfa6a580fdc31b9732afa99e305184b9947c478fdf7c1bd6c8f",
+    "select185.py": "6c7d4351cd650421ec4686cda73a641ceb79784fe9a115a72bb08b5054e03d4a",
+    "validate.py": "11413a466f3edcbe3aaff69f1d599597091d7878d0bf26f025a262a059595363",
+    "validation.py": "d8edcd7528e9f2af42eb37b6836ad75607854af15ecbdb3495c77ae1fed96cf6",
+    "verify.py": "49ec4ea373ce52484300e2035e05e2a3969910977d49f73e578617d3d1d1a866",
+    "wide.py": "8e39c83842136d347c023c232796ac32e97097f252247f3837c2f96c39e5cdc2",
+    "protocol.md": "4f801d09e75ef8056415a9066ac4c0fc96c43ae7fc25b70482cd337b397b6b4a",
+    "selection.md": "d00b08e68a81c95b8fd8dc443de90b70096a5295314bdd7982bacdb337c160d6",
+    "selection.json": "741b89cbafd9134556797da658a21561b2aff7bde528e3ab9c81b6dc40830398",
+    "pool185.json": "26bf5c32273c3be43ef6829612f8297a28e4d0fcd9f1517ff2a7ad507117c98f",
+    "../lift185/lift185.json": "b2d8cbac5341aa7a71aec5fef0db62578be5aeb09f1eec8911cd9cdf15092e69",
+    "../fit176/fit176.json": "027072333e977d4c1f816334dc4476002264a430da8f5d411dc3cb2211e37125",
+    "../fresh174/settings.py": "ecb477d349a06942fb2e908dfacded9ed837c2c977c5ed4fefda252d85baf670",
+    "../fresh174/trial.py": "192d6d2f73219f881f19c131220295078b425b0301566b0baacce0e30c177554",
+    "../fresh174/report.py": "dcc72ba47b8a80481ac70cc1df1b9e674e35df36c71e0394760fb5884829a631",
+    "../fixed/dev.json": "6f0166a409f9be025d2190d154c4ecac42d9fae963f73172d28855e4bb5329f5",
+    "../fixed/validation.json": "4eba47b44071e869a2b25afb7f4d623b7059dadd97440de957f049a7156daf31",
+    "../rate174/experiment.py": "c4e7f1344e3df762877533ef80673a37710b2ee8bf69d6bfc34d13e15bb2904b",
+    "../distill/continuation.py": "0037474dec78af7d2b0b5f9fe7be0735a25ef7c3fd07479102cd401321d032ab",
+    "results/split.json": "dde7fccf0017feb8fc513d38d1ca4f5de9d5d2c4fab1712bfdee9a216c6355d6",
+    "results/ranking.json": "2bde895314cfb7f0c7e0400ce7f9395b8d8e6f7368fedb6d3f0c8022c501b2e8",
+    "results/short.json": "33cb70aad7506ef93eaf83404661f6a621e610a846c2ae505b796ace754f8430",
+    "results/prefix.json": "ee11f87102502869945fc3d48c65a8636cbe8b7c1843a51a4a515916dba3c76a",
+    "results/dev-shards.json": "45681bc60e7251ed34a8a3bfcb8d7fbce4d447ce127bfd4d90add832518f2deb",
+    "results/short-risk.json": "8e763daf579247d064ca6b8513250e0b9ff8622ee4f6704609b828fed98efc1c",
+    "results/actual-risk.json": "f849cebeafc29e25f9778d82d5b099b60f7ab442bd1bb2a7c17e09cd223cc923",
+    "results/pool185-verify.json": "af871d1e9406baa4580b1f7de5c6245c8106c21145e26741756d75dadc6e07a2",
+    "results/parity.json": "be6b10c4d7f6922d76591cdb65aac677ab54f4626f0144699644f9b082e027d0"
+  },
+  "verification": "1025279",
+  "parity": "1025280"
+}

@@ -1,0 +1,173 @@
+{
+  "delayed": "equal",
+  "direct": "prior",
+  "stream": "multi",
+  "streams": {
+    "multi": {
+      "before": 69115288,
+      "after": 68868824,
+      "saved": 246464,
+      "min": 4352,
+      "max": 55488,
+      "mean_enc": 0.24884531817224342,
+      "max_dec": 0.7683480809791945,
+      "max_enc": 0.4637984840082936
+    }
+  },
+  "experiments": {
+    "guard.joint": {
+      "pass": false,
+      "correct": 958,
+      "lb": 101.27708109117194,
+      "cost": 0.3815383073190255
+    },
+    "guard.agree": {
+      "pass": false,
+      "correct": 949,
+      "lb": 100.55963655380808,
+      "cost": 0.4002779891440292
+    },
+    "guard.strict": {
+      "pass": false,
+      "correct": 952,
+      "lb": 101.04791619481506,
+      "cost": 0.3660529891440292
+    },
+    "knn.rows": {
+      "pass": false,
+      "correct": 952,
+      "lb": 99.06732722050926,
+      "cost": 0.4584265558557206
+    },
+    "knn.outputs": {
+      "pass": false,
+      "correct": 942,
+      "lb": 98.48453752637617,
+      "cost": 0.4337244471959578
+    },
+    "knn.joint": {
+      "pass": false,
+      "correct": 951,
+      "lb": 96.37270498574574,
+      "cost": 0.47053424383410875
+    },
+    "scales.local": {
+      "pass": false,
+      "correct": 948,
+      "lb": 97.3636385625543,
+      "cost": 0.533115819950973
+    },
+    "scales.readout": {
+      "pass": false,
+      "correct": 954,
+      "lb": 101.10935116487401,
+      "cost": 0.35336309595277404
+    },
+    "scales.joint": {
+      "pass": false,
+      "correct": 945,
+      "lb": 101.15460848068128,
+      "cost": 0.3625117946120366
+    },
+    "edge.sink": {
+      "pass": false,
+      "correct": 947,
+      "lb": 99.9993415049007,
+      "cost": 0.39703215581069584
+    },
+    "edge.agree": {
+      "pass": false,
+      "correct": 947,
+      "lb": 99.84855976022513,
+      "cost": 0.39591821814497974
+    },
+    "edge.joint": {
+      "pass": false,
+      "correct": 947,
+      "lb": 100.00299894958569,
+      "cost": 0.39419321814497976
+    }
+  },
+  "prompts": {
+    "retrieval.retrieve": {
+      "pass": false,
+      "race": -5,
+      "lb": -0.005111167783476339
+    },
+    "retrieval.difference": {
+      "pass": false,
+      "race": -5,
+      "lb": -0.025769346921670044
+    },
+    "retrieval.paired": {
+      "pass": false,
+      "race": -6,
+      "lb": -0.06429085272140603
+    },
+    "retrieval.reread": {
+      "pass": false,
+      "race": -3,
+      "lb": -0.14283315258785248
+    },
+    "retrieval.vote": {
+      "pass": false,
+      "race": -2,
+      "lb": 0.0
+    },
+    "lens.contrast": {
+      "pass": false,
+      "race": -3,
+      "lb": 0.0
+    },
+    "lens.update": {
+      "pass": false,
+      "race": -2,
+      "lb": -0.7451111677834764
+    },
+    "lens.average": {
+      "pass": false,
+      "race": 0,
+      "lb": -0.5279443203713289
+    },
+    "lens.trend": {
+      "pass": false,
+      "race": -3,
+      "lb": -0.2206581791381937
+    },
+    "phase.small": {
+      "pass": false,
+      "race": -1,
+      "lb": -0.005111167783476339
+    },
+    "phase.medium": {
+      "pass": false,
+      "race": -4,
+      "lb": -0.005111167783476339
+    },
+    "phase.far": {
+      "pass": false,
+      "race": -3,
+      "lb": -0.005111167783476339
+    },
+    "phase.mean": {
+      "pass": false,
+      "race": -2,
+      "lb": -0.005111167783476339
+    }
+  },
+  "validated_dev": true,
+  "head": true,
+  "head_job": "1026178",
+  "traces": [
+    "results/guard.json",
+    "results/knn.json",
+    "results/knn-fit.json",
+    "results/scales.json",
+    "results/edge.json",
+    "results/retrieval.json",
+    "results/lens.json",
+    "results/phase.json",
+    "results/forest.json",
+    "results/multi.json"
+  ]
+}

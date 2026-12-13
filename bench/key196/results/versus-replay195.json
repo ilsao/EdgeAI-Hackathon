@@ -1,0 +1,195 @@
+{
+  "job": "1026559",
+  "plan": "a3c50bc53d168fe2eca7d28ee947e38bb9746cec2fb9ac53b2c80b5ac37691af",
+  "quality_delayed": {
+    "n": 340,
+    "base": 239.0,
+    "replay195": 232.0,
+    "key196": 232.0,
+    "performance_difference_pp": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "higher": 0,
+    "lower": 0
+  },
+  "ruler": {
+    "n": 128,
+    "base": 115.13333333333334,
+    "replay195": 114.46666666666667,
+    "key196": 114.46666666666667,
+    "performance_difference_pp": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "higher": 0,
+    "lower": 0
+  },
+  "quality_prompt": {
+    "n": 340,
+    "base": 240.0,
+    "replay195": 239.0,
+    "key196": 239.0,
+    "performance_difference_pp": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "higher": 0,
+    "lower": 0
+  },
+  "longbench_delayed_lb": {
+    "n": 640,
+    "base": 362.1051468530431,
+    "replay195": 350.3417914548898,
+    "key196": 350.3417914548898,
+    "performance_difference_pp": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "higher": 0,
+    "lower": 0,
+    "local_30": {
+      "replay195": {
+        "n": 20000,
+        "below95": 0.3363,
+        "p10": 90.2148566322785,
+        "p50": 97.31026612415215
+      },
+      "key196": {
+        "n": 20000,
+        "below95": 0.3363,
+        "p10": 90.2148566322785,
+        "p50": 97.31026612415215
+      }
+    }
+  },
+  "longbench_delayed_contains": {
+    "n": 640,
+    "base": 270.0,
+    "replay195": 254.0,
+    "key196": 254.0,
+    "performance_difference_pp": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "higher": 0,
+    "lower": 0,
+    "local_30": {
+      "replay195": {
+        "n": 20000,
+        "below95": 0.555,
+        "p10": 81.81818181818181,
+        "p50": 93.33333333333333
+      },
+      "key196": {
+        "n": 20000,
+        "below95": 0.555,
+        "p10": 81.81818181818181,
+        "p50": 93.33333333333333
+      }
+    }
+  },
+  "longbench_delayed_exact": {
+    "n": 640,
+    "base": 171.0,
+    "replay195": 178.0,
+    "key196": 178.0,
+    "performance_difference_pp": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "higher": 0,
+    "lower": 0
+  },
+  "longbench_prompt_lb": {
+    "n": 640,
+    "base": 362.4376727176969,
+    "replay195": 361.35081181778037,
+    "key196": 361.42842110244726,
+    "performance_difference_pp": {
+      "estimate": 0.021413139557195426,
+      "ci95": [
+        -0.0809381496533763,
+        0.15645531113719435
+      ]
+    },
+    "higher": 3,
+    "lower": 2,
+    "local_30": {
+      "replay195": {
+        "n": 20000,
+        "below95": 0.00095,
+        "p10": 98.33082623879517,
+        "p50": 99.66717169922521
+      },
+      "key196": {
+        "n": 20000,
+        "below95": 0.0009,
+        "p10": 98.33780752525993,
+        "p50": 99.66617966366049
+      }
+    }
+  },
+  "longbench_prompt_contains": {
+    "n": 640,
+    "base": 272.0,
+    "replay195": 270.0,
+    "key196": 270.0,
+    "performance_difference_pp": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "higher": 0,
+    "lower": 0,
+    "local_30": {
+      "replay195": {
+        "n": 20000,
+        "below95": 0.0881,
+        "p10": 100.0,
+        "p50": 100.0
+      },
+      "key196": {
+        "n": 20000,
+        "below95": 0.0881,
+        "p10": 100.0,
+        "p50": 100.0
+      }
+    }
+  },
+  "longbench_prompt_exact": {
+    "n": 640,
+    "base": 171.0,
+    "replay195": 172.0,
+    "key196": 172.0,
+    "performance_difference_pp": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "higher": 0,
+    "lower": 0
+  }
+}

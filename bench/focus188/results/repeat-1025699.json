@@ -1,0 +1,26 @@
+{
+  "job": "1025699",
+  "code": "ba0621f5746000df29dfc1aae3554e3ca0ac4bcc106d0a557f76039e07bddaa8",
+  "tests": [
+    {
+      "tag": "race",
+      "n": 4501,
+      "bytes": 3573479,
+      "different_v": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "tag": "delayed",
+      "n": 5177,
+      "bytes": 4111207,
+      "different_v": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

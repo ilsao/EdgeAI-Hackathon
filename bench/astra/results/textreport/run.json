@@ -1,0 +1,11 @@
+{
+  "tag": "textreport",
+  "kind": "stats",
+  "parts": 1,
+  "ranks": [
+    0
+  ],
+  "priority": 1,
+  "op": "paired_answers",
+  "source": "texteq"
+}

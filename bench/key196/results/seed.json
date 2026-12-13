@@ -1,0 +1,125 @@
+{
+  "job": "1026361",
+  "cases": [
+    {
+      "tag": "race",
+      "n": 4501,
+      "before": 3248054,
+      "after": 3239030,
+      "saved": 9024,
+      "seeded": true,
+      "encode": 0.16984704698552378,
+      "decode": 0.23348394798813388
+    },
+    {
+      "tag": "race",
+      "n": 5766,
+      "before": 4228406,
+      "after": 4215734,
+      "saved": 12672,
+      "seeded": true,
+      "encode": 0.19790980700054206,
+      "decode": 0.28593227700912394
+    },
+    {
+      "tag": "race",
+      "n": 6970,
+      "before": 5167926,
+      "after": 5156406,
+      "saved": 11520,
+      "seeded": true,
+      "encode": 0.23234052601037547,
+      "decode": 0.33557056699646637
+    },
+    {
+      "tag": "race",
+      "n": 8711,
+      "before": 6532854,
+      "after": 6521462,
+      "saved": 11392,
+      "seeded": true,
+      "encode": 0.2845642879838124,
+      "decode": 0.4120252690045163
+    },
+    {
+      "tag": "delayed",
+      "n": 5177,
+      "before": 3863926,
+      "after": 3854134,
+      "saved": 9792,
+      "seeded": true,
+      "encode": 0.1799082899815403,
+      "decode": 0.26331238698912784
+    },
+    {
+      "tag": "delayed",
+      "n": 15358,
+      "before": 11916214,
+      "after": 11907958,
+      "saved": 8256,
+      "seeded": true,
+      "encode": 0.482825765007874,
+      "decode": 0.6918632220185827
+    },
+    {
+      "tag": "delayed",
+      "n": 4130,
+      "before": 3031542,
+      "after": 3020662,
+      "saved": 10880,
+      "seeded": true,
+      "encode": 0.15137268099351786,
+      "decode": 0.21859018501709215
+    },
+    {
+      "tag": "delayed",
+      "n": 8821,
+      "before": 6735478,
+      "after": 6725046,
+      "saved": 10432,
+      "seeded": true,
+      "encode": 0.28592385799856856,
+      "decode": 0.41581956000300124
+    },
+    {
+      "tag": "prompt",
+      "n": 5286,
+      "before": 3902515,
+      "after": 3891827,
+      "saved": 10688,
+      "seeded": true,
+      "encode": 0.19197935599368066,
+      "decode": 0.2831149509875104
+    },
+    {
+      "tag": "prompt",
+      "n": 15397,
+      "before": 11734195,
+      "after": 11724659,
+      "saved": 9536,
+      "seeded": true,
+      "encode": 0.5167075360077433,
+      "decode": 0.7414416060200892
+    },
+    {
+      "tag": "prompt",
+      "n": 4233,
+      "before": 3075315,
+      "after": 3066227,
+      "saved": 9088,
+      "seeded": true,
+      "encode": 0.16199511001468636,
+      "decode": 0.2357184560096357
+    },
+    {
+      "tag": "prompt",
+      "n": 8841,
+      "before": 6644211,
+      "after": 6631987,
+      "saved": 12224,
+      "seeded": true,
+      "encode": 0.30059190100291744,
+      "decode": 0.4418685289856512
+    }
+  ]
+}

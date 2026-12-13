@@ -1,0 +1,68 @@
+{
+  "scores": {
+    "fold": {
+      "styles": [
+        0,
+        3
+      ],
+      "pp": [
+        0.8498583569405156,
+        -0.40526849037487334,
+        -0.3282222237563701
+      ],
+      "mean": 0.03878921426975738,
+      "criteria": {
+        "long": true,
+        "style": true,
+        "RACE": true,
+        "LB": true,
+        "mean": true,
+        "bytes": true
+      },
+      "eligible": true
+    },
+    "offset": {
+      "styles": [
+        0,
+        0
+      ],
+      "pp": [
+        0.0,
+        -0.8105369807497467,
+        -1.3265698159444668
+      ],
+      "mean": -0.7123689322314045,
+      "criteria": {
+        "long": false,
+        "style": true,
+        "RACE": true,
+        "LB": false,
+        "mean": false,
+        "bytes": true
+      },
+      "eligible": false
+    },
+    "scope": {
+      "styles": [
+        0,
+        -3
+      ],
+      "pp": [
+        -0.8498583569405156,
+        -0.9118541033434651,
+        -2.7187681072815053
+      ],
+      "mean": -1.4934935225218287,
+      "criteria": {
+        "long": false,
+        "style": true,
+        "RACE": true,
+        "LB": false,
+        "mean": false,
+        "bytes": true
+      },
+      "eligible": false
+    }
+  },
+  "pick": "fold"
+}

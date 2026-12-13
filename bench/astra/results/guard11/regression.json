@@ -1,0 +1,323 @@
+{
+  "tag": "guard11",
+  "files": {
+    "asp_keel": {
+      "compress.py": "edb7492198b8744f37231d738601bad2c61a098602bc7015d93226d99e745fde",
+      "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+    },
+    "asp_zephyr": {
+      "compress.py": "91f0473530774b16e3f6fc4fcf4cef7aa12afdc62e8da0f058dbc4ab9ee06323",
+      "assets.pt": "da5ea84cdc3feb4881dbfbc00c24bde8e34e56eeab0a7ab680a92ea37e550263"
+    }
+  },
+  "helpers": {
+    "common.py": "0adc388a70a4d710d3ebfc5a7a34a4dbdaf5e83326303b2498ea8d0f433ba0b0",
+    "distill/continuation.py": "0037474dec78af7d2b0b5f9fe7be0735a25ef7c3fd07479102cd401321d032ab",
+    "ruler/evaluate_ruler.py": "303efbda63d622deebce415a08a5020f61b3d557e61129590ac2072a3823acaf"
+  },
+  "source": "efa32ca25ee0135a36233ae9da59fa8c7be3bd103ed813ed687fdee03b12c04f",
+  "plan": "a3c50bc53d168fe2eca7d28ee947e38bb9746cec2fb9ac53b2c80b5ac37691af",
+  "shards": [
+    {
+      "part": 0,
+      "sha256": "e6f06169749f0a16a8ef6accbb635b532d46bc36535bacc57912fa79042aad90",
+      "job": "1030040",
+      "host": "25a-hgpn080"
+    },
+    {
+      "part": 1,
+      "sha256": "76f4e0daee67cf8488ac71967bca839d3f5106a7bded53124abb86aa9ff2f3ae",
+      "job": "1030033",
+      "host": "25a-hgpn018"
+    },
+    {
+      "part": 2,
+      "sha256": "9f59a6067fc612b88ecfcf824988bf646279243b645706432c362341a2f6c774",
+      "job": "1030041",
+      "host": "25a-hgpn161"
+    },
+    {
+      "part": 3,
+      "sha256": "c7ce12314b4b8b1399c5e5c49de7ff98c71c9fa67b4c472a2515e97040601973",
+      "job": "1030025",
+      "host": "25a-hgpn161"
+    },
+    {
+      "part": 4,
+      "sha256": "13582a80a42429245d2db938821383af61cde667dfbc1d97899f6b64344afc12",
+      "job": "1030026",
+      "host": "25a-hgpn161"
+    },
+    {
+      "part": 5,
+      "sha256": "cf4a0faf0404924fe9988fdfc57b35b062db44d706a84496a239c8186807bbd2",
+      "job": "1030027",
+      "host": "25a-hgpn016"
+    },
+    {
+      "part": 6,
+      "sha256": "3147a4c6ebb0d319d771a87f9749275da4074fb7278e034e3560e730b3140235",
+      "job": "1030028",
+      "host": "25a-hgpn016"
+    },
+    {
+      "part": 7,
+      "sha256": "e23e8368fabccce72874a95bcc2721a450230e9fbccd83e82a2aafa9196d73bc",
+      "job": "1030029",
+      "host": "25a-hgpn029"
+    },
+    {
+      "part": 8,
+      "sha256": "4632643536f77d8ef940b179dca7ab96d0db6d808feb7fc54416ddfec4a97b42",
+      "job": "1030030",
+      "host": "25a-hgpn029"
+    },
+    {
+      "part": 9,
+      "sha256": "8c41944e7cf34e2d8da5c8b19a79804b4cd211fce2e05ab9dc569ec9c32f1735",
+      "job": "1030031",
+      "host": "25a-hgpn056"
+    },
+    {
+      "part": 10,
+      "sha256": "a83d6e4422f62210c7227276a959b59a04b72da5fdacadc2e3c3280cfa4cfe29",
+      "job": "1030032",
+      "host": "25a-hgpn056"
+    },
+    {
+      "part": 11,
+      "sha256": "2feb9b9053cc8f3be395f03b56c1c1d79d6c60313800d36fa7fe81aa57127142",
+      "job": "1030033",
+      "host": "25a-hgpn018"
+    },
+    {
+      "part": 12,
+      "sha256": "b6efc1c96504f284d546935db7da3afcbdfc0e118e5055f177fec404c96a34df",
+      "job": "1030034",
+      "host": "25a-hgpn018"
+    },
+    {
+      "part": 13,
+      "sha256": "99eaefc723fd68ddbd9275bf82c383480f9e8fd9bfdee73b7b6d7191839542cc",
+      "job": "1030035",
+      "host": "25a-hgpn018"
+    },
+    {
+      "part": 14,
+      "sha256": "e8e2f44a25ceca865c28af0bc91fbd69d7ed13495d8e44f54f6ff6cc7125612b",
+      "job": "1030040",
+      "host": "25a-hgpn080"
+    },
+    {
+      "part": 15,
+      "sha256": "650059c75b80e65358ffe5e947f4d51e4077e0017e2913fa4eb3a81c2caa74a7",
+      "job": "1030021",
+      "host": "25a-hgpn080"
+    }
+  ],
+  "all": {
+    "questions": 468,
+    "packets": 213,
+    "bf16": 354.1333333333333,
+    "candidates": {
+      "asp_keel": {
+        "score": 344.0833333333333,
+        "performance": 97.16208584337348,
+        "correct": 337,
+        "retained": 304,
+        "wins": 23,
+        "losses": 40,
+        "agreement": 0.7478632478632479,
+        "invalid": 13,
+        "raw": 276600176640,
+        "size": 1400354674,
+        "ratio": 197.52151492443977,
+        "peak_gib": 25.974886417388916,
+        "time_mean": 5.431595816874715,
+        "time_p95": 9.983893092023209,
+        "time_max": 15.62218450702494
+      },
+      "asp_zephyr": {
+        "score": 346.3333333333333,
+        "performance": 97.79743975903614,
+        "correct": 337,
+        "retained": 306,
+        "wins": 26,
+        "losses": 39,
+        "agreement": 0.7564102564102564,
+        "invalid": 10,
+        "raw": 276600176640,
+        "size": 1016628849,
+        "ratio": 272.0758681126115,
+        "peak_gib": 22.623923301696777,
+        "time_mean": 3.3580455380712304,
+        "time_p95": 7.235106459935196,
+        "time_max": 11.446178507991135
+      }
+    }
+  },
+  "quality": {
+    "questions": 340,
+    "packets": 85,
+    "bf16": 239.0,
+    "candidates": {
+      "asp_keel": {
+        "score": 232.0,
+        "performance": 97.07112970711297,
+        "correct": 239,
+        "retained": 215,
+        "wins": 17,
+        "losses": 24,
+        "agreement": 0.8470588235294118,
+        "invalid": 13,
+        "raw": 83754860544,
+        "size": 423620017,
+        "ratio": 197.71223545368963,
+        "peak_gib": 21.321763038635254,
+        "time_mean": 4.671532475734849,
+        "time_p95": 5.57397102197865,
+        "time_max": 5.976833484950475
+      },
+      "asp_zephyr": {
+        "score": 232.0,
+        "performance": 97.07112970711297,
+        "correct": 239,
+        "retained": 215,
+        "wins": 17,
+        "losses": 24,
+        "agreement": 0.861764705882353,
+        "invalid": 10,
+        "raw": 83754860544,
+        "size": 328493745,
+        "ratio": 254.96637856529048,
+        "peak_gib": 19.381905555725098,
+        "time_mean": 2.755761959097136,
+        "time_p95": 3.6641185299959034,
+        "time_max": 4.005550772009883
+      }
+    }
+  },
+  "ruler": {
+    "questions": 128,
+    "packets": 128,
+    "bf16": 115.13333333333334,
+    "candidates": {
+      "asp_keel": {
+        "score": 112.08333333333333,
+        "performance": 97.35089751013317,
+        "correct": 98,
+        "retained": 89,
+        "wins": 6,
+        "losses": 16,
+        "agreement": 0.484375,
+        "invalid": 0,
+        "raw": 192845316096,
+        "size": 976734657,
+        "ratio": 197.4387974399479,
+        "peak_gib": 25.974886417388916,
+        "time_mean": 7.450514066777487,
+        "time_p95": 11.299890019989107,
+        "time_max": 15.62218450702494
+      },
+      "asp_zephyr": {
+        "score": 114.33333333333333,
+        "performance": 99.30515344528082,
+        "correct": 98,
+        "retained": 91,
+        "wins": 9,
+        "losses": 15,
+        "agreement": 0.4765625,
+        "invalid": 0,
+        "raw": 192845316096,
+        "size": 688135104,
+        "ratio": 280.24339257658335,
+        "peak_gib": 22.623923301696777,
+        "time_mean": 4.9578612947211695,
+        "time_p95": 8.25820153998211,
+        "time_max": 11.446178507991135
+      }
+    }
+  },
+  "quality_hard": {
+    "questions": 188,
+    "packets": 78,
+    "bf16": 128.0,
+    "candidates": {
+      "asp_keel": {
+        "score": 119.0,
+        "performance": 92.96875,
+        "correct": 128,
+        "retained": 112,
+        "wins": 7,
+        "losses": 16,
+        "agreement": 0.8404255319148937,
+        "invalid": 7,
+        "raw": 76852740096,
+        "size": 388773942,
+        "ratio": 197.67976140746595,
+        "peak_gib": 21.321763038635254,
+        "time_mean": 4.694687797250152,
+        "time_p95": 5.355787783919368,
+        "time_max": 5.9495345409959555
+      },
+      "asp_zephyr": {
+        "score": 118.0,
+        "performance": 92.1875,
+        "correct": 128,
+        "retained": 111,
+        "wins": 7,
+        "losses": 17,
+        "agreement": 0.851063829787234,
+        "invalid": 6,
+        "raw": 76852740096,
+        "size": 301453430,
+        "ratio": 254.94067224910992,
+        "peak_gib": 19.381905555725098,
+        "time_mean": 2.773034334237541,
+        "time_p95": 3.6665226920158602,
+        "time_max": 3.964597979967948
+      }
+    }
+  },
+  "ruler_non_niah": {
+    "questions": 80,
+    "packets": 80,
+    "bf16": 67.13333333333334,
+    "candidates": {
+      "asp_keel": {
+        "score": 65.33333333333333,
+        "performance": 97.31876861966235,
+        "correct": 50,
+        "retained": 43,
+        "wins": 6,
+        "losses": 14,
+        "agreement": 0.4375,
+        "invalid": 0,
+        "raw": 115712262144,
+        "size": 584295027,
+        "ratio": 198.03739001187836,
+        "peak_gib": 25.974886417388916,
+        "time_mean": 7.154492984367971,
+        "time_p95": 10.273629613046069,
+        "time_max": 10.403536258963868
+      },
+      "asp_zephyr": {
+        "score": 66.33333333333333,
+        "performance": 98.80834160873881,
+        "correct": 50,
+        "retained": 43,
+        "wins": 9,
+        "losses": 15,
+        "agreement": 0.425,
+        "invalid": 0,
+        "raw": 115712262144,
+        "size": 402135312,
+        "ratio": 287.7445941479519,
+        "peak_gib": 22.599722385406494,
+        "time_mean": 4.650263385801372,
+        "time_p95": 7.33042887004558,
+        "time_max": 7.370808910985943
+      }
+    }
+  }
+}

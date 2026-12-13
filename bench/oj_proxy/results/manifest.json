@@ -1,0 +1,116 @@
+{
+  "seed": 20261213191,
+  "job": "1028939",
+  "old_questions": 13878,
+  "sources": {
+    "squad": "ea7f52bac024f6b1bdc7aaa2a4ee302cba8c2fdc8d4a235cf18a9a5196b6175b",
+    "hotpot": "76d3bb3048a7cc73c1958107c0c5872a00d7e7d00c105b81e92f6769e7822e68",
+    "race": "4ea3fb86ab6bbf8746dd0eb0ac1961a1fdbd1214d6d5a901c37b0cad5b5c5971"
+  },
+  "submission": {
+    "final": {
+      "compress.py": "4260a38274646e18ac88ab0bb902d42163a1d86a4538429b60e1571029544210",
+      "assets.pt": "aa911808b0b4f6dcd5b063cf8128b92fd802c26681f5f57a668cae1ec440d33c"
+    },
+    "fit176": {
+      "compress.py": "37527785f4cc225ef0a0e8f05066cb0f6fcdd37fd2e16120824bb685d166a900",
+      "assets.pt": "ae070b99e1df22648ecc7b55dc50eff9c12fe6e9071aec583c7d885007496a19"
+    },
+    "sentry192": {
+      "compress.py": "a31bdf83ea5134ef247a06153edde27af415fd84bb3c8e175fd005ba2f0c41fc",
+      "assets.pt": "73b92cf184354be055280a8af7b0b9ebbc91e6e15999260a2e2f6ec4666f1e26"
+    },
+    "spectrum197": {
+      "compress.py": "b2c4df3c70161f2d18656fbf1bc43c83e130bf61593576b57715b5b92ddda338",
+      "assets.pt": "73b92cf184354be055280a8af7b0b9ebbc91e6e15999260a2e2f6ec4666f1e26"
+    },
+    "jointkv": {
+      "assets.pt": "73b92cf184354be055280a8af7b0b9ebbc91e6e15999260a2e2f6ec4666f1e26",
+      "compress.py": "037c1a0a5f93921b9453f07a24cea6b96212a9bda491fcb154498254b3584568"
+    }
+  },
+  "observations": {
+    "final": [
+      "A",
+      174.84,
+      88.67
+    ],
+    "fit176": [
+      "B",
+      176.58,
+      93.67
+    ],
+    "sentry192": [
+      "C",
+      187.66,
+      90.64
+    ]
+  },
+  "splits": {
+    "dev": {
+      "n": 200,
+      "categories": {
+        "single": 40,
+        "multi": 40,
+        "extract": 30,
+        "mc": 30,
+        "integrate": 20,
+        "trace": 20,
+        "retrieve": 20
+      },
+      "lengths": {
+        "4-8k": 67,
+        "8-12k": 67,
+        "12-16k": 66
+      },
+      "cut_min": 4715,
+      "max_tokens": 15415,
+      "sha": "91d7a06507cbaa50e3376e19d6e6b617f81fb57f04ffd6785e36239f87997ae9"
+    },
+    "replication": {
+      "n": 600,
+      "categories": {
+        "single": 120,
+        "multi": 120,
+        "extract": 90,
+        "mc": 90,
+        "integrate": 60,
+        "trace": 60,
+        "retrieve": 60
+      },
+      "lengths": {
+        "4-8k": 200,
+        "8-12k": 200,
+        "12-16k": 200
+      },
+      "cut_min": 4554,
+      "max_tokens": 15429,
+      "sha": "c8ab8711746474a9ce2ae0c62b784d7fd679b982c3002733c8bcaf61129630f8"
+    },
+    "blind": {
+      "n": 200,
+      "categories": {
+        "single": 40,
+        "multi": 40,
+        "extract": 30,
+        "mc": 30,
+        "integrate": 20,
+        "trace": 20,
+        "retrieve": 20
+      },
+      "lengths": {
+        "4-8k": 67,
+        "8-12k": 67,
+        "12-16k": 66
+      },
+      "cut_min": 4557,
+      "max_tokens": 15435,
+      "sha": "3b8749bdb36e81f50fae21a02c8729564ec56c5f4623e4439f5c32ee5a803239"
+    }
+  },
+  "builder": {
+    "prepare.py": "e8120cc6056f66da7bb44a4653cbc755dfdf158512cbbe5446a268b7665d2ee4",
+    "config.py": "a5e80488f7e07f8450bbeba3db7096dc431009e4a519a14e132ee2d00a3b8649",
+    "synthetic.py": "373e3c99d2bf84272bbcecf6964bdc72f6750209eec1d2cc3d7525bf3aebd91e"
+  }
+}

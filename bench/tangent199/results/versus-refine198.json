@@ -1,0 +1,195 @@
+{
+  "job": "1027150",
+  "plan": "a3c50bc53d168fe2eca7d28ee947e38bb9746cec2fb9ac53b2c80b5ac37691af",
+  "quality_delayed": {
+    "n": 340,
+    "base": 239.0,
+    "refine198": 229.0,
+    "tangent199": 223.0,
+    "performance_difference_pp": {
+      "estimate": -2.510460251046025,
+      "ci95": [
+        -5.982905982905983,
+        0.847457627118644
+      ]
+    },
+    "higher": 5,
+    "lower": 11
+  },
+  "ruler": {
+    "n": 128,
+    "base": 115.13333333333334,
+    "refine198": 114.66666666666667,
+    "tangent199": 113.96666666666667,
+    "performance_difference_pp": {
+      "estimate": -0.6079907353792728,
+      "ci95": [
+        -3.3530247038574443,
+        1.9994905637449725
+      ]
+    },
+    "higher": 2,
+    "lower": 4
+  },
+  "quality_prompt": {
+    "n": 340,
+    "base": 240.0,
+    "refine198": 239.0,
+    "tangent199": 239.0,
+    "performance_difference_pp": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "higher": 0,
+    "lower": 0
+  },
+  "longbench_delayed_lb": {
+    "n": 640,
+    "base": 362.1051468530431,
+    "refine198": 352.1819998128695,
+    "tangent199": 348.0107772986492,
+    "performance_difference_pp": {
+      "estimate": -1.1519368201394664,
+      "ci95": [
+        -2.9677988237637556,
+        0.5923442843630458
+      ]
+    },
+    "higher": 113,
+    "lower": 117,
+    "local_30": {
+      "refine198": {
+        "n": 20000,
+        "below95": 0.30045,
+        "p10": 90.91617996454518,
+        "p50": 97.72884031524862
+      },
+      "tangent199": {
+        "n": 20000,
+        "below95": 0.38835,
+        "p10": 89.31700224334244,
+        "p50": 96.56497043223487
+      }
+    }
+  },
+  "longbench_delayed_contains": {
+    "n": 640,
+    "base": 270.0,
+    "refine198": 255.0,
+    "tangent199": 253.0,
+    "performance_difference_pp": {
+      "estimate": -0.7407407407407407,
+      "ci95": [
+        -3.4618725868725866,
+        1.8867924528301887
+      ]
+    },
+    "higher": 6,
+    "lower": 8,
+    "local_30": {
+      "refine198": {
+        "n": 20000,
+        "below95": 0.5409,
+        "p10": 81.81818181818181,
+        "p50": 93.75
+      },
+      "tangent199": {
+        "n": 20000,
+        "below95": 0.56835,
+        "p10": 81.81818181818181,
+        "p50": 93.33333333333333
+      }
+    }
+  },
+  "longbench_delayed_exact": {
+    "n": 640,
+    "base": 171.0,
+    "refine198": 178.0,
+    "tangent199": 182.0,
+    "performance_difference_pp": {
+      "estimate": 2.3391812865497075,
+      "ci95": [
+        -1.1764705882352942,
+        5.847953216374269
+      ]
+    },
+    "higher": 7,
+    "lower": 3
+  },
+  "longbench_prompt_lb": {
+    "n": 640,
+    "base": 362.4376727176969,
+    "refine198": 361.42842110244726,
+    "tangent199": 361.42842110244726,
+    "performance_difference_pp": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "higher": 0,
+    "lower": 0,
+    "local_30": {
+      "refine198": {
+        "n": 20000,
+        "below95": 0.0009,
+        "p10": 98.33780752525993,
+        "p50": 99.66617966366049
+      },
+      "tangent199": {
+        "n": 20000,
+        "below95": 0.0009,
+        "p10": 98.33780752525993,
+        "p50": 99.66617966366049
+      }
+    }
+  },
+  "longbench_prompt_contains": {
+    "n": 640,
+    "base": 272.0,
+    "refine198": 270.0,
+    "tangent199": 270.0,
+    "performance_difference_pp": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "higher": 0,
+    "lower": 0,
+    "local_30": {
+      "refine198": {
+        "n": 20000,
+        "below95": 0.0881,
+        "p10": 100.0,
+        "p50": 100.0
+      },
+      "tangent199": {
+        "n": 20000,
+        "below95": 0.0881,
+        "p10": 100.0,
+        "p50": 100.0
+      }
+    }
+  },
+  "longbench_prompt_exact": {
+    "n": 640,
+    "base": 171.0,
+    "refine198": 172.0,
+    "tangent199": 172.0,
+    "performance_difference_pp": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "higher": 0,
+    "lower": 0
+  }
+}

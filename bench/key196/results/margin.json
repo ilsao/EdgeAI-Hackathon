@@ -1,0 +1,113 @@
+{
+  "job": "1026332",
+  "race": {
+    "base": 993,
+    "n": 1200,
+    "arms": {
+      "prior": {
+        "total": 994,
+        "perf": 100.1007049345418,
+        "affected": 0,
+        "improved": 0,
+        "worse": 0,
+        "delta": 0
+      },
+      "boost": {
+        "total": 993,
+        "perf": 100.0,
+        "affected": 17,
+        "improved": 3,
+        "worse": 4,
+        "delta": -1
+      },
+      "soft": {
+        "total": 992,
+        "perf": 99.8992950654582,
+        "affected": 21,
+        "improved": 3,
+        "worse": 5,
+        "delta": -2
+      },
+      "focus": {
+        "total": 991,
+        "perf": 99.79859013091641,
+        "affected": 11,
+        "improved": 1,
+        "worse": 4,
+        "delta": -3
+      },
+      "stable": {
+        "total": 994,
+        "perf": 100.1007049345418,
+        "affected": 10,
+        "improved": 2,
+        "worse": 2,
+        "delta": 0
+      },
+      "debiased": {
+        "total": 992,
+        "perf": 99.8992950654582,
+        "affected": 21,
+        "improved": 3,
+        "worse": 5,
+        "delta": -2
+      }
+    },
+    "drift": 0
+  },
+  "prompt": {
+    "base": 117.10844334934445,
+    "n": 240,
+    "arms": {
+      "prior": {
+        "total": 117.44739163516932,
+        "perf": 100.28943112565656,
+        "affected": 0,
+        "improved": 0,
+        "worse": 0,
+        "delta": 0.0
+      },
+      "boost": {
+        "total": 117.09677167138003,
+        "perf": 99.99003344453175,
+        "affected": 8,
+        "improved": 0,
+        "worse": 2,
+        "delta": -0.3506199637892978
+      },
+      "soft": {
+        "total": 115.93677167138003,
+        "perf": 98.99949854642912,
+        "affected": 12,
+        "improved": 0,
+        "worse": 4,
+        "delta": -1.5106199637892976
+      },
+      "focus": {
+        "total": 117.48819115616467,
+        "perf": 100.32427021994255,
+        "affected": 7,
+        "improved": 1,
+        "worse": 1,
+        "delta": 0.04079952099535983
+      },
+      "stable": {
+        "total": 117.49102430875253,
+        "perf": 100.32668947555456,
+        "affected": 4,
+        "improved": 1,
+        "worse": 0,
+        "delta": 0.04363267358321232
+      },
+      "debiased": {
+        "total": 116.20797852756002,
+        "perf": 99.23108462888685,
+        "affected": 14,
+        "improved": 2,
+        "worse": 4,
+        "delta": -1.239413107609302
+      }
+    },
+    "drift": 0
+  }
+}

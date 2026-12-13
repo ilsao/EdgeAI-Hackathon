@@ -1,0 +1,33 @@
+{
+  "tag": "classic6",
+  "kind": "formal",
+  "parts": 16,
+  "ranks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "priority": 181,
+  "split": "lb",
+  "names": [
+    "v13_r180",
+    "asp_voyage",
+    "asp_horizon",
+    "asp_pelagic",
+    "asp_sound"
+  ],
+  "full": true
+}

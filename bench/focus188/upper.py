@@ -1,0 +1,153 @@
+"""Full direct dev generation against the archived task scores."""
+
+import json
+import sys
+
+import splits
+import torch
+from continuation import complete_batched
+from fd import HERE, read, result
+from panel176 import items, load, size
+from shared185 import OLD, f, folder
+from trade185 import scores_row
+
+
+class Identity:
+    def decode(self, tokens, **kwargs):
+        return list(tokens)
+
+
+def realize(model, kv, ids, limit):
+    n = ids.numel() - 1
+    pairs = [tuple(x[:, :, :n] for x in group) for group in kv]
+    return complete_batched(model, Identity(), pairs, ids, n, limit)
+
+
+def compare(a, b):
+    agree = 0
+    for x, y in zip(a, b):
+        if x != y:
+            break
+        agree += 1
+    return {
+        "equal": int(a == b),
+        "prefix": agree / len(a),
+        "first": int(agree > 0),
+        "length": len(a),
+    }
+
+
+@torch.inference_mode()
+def evaluate(stage, count):
+    model, tok = load()
+    obj = f.codec(OLD.parent / "focus188/compress.py", 1, model, tok)
+    glob = obj.finalize.__globals__
+    rows = splits.fixed_batch("dev")
+    output = []
+    for tag, ix, ids in items("direct", count):
+        start = f.seconds()
+        sample = rows[ix]
+        n = ids.numel()
+        row = scores_row(tag, ix, ids)
+        assert tag == "prompt" and sample["length"] == n and row["weight"] >= 0.5
+        obj.importance = lambda *args, row=row: row["scores"].cuda()
+        torch.cuda.reset_peak_memory_stats()
+        _, kv, q = f.prefill(model, ids, 32)
+        t = f.seconds()
+        packet = obj.compress(kv, q, {"input_ids": ids, "context_length": n})
+        layers = obj.decompress(packet)
+        sec = f.seconds() - t
+        cap = sample["limit"]
+        a = realize(model, kv, ids, min(96, cap))
+        h = realize(model, layers, ids, cap)
+        tokens = ids.new_tensor([[ids[0, -1].item()] + a[:-1]])
+        teacher = glob["local_logits"](model, kv, tokens)
+        actual = glob["local_logits"](model, layers, tokens)
+        kl = float((teacher.exp() * (teacher - actual)).sum(-1).mean())
+        cmp = compare(a, h[:96])
+        peak = torch.cuda.max_memory_allocated() / 2**30
+        output.append(
+            {
+                "id": sample["id"],
+                "mode": tag,
+                "n": n,
+                "text": tok.decode(h, skip_special_tokens=True),
+                "seconds": sec,
+                "peak": peak,
+                "cost": size(packet),
+                "kl": kl,
+                **cmp,
+            }
+        )
+        print(
+            stage,
+            ix,
+            n,
+            len(a),
+            round(sec, 2),
+            round(f.seconds() - start, 2),
+            round(peak, 2),
+            cmp["equal"],
+        )
+        del kv, q, packet, layers, teacher, actual, row
+    del obj, model, tok
+    answer = f.source(rows, ("answers", "all_classes"))
+    old = {
+        (x["id"], x["mode"]): x
+        for x in json.loads(
+            (
+                folder("1024984" if f.shard < 8 else "1024985") / f"real-{f.shard}.json"
+            ).read_bytes()
+        )
+    }
+    for sample, item in zip(rows, output):
+        key = item["id"]
+        assert sample["id"] == key
+        source = answer[key]
+        spec = {
+            **sample,
+            "answers": source["answers"],
+            "classes": source["all_classes"],
+        }
+        ref = old[key, item["mode"]]
+        assert ref["n"] == item["n"]
+        item.update(
+            base=ref["base"],
+            score={**ref["score"], stage: float(f.score(spec, item.pop("text")))},
+        )
+    result(stage).write_text(json.dumps(output, allow_nan=False))
+
+
+def summarize(stage, jobs):
+    rows = read(stage, jobs)
+    b = sum(r["base"] for r in rows)
+    table = {
+        "jobs": jobs,
+        "n": len(rows),
+        "base": b,
+        "performance": {
+            k: 100 * sum(r["score"][k] for r in rows) / b for k in rows[0]["score"]
+        },
+        "max_peak": max(r["peak"] for r in rows),
+        "max_seconds": max(r["seconds"] for r in rows),
+        "ratio": 147456 * sum(r["n"] for r in rows) / sum(r["cost"] for r in rows),
+        **{
+            k: sum(r[k] for r in rows) / len(rows)
+            for k in ["seconds", "kl", "first", "prefix", "equal"]
+        },
+    }
+    from actual import report
+
+    report(stage, jobs)
+    print(table)
+    (HERE / "results" / (stage + ".json")).write_text(
+        json.dumps(table, indent=2, allow_nan=False) + "\n"
+    )
+
+
+if __name__ == "__main__":
+    if len(sys.argv[2]) >= 6:
+        if f.shard == 0:
+            summarize(*sys.argv[1:3])
+    else:
+        evaluate(sys.argv[1], int(sys.argv[2]))

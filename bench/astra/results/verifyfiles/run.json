@@ -1,0 +1,11 @@
+{
+  "tag": "verifyfiles",
+  "kind": "stats",
+  "parts": 1,
+  "ranks": [
+    6
+  ],
+  "priority": 1,
+  "op": "rebuild",
+  "delivery": true
+}

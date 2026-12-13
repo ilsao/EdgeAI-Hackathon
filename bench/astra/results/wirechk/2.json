@@ -1,0 +1,94 @@
+[
+  {
+    "n": 13299,
+    "details": {
+      "asp_sail": {
+        "bad": 1662894,
+        "parents": 1663991,
+        "errors": [
+          0,
+          0
+        ],
+        "size": 7939245
+      },
+      "asp_tideway": {
+        "bad": 0,
+        "parents": 1647136,
+        "errors": [
+          0,
+          0
+        ],
+        "size": 7830509
+      }
+    }
+  },
+  {
+    "n": 5506,
+    "details": {
+      "asp_sail": {
+        "bad": 602057,
+        "parents": 603018,
+        "errors": [
+          0,
+          0
+        ],
+        "size": 3192557
+      },
+      "asp_tideway": {
+        "bad": 0,
+        "parents": 615905,
+        "errors": [
+          0,
+          0
+        ],
+        "size": 3161325
+      }
+    }
+  },
+  {
+    "n": 9176,
+    "details": {
+      "asp_sail": {
+        "bad": 1110625,
+        "parents": 1111656,
+        "errors": [
+          0,
+          0
+        ],
+        "size": 5430253
+      },
+      "asp_tideway": {
+        "bad": 0,
+        "parents": 1104785,
+        "errors": [
+          0,
+          0
+        ],
+        "size": 5368813
+      }
+    }
+  },
+  {
+    "n": 12654,
+    "details": {
+      "asp_sail": {
+        "bad": 1595343,
+        "parents": 1596536,
+        "errors": [
+          0,
+          0
+        ],
+        "size": 7539757
+      },
+      "asp_tideway": {
+        "bad": 0,
+        "parents": 1562894,
+        "errors": [
+          0,
+          0
+        ],
+        "size": 7441837
+      }
+    }
+  }
+]

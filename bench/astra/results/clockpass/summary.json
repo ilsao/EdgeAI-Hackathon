@@ -1,0 +1,41 @@
+{
+  "asp_zephyr": {
+    "job": "1030025",
+    "device": "NVIDIA H200",
+    "n": 7,
+    "max_seconds": 34.74450157902902,
+    "initialization": 7.517956273979507,
+    "peak_gib": 22.597917079925537,
+    "compression_max": 8.77265013102442,
+    "both_load_targets_identical": true,
+    "over60": 0,
+    "thirty_at_slowest": 1049.85300364485,
+    "scale_at_limit": 1.7196793375098343
+  },
+  "asp_sound": {
+    "job": "1030031",
+    "device": "NVIDIA H200",
+    "n": 7,
+    "max_seconds": 34.75808724598028,
+    "initialization": 7.284340423007961,
+    "peak_gib": 22.597887992858887,
+    "compression_max": 8.874841073993593,
+    "both_load_targets_identical": true,
+    "over60": 0,
+    "thirty_at_slowest": 1050.0269578024163,
+    "scale_at_limit": 1.719231217462268
+  },
+  "asp_keel": {
+    "job": "1030021",
+    "device": "NVIDIA H200",
+    "n": 7,
+    "max_seconds": 34.71902904595481,
+    "initialization": 7.261288843990769,
+    "peak_gib": 25.95783519744873,
+    "compression_max": 8.768260830023792,
+    "both_load_targets_identical": true,
+    "over60": 0,
+    "thirty_at_slowest": 1048.8321602226351,
+    "scale_at_limit": 1.721187449091298
+  }
+}

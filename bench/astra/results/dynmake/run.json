@@ -1,0 +1,14 @@
+{
+  "tag": "dynmake",
+  "kind": "train",
+  "parts": 1,
+  "ranks": [
+    6
+  ],
+  "priority": 1,
+  "dynamic": true,
+  "source": "dyn1",
+  "merge": {
+    "asp_dynamic": "asp_bridge"
+  }
+}

@@ -1,0 +1,4583 @@
+{
+  "split": "replication",
+  "n": 600,
+  "jobs": {
+    "delayed": "1029170"
+  },
+  "report_job": "1029339",
+  "manifest": "b2edb4f70a26971a55c6dbd5bee1ffac3a448abe4d25b8ed4e20bd31196b0d38",
+  "plan_sha256": "c8ab8711746474a9ce2ae0c62b784d7fd679b982c3002733c8bcaf61129630f8",
+  "submission": {
+    "final": {
+      "compress.py": "4260a38274646e18ac88ab0bb902d42163a1d86a4538429b60e1571029544210",
+      "assets.pt": "aa911808b0b4f6dcd5b063cf8128b92fd802c26681f5f57a668cae1ec440d33c"
+    },
+    "fit176": {
+      "compress.py": "37527785f4cc225ef0a0e8f05066cb0f6fcdd37fd2e16120824bb685d166a900",
+      "assets.pt": "ae070b99e1df22648ecc7b55dc50eff9c12fe6e9071aec583c7d885007496a19"
+    },
+    "sentry192": {
+      "compress.py": "a31bdf83ea5134ef247a06153edde27af415fd84bb3c8e175fd005ba2f0c41fc",
+      "assets.pt": "73b92cf184354be055280a8af7b0b9ebbc91e6e15999260a2e2f6ec4666f1e26"
+    },
+    "spectrum197": {
+      "compress.py": "b2c4df3c70161f2d18656fbf1bc43c83e130bf61593576b57715b5b92ddda338",
+      "assets.pt": "73b92cf184354be055280a8af7b0b9ebbc91e6e15999260a2e2f6ec4666f1e26"
+    },
+    "jointkv": {
+      "assets.pt": "73b92cf184354be055280a8af7b0b9ebbc91e6e15999260a2e2f6ec4666f1e26",
+      "compress.py": "037c1a0a5f93921b9453f07a24cea6b96212a9bda491fcb154498254b3584568"
+    }
+  },
+  "sources": {
+    "delayed": {
+      "run.py": "bea0223c4e757dea381225e570b61fde9a664ce7176080f6cc17ee7fd5db5d26",
+      "config.py": "a5e80488f7e07f8450bbeba3db7096dc431009e4a519a14e132ee2d00a3b8649",
+      "metrics.py": "885d97d257f142672cbc1711a71b21a991c9218d1c645ca795b7c185044b6a27",
+      "../common.py": "0adc388a70a4d710d3ebfc5a7a34a4dbdaf5e83326303b2498ea8d0f433ba0b0",
+      "../distill/continuation.py": "0037474dec78af7d2b0b5f9fe7be0735a25ef7c3fd07479102cd401321d032ab"
+    }
+  },
+  "report_sources": {
+    "report.py": "6254fab15b99df2bfe3db215a97ed6a2f2f6937226d8c27bbdb643291a3d3417",
+    "analysis.py": "53533d117c5a5e3f200c87abf41ac7412ec3c4dfb14b16b49665deba7f044efd",
+    "metrics.py": "885d97d257f142672cbc1711a71b21a991c9218d1c645ca795b7c185044b6a27",
+    "diagnostics.py": "1d711f148dbbeee369f49495326dea1e9fdb2b2cbd566c5a0b9d0afb1a782cb5"
+  },
+  "shards": {
+    "delayed": [
+      {
+        "job": "1029170",
+        "rank": 0,
+        "sha256": "4a2c3c46acc0cb3efb01572aae53cad1b9386b2132c0aea37da9814a0c9e3a0c"
+      },
+      {
+        "job": "1029170",
+        "rank": 1,
+        "sha256": "4a5f7597f1d39622828a3b2c65f3d101746b7c523bc7a62fe45ba55a1130edfd"
+      },
+      {
+        "job": "1029170",
+        "rank": 2,
+        "sha256": "87e51d618218dce08955adb9e896dff258f75a61b5ee2699b017dc0272c8f597"
+      },
+      {
+        "job": "1029170",
+        "rank": 3,
+        "sha256": "ad6c95cb508b6020cc06f32702895ccaf0f9ab4097c0f7f6355696362079c042"
+      },
+      {
+        "job": "1029170",
+        "rank": 4,
+        "sha256": "d82918a316a89ebdea73b0a20dd5090df9e56dd5873ce688e9a1d8be6d9a17dc"
+      },
+      {
+        "job": "1029170",
+        "rank": 5,
+        "sha256": "3c593c201ed2c2302f9ad5a9e61d3214a9eb45fabb5fa1cff6ad45a4e7b4f90e"
+      },
+      {
+        "job": "1029170",
+        "rank": 6,
+        "sha256": "aedf20e8fc46e5d26b0ed3346291bcffa4269f178aacb1839e109fa7fdbad63a"
+      },
+      {
+        "job": "1029170",
+        "rank": 7,
+        "sha256": "d447a069369123060d7fd2dc7a11adef53795803184048b5d49879ffe6090b5c"
+      },
+      {
+        "job": "1029170",
+        "rank": 8,
+        "sha256": "b4cd31f931db0c6c7f722af30d5c676d43c2ea3508936459a2e7cf1382989679"
+      },
+      {
+        "job": "1029170",
+        "rank": 9,
+        "sha256": "7f104a48c614411ad367903623f413f79a683fc0977bc1741febdea911ac484b"
+      },
+      {
+        "job": "1029170",
+        "rank": 10,
+        "sha256": "0d3d504a3d6fcc9fc3bcb897a65aa4e156fbf4ca1242194e1923b37a7b34472f"
+      },
+      {
+        "job": "1029170",
+        "rank": 11,
+        "sha256": "2ea5fd04bcb149c4104fe35ddda3e8da6271abe7bbb6955abbb44b9f7bca3dc9"
+      },
+      {
+        "job": "1029170",
+        "rank": 12,
+        "sha256": "c50ebe69a2a168de8fe88abe601a3176eeb8645d368c11a6b52c5140c433784e"
+      },
+      {
+        "job": "1029170",
+        "rank": 13,
+        "sha256": "7e8c597d9d968f456ee425137d6a12fbb0d08d9d96d99f449cc192ede97ce890"
+      },
+      {
+        "job": "1029170",
+        "rank": 14,
+        "sha256": "9d5d2ada21d6a9f687c8920deb8a42a0287c484d8435512f5df8ab40de4634d4"
+      },
+      {
+        "job": "1029170",
+        "rank": 15,
+        "sha256": "62304807bdf6359e0301c618bf6e5a8b3e490e3e1b34e30e9658211d1794d88e"
+      }
+    ]
+  },
+  "cost": {
+    "delayed": {
+      "final": {
+        "n": 600,
+        "tokens": 5970044,
+        "raw": 880318808064,
+        "size": 5036193912,
+        "ratio": 174.79843378675685,
+        "minimum": 174.70400420494184,
+        "max_size": 12983373,
+        "visible": 1719372672,
+        "masked_packets": 0,
+        "visible_fraction": 1.0,
+        "encode_peak": 22566568448,
+        "decode_peak": 25569930240,
+        "peak_gib": 23.81385326385498,
+        "total_s": 2030.3819754646393,
+        "mean_time": 3.383969959107732,
+        "p95_time": 5.260751027702645,
+        "max_time": 6.68412430700846,
+        "margin_s": 53.31587569299154,
+        "timeouts": 0,
+        "stage_sum_s": {
+          "pre": 237.3842643450771,
+          "compress": 1427.307051201904,
+          "dump": 3.85686585213989,
+          "load": 1.9285063296265434,
+          "restore": 236.17325757880462,
+          "decode": 123.73203015708714
+        },
+        "stage_max_s": {
+          "pre": 0.7332858529989608,
+          "compress": 4.102118987997528,
+          "dump": 0.018028432998107746,
+          "load": 0.006717395008308813,
+          "restore": 0.679029521998018,
+          "decode": 1.4821116610255558
+        },
+        "slowest_stages_s": {
+          "pre": 0.6503956659871619,
+          "compress": 4.029917698004283,
+          "dump": 0.009376254980452359,
+          "load": 0.003813718998571858,
+          "restore": 0.5085093080124352,
+          "decode": 1.4821116610255558
+        }
+      },
+      "fit176": {
+        "n": 600,
+        "tokens": 5970044,
+        "raw": 880318808064,
+        "size": 4830143392,
+        "ratio": 182.25521203408613,
+        "minimum": 181.4730643715118,
+        "max_size": 12504380,
+        "visible": 1719372672,
+        "masked_packets": 0,
+        "visible_fraction": 1.0,
+        "encode_peak": 27911984128,
+        "decode_peak": 25569909760,
+        "peak_gib": 25.995060920715332,
+        "total_s": 3113.9558577886783,
+        "mean_time": 5.189926429647797,
+        "p95_time": 7.495430990286695,
+        "max_time": 8.941368990985211,
+        "margin_s": 51.05863100901479,
+        "timeouts": 0,
+        "stage_sum_s": {
+          "pre": 237.3842643450771,
+          "compress": 2489.684798467584,
+          "dump": 3.4769186615012586,
+          "load": 2.0331573631847277,
+          "restore": 257.8009112702857,
+          "decode": 123.57580768104526
+        },
+        "stage_max_s": {
+          "pre": 0.7332858529989608,
+          "compress": 6.317915193998488,
+          "dump": 0.015793636004673317,
+          "load": 0.007614689995534718,
+          "restore": 1.0589615140052047,
+          "decode": 1.4809511940111406
+        },
+        "slowest_stages_s": {
+          "pre": 0.6503956659871619,
+          "compress": 6.238700425979914,
+          "dump": 0.008058439008891582,
+          "load": 0.003888389008352533,
+          "restore": 0.5593748769897502,
+          "decode": 1.4809511940111406
+        }
+      },
+      "jointkv": {
+        "n": 600,
+        "tokens": 5970044,
+        "raw": 880318808064,
+        "size": 3285014398,
+        "ratio": 267.9801977732458,
+        "minimum": 254.80198942016827,
+        "max_size": 8391265,
+        "visible": 1719372672,
+        "masked_packets": 0,
+        "visible_fraction": 1.0,
+        "encode_peak": 30233077248,
+        "decode_peak": 25568791552,
+        "peak_gib": 28.156747341156006,
+        "total_s": 3868.6285288651998,
+        "mean_time": 6.447714214775333,
+        "p95_time": 9.237635982705978,
+        "max_time": 10.739143453945871,
+        "margin_s": 49.26085654605413,
+        "timeouts": 0,
+        "stage_sum_s": {
+          "pre": 237.3842643450771,
+          "compress": 3073.3540604101727,
+          "dump": 2.718060573883122,
+          "load": 1.9429235131829046,
+          "restore": 434.62765853983,
+          "decode": 118.60156148305396
+        },
+        "stage_max_s": {
+          "pre": 0.7332858529989608,
+          "compress": 7.748625954001909,
+          "dump": 0.008703954983502626,
+          "load": 0.00629912901786156,
+          "restore": 1.2693680889788084,
+          "decode": 1.482776742981514
+        },
+        "slowest_stages_s": {
+          "pre": 0.6503956659871619,
+          "compress": 7.535915645974455,
+          "dump": 0.006214249006006867,
+          "load": 0.0056057719921227545,
+          "restore": 1.0582353780046105,
+          "decode": 1.482776742981514
+        }
+      },
+      "sentry192": {
+        "n": 600,
+        "tokens": 5970044,
+        "raw": 880318808064,
+        "size": 4709961720,
+        "ratio": 186.90572458920113,
+        "minimum": 186.25722459171666,
+        "max_size": 12184737,
+        "visible": 1719372672,
+        "masked_packets": 0,
+        "visible_fraction": 1.0,
+        "encode_peak": 30234195456,
+        "decode_peak": 25569909760,
+        "peak_gib": 28.15778875350952,
+        "total_s": 3977.963225166808,
+        "mean_time": 6.629938708611347,
+        "p95_time": 9.530920224799775,
+        "max_time": 11.045544811990112,
+        "margin_s": 48.95445518800989,
+        "timeouts": 0,
+        "stage_sum_s": {
+          "pre": 237.3842643450771,
+          "compress": 3117.828839052352,
+          "dump": 3.5350299565470777,
+          "load": 2.222934245830402,
+          "restore": 495.13162489794195,
+          "decode": 121.86053266905947
+        },
+        "stage_max_s": {
+          "pre": 0.7332858529989608,
+          "compress": 7.8610352049872745,
+          "dump": 0.01145032700151205,
+          "load": 0.007523779000621289,
+          "restore": 1.3200154939841013,
+          "decode": 1.4849557529960293
+        },
+        "slowest_stages_s": {
+          "pre": 0.6503956659871619,
+          "compress": 7.6664804739994,
+          "dump": 0.0077805109904147685,
+          "load": 0.004749428015202284,
+          "restore": 1.231182980001904,
+          "decode": 1.4849557529960293
+        }
+      },
+      "spectrum197": {
+        "n": 600,
+        "tokens": 5970044,
+        "raw": 880318808064,
+        "size": 4522151776,
+        "ratio": 194.66812519120543,
+        "minimum": 191.0766398561318,
+        "max_size": 11801700,
+        "visible": 1719372672,
+        "masked_packets": 0,
+        "visible_fraction": 1.0,
+        "encode_peak": 30234195456,
+        "decode_peak": 25569909760,
+        "peak_gib": 28.15778875350952,
+        "total_s": 4251.0495106538,
+        "mean_time": 7.085082517756334,
+        "p95_time": 10.079424354177899,
+        "max_time": 11.592531044967473,
+        "margin_s": 48.40746895503253,
+        "timeouts": 0,
+        "stage_sum_s": {
+          "pre": 237.3842643450771,
+          "compress": 3305.737150094472,
+          "dump": 3.377604552602861,
+          "load": 2.1950963555427734,
+          "restore": 580.5942707272188,
+          "decode": 121.76112457888667
+        },
+        "stage_max_s": {
+          "pre": 0.7332858529989608,
+          "compress": 8.31598514399957,
+          "dump": 0.010133706004125997,
+          "load": 0.007971090992214158,
+          "restore": 1.3314821700041648,
+          "decode": 1.481647577980766
+        },
+        "slowest_stages_s": {
+          "pre": 0.6503956659871619,
+          "compress": 8.116911997989519,
+          "dump": 0.0077210970048327,
+          "load": 0.004372536001028493,
+          "restore": 1.3314821700041648,
+          "decode": 1.481647577980766
+        }
+      }
+    }
+  },
+  "timing_scope": "Sum of recorded per-answer stages. Excludes model loading and initialization.",
+  "analysis": {
+    "protocol": {
+      "primary": "exact",
+      "aliases": {
+        "A": "final",
+        "B": "fit176",
+        "C": "sentry192"
+      },
+      "bootstrap": {
+        "seed": 192176,
+        "replicates": 5000,
+        "strata": [
+          "kind",
+          "bin"
+        ],
+        "unit": [
+          "kind",
+          "id"
+        ],
+        "ci": "paired percentile 95%"
+      },
+      "mixed": "50/50 paired raw scores, stratified by delayed length. Counts include both answers.",
+      "length_controlled": "Target weights renormalized to tasks observed in every available bin."
+    },
+    "modes": {
+      "delayed": {
+        "n": 600,
+        "answers": 600,
+        "versions": [
+          "final",
+          "fit176",
+          "jointkv",
+          "sentry192",
+          "spectrum197"
+        ],
+        "excluded_incomplete_versions": [],
+        "overall": {
+          "final": {
+            "n": 600,
+            "agreement": 0.6483333333333333,
+            "agreement_count": 389,
+            "exact": {
+              "bf16": 304.0,
+              "score": 266.0,
+              "performance": 87.5,
+              "bf16_correct": 304,
+              "correct": 266,
+              "retained": 247,
+              "retention": 81.25,
+              "losses": 57,
+              "gains": 19
+            },
+            "contains": {
+              "bf16": 351.0,
+              "score": 311.0,
+              "performance": 88.6039886039886,
+              "bf16_correct": 351,
+              "correct": 311,
+              "retained": 295,
+              "retention": 84.04558404558405,
+              "losses": 56,
+              "gains": 16
+            },
+            "normalized": {
+              "bf16": 318.0,
+              "score": 282.0,
+              "performance": 88.67924528301887,
+              "bf16_correct": 318,
+              "correct": 282,
+              "retained": 262,
+              "retention": 82.38993710691824,
+              "losses": 56,
+              "gains": 20
+            },
+            "f1": {
+              "bf16": 352.1577367077367,
+              "score": 319.2700293514535,
+              "performance": 90.66108623262267,
+              "bf16_correct": 318,
+              "correct": 282,
+              "retained": 262,
+              "retention": 82.38993710691824,
+              "losses": 67,
+              "gains": 34
+            }
+          },
+          "fit176": {
+            "n": 600,
+            "agreement": 0.63,
+            "agreement_count": 378,
+            "exact": {
+              "bf16": 304.0,
+              "score": 270.0,
+              "performance": 88.8157894736842,
+              "bf16_correct": 304,
+              "correct": 270,
+              "retained": 247,
+              "retention": 81.25,
+              "losses": 57,
+              "gains": 23
+            },
+            "contains": {
+              "bf16": 351.0,
+              "score": 311.0,
+              "performance": 88.6039886039886,
+              "bf16_correct": 351,
+              "correct": 311,
+              "retained": 295,
+              "retention": 84.04558404558405,
+              "losses": 56,
+              "gains": 16
+            },
+            "normalized": {
+              "bf16": 318.0,
+              "score": 283.0,
+              "performance": 88.99371069182389,
+              "bf16_correct": 318,
+              "correct": 283,
+              "retained": 261,
+              "retention": 82.0754716981132,
+              "losses": 57,
+              "gains": 22
+            },
+            "f1": {
+              "bf16": 352.1577367077367,
+              "score": 316.15903964456595,
+              "performance": 89.77767820757923,
+              "bf16_correct": 318,
+              "correct": 283,
+              "retained": 261,
+              "retention": 82.0754716981132,
+              "losses": 68,
+              "gains": 32
+            }
+          },
+          "jointkv": {
+            "n": 600,
+            "agreement": 0.5966666666666667,
+            "agreement_count": 358,
+            "exact": {
+              "bf16": 304.0,
+              "score": 251.0,
+              "performance": 82.5657894736842,
+              "bf16_correct": 304,
+              "correct": 251,
+              "retained": 231,
+              "retention": 75.98684210526316,
+              "losses": 73,
+              "gains": 20
+            },
+            "contains": {
+              "bf16": 351.0,
+              "score": 294.0,
+              "performance": 83.76068376068376,
+              "bf16_correct": 351,
+              "correct": 294,
+              "retained": 278,
+              "retention": 79.2022792022792,
+              "losses": 73,
+              "gains": 16
+            },
+            "normalized": {
+              "bf16": 318.0,
+              "score": 267.0,
+              "performance": 83.9622641509434,
+              "bf16_correct": 318,
+              "correct": 267,
+              "retained": 246,
+              "retention": 77.35849056603773,
+              "losses": 72,
+              "gains": 21
+            },
+            "f1": {
+              "bf16": 352.1577367077367,
+              "score": 302.43530819026176,
+              "performance": 85.88063718766438,
+              "bf16_correct": 318,
+              "correct": 267,
+              "retained": 246,
+              "retention": 77.35849056603773,
+              "losses": 83,
+              "gains": 34
+            }
+          },
+          "sentry192": {
+            "n": 600,
+            "agreement": 0.6616666666666666,
+            "agreement_count": 397,
+            "exact": {
+              "bf16": 304.0,
+              "score": 268.0,
+              "performance": 88.15789473684211,
+              "bf16_correct": 304,
+              "correct": 268,
+              "retained": 252,
+              "retention": 82.89473684210526,
+              "losses": 52,
+              "gains": 16
+            },
+            "contains": {
+              "bf16": 351.0,
+              "score": 313.0,
+              "performance": 89.17378917378917,
+              "bf16_correct": 351,
+              "correct": 313,
+              "retained": 298,
+              "retention": 84.9002849002849,
+              "losses": 53,
+              "gains": 15
+            },
+            "normalized": {
+              "bf16": 318.0,
+              "score": 282.0,
+              "performance": 88.67924528301887,
+              "bf16_correct": 318,
+              "correct": 282,
+              "retained": 265,
+              "retention": 83.33333333333333,
+              "losses": 53,
+              "gains": 17
+            },
+            "f1": {
+              "bf16": 352.1577367077367,
+              "score": 317.30753281805914,
+              "performance": 90.10380853321973,
+              "bf16_correct": 318,
+              "correct": 282,
+              "retained": 265,
+              "retention": 83.33333333333333,
+              "losses": 62,
+              "gains": 28
+            }
+          },
+          "spectrum197": {
+            "n": 600,
+            "agreement": 0.6616666666666666,
+            "agreement_count": 397,
+            "exact": {
+              "bf16": 304.0,
+              "score": 268.0,
+              "performance": 88.15789473684211,
+              "bf16_correct": 304,
+              "correct": 268,
+              "retained": 252,
+              "retention": 82.89473684210526,
+              "losses": 52,
+              "gains": 16
+            },
+            "contains": {
+              "bf16": 351.0,
+              "score": 313.0,
+              "performance": 89.17378917378917,
+              "bf16_correct": 351,
+              "correct": 313,
+              "retained": 298,
+              "retention": 84.9002849002849,
+              "losses": 53,
+              "gains": 15
+            },
+            "normalized": {
+              "bf16": 318.0,
+              "score": 282.0,
+              "performance": 88.67924528301887,
+              "bf16_correct": 318,
+              "correct": 282,
+              "retained": 265,
+              "retention": 83.33333333333333,
+              "losses": 53,
+              "gains": 17
+            },
+            "f1": {
+              "bf16": 352.1577367077367,
+              "score": 317.30753281805914,
+              "performance": 90.10380853321973,
+              "bf16_correct": 318,
+              "correct": 282,
+              "retained": 265,
+              "retention": 83.33333333333333,
+              "losses": 62,
+              "gains": 28
+            }
+          }
+        },
+        "by_task": {
+          "single": {
+            "final": {
+              "n": 120,
+              "agreement": 0.7166666666666667,
+              "agreement_count": 86,
+              "exact": {
+                "bf16": 70.0,
+                "score": 67.0,
+                "performance": 95.71428571428571,
+                "bf16_correct": 70,
+                "correct": 67,
+                "retained": 63,
+                "retention": 90.0,
+                "losses": 7,
+                "gains": 4
+              },
+              "contains": {
+                "bf16": 94.0,
+                "score": 90.0,
+                "performance": 95.74468085106383,
+                "bf16_correct": 94,
+                "correct": 90,
+                "retained": 85,
+                "retention": 90.42553191489361,
+                "losses": 9,
+                "gains": 5
+              },
+              "normalized": {
+                "bf16": 79.0,
+                "score": 76.0,
+                "performance": 96.20253164556962,
+                "bf16_correct": 79,
+                "correct": 76,
+                "retained": 72,
+                "retention": 91.13924050632912,
+                "losses": 7,
+                "gains": 4
+              },
+              "f1": {
+                "bf16": 95.44186369186369,
+                "score": 90.01086629229044,
+                "performance": 94.30962767333699,
+                "bf16_correct": 79,
+                "correct": 76,
+                "retained": 72,
+                "retention": 91.13924050632912,
+                "losses": 16,
+                "gains": 10
+              }
+            },
+            "fit176": {
+              "n": 120,
+              "agreement": 0.6916666666666667,
+              "agreement_count": 83,
+              "exact": {
+                "bf16": 70.0,
+                "score": 70.0,
+                "performance": 100.0,
+                "bf16_correct": 70,
+                "correct": 70,
+                "retained": 63,
+                "retention": 90.0,
+                "losses": 7,
+                "gains": 7
+              },
+              "contains": {
+                "bf16": 94.0,
+                "score": 91.0,
+                "performance": 96.80851063829788,
+                "bf16_correct": 94,
+                "correct": 91,
+                "retained": 86,
+                "retention": 91.48936170212765,
+                "losses": 8,
+                "gains": 5
+              },
+              "normalized": {
+                "bf16": 79.0,
+                "score": 76.0,
+                "performance": 96.20253164556962,
+                "bf16_correct": 79,
+                "correct": 76,
+                "retained": 71,
+                "retention": 89.87341772151899,
+                "losses": 8,
+                "gains": 5
+              },
+              "f1": {
+                "bf16": 95.44186369186369,
+                "score": 90.11199779752411,
+                "performance": 94.41558904219727,
+                "bf16_correct": 79,
+                "correct": 76,
+                "retained": 71,
+                "retention": 89.87341772151899,
+                "losses": 15,
+                "gains": 11
+              }
+            },
+            "jointkv": {
+              "n": 120,
+              "agreement": 0.6583333333333333,
+              "agreement_count": 79,
+              "exact": {
+                "bf16": 70.0,
+                "score": 59.0,
+                "performance": 84.28571428571429,
+                "bf16_correct": 70,
+                "correct": 59,
+                "retained": 56,
+                "retention": 80.0,
+                "losses": 14,
+                "gains": 3
+              },
+              "contains": {
+                "bf16": 94.0,
+                "score": 82.0,
+                "performance": 87.23404255319149,
+                "bf16_correct": 94,
+                "correct": 82,
+                "retained": 79,
+                "retention": 84.04255319148936,
+                "losses": 15,
+                "gains": 3
+              },
+              "normalized": {
+                "bf16": 79.0,
+                "score": 68.0,
+                "performance": 86.07594936708861,
+                "bf16_correct": 79,
+                "correct": 68,
+                "retained": 64,
+                "retention": 81.0126582278481,
+                "losses": 15,
+                "gains": 4
+              },
+              "f1": {
+                "bf16": 95.44186369186369,
+                "score": 84.44959390454747,
+                "performance": 88.48275865315767,
+                "bf16_correct": 79,
+                "correct": 68,
+                "retained": 64,
+                "retention": 81.0126582278481,
+                "losses": 21,
+                "gains": 11
+              }
+            },
+            "sentry192": {
+              "n": 120,
+              "agreement": 0.7666666666666667,
+              "agreement_count": 92,
+              "exact": {
+                "bf16": 70.0,
+                "score": 70.0,
+                "performance": 100.0,
+                "bf16_correct": 70,
+                "correct": 70,
+                "retained": 66,
+                "retention": 94.28571428571429,
+                "losses": 4,
+                "gains": 4
+              },
+              "contains": {
+                "bf16": 94.0,
+                "score": 94.0,
+                "performance": 100.0,
+                "bf16_correct": 94,
+                "correct": 94,
+                "retained": 89,
+                "retention": 94.68085106382979,
+                "losses": 5,
+                "gains": 5
+              },
+              "normalized": {
+                "bf16": 79.0,
+                "score": 78.0,
+                "performance": 98.73417721518987,
+                "bf16_correct": 79,
+                "correct": 78,
+                "retained": 73,
+                "retention": 92.40506329113924,
+                "losses": 6,
+                "gains": 5
+              },
+              "f1": {
+                "bf16": 95.44186369186369,
+                "score": 93.39382430435062,
+                "performance": 97.85414983709327,
+                "bf16_correct": 79,
+                "correct": 78,
+                "retained": 73,
+                "retention": 92.40506329113924,
+                "losses": 12,
+                "gains": 11
+              }
+            },
+            "spectrum197": {
+              "n": 120,
+              "agreement": 0.7666666666666667,
+              "agreement_count": 92,
+              "exact": {
+                "bf16": 70.0,
+                "score": 70.0,
+                "performance": 100.0,
+                "bf16_correct": 70,
+                "correct": 70,
+                "retained": 66,
+                "retention": 94.28571428571429,
+                "losses": 4,
+                "gains": 4
+              },
+              "contains": {
+                "bf16": 94.0,
+                "score": 94.0,
+                "performance": 100.0,
+                "bf16_correct": 94,
+                "correct": 94,
+                "retained": 89,
+                "retention": 94.68085106382979,
+                "losses": 5,
+                "gains": 5
+              },
+              "normalized": {
+                "bf16": 79.0,
+                "score": 78.0,
+                "performance": 98.73417721518987,
+                "bf16_correct": 79,
+                "correct": 78,
+                "retained": 73,
+                "retention": 92.40506329113924,
+                "losses": 6,
+                "gains": 5
+              },
+              "f1": {
+                "bf16": 95.44186369186369,
+                "score": 93.39382430435062,
+                "performance": 97.85414983709327,
+                "bf16_correct": 79,
+                "correct": 78,
+                "retained": 73,
+                "retention": 92.40506329113924,
+                "losses": 12,
+                "gains": 11
+              }
+            }
+          },
+          "multi": {
+            "final": {
+              "n": 120,
+              "agreement": 0.7916666666666666,
+              "agreement_count": 95,
+              "exact": {
+                "bf16": 73.0,
+                "score": 61.0,
+                "performance": 83.56164383561644,
+                "bf16_correct": 73,
+                "correct": 61,
+                "retained": 59,
+                "retention": 80.82191780821918,
+                "losses": 14,
+                "gains": 2
+              },
+              "contains": {
+                "bf16": 86.0,
+                "score": 79.0,
+                "performance": 91.86046511627907,
+                "bf16_correct": 86,
+                "correct": 79,
+                "retained": 77,
+                "retention": 89.53488372093024,
+                "losses": 9,
+                "gains": 2
+              },
+              "normalized": {
+                "bf16": 78.0,
+                "score": 68.0,
+                "performance": 87.17948717948718,
+                "bf16_correct": 78,
+                "correct": 68,
+                "retained": 65,
+                "retention": 83.33333333333333,
+                "losses": 13,
+                "gains": 3
+              },
+              "f1": {
+                "bf16": 89.34920634920636,
+                "score": 83.75916305916306,
+                "performance": 93.74360051034415,
+                "bf16_correct": 78,
+                "correct": 68,
+                "retained": 65,
+                "retention": 83.33333333333333,
+                "losses": 14,
+                "gains": 4
+              }
+            },
+            "fit176": {
+              "n": 120,
+              "agreement": 0.7833333333333333,
+              "agreement_count": 94,
+              "exact": {
+                "bf16": 73.0,
+                "score": 61.0,
+                "performance": 83.56164383561644,
+                "bf16_correct": 73,
+                "correct": 61,
+                "retained": 59,
+                "retention": 80.82191780821918,
+                "losses": 14,
+                "gains": 2
+              },
+              "contains": {
+                "bf16": 86.0,
+                "score": 78.0,
+                "performance": 90.69767441860465,
+                "bf16_correct": 86,
+                "correct": 78,
+                "retained": 76,
+                "retention": 88.37209302325581,
+                "losses": 10,
+                "gains": 2
+              },
+              "normalized": {
+                "bf16": 78.0,
+                "score": 68.0,
+                "performance": 87.17948717948718,
+                "bf16_correct": 78,
+                "correct": 68,
+                "retained": 65,
+                "retention": 83.33333333333333,
+                "losses": 13,
+                "gains": 3
+              },
+              "f1": {
+                "bf16": 89.34920634920636,
+                "score": 82.21370851370851,
+                "performance": 92.01392141345951,
+                "bf16_correct": 78,
+                "correct": 68,
+                "retained": 65,
+                "retention": 83.33333333333333,
+                "losses": 14,
+                "gains": 4
+              }
+            },
+            "jointkv": {
+              "n": 120,
+              "agreement": 0.7833333333333333,
+              "agreement_count": 94,
+              "exact": {
+                "bf16": 73.0,
+                "score": 61.0,
+                "performance": 83.56164383561644,
+                "bf16_correct": 73,
+                "correct": 61,
+                "retained": 60,
+                "retention": 82.1917808219178,
+                "losses": 13,
+                "gains": 1
+              },
+              "contains": {
+                "bf16": 86.0,
+                "score": 76.0,
+                "performance": 88.37209302325581,
+                "bf16_correct": 86,
+                "correct": 76,
+                "retained": 75,
+                "retention": 87.20930232558139,
+                "losses": 11,
+                "gains": 1
+              },
+              "normalized": {
+                "bf16": 78.0,
+                "score": 68.0,
+                "performance": 87.17948717948718,
+                "bf16_correct": 78,
+                "correct": 68,
+                "retained": 67,
+                "retention": 85.8974358974359,
+                "losses": 11,
+                "gains": 1
+              },
+              "f1": {
+                "bf16": 89.34920634920636,
+                "score": 81.08571428571429,
+                "performance": 90.75146562444485,
+                "bf16_correct": 78,
+                "correct": 68,
+                "retained": 67,
+                "retention": 85.8974358974359,
+                "losses": 14,
+                "gains": 2
+              }
+            },
+            "sentry192": {
+              "n": 120,
+              "agreement": 0.7833333333333333,
+              "agreement_count": 94,
+              "exact": {
+                "bf16": 73.0,
+                "score": 61.0,
+                "performance": 83.56164383561644,
+                "bf16_correct": 73,
+                "correct": 61,
+                "retained": 59,
+                "retention": 80.82191780821918,
+                "losses": 14,
+                "gains": 2
+              },
+              "contains": {
+                "bf16": 86.0,
+                "score": 76.0,
+                "performance": 88.37209302325581,
+                "bf16_correct": 86,
+                "correct": 76,
+                "retained": 74,
+                "retention": 86.04651162790698,
+                "losses": 12,
+                "gains": 2
+              },
+              "normalized": {
+                "bf16": 78.0,
+                "score": 67.0,
+                "performance": 85.8974358974359,
+                "bf16_correct": 78,
+                "correct": 67,
+                "retained": 65,
+                "retention": 83.33333333333333,
+                "losses": 13,
+                "gains": 2
+              },
+              "f1": {
+                "bf16": 89.34920634920636,
+                "score": 79.84704184704185,
+                "performance": 89.36513832587735,
+                "bf16_correct": 78,
+                "correct": 67,
+                "retained": 65,
+                "retention": 83.33333333333333,
+                "losses": 15,
+                "gains": 3
+              }
+            },
+            "spectrum197": {
+              "n": 120,
+              "agreement": 0.7833333333333333,
+              "agreement_count": 94,
+              "exact": {
+                "bf16": 73.0,
+                "score": 61.0,
+                "performance": 83.56164383561644,
+                "bf16_correct": 73,
+                "correct": 61,
+                "retained": 59,
+                "retention": 80.82191780821918,
+                "losses": 14,
+                "gains": 2
+              },
+              "contains": {
+                "bf16": 86.0,
+                "score": 76.0,
+                "performance": 88.37209302325581,
+                "bf16_correct": 86,
+                "correct": 76,
+                "retained": 74,
+                "retention": 86.04651162790698,
+                "losses": 12,
+                "gains": 2
+              },
+              "normalized": {
+                "bf16": 78.0,
+                "score": 67.0,
+                "performance": 85.8974358974359,
+                "bf16_correct": 78,
+                "correct": 67,
+                "retained": 65,
+                "retention": 83.33333333333333,
+                "losses": 13,
+                "gains": 2
+              },
+              "f1": {
+                "bf16": 89.34920634920636,
+                "score": 79.84704184704185,
+                "performance": 89.36513832587735,
+                "bf16_correct": 78,
+                "correct": 67,
+                "retained": 65,
+                "retention": 83.33333333333333,
+                "losses": 15,
+                "gains": 3
+              }
+            }
+          },
+          "extract": {
+            "final": {
+              "n": 90,
+              "agreement": 0.37777777777777777,
+              "agreement_count": 34,
+              "exact": {
+                "bf16": 31.0,
+                "score": 17.0,
+                "performance": 54.83870967741935,
+                "bf16_correct": 31,
+                "correct": 17,
+                "retained": 12,
+                "retention": 38.70967741935484,
+                "losses": 19,
+                "gains": 5
+              },
+              "contains": {
+                "bf16": 31.0,
+                "score": 17.0,
+                "performance": 54.83870967741935,
+                "bf16_correct": 31,
+                "correct": 17,
+                "retained": 12,
+                "retention": 38.70967741935484,
+                "losses": 19,
+                "gains": 5
+              },
+              "normalized": {
+                "bf16": 31.0,
+                "score": 17.0,
+                "performance": 54.83870967741935,
+                "bf16_correct": 31,
+                "correct": 17,
+                "retained": 12,
+                "retention": 38.70967741935484,
+                "losses": 19,
+                "gains": 5
+              },
+              "f1": {
+                "bf16": 31.5,
+                "score": 19.5,
+                "performance": 61.904761904761905,
+                "bf16_correct": 31,
+                "correct": 17,
+                "retained": 12,
+                "retention": 38.70967741935484,
+                "losses": 19,
+                "gains": 8
+              }
+            },
+            "fit176": {
+              "n": 90,
+              "agreement": 0.35555555555555557,
+              "agreement_count": 32,
+              "exact": {
+                "bf16": 31.0,
+                "score": 17.0,
+                "performance": 54.83870967741935,
+                "bf16_correct": 31,
+                "correct": 17,
+                "retained": 13,
+                "retention": 41.935483870967744,
+                "losses": 18,
+                "gains": 4
+              },
+              "contains": {
+                "bf16": 31.0,
+                "score": 17.0,
+                "performance": 54.83870967741935,
+                "bf16_correct": 31,
+                "correct": 17,
+                "retained": 13,
+                "retention": 41.935483870967744,
+                "losses": 18,
+                "gains": 4
+              },
+              "normalized": {
+                "bf16": 31.0,
+                "score": 17.0,
+                "performance": 54.83870967741935,
+                "bf16_correct": 31,
+                "correct": 17,
+                "retained": 13,
+                "retention": 41.935483870967744,
+                "losses": 18,
+                "gains": 4
+              },
+              "f1": {
+                "bf16": 31.5,
+                "score": 18.0,
+                "performance": 57.142857142857146,
+                "bf16_correct": 31,
+                "correct": 17,
+                "retained": 13,
+                "retention": 41.935483870967744,
+                "losses": 18,
+                "gains": 5
+              }
+            },
+            "jointkv": {
+              "n": 90,
+              "agreement": 0.28888888888888886,
+              "agreement_count": 26,
+              "exact": {
+                "bf16": 31.0,
+                "score": 15.0,
+                "performance": 48.38709677419355,
+                "bf16_correct": 31,
+                "correct": 15,
+                "retained": 9,
+                "retention": 29.032258064516128,
+                "losses": 22,
+                "gains": 6
+              },
+              "contains": {
+                "bf16": 31.0,
+                "score": 15.0,
+                "performance": 48.38709677419355,
+                "bf16_correct": 31,
+                "correct": 15,
+                "retained": 9,
+                "retention": 29.032258064516128,
+                "losses": 22,
+                "gains": 6
+              },
+              "normalized": {
+                "bf16": 31.0,
+                "score": 15.0,
+                "performance": 48.38709677419355,
+                "bf16_correct": 31,
+                "correct": 15,
+                "retained": 9,
+                "retention": 29.032258064516128,
+                "losses": 22,
+                "gains": 6
+              },
+              "f1": {
+                "bf16": 31.5,
+                "score": 17.0,
+                "performance": 53.96825396825397,
+                "bf16_correct": 31,
+                "correct": 15,
+                "retained": 9,
+                "retention": 29.032258064516128,
+                "losses": 22,
+                "gains": 10
+              }
+            },
+            "sentry192": {
+              "n": 90,
+              "agreement": 0.4222222222222222,
+              "agreement_count": 38,
+              "exact": {
+                "bf16": 31.0,
+                "score": 18.0,
+                "performance": 58.064516129032256,
+                "bf16_correct": 31,
+                "correct": 18,
+                "retained": 14,
+                "retention": 45.16129032258065,
+                "losses": 17,
+                "gains": 4
+              },
+              "contains": {
+                "bf16": 31.0,
+                "score": 18.0,
+                "performance": 58.064516129032256,
+                "bf16_correct": 31,
+                "correct": 18,
+                "retained": 14,
+                "retention": 45.16129032258065,
+                "losses": 17,
+                "gains": 4
+              },
+              "normalized": {
+                "bf16": 31.0,
+                "score": 18.0,
+                "performance": 58.064516129032256,
+                "bf16_correct": 31,
+                "correct": 18,
+                "retained": 14,
+                "retention": 45.16129032258065,
+                "losses": 17,
+                "gains": 4
+              },
+              "f1": {
+                "bf16": 31.5,
+                "score": 19.5,
+                "performance": 61.904761904761905,
+                "bf16_correct": 31,
+                "correct": 18,
+                "retained": 14,
+                "retention": 45.16129032258065,
+                "losses": 17,
+                "gains": 6
+              }
+            },
+            "spectrum197": {
+              "n": 90,
+              "agreement": 0.4222222222222222,
+              "agreement_count": 38,
+              "exact": {
+                "bf16": 31.0,
+                "score": 18.0,
+                "performance": 58.064516129032256,
+                "bf16_correct": 31,
+                "correct": 18,
+                "retained": 14,
+                "retention": 45.16129032258065,
+                "losses": 17,
+                "gains": 4
+              },
+              "contains": {
+                "bf16": 31.0,
+                "score": 18.0,
+                "performance": 58.064516129032256,
+                "bf16_correct": 31,
+                "correct": 18,
+                "retained": 14,
+                "retention": 45.16129032258065,
+                "losses": 17,
+                "gains": 4
+              },
+              "normalized": {
+                "bf16": 31.0,
+                "score": 18.0,
+                "performance": 58.064516129032256,
+                "bf16_correct": 31,
+                "correct": 18,
+                "retained": 14,
+                "retention": 45.16129032258065,
+                "losses": 17,
+                "gains": 4
+              },
+              "f1": {
+                "bf16": 31.5,
+                "score": 19.5,
+                "performance": 61.904761904761905,
+                "bf16_correct": 31,
+                "correct": 18,
+                "retained": 14,
+                "retention": 45.16129032258065,
+                "losses": 17,
+                "gains": 6
+              }
+            }
+          },
+          "mc": {
+            "final": {
+              "n": 90,
+              "agreement": 0.8777777777777778,
+              "agreement_count": 79,
+              "exact": {
+                "bf16": 73.0,
+                "score": 76.0,
+                "performance": 104.10958904109589,
+                "bf16_correct": 73,
+                "correct": 76,
+                "retained": 70,
+                "retention": 95.89041095890411,
+                "losses": 3,
+                "gains": 6
+              },
+              "contains": {
+                "bf16": 82.0,
+                "score": 80.0,
+                "performance": 97.5609756097561,
+                "bf16_correct": 82,
+                "correct": 80,
+                "retained": 78,
+                "retention": 95.1219512195122,
+                "losses": 4,
+                "gains": 2
+              },
+              "normalized": {
+                "bf16": 73.0,
+                "score": 76.0,
+                "performance": 104.10958904109589,
+                "bf16_correct": 73,
+                "correct": 76,
+                "retained": 70,
+                "retention": 95.89041095890411,
+                "losses": 3,
+                "gains": 6
+              },
+              "f1": {
+                "bf16": 76.46666666666667,
+                "score": 77.5,
+                "performance": 101.35135135135135,
+                "bf16_correct": 73,
+                "correct": 76,
+                "retained": 70,
+                "retention": 95.89041095890411,
+                "losses": 3,
+                "gains": 6
+              }
+            },
+            "fit176": {
+              "n": 90,
+              "agreement": 0.8666666666666667,
+              "agreement_count": 78,
+              "exact": {
+                "bf16": 73.0,
+                "score": 74.0,
+                "performance": 101.36986301369863,
+                "bf16_correct": 73,
+                "correct": 74,
+                "retained": 68,
+                "retention": 93.15068493150685,
+                "losses": 5,
+                "gains": 6
+              },
+              "contains": {
+                "bf16": 82.0,
+                "score": 77.0,
+                "performance": 93.90243902439025,
+                "bf16_correct": 82,
+                "correct": 77,
+                "retained": 76,
+                "retention": 92.6829268292683,
+                "losses": 6,
+                "gains": 1
+              },
+              "normalized": {
+                "bf16": 73.0,
+                "score": 74.0,
+                "performance": 101.36986301369863,
+                "bf16_correct": 73,
+                "correct": 74,
+                "retained": 68,
+                "retention": 93.15068493150685,
+                "losses": 5,
+                "gains": 6
+              },
+              "f1": {
+                "bf16": 76.46666666666667,
+                "score": 75.83333333333333,
+                "performance": 99.17175239755885,
+                "bf16_correct": 73,
+                "correct": 74,
+                "retained": 68,
+                "retention": 93.15068493150685,
+                "losses": 5,
+                "gains": 6
+              }
+            },
+            "jointkv": {
+              "n": 90,
+              "agreement": 0.8777777777777778,
+              "agreement_count": 79,
+              "exact": {
+                "bf16": 73.0,
+                "score": 71.0,
+                "performance": 97.26027397260275,
+                "bf16_correct": 73,
+                "correct": 71,
+                "retained": 67,
+                "retention": 91.78082191780823,
+                "losses": 6,
+                "gains": 4
+              },
+              "contains": {
+                "bf16": 82.0,
+                "score": 76.0,
+                "performance": 92.6829268292683,
+                "bf16_correct": 82,
+                "correct": 76,
+                "retained": 75,
+                "retention": 91.46341463414635,
+                "losses": 7,
+                "gains": 1
+              },
+              "normalized": {
+                "bf16": 73.0,
+                "score": 71.0,
+                "performance": 97.26027397260275,
+                "bf16_correct": 73,
+                "correct": 71,
+                "retained": 67,
+                "retention": 91.78082191780823,
+                "losses": 6,
+                "gains": 4
+              },
+              "f1": {
+                "bf16": 76.46666666666667,
+                "score": 73.4,
+                "performance": 95.9895379250218,
+                "bf16_correct": 73,
+                "correct": 71,
+                "retained": 67,
+                "retention": 91.78082191780823,
+                "losses": 6,
+                "gains": 4
+              }
+            },
+            "sentry192": {
+              "n": 90,
+              "agreement": 0.9222222222222223,
+              "agreement_count": 83,
+              "exact": {
+                "bf16": 73.0,
+                "score": 73.0,
+                "performance": 100.0,
+                "bf16_correct": 73,
+                "correct": 73,
+                "retained": 70,
+                "retention": 95.89041095890411,
+                "losses": 3,
+                "gains": 3
+              },
+              "contains": {
+                "bf16": 82.0,
+                "score": 79.0,
+                "performance": 96.34146341463415,
+                "bf16_correct": 82,
+                "correct": 79,
+                "retained": 78,
+                "retention": 95.1219512195122,
+                "losses": 4,
+                "gains": 1
+              },
+              "normalized": {
+                "bf16": 73.0,
+                "score": 73.0,
+                "performance": 100.0,
+                "bf16_correct": 73,
+                "correct": 73,
+                "retained": 70,
+                "retention": 95.89041095890411,
+                "losses": 3,
+                "gains": 3
+              },
+              "f1": {
+                "bf16": 76.46666666666667,
+                "score": 76.06666666666666,
+                "performance": 99.47689625108978,
+                "bf16_correct": 73,
+                "correct": 73,
+                "retained": 70,
+                "retention": 95.89041095890411,
+                "losses": 3,
+                "gains": 3
+              }
+            },
+            "spectrum197": {
+              "n": 90,
+              "agreement": 0.9222222222222223,
+              "agreement_count": 83,
+              "exact": {
+                "bf16": 73.0,
+                "score": 73.0,
+                "performance": 100.0,
+                "bf16_correct": 73,
+                "correct": 73,
+                "retained": 70,
+                "retention": 95.89041095890411,
+                "losses": 3,
+                "gains": 3
+              },
+              "contains": {
+                "bf16": 82.0,
+                "score": 79.0,
+                "performance": 96.34146341463415,
+                "bf16_correct": 82,
+                "correct": 79,
+                "retained": 78,
+                "retention": 95.1219512195122,
+                "losses": 4,
+                "gains": 1
+              },
+              "normalized": {
+                "bf16": 73.0,
+                "score": 73.0,
+                "performance": 100.0,
+                "bf16_correct": 73,
+                "correct": 73,
+                "retained": 70,
+                "retention": 95.89041095890411,
+                "losses": 3,
+                "gains": 3
+              },
+              "f1": {
+                "bf16": 76.46666666666667,
+                "score": 76.06666666666666,
+                "performance": 99.47689625108978,
+                "bf16_correct": 73,
+                "correct": 73,
+                "retained": 70,
+                "retention": 95.89041095890411,
+                "losses": 3,
+                "gains": 3
+              }
+            }
+          },
+          "integrate": {
+            "final": {
+              "n": 60,
+              "agreement": 0.31666666666666665,
+              "agreement_count": 19,
+              "exact": {
+                "bf16": 1.0,
+                "score": 1.0,
+                "performance": 100.0,
+                "bf16_correct": 1,
+                "correct": 1,
+                "retained": 0,
+                "retention": 0.0,
+                "losses": 1,
+                "gains": 1
+              },
+              "contains": {
+                "bf16": 2.0,
+                "score": 1.0,
+                "performance": 50.0,
+                "bf16_correct": 2,
+                "correct": 1,
+                "retained": 0,
+                "retention": 0.0,
+                "losses": 2,
+                "gains": 1
+              },
+              "normalized": {
+                "bf16": 1.0,
+                "score": 1.0,
+                "performance": 100.0,
+                "bf16_correct": 1,
+                "correct": 1,
+                "retained": 0,
+                "retention": 0.0,
+                "losses": 1,
+                "gains": 1
+              },
+              "f1": {
+                "bf16": 3.4,
+                "score": 4.5,
+                "performance": 132.35294117647058,
+                "bf16_correct": 1,
+                "correct": 1,
+                "retained": 0,
+                "retention": 0.0,
+                "losses": 2,
+                "gains": 5
+              }
+            },
+            "fit176": {
+              "n": 60,
+              "agreement": 0.31666666666666665,
+              "agreement_count": 19,
+              "exact": {
+                "bf16": 1.0,
+                "score": 2.0,
+                "performance": 200.0,
+                "bf16_correct": 1,
+                "correct": 2,
+                "retained": 0,
+                "retention": 0.0,
+                "losses": 1,
+                "gains": 2
+              },
+              "contains": {
+                "bf16": 2.0,
+                "score": 2.0,
+                "performance": 100.0,
+                "bf16_correct": 2,
+                "correct": 2,
+                "retained": 0,
+                "retention": 0.0,
+                "losses": 2,
+                "gains": 2
+              },
+              "normalized": {
+                "bf16": 1.0,
+                "score": 2.0,
+                "performance": 200.0,
+                "bf16_correct": 1,
+                "correct": 2,
+                "retained": 0,
+                "retention": 0.0,
+                "losses": 1,
+                "gains": 2
+              },
+              "f1": {
+                "bf16": 3.4,
+                "score": 4.0,
+                "performance": 117.64705882352942,
+                "bf16_correct": 1,
+                "correct": 2,
+                "retained": 0,
+                "retention": 0.0,
+                "losses": 4,
+                "gains": 4
+              }
+            },
+            "jointkv": {
+              "n": 60,
+              "agreement": 0.2,
+              "agreement_count": 12,
+              "exact": {
+                "bf16": 1.0,
+                "score": 4.0,
+                "performance": 400.0,
+                "bf16_correct": 1,
+                "correct": 4,
+                "retained": 0,
+                "retention": 0.0,
+                "losses": 1,
+                "gains": 4
+              },
+              "contains": {
+                "bf16": 2.0,
+                "score": 4.0,
+                "performance": 200.0,
+                "bf16_correct": 2,
+                "correct": 4,
+                "retained": 1,
+                "retention": 50.0,
+                "losses": 1,
+                "gains": 3
+              },
+              "normalized": {
+                "bf16": 1.0,
+                "score": 4.0,
+                "performance": 400.0,
+                "bf16_correct": 1,
+                "correct": 4,
+                "retained": 0,
+                "retention": 0.0,
+                "losses": 1,
+                "gains": 4
+              },
+              "f1": {
+                "bf16": 3.4,
+                "score": 5.5,
+                "performance": 161.76470588235296,
+                "bf16_correct": 1,
+                "correct": 4,
+                "retained": 0,
+                "retention": 0.0,
+                "losses": 3,
+                "gains": 5
+              }
+            },
+            "sentry192": {
+              "n": 60,
+              "agreement": 0.3,
+              "agreement_count": 18,
+              "exact": {
+                "bf16": 1.0,
+                "score": 1.0,
+                "performance": 100.0,
+                "bf16_correct": 1,
+                "correct": 1,
+                "retained": 0,
+                "retention": 0.0,
+                "losses": 1,
+                "gains": 1
+              },
+              "contains": {
+                "bf16": 2.0,
+                "score": 1.0,
+                "performance": 50.0,
+                "bf16_correct": 2,
+                "correct": 1,
+                "retained": 0,
+                "retention": 0.0,
+                "losses": 2,
+                "gains": 1
+              },
+              "normalized": {
+                "bf16": 1.0,
+                "score": 1.0,
+                "performance": 100.0,
+                "bf16_correct": 1,
+                "correct": 1,
+                "retained": 0,
+                "retention": 0.0,
+                "losses": 1,
+                "gains": 1
+              },
+              "f1": {
+                "bf16": 3.4,
+                "score": 3.5,
+                "performance": 102.94117647058823,
+                "bf16_correct": 1,
+                "correct": 1,
+                "retained": 0,
+                "retention": 0.0,
+                "losses": 2,
+                "gains": 3
+              }
+            },
+            "spectrum197": {
+              "n": 60,
+              "agreement": 0.3,
+              "agreement_count": 18,
+              "exact": {
+                "bf16": 1.0,
+                "score": 1.0,
+                "performance": 100.0,
+                "bf16_correct": 1,
+                "correct": 1,
+                "retained": 0,
+                "retention": 0.0,
+                "losses": 1,
+                "gains": 1
+              },
+              "contains": {
+                "bf16": 2.0,
+                "score": 1.0,
+                "performance": 50.0,
+                "bf16_correct": 2,
+                "correct": 1,
+                "retained": 0,
+                "retention": 0.0,
+                "losses": 2,
+                "gains": 1
+              },
+              "normalized": {
+                "bf16": 1.0,
+                "score": 1.0,
+                "performance": 100.0,
+                "bf16_correct": 1,
+                "correct": 1,
+                "retained": 0,
+                "retention": 0.0,
+                "losses": 1,
+                "gains": 1
+              },
+              "f1": {
+                "bf16": 3.4,
+                "score": 3.5,
+                "performance": 102.94117647058823,
+                "bf16_correct": 1,
+                "correct": 1,
+                "retained": 0,
+                "retention": 0.0,
+                "losses": 2,
+                "gains": 3
+              }
+            }
+          },
+          "trace": {
+            "final": {
+              "n": 60,
+              "agreement": 0.5333333333333333,
+              "agreement_count": 32,
+              "exact": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "contains": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "normalized": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "f1": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              }
+            },
+            "fit176": {
+              "n": 60,
+              "agreement": 0.4666666666666667,
+              "agreement_count": 28,
+              "exact": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "contains": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "normalized": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "f1": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              }
+            },
+            "jointkv": {
+              "n": 60,
+              "agreement": 0.4666666666666667,
+              "agreement_count": 28,
+              "exact": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "contains": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "normalized": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "f1": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              }
+            },
+            "sentry192": {
+              "n": 60,
+              "agreement": 0.4666666666666667,
+              "agreement_count": 28,
+              "exact": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "contains": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "normalized": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "f1": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              }
+            },
+            "spectrum197": {
+              "n": 60,
+              "agreement": 0.4666666666666667,
+              "agreement_count": 28,
+              "exact": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "contains": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "normalized": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              },
+              "f1": {
+                "bf16": 0.0,
+                "score": 0.0,
+                "performance": null,
+                "bf16_correct": 0,
+                "correct": 0,
+                "retained": 0,
+                "retention": null,
+                "losses": 0,
+                "gains": 0
+              }
+            }
+          },
+          "retrieve": {
+            "final": {
+              "n": 60,
+              "agreement": 0.7333333333333333,
+              "agreement_count": 44,
+              "exact": {
+                "bf16": 56.0,
+                "score": 44.0,
+                "performance": 78.57142857142857,
+                "bf16_correct": 56,
+                "correct": 44,
+                "retained": 43,
+                "retention": 76.78571428571429,
+                "losses": 13,
+                "gains": 1
+              },
+              "contains": {
+                "bf16": 56.0,
+                "score": 44.0,
+                "performance": 78.57142857142857,
+                "bf16_correct": 56,
+                "correct": 44,
+                "retained": 43,
+                "retention": 76.78571428571429,
+                "losses": 13,
+                "gains": 1
+              },
+              "normalized": {
+                "bf16": 56.0,
+                "score": 44.0,
+                "performance": 78.57142857142857,
+                "bf16_correct": 56,
+                "correct": 44,
+                "retained": 43,
+                "retention": 76.78571428571429,
+                "losses": 13,
+                "gains": 1
+              },
+              "f1": {
+                "bf16": 56.0,
+                "score": 44.0,
+                "performance": 78.57142857142857,
+                "bf16_correct": 56,
+                "correct": 44,
+                "retained": 43,
+                "retention": 76.78571428571429,
+                "losses": 13,
+                "gains": 1
+              }
+            },
+            "fit176": {
+              "n": 60,
+              "agreement": 0.7333333333333333,
+              "agreement_count": 44,
+              "exact": {
+                "bf16": 56.0,
+                "score": 46.0,
+                "performance": 82.14285714285714,
+                "bf16_correct": 56,
+                "correct": 46,
+                "retained": 44,
+                "retention": 78.57142857142857,
+                "losses": 12,
+                "gains": 2
+              },
+              "contains": {
+                "bf16": 56.0,
+                "score": 46.0,
+                "performance": 82.14285714285714,
+                "bf16_correct": 56,
+                "correct": 46,
+                "retained": 44,
+                "retention": 78.57142857142857,
+                "losses": 12,
+                "gains": 2
+              },
+              "normalized": {
+                "bf16": 56.0,
+                "score": 46.0,
+                "performance": 82.14285714285714,
+                "bf16_correct": 56,
+                "correct": 46,
+                "retained": 44,
+                "retention": 78.57142857142857,
+                "losses": 12,
+                "gains": 2
+              },
+              "f1": {
+                "bf16": 56.0,
+                "score": 46.0,
+                "performance": 82.14285714285714,
+                "bf16_correct": 56,
+                "correct": 46,
+                "retained": 44,
+                "retention": 78.57142857142857,
+                "losses": 12,
+                "gains": 2
+              }
+            },
+            "jointkv": {
+              "n": 60,
+              "agreement": 0.6666666666666666,
+              "agreement_count": 40,
+              "exact": {
+                "bf16": 56.0,
+                "score": 41.0,
+                "performance": 73.21428571428571,
+                "bf16_correct": 56,
+                "correct": 41,
+                "retained": 39,
+                "retention": 69.64285714285714,
+                "losses": 17,
+                "gains": 2
+              },
+              "contains": {
+                "bf16": 56.0,
+                "score": 41.0,
+                "performance": 73.21428571428571,
+                "bf16_correct": 56,
+                "correct": 41,
+                "retained": 39,
+                "retention": 69.64285714285714,
+                "losses": 17,
+                "gains": 2
+              },
+              "normalized": {
+                "bf16": 56.0,
+                "score": 41.0,
+                "performance": 73.21428571428571,
+                "bf16_correct": 56,
+                "correct": 41,
+                "retained": 39,
+                "retention": 69.64285714285714,
+                "losses": 17,
+                "gains": 2
+              },
+              "f1": {
+                "bf16": 56.0,
+                "score": 41.0,
+                "performance": 73.21428571428571,
+                "bf16_correct": 56,
+                "correct": 41,
+                "retained": 39,
+                "retention": 69.64285714285714,
+                "losses": 17,
+                "gains": 2
+              }
+            },
+            "sentry192": {
+              "n": 60,
+              "agreement": 0.7333333333333333,
+              "agreement_count": 44,
+              "exact": {
+                "bf16": 56.0,
+                "score": 45.0,
+                "performance": 80.35714285714286,
+                "bf16_correct": 56,
+                "correct": 45,
+                "retained": 43,
+                "retention": 76.78571428571429,
+                "losses": 13,
+                "gains": 2
+              },
+              "contains": {
+                "bf16": 56.0,
+                "score": 45.0,
+                "performance": 80.35714285714286,
+                "bf16_correct": 56,
+                "correct": 45,
+                "retained": 43,
+                "retention": 76.78571428571429,
+                "losses": 13,
+                "gains": 2
+              },
+              "normalized": {
+                "bf16": 56.0,
+                "score": 45.0,
+                "performance": 80.35714285714286,
+                "bf16_correct": 56,
+                "correct": 45,
+                "retained": 43,
+                "retention": 76.78571428571429,
+                "losses": 13,
+                "gains": 2
+              },
+              "f1": {
+                "bf16": 56.0,
+                "score": 45.0,
+                "performance": 80.35714285714286,
+                "bf16_correct": 56,
+                "correct": 45,
+                "retained": 43,
+                "retention": 76.78571428571429,
+                "losses": 13,
+                "gains": 2
+              }
+            },
+            "spectrum197": {
+              "n": 60,
+              "agreement": 0.7333333333333333,
+              "agreement_count": 44,
+              "exact": {
+                "bf16": 56.0,
+                "score": 45.0,
+                "performance": 80.35714285714286,
+                "bf16_correct": 56,
+                "correct": 45,
+                "retained": 43,
+                "retention": 76.78571428571429,
+                "losses": 13,
+                "gains": 2
+              },
+              "contains": {
+                "bf16": 56.0,
+                "score": 45.0,
+                "performance": 80.35714285714286,
+                "bf16_correct": 56,
+                "correct": 45,
+                "retained": 43,
+                "retention": 76.78571428571429,
+                "losses": 13,
+                "gains": 2
+              },
+              "normalized": {
+                "bf16": 56.0,
+                "score": 45.0,
+                "performance": 80.35714285714286,
+                "bf16_correct": 56,
+                "correct": 45,
+                "retained": 43,
+                "retention": 76.78571428571429,
+                "losses": 13,
+                "gains": 2
+              },
+              "f1": {
+                "bf16": 56.0,
+                "score": 45.0,
+                "performance": 80.35714285714286,
+                "bf16_correct": 56,
+                "correct": 45,
+                "retained": 43,
+                "retention": 76.78571428571429,
+                "losses": 13,
+                "gains": 2
+              }
+            }
+          }
+        },
+        "by_length": {
+          "4-8k": {
+            "final": {
+              "n": 200,
+              "agreement": 0.695,
+              "agreement_count": 139,
+              "exact": {
+                "bf16": 105.0,
+                "score": 97.0,
+                "performance": 92.38095238095238,
+                "bf16_correct": 105,
+                "correct": 97,
+                "retained": 89,
+                "retention": 84.76190476190476,
+                "losses": 16,
+                "gains": 8
+              },
+              "contains": {
+                "bf16": 123.0,
+                "score": 110.0,
+                "performance": 89.4308943089431,
+                "bf16_correct": 123,
+                "correct": 110,
+                "retained": 105,
+                "retention": 85.36585365853658,
+                "losses": 18,
+                "gains": 5
+              },
+              "normalized": {
+                "bf16": 110.0,
+                "score": 103.0,
+                "performance": 93.63636363636364,
+                "bf16_correct": 110,
+                "correct": 103,
+                "retained": 94,
+                "retention": 85.45454545454545,
+                "losses": 16,
+                "gains": 9
+              },
+              "f1": {
+                "bf16": 119.24920634920635,
+                "score": 111.8900857312622,
+                "performance": 93.82878859889945,
+                "bf16_correct": 110,
+                "correct": 103,
+                "retained": 94,
+                "retention": 85.45454545454545,
+                "losses": 17,
+                "gains": 12
+              }
+            },
+            "fit176": {
+              "n": 200,
+              "agreement": 0.64,
+              "agreement_count": 128,
+              "exact": {
+                "bf16": 105.0,
+                "score": 101.0,
+                "performance": 96.19047619047619,
+                "bf16_correct": 105,
+                "correct": 101,
+                "retained": 89,
+                "retention": 84.76190476190476,
+                "losses": 16,
+                "gains": 12
+              },
+              "contains": {
+                "bf16": 123.0,
+                "score": 112.0,
+                "performance": 91.0569105691057,
+                "bf16_correct": 123,
+                "correct": 112,
+                "retained": 106,
+                "retention": 86.17886178861788,
+                "losses": 17,
+                "gains": 6
+              },
+              "normalized": {
+                "bf16": 110.0,
+                "score": 105.0,
+                "performance": 95.45454545454545,
+                "bf16_correct": 110,
+                "correct": 105,
+                "retained": 94,
+                "retention": 85.45454545454545,
+                "losses": 16,
+                "gains": 11
+              },
+              "f1": {
+                "bf16": 119.24920634920635,
+                "score": 112.57925685425685,
+                "performance": 94.40671372233926,
+                "bf16_correct": 110,
+                "correct": 105,
+                "retained": 94,
+                "retention": 85.45454545454545,
+                "losses": 20,
+                "gains": 13
+              }
+            },
+            "jointkv": {
+              "n": 200,
+              "agreement": 0.645,
+              "agreement_count": 129,
+              "exact": {
+                "bf16": 105.0,
+                "score": 92.0,
+                "performance": 87.61904761904762,
+                "bf16_correct": 105,
+                "correct": 92,
+                "retained": 84,
+                "retention": 80.0,
+                "losses": 21,
+                "gains": 8
+              },
+              "contains": {
+                "bf16": 123.0,
+                "score": 109.0,
+                "performance": 88.6178861788618,
+                "bf16_correct": 123,
+                "correct": 109,
+                "retained": 102,
+                "retention": 82.92682926829268,
+                "losses": 21,
+                "gains": 7
+              },
+              "normalized": {
+                "bf16": 110.0,
+                "score": 98.0,
+                "performance": 89.0909090909091,
+                "bf16_correct": 110,
+                "correct": 98,
+                "retained": 90,
+                "retention": 81.81818181818181,
+                "losses": 20,
+                "gains": 8
+              },
+              "f1": {
+                "bf16": 119.24920634920635,
+                "score": 108.26143790849673,
+                "performance": 90.78587709126272,
+                "bf16_correct": 110,
+                "correct": 98,
+                "retained": 90,
+                "retention": 81.81818181818181,
+                "losses": 22,
+                "gains": 12
+              }
+            },
+            "sentry192": {
+              "n": 200,
+              "agreement": 0.72,
+              "agreement_count": 144,
+              "exact": {
+                "bf16": 105.0,
+                "score": 99.0,
+                "performance": 94.28571428571429,
+                "bf16_correct": 105,
+                "correct": 99,
+                "retained": 93,
+                "retention": 88.57142857142857,
+                "losses": 12,
+                "gains": 6
+              },
+              "contains": {
+                "bf16": 123.0,
+                "score": 115.0,
+                "performance": 93.4959349593496,
+                "bf16_correct": 123,
+                "correct": 115,
+                "retained": 109,
+                "retention": 88.6178861788618,
+                "losses": 14,
+                "gains": 6
+              },
+              "normalized": {
+                "bf16": 110.0,
+                "score": 104.0,
+                "performance": 94.54545454545455,
+                "bf16_correct": 110,
+                "correct": 104,
+                "retained": 98,
+                "retention": 89.0909090909091,
+                "losses": 12,
+                "gains": 6
+              },
+              "f1": {
+                "bf16": 119.24920634920635,
+                "score": 113.35632145632145,
+                "performance": 95.05834455985534,
+                "bf16_correct": 110,
+                "correct": 104,
+                "retained": 98,
+                "retention": 89.0909090909091,
+                "losses": 13,
+                "gains": 9
+              }
+            },
+            "spectrum197": {
+              "n": 200,
+              "agreement": 0.72,
+              "agreement_count": 144,
+              "exact": {
+                "bf16": 105.0,
+                "score": 99.0,
+                "performance": 94.28571428571429,
+                "bf16_correct": 105,
+                "correct": 99,
+                "retained": 93,
+                "retention": 88.57142857142857,
+                "losses": 12,
+                "gains": 6
+              },
+              "contains": {
+                "bf16": 123.0,
+                "score": 115.0,
+                "performance": 93.4959349593496,
+                "bf16_correct": 123,
+                "correct": 115,
+                "retained": 109,
+                "retention": 88.6178861788618,
+                "losses": 14,
+                "gains": 6
+              },
+              "normalized": {
+                "bf16": 110.0,
+                "score": 104.0,
+                "performance": 94.54545454545455,
+                "bf16_correct": 110,
+                "correct": 104,
+                "retained": 98,
+                "retention": 89.0909090909091,
+                "losses": 12,
+                "gains": 6
+              },
+              "f1": {
+                "bf16": 119.24920634920635,
+                "score": 113.35632145632145,
+                "performance": 95.05834455985534,
+                "bf16_correct": 110,
+                "correct": 104,
+                "retained": 98,
+                "retention": 89.0909090909091,
+                "losses": 13,
+                "gains": 9
+              }
+            }
+          },
+          "8-12k": {
+            "final": {
+              "n": 200,
+              "agreement": 0.665,
+              "agreement_count": 133,
+              "exact": {
+                "bf16": 104.0,
+                "score": 91.0,
+                "performance": 87.5,
+                "bf16_correct": 104,
+                "correct": 91,
+                "retained": 85,
+                "retention": 81.73076923076923,
+                "losses": 19,
+                "gains": 6
+              },
+              "contains": {
+                "bf16": 115.0,
+                "score": 106.0,
+                "performance": 92.17391304347827,
+                "bf16_correct": 115,
+                "correct": 106,
+                "retained": 100,
+                "retention": 86.95652173913044,
+                "losses": 15,
+                "gains": 6
+              },
+              "normalized": {
+                "bf16": 107.0,
+                "score": 95.0,
+                "performance": 88.78504672897196,
+                "bf16_correct": 107,
+                "correct": 95,
+                "retained": 89,
+                "retention": 83.17757009345794,
+                "losses": 18,
+                "gains": 6
+              },
+              "f1": {
+                "bf16": 118.34900654900655,
+                "score": 107.12409812409813,
+                "performance": 90.51541812456165,
+                "bf16_correct": 107,
+                "correct": 95,
+                "retained": 89,
+                "retention": 83.17757009345794,
+                "losses": 21,
+                "gains": 9
+              }
+            },
+            "fit176": {
+              "n": 200,
+              "agreement": 0.655,
+              "agreement_count": 131,
+              "exact": {
+                "bf16": 104.0,
+                "score": 86.0,
+                "performance": 82.6923076923077,
+                "bf16_correct": 104,
+                "correct": 86,
+                "retained": 82,
+                "retention": 78.84615384615384,
+                "losses": 22,
+                "gains": 4
+              },
+              "contains": {
+                "bf16": 115.0,
+                "score": 98.0,
+                "performance": 85.21739130434783,
+                "bf16_correct": 115,
+                "correct": 98,
+                "retained": 94,
+                "retention": 81.73913043478261,
+                "losses": 21,
+                "gains": 4
+              },
+              "normalized": {
+                "bf16": 107.0,
+                "score": 89.0,
+                "performance": 83.17757009345794,
+                "bf16_correct": 107,
+                "correct": 89,
+                "retained": 85,
+                "retention": 79.4392523364486,
+                "losses": 22,
+                "gains": 4
+              },
+              "f1": {
+                "bf16": 118.34900654900655,
+                "score": 99.76349206349207,
+                "performance": 84.29601140942532,
+                "bf16_correct": 107,
+                "correct": 89,
+                "retained": 85,
+                "retention": 79.4392523364486,
+                "losses": 25,
+                "gains": 4
+              }
+            },
+            "jointkv": {
+              "n": 200,
+              "agreement": 0.585,
+              "agreement_count": 117,
+              "exact": {
+                "bf16": 104.0,
+                "score": 80.0,
+                "performance": 76.92307692307692,
+                "bf16_correct": 104,
+                "correct": 80,
+                "retained": 75,
+                "retention": 72.11538461538461,
+                "losses": 29,
+                "gains": 5
+              },
+              "contains": {
+                "bf16": 115.0,
+                "score": 92.0,
+                "performance": 80.0,
+                "bf16_correct": 115,
+                "correct": 92,
+                "retained": 88,
+                "retention": 76.52173913043478,
+                "losses": 27,
+                "gains": 4
+              },
+              "normalized": {
+                "bf16": 107.0,
+                "score": 84.0,
+                "performance": 78.50467289719626,
+                "bf16_correct": 107,
+                "correct": 84,
+                "retained": 78,
+                "retention": 72.89719626168224,
+                "losses": 29,
+                "gains": 6
+              },
+              "f1": {
+                "bf16": 118.34900654900655,
+                "score": 93.71284271284271,
+                "performance": 79.18346376151256,
+                "bf16_correct": 107,
+                "correct": 84,
+                "retained": 78,
+                "retention": 72.89719626168224,
+                "losses": 34,
+                "gains": 6
+              }
+            },
+            "sentry192": {
+              "n": 200,
+              "agreement": 0.675,
+              "agreement_count": 135,
+              "exact": {
+                "bf16": 104.0,
+                "score": 89.0,
+                "performance": 85.57692307692308,
+                "bf16_correct": 104,
+                "correct": 89,
+                "retained": 86,
+                "retention": 82.6923076923077,
+                "losses": 18,
+                "gains": 3
+              },
+              "contains": {
+                "bf16": 115.0,
+                "score": 101.0,
+                "performance": 87.82608695652173,
+                "bf16_correct": 115,
+                "correct": 101,
+                "retained": 98,
+                "retention": 85.21739130434783,
+                "losses": 17,
+                "gains": 3
+              },
+              "normalized": {
+                "bf16": 107.0,
+                "score": 92.0,
+                "performance": 85.98130841121495,
+                "bf16_correct": 107,
+                "correct": 92,
+                "retained": 88,
+                "retention": 82.24299065420561,
+                "losses": 19,
+                "gains": 4
+              },
+              "f1": {
+                "bf16": 118.34900654900655,
+                "score": 103.26349206349207,
+                "performance": 87.25336618751608,
+                "bf16_correct": 107,
+                "correct": 92,
+                "retained": 88,
+                "retention": 82.24299065420561,
+                "losses": 23,
+                "gains": 5
+              }
+            },
+            "spectrum197": {
+              "n": 200,
+              "agreement": 0.675,
+              "agreement_count": 135,
+              "exact": {
+                "bf16": 104.0,
+                "score": 89.0,
+                "performance": 85.57692307692308,
+                "bf16_correct": 104,
+                "correct": 89,
+                "retained": 86,
+                "retention": 82.6923076923077,
+                "losses": 18,
+                "gains": 3
+              },
+              "contains": {
+                "bf16": 115.0,
+                "score": 101.0,
+                "performance": 87.82608695652173,
+                "bf16_correct": 115,
+                "correct": 101,
+                "retained": 98,
+                "retention": 85.21739130434783,
+                "losses": 17,
+                "gains": 3
+              },
+              "normalized": {
+                "bf16": 107.0,
+                "score": 92.0,
+                "performance": 85.98130841121495,
+                "bf16_correct": 107,
+                "correct": 92,
+                "retained": 88,
+                "retention": 82.24299065420561,
+                "losses": 19,
+                "gains": 4
+              },
+              "f1": {
+                "bf16": 118.34900654900655,
+                "score": 103.26349206349207,
+                "performance": 87.25336618751608,
+                "bf16_correct": 107,
+                "correct": 92,
+                "retained": 88,
+                "retention": 82.24299065420561,
+                "losses": 23,
+                "gains": 5
+              }
+            }
+          },
+          "12-16k": {
+            "final": {
+              "n": 200,
+              "agreement": 0.585,
+              "agreement_count": 117,
+              "exact": {
+                "bf16": 95.0,
+                "score": 78.0,
+                "performance": 82.10526315789474,
+                "bf16_correct": 95,
+                "correct": 78,
+                "retained": 73,
+                "retention": 76.84210526315789,
+                "losses": 22,
+                "gains": 5
+              },
+              "contains": {
+                "bf16": 113.0,
+                "score": 95.0,
+                "performance": 84.070796460177,
+                "bf16_correct": 113,
+                "correct": 95,
+                "retained": 90,
+                "retention": 79.64601769911505,
+                "losses": 23,
+                "gains": 5
+              },
+              "normalized": {
+                "bf16": 101.0,
+                "score": 84.0,
+                "performance": 83.16831683168317,
+                "bf16_correct": 101,
+                "correct": 84,
+                "retained": 79,
+                "retention": 78.21782178217822,
+                "losses": 22,
+                "gains": 5
+              },
+              "f1": {
+                "bf16": 114.55952380952381,
+                "score": 100.25584549609317,
+                "performance": 87.51419538264393,
+                "bf16_correct": 101,
+                "correct": 84,
+                "retained": 79,
+                "retention": 78.21782178217822,
+                "losses": 29,
+                "gains": 13
+              }
+            },
+            "fit176": {
+              "n": 200,
+              "agreement": 0.595,
+              "agreement_count": 119,
+              "exact": {
+                "bf16": 95.0,
+                "score": 83.0,
+                "performance": 87.36842105263158,
+                "bf16_correct": 95,
+                "correct": 83,
+                "retained": 76,
+                "retention": 80.0,
+                "losses": 19,
+                "gains": 7
+              },
+              "contains": {
+                "bf16": 113.0,
+                "score": 101.0,
+                "performance": 89.38053097345133,
+                "bf16_correct": 113,
+                "correct": 101,
+                "retained": 95,
+                "retention": 84.070796460177,
+                "losses": 18,
+                "gains": 6
+              },
+              "normalized": {
+                "bf16": 101.0,
+                "score": 89.0,
+                "performance": 88.11881188118812,
+                "bf16_correct": 101,
+                "correct": 89,
+                "retained": 82,
+                "retention": 81.18811881188118,
+                "losses": 19,
+                "gains": 7
+              },
+              "f1": {
+                "bf16": 114.55952380952381,
+                "score": 103.81629072681704,
+                "performance": 90.62213884498215,
+                "bf16_correct": 101,
+                "correct": 89,
+                "retained": 82,
+                "retention": 81.18811881188118,
+                "losses": 23,
+                "gains": 15
+              }
+            },
+            "jointkv": {
+              "n": 200,
+              "agreement": 0.56,
+              "agreement_count": 112,
+              "exact": {
+                "bf16": 95.0,
+                "score": 79.0,
+                "performance": 83.15789473684211,
+                "bf16_correct": 95,
+                "correct": 79,
+                "retained": 72,
+                "retention": 75.78947368421052,
+                "losses": 23,
+                "gains": 7
+              },
+              "contains": {
+                "bf16": 113.0,
+                "score": 93.0,
+                "performance": 82.30088495575221,
+                "bf16_correct": 113,
+                "correct": 93,
+                "retained": 88,
+                "retention": 77.87610619469027,
+                "losses": 25,
+                "gains": 5
+              },
+              "normalized": {
+                "bf16": 101.0,
+                "score": 85.0,
+                "performance": 84.15841584158416,
+                "bf16_correct": 101,
+                "correct": 85,
+                "retained": 78,
+                "retention": 77.22772277227723,
+                "losses": 23,
+                "gains": 7
+              },
+              "f1": {
+                "bf16": 114.55952380952381,
+                "score": 100.4610275689223,
+                "performance": 87.69330059014314,
+                "bf16_correct": 101,
+                "correct": 85,
+                "retained": 78,
+                "retention": 77.22772277227723,
+                "losses": 27,
+                "gains": 16
+              }
+            },
+            "sentry192": {
+              "n": 200,
+              "agreement": 0.59,
+              "agreement_count": 118,
+              "exact": {
+                "bf16": 95.0,
+                "score": 80.0,
+                "performance": 84.21052631578948,
+                "bf16_correct": 95,
+                "correct": 80,
+                "retained": 73,
+                "retention": 76.84210526315789,
+                "losses": 22,
+                "gains": 7
+              },
+              "contains": {
+                "bf16": 113.0,
+                "score": 97.0,
+                "performance": 85.84070796460178,
+                "bf16_correct": 113,
+                "correct": 97,
+                "retained": 91,
+                "retention": 80.53097345132744,
+                "losses": 22,
+                "gains": 6
+              },
+              "normalized": {
+                "bf16": 101.0,
+                "score": 86.0,
+                "performance": 85.14851485148515,
+                "bf16_correct": 101,
+                "correct": 86,
+                "retained": 79,
+                "retention": 78.21782178217822,
+                "losses": 22,
+                "gains": 7
+              },
+              "f1": {
+                "bf16": 114.55952380952381,
+                "score": 100.68771929824561,
+                "performance": 87.89118176299108,
+                "bf16_correct": 101,
+                "correct": 86,
+                "retained": 79,
+                "retention": 78.21782178217822,
+                "losses": 26,
+                "gains": 14
+              }
+            },
+            "spectrum197": {
+              "n": 200,
+              "agreement": 0.59,
+              "agreement_count": 118,
+              "exact": {
+                "bf16": 95.0,
+                "score": 80.0,
+                "performance": 84.21052631578948,
+                "bf16_correct": 95,
+                "correct": 80,
+                "retained": 73,
+                "retention": 76.84210526315789,
+                "losses": 22,
+                "gains": 7
+              },
+              "contains": {
+                "bf16": 113.0,
+                "score": 97.0,
+                "performance": 85.84070796460178,
+                "bf16_correct": 113,
+                "correct": 97,
+                "retained": 91,
+                "retention": 80.53097345132744,
+                "losses": 22,
+                "gains": 6
+              },
+              "normalized": {
+                "bf16": 101.0,
+                "score": 86.0,
+                "performance": 85.14851485148515,
+                "bf16_correct": 101,
+                "correct": 86,
+                "retained": 79,
+                "retention": 78.21782178217822,
+                "losses": 22,
+                "gains": 7
+              },
+              "f1": {
+                "bf16": 114.55952380952381,
+                "score": 100.68771929824561,
+                "performance": 87.89118176299108,
+                "bf16_correct": 101,
+                "correct": 86,
+                "retained": 79,
+                "retention": 78.21782178217822,
+                "losses": 26,
+                "gains": 14
+              }
+            }
+          }
+        },
+        "paired_counts": {
+          "fit176_minus_sentry192": {
+            "exact": {
+              "gains": 14,
+              "losses": 12,
+              "ties": 574
+            },
+            "contains": {
+              "gains": 11,
+              "losses": 13,
+              "ties": 576
+            },
+            "normalized": {
+              "gains": 13,
+              "losses": 12,
+              "ties": 575
+            },
+            "f1": {
+              "gains": 20,
+              "losses": 21,
+              "ties": 559
+            }
+          },
+          "sentry192_minus_final": {
+            "exact": {
+              "gains": 16,
+              "losses": 14,
+              "ties": 570
+            },
+            "contains": {
+              "gains": 16,
+              "losses": 14,
+              "ties": 570
+            },
+            "normalized": {
+              "gains": 15,
+              "losses": 15,
+              "ties": 570
+            },
+            "f1": {
+              "gains": 25,
+              "losses": 29,
+              "ties": 546
+            }
+          },
+          "jointkv_minus_spectrum197": {
+            "exact": {
+              "gains": 13,
+              "losses": 30,
+              "ties": 557
+            },
+            "contains": {
+              "gains": 12,
+              "losses": 31,
+              "ties": 557
+            },
+            "normalized": {
+              "gains": 13,
+              "losses": 28,
+              "ties": 559
+            },
+            "f1": {
+              "gains": 27,
+              "losses": 42,
+              "ties": 531
+            }
+          }
+        },
+        "distributions": {
+          "observed": {
+            "weights": {
+              "extract": 0.15,
+              "integrate": 0.1,
+              "mc": 0.15,
+              "multi": 0.2,
+              "retrieve": 0.1,
+              "single": 0.2,
+              "trace": 0.1
+            },
+            "metrics": {
+              "exact": {
+                "bf16_mean": 0.5066666666666666,
+                "performance": {
+                  "final": 87.50000000000001,
+                  "fit176": 88.81578947368422,
+                  "jointkv": 82.56578947368422,
+                  "sentry192": 88.15789473684212,
+                  "spectrum197": 88.15789473684212
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "fit176_minus_sentry192": {
+                    "estimate_pp": 0.6578947368420986,
+                    "ci95_pp": [
+                      -2.5000000000000058,
+                      3.986710963455142
+                    ]
+                  },
+                  "sentry192_minus_final": {
+                    "estimate_pp": 0.6578947368421096,
+                    "ci95_pp": [
+                      -2.758859324662946,
+                      4.081632653061228
+                    ]
+                  },
+                  "jointkv_minus_spectrum197": {
+                    "estimate_pp": -5.592105263157904,
+                    "ci95_pp": [
+                      -9.55419447403318,
+                      -1.6501650165016546
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "final": [
+                    82.42811501597444,
+                    92.6674603174603
+                  ],
+                  "fit176": [
+                    83.74219861167131,
+                    94.13793103448275
+                  ],
+                  "jointkv": [
+                    77.18120805369128,
+                    88.1035589534803
+                  ],
+                  "sentry192": [
+                    83.38762214983714,
+                    93.07989778728829
+                  ],
+                  "spectrum197": [
+                    83.38762214983714,
+                    93.07989778728829
+                  ]
+                },
+                "ranking": [
+                  [
+                    "fit176"
+                  ],
+                  [
+                    "sentry192",
+                    "spectrum197"
+                  ],
+                  [
+                    "final"
+                  ],
+                  [
+                    "jointkv"
+                  ]
+                ],
+                "b_gt_c_gt_a": true,
+                "bootstrap_b_gt_c_gt_a": 0.2898
+              },
+              "contains": {
+                "bf16_mean": 0.585,
+                "performance": {
+                  "final": 88.60398860398863,
+                  "fit176": 88.6039886039886,
+                  "jointkv": 83.76068376068378,
+                  "sentry192": 89.17378917378919,
+                  "spectrum197": 89.17378917378919
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "fit176_minus_sentry192": {
+                    "estimate_pp": -0.569800569800583,
+                    "ci95_pp": [
+                      -3.216610073571021,
+                      2.046933683181547
+                    ]
+                  },
+                  "sentry192_minus_final": {
+                    "estimate_pp": 0.569800569800564,
+                    "ci95_pp": [
+                      -2.521185440468324,
+                      3.6827195467422
+                    ]
+                  },
+                  "jointkv_minus_spectrum197": {
+                    "estimate_pp": -5.413105413105406,
+                    "ci95_pp": [
+                      -8.882521489971323,
+                      -1.9830028328611977
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "final": [
+                    84.33006535947713,
+                    93.00342396094649
+                  ],
+                  "fit176": [
+                    84.375,
+                    93.00326156001107
+                  ],
+                  "jointkv": [
+                    79.22437673130196,
+                    88.515406162465
+                  ],
+                  "sentry192": [
+                    84.98550674159043,
+                    93.48487940333861
+                  ],
+                  "spectrum197": [
+                    84.98550674159043,
+                    93.48487940333861
+                  ]
+                },
+                "ranking": [
+                  [
+                    "sentry192",
+                    "spectrum197"
+                  ],
+                  [
+                    "final",
+                    "fit176"
+                  ],
+                  [
+                    "jointkv"
+                  ]
+                ],
+                "b_gt_c_gt_a": false,
+                "bootstrap_b_gt_c_gt_a": 0.107
+              },
+              "normalized": {
+                "bf16_mean": 0.53,
+                "performance": {
+                  "final": 88.67924528301887,
+                  "fit176": 88.9937106918239,
+                  "jointkv": 83.9622641509434,
+                  "sentry192": 88.67924528301886,
+                  "spectrum197": 88.67924528301886
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "fit176_minus_sentry192": {
+                    "estimate_pp": 0.3144654088050282,
+                    "ci95_pp": [
+                      -2.61442658458734,
+                      3.355909939864115
+                    ]
+                  },
+                  "sentry192_minus_final": {
+                    "estimate_pp": -1.047380211910525e-14,
+                    "ci95_pp": [
+                      -3.353709690620403,
+                      3.374233128834352
+                    ]
+                  },
+                  "jointkv_minus_spectrum197": {
+                    "estimate_pp": -4.7169811320754755,
+                    "ci95_pp": [
+                      -8.414239482200648,
+                      -0.955414012738854
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "final": [
+                    83.91796723670375,
+                    93.61022364217251
+                  ],
+                  "fit176": [
+                    84.06216449386501,
+                    93.94981679909677
+                  ],
+                  "jointkv": [
+                    78.93081761006289,
+                    89.40407666439725
+                  ],
+                  "sentry192": [
+                    83.98631150573438,
+                    93.56913183279742
+                  ],
+                  "spectrum197": [
+                    83.98631150573438,
+                    93.56913183279742
+                  ]
+                },
+                "ranking": [
+                  [
+                    "fit176"
+                  ],
+                  [
+                    "final",
+                    "sentry192",
+                    "spectrum197"
+                  ],
+                  [
+                    "jointkv"
+                  ]
+                ],
+                "b_gt_c_gt_a": false,
+                "bootstrap_b_gt_c_gt_a": 0.1586
+              },
+              "f1": {
+                "bf16_mean": 0.5869295611795612,
+                "performance": {
+                  "final": 90.66108623262268,
+                  "fit176": 89.77767820757923,
+                  "jointkv": 85.88063718766439,
+                  "sentry192": 90.10380853321972,
+                  "spectrum197": 90.10380853321972
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "fit176_minus_sentry192": {
+                    "estimate_pp": -0.3261303256405039,
+                    "ci95_pp": [
+                      -2.940835871323023,
+                      2.3204319096537014
+                    ]
+                  },
+                  "sentry192_minus_final": {
+                    "estimate_pp": -0.557277699402957,
+                    "ci95_pp": [
+                      -3.476644906020755,
+                      2.4148975940868795
+                    ]
+                  },
+                  "jointkv_minus_spectrum197": {
+                    "estimate_pp": -4.223171345555334,
+                    "ci95_pp": [
+                      -7.568588755001353,
+                      -0.8772557808272862
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "final": [
+                    86.58366934349965,
+                    94.84350993134053
+                  ],
+                  "fit176": [
+                    85.5920515044517,
+                    93.93829614820739
+                  ],
+                  "jointkv": [
+                    81.35820296124318,
+                    90.58501031727127
+                  ],
+                  "sentry192": [
+                    86.01690152362328,
+                    94.14325077206823
+                  ],
+                  "spectrum197": [
+                    86.01690152362328,
+                    94.14325077206823
+                  ]
+                },
+                "ranking": [
+                  [
+                    "final"
+                  ],
+                  [
+                    "sentry192",
+                    "spectrum197"
+                  ],
+                  [
+                    "fit176"
+                  ],
+                  [
+                    "jointkv"
+                  ]
+                ],
+                "b_gt_c_gt_a": false,
+                "bootstrap_b_gt_c_gt_a": 0.0654
+              }
+            }
+          },
+          "target": {
+            "weights": {
+              "single": 0.2,
+              "multi": 0.2,
+              "extract": 0.15,
+              "mc": 0.15,
+              "integrate": 0.1,
+              "trace": 0.1,
+              "retrieve": 0.1
+            },
+            "metrics": {
+              "exact": {
+                "bf16_mean": 0.5066666666666667,
+                "performance": {
+                  "final": 87.49999999999997,
+                  "fit176": 88.8157894736842,
+                  "jointkv": 82.5657894736842,
+                  "sentry192": 88.1578947368421,
+                  "spectrum197": 88.1578947368421
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "fit176_minus_sentry192": {
+                    "estimate_pp": 0.6578947368421094,
+                    "ci95_pp": [
+                      -2.5000000000000098,
+                      3.9867109634551423
+                    ]
+                  },
+                  "sentry192_minus_final": {
+                    "estimate_pp": 0.6578947368421204,
+                    "ci95_pp": [
+                      -2.758859324662934,
+                      4.081632653061228
+                    ]
+                  },
+                  "jointkv_minus_spectrum197": {
+                    "estimate_pp": -5.592105263157892,
+                    "ci95_pp": [
+                      -9.55419447403317,
+                      -1.6501650165016444
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "final": [
+                    82.42811501597444,
+                    92.66746031746031
+                  ],
+                  "fit176": [
+                    83.7421986116713,
+                    94.13793103448275
+                  ],
+                  "jointkv": [
+                    77.18120805369128,
+                    88.1035589534803
+                  ],
+                  "sentry192": [
+                    83.38762214983716,
+                    93.07989778728829
+                  ],
+                  "spectrum197": [
+                    83.38762214983716,
+                    93.07989778728829
+                  ]
+                },
+                "ranking": [
+                  [
+                    "fit176"
+                  ],
+                  [
+                    "sentry192",
+                    "spectrum197"
+                  ],
+                  [
+                    "final"
+                  ],
+                  [
+                    "jointkv"
+                  ]
+                ],
+                "b_gt_c_gt_a": true,
+                "bootstrap_b_gt_c_gt_a": 0.2898
+              },
+              "contains": {
+                "bf16_mean": 0.5850000000000001,
+                "performance": {
+                  "final": 88.60398860398858,
+                  "fit176": 88.60398860398861,
+                  "jointkv": 83.76068376068376,
+                  "sentry192": 89.17378917378917,
+                  "spectrum197": 89.17378917378917
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "fit176_minus_sentry192": {
+                    "estimate_pp": -0.5698005698005639,
+                    "ci95_pp": [
+                      -3.21661007357104,
+                      2.0469336831815568
+                    ]
+                  },
+                  "sentry192_minus_final": {
+                    "estimate_pp": 0.5698005698005829,
+                    "ci95_pp": [
+                      -2.5211854404683245,
+                      3.6827195467422
+                    ]
+                  },
+                  "jointkv_minus_spectrum197": {
+                    "estimate_pp": -5.413105413105415,
+                    "ci95_pp": [
+                      -8.882521489971332,
+                      -1.9830028328612346
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "final": [
+                    84.33006535947712,
+                    93.0034239609465
+                  ],
+                  "fit176": [
+                    84.37499999999999,
+                    93.00326156001107
+                  ],
+                  "jointkv": [
+                    79.22437673130194,
+                    88.51540616246497
+                  ],
+                  "sentry192": [
+                    84.98550674159043,
+                    93.48487940333861
+                  ],
+                  "spectrum197": [
+                    84.98550674159043,
+                    93.48487940333861
+                  ]
+                },
+                "ranking": [
+                  [
+                    "sentry192",
+                    "spectrum197"
+                  ],
+                  [
+                    "fit176",
+                    "final"
+                  ],
+                  [
+                    "jointkv"
+                  ]
+                ],
+                "b_gt_c_gt_a": false,
+                "bootstrap_b_gt_c_gt_a": 0.107
+              },
+              "normalized": {
+                "bf16_mean": 0.53,
+                "performance": {
+                  "final": 88.67924528301886,
+                  "fit176": 88.9937106918239,
+                  "jointkv": 83.9622641509434,
+                  "sentry192": 88.67924528301886,
+                  "spectrum197": 88.67924528301886
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "fit176_minus_sentry192": {
+                    "estimate_pp": 0.3144654088050387,
+                    "ci95_pp": [
+                      -2.61442658458734,
+                      3.3559099398641155
+                    ]
+                  },
+                  "sentry192_minus_final": {
+                    "estimate_pp": 1.047380211910525e-14,
+                    "ci95_pp": [
+                      -3.3537096906203927,
+                      3.374233128834352
+                    ]
+                  },
+                  "jointkv_minus_spectrum197": {
+                    "estimate_pp": -4.7169811320754755,
+                    "ci95_pp": [
+                      -8.414239482200639,
+                      -0.9554140127388644
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "final": [
+                    83.91796723670375,
+                    93.6102236421725
+                  ],
+                  "fit176": [
+                    84.06216449386501,
+                    93.94981679909677
+                  ],
+                  "jointkv": [
+                    78.93081761006289,
+                    89.40407666439727
+                  ],
+                  "sentry192": [
+                    83.98631150573438,
+                    93.56913183279741
+                  ],
+                  "spectrum197": [
+                    83.98631150573438,
+                    93.56913183279741
+                  ]
+                },
+                "ranking": [
+                  [
+                    "fit176"
+                  ],
+                  [
+                    "sentry192",
+                    "spectrum197",
+                    "final"
+                  ],
+                  [
+                    "jointkv"
+                  ]
+                ],
+                "b_gt_c_gt_a": false,
+                "bootstrap_b_gt_c_gt_a": 0.1586
+              },
+              "f1": {
+                "bf16_mean": 0.5869295611795612,
+                "performance": {
+                  "final": 90.66108623262268,
+                  "fit176": 89.77767820757924,
+                  "jointkv": 85.88063718766438,
+                  "sentry192": 90.10380853321972,
+                  "spectrum197": 90.10380853321972
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "fit176_minus_sentry192": {
+                    "estimate_pp": -0.32613032564048505,
+                    "ci95_pp": [
+                      -2.9408358713230416,
+                      2.32043190965372
+                    ]
+                  },
+                  "sentry192_minus_final": {
+                    "estimate_pp": -0.5572776994029381,
+                    "ci95_pp": [
+                      -3.476644906020738,
+                      2.41489759408688
+                    ]
+                  },
+                  "jointkv_minus_spectrum197": {
+                    "estimate_pp": -4.223171345555354,
+                    "ci95_pp": [
+                      -7.568588755001363,
+                      -0.8772557808272862
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "final": [
+                    86.58366934349968,
+                    94.84350993134049
+                  ],
+                  "fit176": [
+                    85.59205150445172,
+                    93.93829614820739
+                  ],
+                  "jointkv": [
+                    81.35820296124318,
+                    90.58501031727127
+                  ],
+                  "sentry192": [
+                    86.01690152362329,
+                    94.14325077206823
+                  ],
+                  "spectrum197": [
+                    86.01690152362329,
+                    94.14325077206823
+                  ]
+                },
+                "ranking": [
+                  [
+                    "final"
+                  ],
+                  [
+                    "sentry192",
+                    "spectrum197"
+                  ],
+                  [
+                    "fit176"
+                  ],
+                  [
+                    "jointkv"
+                  ]
+                ],
+                "b_gt_c_gt_a": false,
+                "bootstrap_b_gt_c_gt_a": 0.0654
+              }
+            }
+          },
+          "no_retrieval": {
+            "weights": {
+              "single": 0.2222222222222222,
+              "multi": 0.2222222222222222,
+              "extract": 0.16666666666666666,
+              "mc": 0.16666666666666666,
+              "integrate": 0.1111111111111111,
+              "trace": 0.1111111111111111
+            },
+            "metrics": {
+              "exact": {
+                "bf16_mean": 0.4592592592592592,
+                "performance": {
+                  "final": 89.51612903225806,
+                  "fit176": 90.3225806451613,
+                  "jointkv": 84.67741935483873,
+                  "sentry192": 89.91935483870968,
+                  "spectrum197": 89.91935483870968
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "fit176_minus_sentry192": {
+                    "estimate_pp": 0.4032258064516196,
+                    "ci95_pp": [
+                      -3.1253063725490358,
+                      4.29197123122318
+                    ]
+                  },
+                  "sentry192_minus_final": {
+                    "estimate_pp": 0.4032258064516196,
+                    "ci95_pp": [
+                      -3.6440949935815135,
+                      4.435483870967743
+                    ]
+                  },
+                  "jointkv_minus_spectrum197": {
+                    "estimate_pp": -5.241935483870958,
+                    "ci95_pp": [
+                      -9.664204391434001,
+                      -0.8264462809917243
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "final": [
+                    83.93574297188756,
+                    95.31964478903714
+                  ],
+                  "fit176": [
+                    84.61538461538463,
+                    96.46017699115045
+                  ],
+                  "jointkv": [
+                    78.8,
+                    90.9090909090909
+                  ],
+                  "sentry192": [
+                    84.49596582819171,
+                    95.27934864933098
+                  ],
+                  "spectrum197": [
+                    84.49596582819171,
+                    95.27934864933098
+                  ]
+                },
+                "ranking": [
+                  [
+                    "fit176"
+                  ],
+                  [
+                    "sentry192",
+                    "spectrum197"
+                  ],
+                  [
+                    "final"
+                  ],
+                  [
+                    "jointkv"
+                  ]
+                ],
+                "b_gt_c_gt_a": true,
+                "bootstrap_b_gt_c_gt_a": 0.1926
+              },
+              "contains": {
+                "bf16_mean": 0.5462962962962962,
+                "performance": {
+                  "final": 90.50847457627121,
+                  "fit176": 89.83050847457629,
+                  "jointkv": 85.7627118644068,
+                  "sentry192": 90.84745762711864,
+                  "spectrum197": 90.84745762711864
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "fit176_minus_sentry192": {
+                    "estimate_pp": -1.016949152542349,
+                    "ci95_pp": [
+                      -3.9999999999999956,
+                      1.9673748921484135
+                    ]
+                  },
+                  "sentry192_minus_final": {
+                    "estimate_pp": 0.33898305084744296,
+                    "ci95_pp": [
+                      -3.103448275862058,
+                      3.8197771486643597
+                    ]
+                  },
+                  "jointkv_minus_spectrum197": {
+                    "estimate_pp": -5.084745762711847,
+                    "ci95_pp": [
+                      -8.873720136518775,
+                      -1.346801346801339
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "final": [
+                    85.85858585858585,
+                    95.18935215125347
+                  ],
+                  "fit176": [
+                    85.12091129998542,
+                    94.48275862068965
+                  ],
+                  "jointkv": [
+                    80.78175895765472,
+                    90.96989966555184
+                  ],
+                  "sentry192": [
+                    86.22894290559638,
+                    95.43899521531101
+                  ],
+                  "spectrum197": [
+                    86.22894290559638,
+                    95.43899521531101
+                  ]
+                },
+                "ranking": [
+                  [
+                    "sentry192",
+                    "spectrum197"
+                  ],
+                  [
+                    "final"
+                  ],
+                  [
+                    "fit176"
+                  ],
+                  [
+                    "jointkv"
+                  ]
+                ],
+                "b_gt_c_gt_a": false,
+                "bootstrap_b_gt_c_gt_a": 0.049
+              },
+              "normalized": {
+                "bf16_mean": 0.48518518518518516,
+                "performance": {
+                  "final": 90.83969465648853,
+                  "fit176": 90.45801526717557,
+                  "jointkv": 86.25954198473282,
+                  "sentry192": 90.45801526717557,
+                  "spectrum197": 90.45801526717557
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "fit176_minus_sentry192": {
+                    "estimate_pp": 0.0,
+                    "ci95_pp": [
+                      -3.345724907063208,
+                      3.461538461538461
+                    ]
+                  },
+                  "sentry192_minus_final": {
+                    "estimate_pp": -0.38167938931297196,
+                    "ci95_pp": [
+                      -4.214559386973159,
+                      3.4615384615384612
+                    ]
+                  },
+                  "jointkv_minus_spectrum197": {
+                    "estimate_pp": -4.1984732824427375,
+                    "ci95_pp": [
+                      -8.239700374531836,
+                      0.0
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "final": [
+                    85.43982901787541,
+                    96.16858237547892
+                  ],
+                  "fit176": [
+                    85.03929823553078,
+                    96.07881433823529
+                  ],
+                  "jointkv": [
+                    80.69433480214147,
+                    92.27646200207177
+                  ],
+                  "sentry192": [
+                    85.27131782945737,
+                    95.65217391304347
+                  ],
+                  "spectrum197": [
+                    85.27131782945737,
+                    95.65217391304347
+                  ]
+                },
+                "ranking": [
+                  [
+                    "final"
+                  ],
+                  [
+                    "fit176",
+                    "sentry192",
+                    "spectrum197"
+                  ],
+                  [
+                    "jointkv"
+                  ]
+                ],
+                "b_gt_c_gt_a": false,
+                "bootstrap_b_gt_c_gt_a": 0.082
+              },
+              "f1": {
+                "bf16_mean": 0.5484402531624754,
+                "performance": {
+                  "final": 92.94710055915364,
+                  "fit176": 91.22133449823478,
+                  "jointkv": 88.27569763887657,
+                  "sentry192": 91.94679019538357,
+                  "spectrum197": 91.94679019538357
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "fit176_minus_sentry192": {
+                    "estimate_pp": -0.7254556971487892,
+                    "ci95_pp": [
+                      -3.6486119599857014,
+                      2.292584247435417
+                    ]
+                  },
+                  "sentry192_minus_final": {
+                    "estimate_pp": -1.0003103637700679,
+                    "ci95_pp": [
+                      -4.288980194144372,
+                      2.396692791359396
+                    ]
+                  },
+                  "jointkv_minus_spectrum197": {
+                    "estimate_pp": -3.6710925565070145,
+                    "ci95_pp": [
+                      -7.262439724485531,
+                      -0.07998506733845472
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "final": [
+                    88.44586398297584,
+                    97.4009494973423
+                  ],
+                  "fit176": [
+                    86.7971857598876,
+                    95.76667606932502
+                  ],
+                  "jointkv": [
+                    83.57532003423326,
+                    93.42082935301428
+                  ],
+                  "sentry192": [
+                    87.58773496546992,
+                    96.24269441229993
+                  ],
+                  "spectrum197": [
+                    87.58773496546992,
+                    96.24269441229993
+                  ]
+                },
+                "ranking": [
+                  [
+                    "final"
+                  ],
+                  [
+                    "sentry192",
+                    "spectrum197"
+                  ],
+                  [
+                    "fit176"
+                  ],
+                  [
+                    "jointkv"
+                  ]
+                ],
+                "b_gt_c_gt_a": false,
+                "bootstrap_b_gt_c_gt_a": 0.0264
+              }
+            }
+          },
+          "qa_heavy": {
+            "weights": {
+              "single": 0.4,
+              "multi": 0.4,
+              "integrate": 0.2
+            },
+            "metrics": {
+              "exact": {
+                "bf16_mean": 0.48000000000000004,
+                "performance": {
+                  "final": 89.58333333333334,
+                  "fit176": 92.36111111111111,
+                  "jointkv": 86.11111111111111,
+                  "sentry192": 91.66666666666667,
+                  "spectrum197": 91.66666666666667
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "fit176_minus_sentry192": {
+                    "estimate_pp": 0.6944444444444373,
+                    "ci95_pp": [
+                      -3.2894736842105146,
+                      5.072463768115938
+                    ]
+                  },
+                  "sentry192_minus_final": {
+                    "estimate_pp": 2.083333333333335,
+                    "ci95_pp": [
+                      -2.238805970149231,
+                      6.66666666666666
+                    ]
+                  },
+                  "jointkv_minus_spectrum197": {
+                    "estimate_pp": -5.555555555555568,
+                    "ci95_pp": [
+                      -11.678832116788321,
+                      1.1897386125270707e-14
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "final": [
+                    82.83582089552237,
+                    96.42857142857144
+                  ],
+                  "fit176": [
+                    85.06493506493509,
+                    100.0
+                  ],
+                  "jointkv": [
+                    78.76644914248733,
+                    93.79310344827586
+                  ],
+                  "sentry192": [
+                    85.03401360544218,
+                    97.97297297297298
+                  ],
+                  "spectrum197": [
+                    85.03401360544218,
+                    97.97297297297298
+                  ]
+                },
+                "ranking": [
+                  [
+                    "fit176"
+                  ],
+                  [
+                    "sentry192",
+                    "spectrum197"
+                  ],
+                  [
+                    "final"
+                  ],
+                  [
+                    "jointkv"
+                  ]
+                ],
+                "b_gt_c_gt_a": true,
+                "bootstrap_b_gt_c_gt_a": 0.371
+              },
+              "contains": {
+                "bf16_mean": 0.6066666666666668,
+                "performance": {
+                  "final": 93.4065934065934,
+                  "fit176": 93.95604395604394,
+                  "jointkv": 89.010989010989,
+                  "sentry192": 93.95604395604393,
+                  "spectrum197": 93.95604395604393
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "fit176_minus_sentry192": {
+                    "estimate_pp": 1.830037952678829e-14,
+                    "ci95_pp": [
+                      -3.3707865168539346,
+                      3.351955307262591
+                    ]
+                  },
+                  "sentry192_minus_final": {
+                    "estimate_pp": 0.5494505494505254,
+                    "ci95_pp": [
+                      -3.3149171270718267,
+                      4.372185191857324
+                    ]
+                  },
+                  "jointkv_minus_spectrum197": {
+                    "estimate_pp": -4.94505494505493,
+                    "ci95_pp": [
+                      -9.941601240670751,
+                      -0.5208333333333279
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "final": [
+                    87.91165413533834,
+                    98.88268156424581
+                  ],
+                  "fit176": [
+                    88.33333333333336,
+                    99.45362615823238
+                  ],
+                  "jointkv": [
+                    83.23816524551603,
+                    95.05494505494505
+                  ],
+                  "sentry192": [
+                    88.49954188481675,
+                    99.44141837368095
+                  ],
+                  "spectrum197": [
+                    88.49954188481675,
+                    99.44141837368095
+                  ]
+                },
+                "ranking": [
+                  [
+                    "fit176",
+                    "sentry192",
+                    "spectrum197"
+                  ],
+                  [
+                    "final"
+                  ],
+                  [
+                    "jointkv"
+                  ]
+                ],
+                "b_gt_c_gt_a": false,
+                "bootstrap_b_gt_c_gt_a": 0.1536
+              },
+              "normalized": {
+                "bf16_mean": 0.5266666666666667,
+                "performance": {
+                  "final": 91.77215189873418,
+                  "fit176": 92.40506329113924,
+                  "jointkv": 88.60759493670885,
+                  "sentry192": 92.40506329113924,
+                  "spectrum197": 92.40506329113924
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "fit176_minus_sentry192": {
+                    "estimate_pp": -1.0540092005935029e-14,
+                    "ci95_pp": [
+                      -3.355704697986576,
+                      3.5218559879989884
+                    ]
+                  },
+                  "sentry192_minus_final": {
+                    "estimate_pp": 0.6329113924050673,
+                    "ci95_pp": [
+                      -3.4013605442176975,
+                      4.636534216335548
+                    ]
+                  },
+                  "jointkv_minus_spectrum197": {
+                    "estimate_pp": -3.797468354430393,
+                    "ci95_pp": [
+                      -8.86075949367087,
+                      1.2820512820512908
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "final": [
+                    85.53459119496856,
+                    98.0392156862745
+                  ],
+                  "fit176": [
+                    85.71428571428571,
+                    99.33355263157895
+                  ],
+                  "jointkv": [
+                    81.98757763975155,
+                    95.77486000339384
+                  ],
+                  "sentry192": [
+                    86.30952380952381,
+                    98.7015081692501
+                  ],
+                  "spectrum197": [
+                    86.30952380952381,
+                    98.7015081692501
+                  ]
+                },
+                "ranking": [
+                  [
+                    "sentry192",
+                    "spectrum197",
+                    "fit176"
+                  ],
+                  [
+                    "final"
+                  ],
+                  [
+                    "jointkv"
+                  ]
+                ],
+                "b_gt_c_gt_a": false,
+                "bootstrap_b_gt_c_gt_a": 0.126
+              },
+              "f1": {
+                "bf16_mean": 0.6273035668035668,
+                "performance": {
+                  "final": 94.72820857681961,
+                  "fit176": 93.69504422965025,
+                  "jointkv": 90.88385976706319,
+                  "sentry192": 93.91564972387972,
+                  "spectrum197": 93.91564972387972
+                },
+                "valid_draws": 5000,
+                "comparisons": {
+                  "fit176_minus_sentry192": {
+                    "estimate_pp": -0.22060549422946907,
+                    "ci95_pp": [
+                      -3.2218685764939976,
+                      2.772571296382522
+                    ]
+                  },
+                  "sentry192_minus_final": {
+                    "estimate_pp": -0.8125588529398898,
+                    "ci95_pp": [
+                      -4.239721073039386,
+                      2.509033098867703
+                    ]
+                  },
+                  "jointkv_minus_spectrum197": {
+                    "estimate_pp": -3.031789956816537,
+                    "ci95_pp": [
+                      -7.165130987537866,
+                      1.2225207783797818
+                    ]
+                  }
+                },
+                "performance_ci95": {
+                  "final": [
+                    89.99003828543702,
+                    99.73327618969493
+                  ],
+                  "fit176": [
+                    88.51504136850347,
+                    99.01950802747912
+                  ],
+                  "jointkv": [
+                    85.87135354726897,
+                    96.15362881965856
+                  ],
+                  "sentry192": [
+                    89.21989563491964,
+                    98.60356141934045
+                  ],
+                  "spectrum197": [
+                    89.21989563491964,
+                    98.60356141934045
+                  ]
+                },
+                "ranking": [
+                  [
+                    "final"
+                  ],
+                  [
+                    "sentry192",
+                    "spectrum197"
+                  ],
+                  [
+                    "fit176"
+                  ],
+                  [
+                    "jointkv"
+                  ]
+                ],
+                "b_gt_c_gt_a": false,
+                "bootstrap_b_gt_c_gt_a": 0.0628
+              }
+            }
+          }
+        },
+        "length_controlled": {
+          "sizes": {
+            "4-8k": {
+              "single": 40,
+              "multi": 40,
+              "extract": 30,
+              "mc": 30,
+              "integrate": 20,
+              "trace": 20,
+              "retrieve": 20
+            },
+            "8-12k": {
+              "single": 40,
+              "multi": 40,
+              "extract": 30,
+              "mc": 30,
+              "integrate": 20,
+              "trace": 20,
+              "retrieve": 20
+            },
+            "12-16k": {
+              "single": 40,
+              "multi": 40,
+              "extract": 30,
+              "mc": 30,
+              "integrate": 20,
+              "trace": 20,
+              "retrieve": 20
+            }
+          },
+          "weights": {
+            "single": 0.2,
+            "multi": 0.2,
+            "extract": 0.15,
+            "mc": 0.15,
+            "integrate": 0.1,
+            "trace": 0.1,
+            "retrieve": 0.1
+          },
+          "exact": {
+            "4-8k": {
+              "bf16_mean": 0.525,
+              "performance": {
+                "final": 92.38095238095238,
+                "fit176": 96.19047619047619,
+                "jointkv": 87.61904761904762,
+                "sentry192": 94.28571428571428,
+                "spectrum197": 94.28571428571428
+              }
+            },
+            "8-12k": {
+              "bf16_mean": 0.52,
+              "performance": {
+                "final": 87.5,
+                "fit176": 82.6923076923077,
+                "jointkv": 76.92307692307692,
+                "sentry192": 85.57692307692308,
+                "spectrum197": 85.57692307692308
+              }
+            },
+            "12-16k": {
+              "bf16_mean": 0.47500000000000003,
+              "performance": {
+                "final": 82.10526315789471,
+                "fit176": 87.36842105263158,
+                "jointkv": 83.15789473684208,
+                "sentry192": 84.21052631578947,
+                "spectrum197": 84.21052631578947
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "official_arithmetic": {
+    "items": 30,
+    "equal_weight_binary": {
+      "final": {
+        "score": 88.67,
+        "closest": [
+          23,
+          26
+        ],
+        "closest_percent": 88.46153846153847,
+        "compatible": false
+      },
+      "fit176": {
+        "score": 93.67,
+        "closest": [
+          15,
+          16
+        ],
+        "closest_percent": 93.75,
+        "compatible": false
+      },
+      "sentry192": {
+        "score": 90.64,
+        "closest": [
+          19,
+          21
+        ],
+        "closest_percent": 90.47619047619048,
+        "compatible": false
+      }
+    },
+    "minimum_nonzero_shared_gap_pp": 3.3333333333333335
+  },
+  "panels_30": {
+    "questions": 30,
+    "draws": 10000,
+    "seed": 133042,
+    "modes": {
+      "delayed": {
+        "exact": {
+          "valid": 10000,
+          "b_gt_c": 0.331,
+          "b_tie_c": 0.3884,
+          "c_gt_b": 0.2806,
+          "b_gt_c_gt_a": 0.0438,
+          "b_minus_c_pp_percentiles": [
+            -14.285714285714278,
+            0.0,
+            16.66666666666667
+          ],
+          "at_least_95": {
+            "final": 0.2258,
+            "fit176": 0.2713,
+            "sentry192": 0.2375,
+            "spectrum197": 0.2375,
+            "jointkv": 0.1423
+          }
+        },
+        "contains": {
+          "valid": 10000,
+          "b_gt_c": 0.2589,
+          "b_tie_c": 0.4116,
+          "c_gt_b": 0.3295,
+          "b_gt_c_gt_a": 0.0325,
+          "b_minus_c_pp_percentiles": [
+            -13.333333333333329,
+            0.0,
+            12.5
+          ],
+          "at_least_95": {
+            "final": 0.2329,
+            "fit176": 0.2362,
+            "sentry192": 0.2468,
+            "spectrum197": 0.2468,
+            "jointkv": 0.1248
+          }
+        },
+        "normalized": {
+          "valid": 10000,
+          "b_gt_c": 0.3067,
+          "b_tie_c": 0.4047,
+          "c_gt_b": 0.2886,
+          "b_gt_c_gt_a": 0.0302,
+          "b_minus_c_pp_percentiles": [
+            -13.333333333333343,
+            0.0,
+            15.384615384615387
+          ],
+          "at_least_95": {
+            "final": 0.2523,
+            "fit176": 0.2648,
+            "sentry192": 0.2473,
+            "spectrum197": 0.2473,
+            "jointkv": 0.1601
+          }
+        },
+        "f1": {
+          "valid": 10000,
+          "b_gt_c": 0.3923,
+          "b_tie_c": 0.1723,
+          "c_gt_b": 0.4354,
+          "b_gt_c_gt_a": 0.0874,
+          "b_minus_c_pp_percentiles": [
+            -12.7659574468085,
+            0.0,
+            12.103746397694522
+          ],
+          "at_least_95": {
+            "final": 0.3349,
+            "fit176": 0.303,
+            "sentry192": 0.3096,
+            "spectrum197": 0.3096,
+            "jointkv": 0.1979
+          }
+        }
+      }
+    }
+  },
+  "interaction": {}
+}

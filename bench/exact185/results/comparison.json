@@ -1,0 +1,195 @@
+{
+  "job": "1025503",
+  "plan": "a3c50bc53d168fe2eca7d28ee947e38bb9746cec2fb9ac53b2c80b5ac37691af",
+  "quality_delayed": {
+    "n": 340,
+    "base": 239.0,
+    "fit176": 233.0,
+    "exact185": 233.0,
+    "performance_difference_pp": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "higher": 0,
+    "lower": 0
+  },
+  "ruler": {
+    "n": 128,
+    "base": 115.13333333333334,
+    "fit176": 112.53333333333333,
+    "exact185": 112.53333333333333,
+    "performance_difference_pp": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "higher": 0,
+    "lower": 0
+  },
+  "quality_prompt": {
+    "n": 340,
+    "base": 240.0,
+    "fit176": 238.0,
+    "exact185": 238.0,
+    "performance_difference_pp": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "higher": 0,
+    "lower": 0
+  },
+  "longbench_delayed_lb": {
+    "n": 640,
+    "base": 362.1051468530431,
+    "fit176": 348.46697616851424,
+    "exact185": 348.46697616851424,
+    "performance_difference_pp": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "higher": 0,
+    "lower": 0,
+    "local_30": {
+      "fit176": {
+        "n": 20000,
+        "below95": 0.3964,
+        "p10": 88.77431471672908,
+        "p50": 96.53842194288397
+      },
+      "exact185": {
+        "n": 20000,
+        "below95": 0.3964,
+        "p10": 88.77431471672908,
+        "p50": 96.53842194288397
+      }
+    }
+  },
+  "longbench_delayed_contains": {
+    "n": 640,
+    "base": 270.0,
+    "fit176": 257.0,
+    "exact185": 257.0,
+    "performance_difference_pp": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "higher": 0,
+    "lower": 0,
+    "local_30": {
+      "fit176": {
+        "n": 20000,
+        "below95": 0.51235,
+        "p10": 81.81818181818181,
+        "p50": 94.11764705882354
+      },
+      "exact185": {
+        "n": 20000,
+        "below95": 0.51235,
+        "p10": 81.81818181818181,
+        "p50": 94.11764705882354
+      }
+    }
+  },
+  "longbench_delayed_exact": {
+    "n": 640,
+    "base": 171.0,
+    "fit176": 178.0,
+    "exact185": 178.0,
+    "performance_difference_pp": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "higher": 0,
+    "lower": 0
+  },
+  "longbench_prompt_lb": {
+    "n": 640,
+    "base": 362.4376727176969,
+    "fit176": 361.6366769365618,
+    "exact185": 361.6366769365618,
+    "performance_difference_pp": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "higher": 0,
+    "lower": 0,
+    "local_30": {
+      "fit176": {
+        "n": 20000,
+        "below95": 0.01205,
+        "p10": 97.46098066796544,
+        "p50": 99.73293150861633
+      },
+      "exact185": {
+        "n": 20000,
+        "below95": 0.01205,
+        "p10": 97.46098066796544,
+        "p50": 99.73293150861633
+      }
+    }
+  },
+  "longbench_prompt_contains": {
+    "n": 640,
+    "base": 272.0,
+    "fit176": 266.0,
+    "exact185": 266.0,
+    "performance_difference_pp": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "higher": 0,
+    "lower": 0,
+    "local_30": {
+      "fit176": {
+        "n": 20000,
+        "below95": 0.26935,
+        "p10": 91.66666666666667,
+        "p50": 100.0
+      },
+      "exact185": {
+        "n": 20000,
+        "below95": 0.26935,
+        "p10": 91.66666666666667,
+        "p50": 100.0
+      }
+    }
+  },
+  "longbench_prompt_exact": {
+    "n": 640,
+    "base": 171.0,
+    "fit176": 171.0,
+    "exact185": 171.0,
+    "performance_difference_pp": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "higher": 0,
+    "lower": 0
+  }
+}

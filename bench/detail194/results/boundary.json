@@ -1,0 +1,113 @@
+{
+  "job": "1025969",
+  "cases": [
+    {
+      "tag": "race",
+      "n": 4501,
+      "old": 272917,
+      "new": 267481,
+      "saved": 5436,
+      "encode": 0.104,
+      "decode": 0.059
+    },
+    {
+      "tag": "race",
+      "n": 5766,
+      "old": 270421,
+      "new": 264985,
+      "saved": 5436,
+      "encode": 0.033,
+      "decode": 0.058
+    },
+    {
+      "tag": "race",
+      "n": 6970,
+      "old": 271765,
+      "new": 266457,
+      "saved": 5308,
+      "encode": 0.032,
+      "decode": 0.058
+    },
+    {
+      "tag": "race",
+      "n": 8711,
+      "old": 270933,
+      "new": 265817,
+      "saved": 5116,
+      "encode": 0.033,
+      "decode": 0.058
+    },
+    {
+      "tag": "delayed",
+      "n": 5177,
+      "old": 318229,
+      "new": 314265,
+      "saved": 3964,
+      "encode": 0.032,
+      "decode": 0.058
+    },
+    {
+      "tag": "delayed",
+      "n": 15358,
+      "old": 318165,
+      "new": 313945,
+      "saved": 4220,
+      "encode": 0.033,
+      "decode": 0.058
+    },
+    {
+      "tag": "delayed",
+      "n": 4130,
+      "old": 318037,
+      "new": 313561,
+      "saved": 4476,
+      "encode": 0.033,
+      "decode": 0.058
+    },
+    {
+      "tag": "delayed",
+      "n": 8821,
+      "old": 314133,
+      "new": 310809,
+      "saved": 3324,
+      "encode": 0.033,
+      "decode": 0.058
+    },
+    {
+      "tag": "prompt",
+      "n": 5286,
+      "old": 338325,
+      "new": 332313,
+      "saved": 6012,
+      "encode": 0.033,
+      "decode": 0.058
+    },
+    {
+      "tag": "prompt",
+      "n": 15397,
+      "old": 320661,
+      "new": 313753,
+      "saved": 6908,
+      "encode": 0.033,
+      "decode": 0.058
+    },
+    {
+      "tag": "prompt",
+      "n": 4233,
+      "old": 339605,
+      "new": 333401,
+      "saved": 6204,
+      "encode": 0.033,
+      "decode": 0.058
+    },
+    {
+      "tag": "prompt",
+      "n": 8841,
+      "old": 327573,
+      "new": 321433,
+      "saved": 6140,
+      "encode": 0.033,
+      "decode": 0.058
+    }
+  ]
+}

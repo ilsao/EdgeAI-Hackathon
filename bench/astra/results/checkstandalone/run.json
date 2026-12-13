@@ -1,0 +1,11 @@
+{
+  "tag": "checkstandalone",
+  "kind": "stats",
+  "parts": 1,
+  "ranks": [
+    1
+  ],
+  "priority": 38,
+  "op": "rebuild",
+  "delivery": true
+}

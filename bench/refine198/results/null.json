@@ -1,0 +1,97 @@
+{
+  "job": "1026886",
+  "race": {
+    "base": 993,
+    "n": 1200,
+    "arms": {
+      "prior": {
+        "total": 995,
+        "perf": 100.20140986908359,
+        "affected": 0,
+        "improved": 0,
+        "worse": 0,
+        "delta": 0
+      },
+      "mass": {
+        "total": 992,
+        "perf": 99.8992950654582,
+        "affected": 10,
+        "improved": 0,
+        "worse": 3,
+        "delta": -3
+      },
+      "pooled": {
+        "total": 992,
+        "perf": 99.8992950654582,
+        "affected": 9,
+        "improved": 0,
+        "worse": 3,
+        "delta": -3
+      },
+      "unweighted": {
+        "total": 994,
+        "perf": 100.1007049345418,
+        "affected": 3,
+        "improved": 0,
+        "worse": 1,
+        "delta": -1
+      },
+      "mixture": {
+        "total": 994,
+        "perf": 100.1007049345418,
+        "affected": 1,
+        "improved": 0,
+        "worse": 1,
+        "delta": -1
+      }
+    },
+    "drift": 0
+  },
+  "prompt": {
+    "base": 117.10844334934445,
+    "n": 240,
+    "arms": {
+      "prior": {
+        "total": 117.49102430875253,
+        "perf": 100.32668947555456,
+        "affected": 0,
+        "improved": 0,
+        "worse": 0,
+        "delta": 0.0
+      },
+      "mass": {
+        "total": 117.46702149739478,
+        "perf": 100.30619324943177,
+        "affected": 9,
+        "improved": 1,
+        "worse": 4,
+        "delta": -0.024002811357757725
+      },
+      "pooled": {
+        "total": 117.46702149739478,
+        "perf": 100.30619324943177,
+        "affected": 9,
+        "improved": 1,
+        "worse": 4,
+        "delta": -0.024002811357757725
+      },
+      "unweighted": {
+        "total": 117.4830799883812,
+        "perf": 100.31990574575326,
+        "affected": 4,
+        "improved": 0,
+        "worse": 2,
+        "delta": -0.007944320371328834
+      },
+      "mixture": {
+        "total": 117.44739163516932,
+        "perf": 100.28943112565656,
+        "affected": 2,
+        "improved": 0,
+        "worse": 1,
+        "delta": -0.04363267358321232
+      }
+    },
+    "drift": 0
+  }
+}

@@ -1,0 +1,4 @@
+1027631 step 030 report202 (buildpool) logs/slurm/slurm-1027631-030-report202-rank%t.out
+1027631 step 033 report202 (buildpool) logs/slurm/slurm-1027631-033-report202-rank%t.out
+1027631 step 034 report202 (seedpool) logs/slurm/slurm-1027631-034-report202-rank%t.out
+1027631 step 035 screen202 (startpool) logs/slurm/slurm-1027631-035-screen202-rank%t.out

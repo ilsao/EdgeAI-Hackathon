@@ -1,0 +1,58 @@
+1026033 replay_dev logs/slurm/slurm-1026033.out logs/slurm/slurm-1026033-rank%t.{out,err}
+1026034 0 replay_dev 1026033 logs/slurm/slurm-1026034_%a.out
+1026035 replay_dev logs/slurm/slurm-1026035.out logs/slurm/slurm-1026035-rank%t.{out,err}
+1026036 0 replay_dev 1026035 logs/slurm/slurm-1026036_%a.out
+1026039 prior_dev logs/slurm/slurm-1026039.out logs/slurm/slurm-1026039-rank%t.{out,err}
+1026040 0 prior_dev 1026039 logs/slurm/slurm-1026040_%a.out
+1026045 metric_dev logs/slurm/slurm-1026045.out logs/slurm/slurm-1026045-rank%t.{out,err}
+1026046 0 metric_dev 1026045 logs/slurm/slurm-1026046_%a.out
+1026049 views_dev logs/slurm/slurm-1026049.out logs/slurm/slurm-1026049-rank%t.{out,err}
+1026050 0 views_dev 1026049 logs/slurm/slurm-1026050_%a.out
+1026054 gradient_dev logs/slurm/slurm-1026054.out logs/slurm/slurm-1026054-rank%t.{out,err}
+1026055 0 gradient_dev 1026054 logs/slurm/slurm-1026055_%a.out
+1026060 0 test_stream logs/slurm/slurm-1026060_%a.out
+1026072 head_dev head 15 logs/slurm/slurm-1026072.out logs/slurm/slurm-1026072-rank%t.{out,err}
+1026073 0 head_dev head 1026072 logs/slurm/slurm-1026073_%a.out
+1026084 multi_dev logs/slurm/slurm-1026084.out logs/slurm/slurm-1026084-rank%t.{out,err}
+1026085 0 multi_dev 1026084 logs/slurm/slurm-1026085_%a.out
+1026087 synthesis_dev logs/slurm/slurm-1026087.out logs/slurm/slurm-1026087-rank%t.{out,err}
+1026088 0 synthesis_dev 1026087 logs/slurm/slurm-1026088_%a.out
+1026097 0 test_stream logs/slurm/slurm-1026097_%a.out
+1026107 0 choose logs/slurm/slurm-1026107_%a.out
+1026112 consensus_dev logs/slurm/slurm-1026112.out logs/slurm/slurm-1026112-rank%t.{out,err}
+1026113 0 consensus_dev 1026112 logs/slurm/slurm-1026113_%a.out
+1026114 multi_dev logs/slurm/slurm-1026114.out logs/slurm/slurm-1026114-rank%t.{out,err}
+1026115 0 multi_dev 1026114 logs/slurm/slurm-1026115_%a.out
+1026116 0 multi_dev 1026084 logs/slurm/slurm-1026116_%a.out
+1026117 0 choose logs/slurm/slurm-1026117_%a.out
+1026139 0 multi_dev 1026084 logs/slurm/slurm-1026139_%a.out
+1026140 multi_dev logs/slurm/slurm-1026140.out logs/slurm/slurm-1026140-rank%t.{out,err}
+1026141 0 multi_dev 1026140 logs/slurm/slurm-1026141_%a.out
+1026142 0 choose logs/slurm/slurm-1026142_%a.out
+1026147 0 choose logs/slurm/slurm-1026147_%a.out
+1026148 0 verify replay195 logs/slurm/slurm-1026148_%a.out
+1026149 0 parity logs/slurm/slurm-1026149_%a.out
+1026150 0 seal logs/slurm/slurm-1026150_%a.out
+1026151 eval logs/slurm/slurm-1026151.out logs/slurm/slurm-1026151-rank%t.{out,err}
+1026152 0 gather185 1026151 1026151 logs/slurm/slurm-1026152_%a.out
+1026153 0 paired_best logs/slurm/slurm-1026153_%a.out
+1026154 0 compare192 logs/slurm/slurm-1026154_%a.out
+1026155 0 transitions logs/slurm/slurm-1026155_%a.out
+1026159 0 repeat_fit logs/slurm/slurm-1026159_%a.out
+1026161 stable_head logs/slurm/slurm-1026161.out logs/slurm/slurm-1026161-rank%t.{out,err}
+1026162 0 stable_head 1026161 logs/slurm/slurm-1026162_%a.out
+1026163 0 select_stable logs/slurm/slurm-1026163_%a.out
+1026173 policy_dev logs/slurm/slurm-1026173.out logs/slurm/slurm-1026173-rank%t.{out,err}
+1026174 0 policy_dev 1026173 logs/slurm/slurm-1026174_%a.out
+1026175 0 select_policy logs/slurm/slurm-1026175_%a.out
+1026178 matched logs/slurm/slurm-1026178.out logs/slurm/slurm-1026178-rank%t.{out,err}
+1026179 0 matched 1026178 logs/slurm/slurm-1026179_%a.out
+1026181 0 select_matched logs/slurm/slurm-1026181_%a.out
+1026197 0 verify replay195 logs/slurm/slurm-1026197_%a.out
+1026198 0 parity logs/slurm/slurm-1026198_%a.out
+1026199 0 seal logs/slurm/slurm-1026199_%a.out
+1026200 eval logs/slurm/slurm-1026200.out logs/slurm/slurm-1026200-rank%t.{out,err}
+1026201 0 gather185 1026200 1026200 logs/slurm/slurm-1026201_%a.out
+1026202 0 paired_best logs/slurm/slurm-1026202_%a.out
+1026203 0 compare192 logs/slurm/slurm-1026203_%a.out
+1026204 0 transitions logs/slurm/slurm-1026204_%a.out

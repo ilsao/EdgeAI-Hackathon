@@ -1,0 +1,22 @@
+1025943 detail_dev logs/slurm/slurm-1025943.out logs/slurm/slurm-1025943-rank%t.{out,err}
+1025944 0 detail_dev 1025943 logs/slurm/slurm-1025944_%a.out
+1025948 0 test_binary logs/slurm/slurm-1025948_%a.out
+1025949 lattice_dev logs/slurm/slurm-1025949.out logs/slurm/slurm-1025949-rank%t.{out,err}
+1025950 0 lattice_dev 1025949 logs/slurm/slurm-1025950_%a.out
+1025960 cloze_dev logs/slurm/slurm-1025960.out logs/slurm/slurm-1025960-rank%t.{out,err}
+1025961 0 cloze_dev 1025960 logs/slurm/slurm-1025961_%a.out
+1025964 choice_dev logs/slurm/slurm-1025964.out logs/slurm/slurm-1025964-rank%t.{out,err}
+1025965 0 choice_dev 1025964 logs/slurm/slurm-1025965_%a.out
+1025969 0 test_edge logs/slurm/slurm-1025969_%a.out
+1025975 0 choose_detail logs/slurm/slurm-1025975_%a.out
+1025978 contrast_dev logs/slurm/slurm-1025978.out logs/slurm/slurm-1025978-rank%t.{out,err}
+1025979 0 contrast_dev 1025978 logs/slurm/slurm-1025979_%a.out
+1025981 0 choose_release logs/slurm/slurm-1025981_%a.out
+1025992 0 verify detail194 logs/slurm/slurm-1025992_%a.out
+1025993 0 parity logs/slurm/slurm-1025993_%a.out
+1025994 0 seal logs/slurm/slurm-1025994_%a.out
+1025996 eval logs/slurm/slurm-1025996.out logs/slurm/slurm-1025996-rank%t.{out,err}
+1025997 0 gather185 1025996 1025996 logs/slurm/slurm-1025997_%a.out
+1025998 0 paired_best logs/slurm/slurm-1025998_%a.out
+1025999 0 compare192 logs/slurm/slurm-1025999_%a.out
+1026000 0 transitions logs/slurm/slurm-1026000_%a.out

@@ -1,0 +1,359 @@
+{
+  "job": "1028870",
+  "name": "jointkv",
+  "mode": "delayed",
+  "locks": {
+    "name": "jointkv",
+    "submission": {
+      "compress.py": "037c1a0a5f93921b9453f07a24cea6b96212a9bda491fcb154498254b3584568",
+      "assets.pt": "73b92cf184354be055280a8af7b0b9ebbc91e6e15999260a2e2f6ec4666f1e26"
+    },
+    "plan_sha256": "a3c50bc53d168fe2eca7d28ee947e38bb9746cec2fb9ac53b2c80b5ac37691af",
+    "longbench_sha256": "4eba47b44071e869a2b25afb7f4d623b7059dadd97440de957f049a7156daf31",
+    "balance_sha256": "381a28709e287fbe7ace6bdbcce3a0fc723d406da7657cfe3263d13d64595ee7",
+    "reference_sha256": "6ba2d6a486120244c0c482feda6445a7bfb60517695559cb8e50c64b80f4a357",
+    "harness": {
+      "validation.py": "6d8a7a1d35a92e2b30363b025a77a76446c39b0266a41c1be2549e0dfbb823e0",
+      "evaluate.py": "45f7cbcb8f60ad6fa3981225373309fbcd5a7ecc578a58559dc9cd8c27320221"
+    }
+  },
+  "spectrum197_hashes": {
+    "compress.py": "b2c4df3c70161f2d18656fbf1bc43c83e130bf61593576b57715b5b92ddda338",
+    "assets.pt": "73b92cf184354be055280a8af7b0b9ebbc91e6e15999260a2e2f6ec4666f1e26",
+    "shards": "10cc16529d106ba574348509248e4828b3a7c67690d96356293392981808877c"
+  },
+  "shards": [
+    "4841d48b232e83289ccc941fc825fa36956e73f7e00a0b5427c974641e17f3cf",
+    "931f0d7b5c6ac7c84a32c6c0cf89b83984110b197f00461ac86627481baf5493",
+    "27cd8b16df7bb9d0be6f84f14e3782b387b8fca2c3cd787003754b073bedca05",
+    "dcee1ee20cc61f54b2a3b0c9f5f3544d92dceb6b68ce4ccdc2f13fc65bcfddee",
+    "013b5f5df17ae07996243af227f27ec7c847868c38194a1632447773ebe37c76",
+    "002dfe22eca06ad11bb803a1880113c0e33f120da22fca1d709a6dbc154b5edd",
+    "214c32fe8b9cac7380515b24b06386bd629330434673a149d4b1b938cec42f16",
+    "def9b08d0bd2b4fb005374071486d40d9b2438b9b5b12675c47e3ffaf6333330",
+    "f5c973b576fc891be66610666da392198b16833bda3720e4d02be74a26f11e84",
+    "99267d1579e68adc82774a3226c371473630906728189aeeba4a6fcac2601686",
+    "91506f4cfb3793eb5b91d238219fbe42adf7dc66095b7095725aaebd8cb95212",
+    "16d0e54cd5fcd79dc93a5a92a9bbad76fac413774729162003fbe7f409d239a6",
+    "2cd98714df550a86e44b837ab1b81259c8b079c36b24c24310db0148fefbeb43",
+    "ba56d9d718cad42e6183316823b0d97757277a2c56f5b25547e10fe13085e049",
+    "43d906bfcc1bc39e272e01659d82503f5b7367a5583017624aa03840bf290bfb",
+    "3f1f3ef172eddd8b0dceedcab68bd512739d8f7c8da726853a9729c69be54fe7"
+  ],
+  "shard_times": [
+    477.02489495277405,
+    487.1791944503784,
+    484.6274211406708,
+    489.0268135070801,
+    495.8535807132721,
+    497.2892553806305,
+    483.0739276409149,
+    485.86956214904785,
+    505.8432626724243,
+    499.0444941520691,
+    500.41032218933105,
+    482.5125904083252,
+    511.01810669898987,
+    497.6010482311249,
+    479.88063979148865,
+    491.45682430267334
+  ],
+  "baseline": "spectrum197",
+  "source": "1026714",
+  "groups": {
+    "longbench_delayed": {
+      "n": 640,
+      "bf16": 362.1051468530431,
+      "score": 345.38093002037186,
+      "performance": {
+        "estimate": 95.38139212380248,
+        "ci95": [
+          92.65194539674717,
+          98.08800710777082
+        ]
+      },
+      "spectrum197_score": 350.3417914548898,
+      "spectrum197_performance": 96.75139790185658,
+      "pp_vs_spectrum197": {
+        "estimate": -1.3700057780540897,
+        "ci95": [
+          -3.7239002162256045,
+          0.9440079750438188
+        ]
+      },
+      "wins_vs_spectrum197": 110,
+      "losses_vs_spectrum197": 157,
+      "wins_vs_bf16": 126,
+      "losses_vs_bf16": 177,
+      "sparse_packets": 0,
+      "sparse_2_4_8_rows": [
+        0,
+        0,
+        0
+      ],
+      "merged_rows": 0,
+      "dense_pq_rows": 148896067,
+      "dense_direct": 0,
+      "packets": 640,
+      "raw": 880990765056,
+      "size": 3329214367,
+      "ratio": 264.6242229964521,
+      "spectrum197_size": 4533624470,
+      "spectrum197_ratio": 194.32371844772578,
+      "ratio_delta": 70.30050454872631,
+      "minimum": 246.8768947479496,
+      "visible": 1720685088,
+      "positions": 1720685088,
+      "visible_fraction": 1.0,
+      "peak_gib": 28.214115619659424,
+      "max_time": 32.82075651997002,
+      "margin_s": 27.17924348002998,
+      "mean_time": 9.103464569796051,
+      "p95_time": 21.90627128859487,
+      "timeouts": 0,
+      "stage_max_s": {
+        "pre": 0.8334328580240253,
+        "compress": 8.352567692985758,
+        "dump": 0.007137139007681981,
+        "load": 0.006164990016259253,
+        "restore": 1.3400994669937063,
+        "decode": 23.59982873898116
+      },
+      "slowest_stages_s": {
+        "pre": 0.6593388999754097,
+        "compress": 7.518316928006243,
+        "dump": 0.005166557995835319,
+        "load": 0.003732951998244971,
+        "restore": 1.034372443013126,
+        "decode": 23.59982873898116
+      },
+      "contains": {
+        "n": 640,
+        "bf16": 270.0,
+        "score": 248.0,
+        "performance": {
+          "estimate": 91.85185185185185,
+          "ci95": [
+            87.54578754578755,
+            96.09953224604685
+          ]
+        },
+        "spectrum197_score": 254.0,
+        "spectrum197_performance": 94.07407407407408,
+        "pp_vs_spectrum197": {
+          "estimate": -2.2222222222222223,
+          "ci95": [
+            -6.250544425087107,
+            1.8050541516245486
+          ]
+        },
+        "wins_vs_spectrum197": 13,
+        "losses_vs_spectrum197": 19,
+        "wins_vs_bf16": 9,
+        "losses_vs_bf16": 31
+      },
+      "exact": {
+        "n": 640,
+        "bf16": 171.0,
+        "score": 179.0,
+        "performance": {
+          "estimate": 104.67836257309942,
+          "ci95": [
+            100.0,
+            109.14756798430051
+          ]
+        },
+        "spectrum197_score": 178.0,
+        "spectrum197_performance": 104.09356725146199,
+        "pp_vs_spectrum197": {
+          "estimate": 0.5847953216374269,
+          "ci95": [
+            -3.508771929824561,
+            4.705882352941177
+          ]
+        },
+        "wins_vs_spectrum197": 7,
+        "losses_vs_spectrum197": 6,
+        "wins_vs_bf16": 13,
+        "losses_vs_bf16": 5
+      }
+    },
+    "quality_delayed": {
+      "n": 340,
+      "bf16": 239.0,
+      "score": 224.0,
+      "performance": {
+        "estimate": 93.72384937238493,
+        "ci95": [
+          88.41201716738198,
+          99.1304347826087
+        ]
+      },
+      "spectrum197_score": 232.0,
+      "spectrum197_performance": 97.07112970711297,
+      "pp_vs_spectrum197": {
+        "estimate": -3.3472803347280333,
+        "ci95": [
+          -7.373366321674095,
+          0.851063829787234
+        ]
+      },
+      "wins_vs_spectrum197": 8,
+      "losses_vs_spectrum197": 16,
+      "wins_vs_bf16": 16,
+      "losses_vs_bf16": 31,
+      "sparse_packets": 0,
+      "sparse_2_4_8_rows": [
+        0,
+        0,
+        0
+      ],
+      "merged_rows": 0,
+      "dense_pq_rows": 13554243,
+      "dense_direct": 0,
+      "packets": 85,
+      "raw": 83754860544,
+      "size": 322737597,
+      "ratio": 259.51380106483225,
+      "spectrum197_size": 434806452,
+      "spectrum197_ratio": 192.6256157394831,
+      "ratio_delta": 66.88818532534916,
+      "minimum": 248.87204584255056,
+      "visible": 163583712,
+      "positions": 163583712,
+      "visible_fraction": 1.0,
+      "peak_gib": 22.32750940322876,
+      "max_time": 5.446354286017595,
+      "margin_s": 54.553645713982405,
+      "mean_time": 4.5496282265118415,
+      "p95_time": 5.227737160254037,
+      "timeouts": 0,
+      "stage_max_s": {
+        "pre": 0.32371779400273226,
+        "compress": 4.405427165009314,
+        "dump": 0.004344863002188504,
+        "load": 0.003153908997774124,
+        "restore": 0.6362283299968112,
+        "decode": 0.2678594109893311
+      },
+      "slowest_stages_s": {
+        "pre": 0.30908944201655686,
+        "compress": 4.405427165009314,
+        "dump": 0.0038746149803046137,
+        "load": 0.002997781994054094,
+        "restore": 0.6362283299968112,
+        "decode": 0.08873695202055387
+      }
+    },
+    "ruler": {
+      "n": 128,
+      "bf16": 115.13333333333334,
+      "score": 110.83333333333334,
+      "performance": {
+        "estimate": 96.26519976838448,
+        "ci95": [
+          91.57943633370922,
+          101.07829932160713
+        ]
+      },
+      "spectrum197_score": 114.46666666666667,
+      "spectrum197_performance": 99.42096120440068,
+      "pp_vs_spectrum197": {
+        "estimate": -3.1557614360162063,
+        "ci95": [
+          -6.264607818223474,
+          -0.5427981675694905
+        ]
+      },
+      "wins_vs_spectrum197": 5,
+      "losses_vs_spectrum197": 13,
+      "wins_vs_bf16": 7,
+      "losses_vs_bf16": 18,
+      "sparse_packets": 0,
+      "sparse_2_4_8_rows": [
+        0,
+        0,
+        0
+      ],
+      "merged_rows": 0,
+      "dense_pq_rows": 32840820,
+      "dense_direct": 0,
+      "packets": 128,
+      "raw": 192845316096,
+      "size": 723606322,
+      "ratio": 266.5058474931345,
+      "spectrum197_size": 987515683,
+      "spectrum197_ratio": 195.28329465123036,
+      "ratio_delta": 71.22255284190416,
+      "minimum": 247.7434238353444,
+      "visible": 376651008,
+      "positions": 376651008,
+      "visible_fraction": 1.0,
+      "peak_gib": 28.033472061157227,
+      "max_time": 15.689745835989015,
+      "margin_s": 44.310254164010985,
+      "mean_time": 7.596046044490095,
+      "p95_time": 11.386774484750639,
+      "timeouts": 0,
+      "stage_max_s": {
+        "pre": 0.699186792015098,
+        "compress": 8.03026015497744,
+        "dump": 0.007706584990955889,
+        "load": 0.007005772000411525,
+        "restore": 1.0877465060038958,
+        "decode": 5.9567704779910855
+      },
+      "slowest_stages_s": {
+        "pre": 0.6921885939955246,
+        "compress": 7.953602188004879,
+        "dump": 0.006681578990537673,
+        "load": 0.004248140990966931,
+        "restore": 1.0762548560160212,
+        "decode": 5.9567704779910855
+      }
+    }
+  },
+  "n": 1108,
+  "sparse_packets": 0,
+  "sparse_2_4_8_rows": [
+    0,
+    0,
+    0
+  ],
+  "merged_rows": 0,
+  "dense_pq_rows": 195291130,
+  "dense_direct": 0,
+  "packets": 853,
+  "raw": 1157590941696,
+  "size": 4375558286,
+  "ratio": 264.55845540895166,
+  "spectrum197_size": 5955946605,
+  "spectrum197_ratio": 194.3588514920879,
+  "ratio_delta": 70.19960391686377,
+  "minimum": 246.8768947479496,
+  "visible": 2260919808,
+  "positions": 2260919808,
+  "visible_fraction": 1.0,
+  "peak_gib": 28.214115619659424,
+  "max_time": 32.82075651997002,
+  "margin_s": 27.17924348002998,
+  "mean_time": 7.531935753951472,
+  "p95_time": 17.84109729077604,
+  "timeouts": 0,
+  "stage_max_s": {
+    "pre": 0.8334328580240253,
+    "compress": 8.352567692985758,
+    "dump": 0.007706584990955889,
+    "load": 0.007005772000411525,
+    "restore": 1.3400994669937063,
+    "decode": 23.59982873898116
+  },
+  "slowest_stages_s": {
+    "pre": 0.6593388999754097,
+    "compress": 7.518316928006243,
+    "dump": 0.005166557995835319,
+    "load": 0.003732951998244971,
+    "restore": 1.034372443013126,
+    "decode": 23.59982873898116
+  }
+}

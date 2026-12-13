@@ -1,0 +1,166 @@
+{
+  "fresh174": [
+    {
+      "job": "1026928",
+      "index": 0,
+      "sha256": "4bb3d6f5ef97796d9eb3be89d2d0cb48c038eabc66ad8931c436426dd29d0c9c"
+    },
+    {
+      "job": "1026928",
+      "index": 1,
+      "sha256": "505690d1ea617b4e113aeb49c9372d257ccc24f6e017e436ccb8c7a0fd921e30"
+    },
+    {
+      "job": "1026928",
+      "index": 2,
+      "sha256": "4ed394c36ddf2839f3abb0bbac707ad1b105a43cbe67f6cad05bb299eb410c8c"
+    },
+    {
+      "job": "1026928",
+      "index": 3,
+      "sha256": "440132c02e1d2355643f47c470b6dc9ffcd44fb2bff3de7f0be7c135adef7f47"
+    },
+    {
+      "job": "1026928",
+      "index": 4,
+      "sha256": "f8bcb3bf5bdccb1c075a1a0d1200ec15056c5361df4f1f6da6a02db79c6404d0"
+    },
+    {
+      "job": "1026928",
+      "index": 5,
+      "sha256": "c9ba09129781a3b38285cb48a658461b28e1514404e20992ac2dcdfd7baa3106"
+    },
+    {
+      "job": "1026928",
+      "index": 6,
+      "sha256": "1ba76663cb3ba1143ec6ac42e454c7bb70445de725dcbe89c26be3b414004afa"
+    },
+    {
+      "job": "1026928",
+      "index": 7,
+      "sha256": "64f0717734d492a2836fbfc8dfa72b8cf92b3f865236aed75da2dbbc30ef0dd0"
+    },
+    {
+      "job": "1026928",
+      "index": 8,
+      "sha256": "9a96642cf40b52ebd7e2ee5b30bae70016af4333dc28257b7193ef903691fc2b"
+    },
+    {
+      "job": "1026928",
+      "index": 9,
+      "sha256": "9dc44dabbcae12293ce72fbb971128f60c91f0f23f4aa56755c12b23884902f8"
+    },
+    {
+      "job": "1026928",
+      "index": 10,
+      "sha256": "99337a52064de76bc4bd0e733388fb0a272968e6ac2ed76979dbc8490f07bb78"
+    },
+    {
+      "job": "1026928",
+      "index": 11,
+      "sha256": "5288809352f4274d1ac9217ced1ac02e2462aee4498deafc3a0018caa6140e24"
+    },
+    {
+      "job": "1026928",
+      "index": 12,
+      "sha256": "e6308535b5e520881fe23d71c1c00fc07bd8b1e19a7ba5b686291a89db031822"
+    },
+    {
+      "job": "1026928",
+      "index": 13,
+      "sha256": "f5da79d8aa376adae10d5d986f88da6d76ea26090e9fb768699962b36ec27fec"
+    },
+    {
+      "job": "1026928",
+      "index": 14,
+      "sha256": "6069c6cf34bb939e7b072be2db66dcc9e84519804e9d5ee9266cb90e339c56ca"
+    },
+    {
+      "job": "1026928",
+      "index": 15,
+      "sha256": "8afae444b8b1a4d40457b5ade4ebe2a0d308269cbee0cbcf489cc27caeca4539"
+    }
+  ],
+  "rate174": [
+    {
+      "job": "1026928",
+      "index": 0,
+      "sha256": "50cecd14225866073c0eabf3427a2d042f81c7f3a87139d28f7e1a03e46eb6ac"
+    },
+    {
+      "job": "1026928",
+      "index": 1,
+      "sha256": "cd251d9974721aa796847c41fc2b13fb1a9318b81eff7d2fa88ff696755b34b8"
+    },
+    {
+      "job": "1026928",
+      "index": 2,
+      "sha256": "7338c179387cfe711c60c130f33b8fc0bf1cbd5c32cc191ce3d70225fb694e87"
+    },
+    {
+      "job": "1026928",
+      "index": 3,
+      "sha256": "4c0f6fd5353257deb677fe5fb0c50ef760c4544db403860baa5d4cf402ee5dcc"
+    },
+    {
+      "job": "1026928",
+      "index": 4,
+      "sha256": "5bd59b4b518743c45d83a83f23673d2d836de671fd34e2d643ab6a1ab43de113"
+    },
+    {
+      "job": "1026928",
+      "index": 5,
+      "sha256": "d93b4a1a74288c77c0efc6e3db6dd1f7b6b194ba34f2b0c804e9174b21bd8402"
+    },
+    {
+      "job": "1026928",
+      "index": 6,
+      "sha256": "c75d2bdf6f731c731521e4974ef6b1f2b5efb522a67a4d0bb1cbf59dcd1b77e6"
+    },
+    {
+      "job": "1026928",
+      "index": 7,
+      "sha256": "fe11a5675ab862dae1700930d0f430a31a27c5ad8688e0ab1e8022eba9d3029c"
+    },
+    {
+      "job": "1026928",
+      "index": 8,
+      "sha256": "1060d972391123f364991ed9dc1c12668c431ba3c4c1d370e3805dd261f1c70a"
+    },
+    {
+      "job": "1026928",
+      "index": 9,
+      "sha256": "63508301183ad120b23614fc279fd256e9bc046fb9c7c0c5fd056fa3142135bd"
+    },
+    {
+      "job": "1026928",
+      "index": 10,
+      "sha256": "e0d175e28e3dc191c2970feda0cad9587cc2a861c99238abe9d5a10482e75dc6"
+    },
+    {
+      "job": "1026928",
+      "index": 11,
+      "sha256": "9a988c9258ef1e4ade2fc3a25e86758357d6d967fbc97598e38f0dc695da920c"
+    },
+    {
+      "job": "1026928",
+      "index": 12,
+      "sha256": "dfb39ea8e3798a1f8967f2b1f4d5ca7887a498cbf6be6ca2320fc55572118d15"
+    },
+    {
+      "job": "1026928",
+      "index": 13,
+      "sha256": "248b9b0ac363028b03eef5457b264a1eb04c276c7c8e7c49c887270162ad46d9"
+    },
+    {
+      "job": "1026928",
+      "index": 14,
+      "sha256": "1d9313ccbe0572abdf88d3be1d3980a6c4087ca46be9d2038ecea8ba9641ed42"
+    },
+    {
+      "job": "1026928",
+      "index": 15,
+      "sha256": "85a76ee95ef364250c26e65a4d948e0073b1216ecec2630363b0c98d9ad69eb1"
+    }
+  ]
+}

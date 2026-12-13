@@ -1,0 +1,7 @@
+1027631 step 001a stress logs/slurm/slurm-1027631-001a-stress-rank%t.out
+1027631 step 001b stress-report logs/slurm/slurm-1027631-001b-stress-report-rank%t.out
+1027631 step 009 aware logs/slurm/slurm-1027631-009-aware-rank%t.out
+1027631 step 010 aware-report logs/slurm/slurm-1027631-010-aware-report-rank%t.out
+Pending steps 009 and 010 for aware were moved after the updated 175x development tests, before those steps started.
+1027631 step 014 aware logs/slurm/slurm-1027631-014-aware-rank%t.out
+1027631 step 015 aware-report logs/slurm/slurm-1027631-015-aware-report-rank%t.out

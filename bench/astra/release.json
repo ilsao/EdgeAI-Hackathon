@@ -1,0 +1,42 @@
+{
+  "asp_voyage": {
+    "parent": "asp_passage",
+    "description": "Shared INT4 prediction with sparse PQ and conditional attention fitting."
+  },
+  "asp_horizon": {
+    "parent": "asp_horizon_base",
+    "description": "Adaptive prefix rate with sparse PQ and conditional attention fitting."
+  },
+  "asp_pelagic": {
+    "parent": "asp_pelagic_base",
+    "description": "Variable-rate residuals with a prior for literal values."
+  },
+  "asp_sound": {
+    "parent": "asp_sound_base",
+    "description": "Reserve semantic detail and economize on recurrent phrases."
+  },
+  "asp_wake": {
+    "parent": "asp_wake_base",
+    "description": "Sparse KV with a self-consistent terminal cache for prompt handoff."
+  },
+  "asp_wake8": {
+    "parent": "asp_wake8_base",
+    "description": "Sparse KV with quantized terminal state for prompt handoff."
+  },
+  "asp_glide": {
+    "parent": "asp_glide_base",
+    "description": "Entropy-adaptive PQ allocation with a gated continuation prior."
+  },
+  "asp_flight": {
+    "parent": "asp_flight_base",
+    "description": "Gated continuation prior with higher coverage of rare words."
+  },
+  "asp_wind": {
+    "parent": "asp_wind_base",
+    "description": "Gated prior with a high residual floor on repeated text."
+  },
+  "asp_zephyr": {
+    "parent": "asp_zephyr_base",
+    "description": "Shared KV with a reading prior and an unmodified budget on repetitive text."
+  }
+}

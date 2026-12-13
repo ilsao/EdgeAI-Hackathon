@@ -1,0 +1,202 @@
+{
+  "version": "sentry192",
+  "sha256": {
+    "compress.py": "a31bdf83ea5134ef247a06153edde27af415fd84bb3c8e175fd005ba2f0c41fc",
+    "assets.pt": "73b92cf184354be055280a8af7b0b9ebbc91e6e15999260a2e2f6ec4666f1e26"
+  },
+  "files": {
+    "audit.py": "557e2f2a0693eff8587b255f498c023245db1fffaa556b372ca3aa1f3af039c1",
+    "augment.py": "22905052ffbbd90a2b9a610f4a28fd7df0593187f36f40e13e538eb73f90237c",
+    "bridge.py": "9a437f989c361d03468dd47e13c34a74152274f1a82d056b5b9a5e1580047f91",
+    "cascade.py": "c10aff5f191fa69d698c9d27e626314abd506bb0e54aa5d4ad59da8393baf4e4",
+    "check.sbatch": "81835e91d3ac5976a3e11fd226dbd3f82aa271809140615f765c09cc6add8b89",
+    "choose_sentry.py": "ca4a8fe4a4406f9baf156ec4bb8109837c27f0b5dd0fe7a185473866b911d509",
+    "compact.py": "c1da280d4c6951440ab16f782fd9ea848d9e91251234ce0fee49367a9f411f35",
+    "compare185.py": "3dcdd2f00d286bc73ac9f55faf74ad5a25112117bd531f73767970668b2999b0",
+    "dev_pairs.py": "1a7f4d9a56ae2b541929b08bc6e2ae084462a36a3e63b2ecd7bbb11b87f678ab",
+    "eval.sbatch": "37d24ce2fde453b22402abafec22b425df42e6f83e59e9f74abc94459ffffc9b",
+    "external.py": "69291a7c4380477fc49a4b7209b5bb15eba7025229277f52e243b2742c9b3db0",
+    "gather185.py": "db5fdc198b8a541d06659eef3c68862aec3db6fe4527108033d982b65ddb5103",
+    "group.sbatch": "09d0c73432f2abf5012c7651e05de2b82a6d9b70d9b94b0c1d16ca0b07eceac4",
+    "history.py": "320e952c150779ac0d464116e7744e7d951a06561ef5a2df016e778ddd186973",
+    "lb_report.py": "c9e153b56df3037feb0a9d3db250704be25830712d3686ae1647e6a8f3a3e423",
+    "long.py": "24ad29f289a2040513b76dd36f9c565c8d3a2797f4e90e99f9351b662f2fdcd7",
+    "make.py": "613f7e2e5d3d74fb30e21c6f5bb7500d0127038c6c0daf975fb3cf34fe0ec7b6",
+    "member.sh": "2b1c92521c48273d968701d3dda75559654040909c3aaccb5f4a9944b3f97a48",
+    "nibble_test.py": "f4167c1f027d04e997ab034a417ba0da9478d555ec175c1f46a06382ce3c1761",
+    "paired_best.py": "09adca213a0b6e15a7b6648318decfccc5a42e9d5ef30459ec87304b68812a74",
+    "parity.py": "415a5a0c021313a8ed63e887824ab187f2a7a331494d078fee54e381e64e9ebd",
+    "probe_direct.py": "e9a013eb153480df2e11185b915c41309375dc5f89284de2cda1358f6ab07d36",
+    "probe_select.py": "7544131a0b1792911121066f74251690f592a66799a6378bc5d743dd8d1b1928",
+    "replica_report.py": "5562231fa7b9dbcf7966bf15603a417c2983a1bc096fb62d3a866e30106426d0",
+    "replicate.py": "07bb645af5877e78923025ce910f7622c9b6592b6d70304f2f0d71eff866059a",
+    "risk185.py": "3f7ef8fd7bd78d477e605246d71c4927a91bab1746d3d6e923160a0ac5863168",
+    "route_report.py": "709720eeaeb681985762052cc5973a6e9f44168c0c5eb7a1ca4f71000de0f874",
+    "seal.py": "0515f5e04c746a85b970eac90aa8f9031d5d02f7021b0d8616222fee605f8c87",
+    "validation.py": "d8edcd7528e9f2af42eb37b6836ad75607854af15ecbdb3495c77ae1fed96cf6",
+    "verify.py": "38f8881397eaacd982f025ec1d298a83ca3389898b92d71563b01a08925b9a76",
+    "wire.inc": "7d03542a5411d073d44d6fb9e7a9eeca3f794ce177b01b72a2f27d58f5b30a4e",
+    "results/development.json": "a35399433af3f9996e238584754642ad4fcf6b6303286b1123bbbd2eede8ce5f",
+    "results/replicas.json": "c8f9e6bd94aace55c9b57a3298af1c898414e775776826634d571965d7f06f22",
+    "results/augmented.json": "5e11965b853032a2be352a0d314760ae036943c98e25c6b0e7074c13d0c1ecb6",
+    "results/bridge.json": "d13af289bde014b715ab58f7cbb634dd17e0c5d4542e90e99ed67e2c7f01b47d",
+    "results/nibble.json": "4f7bc73451c3932dae562ca77fede03899c14a400bdec043e96a5cf9a64c56a5",
+    "results/dev-paired.json": "84c8f1515e6eca6b0777f1a1a46067f823ad79950d94e9d93f8678698f9fd6ed",
+    "results/cascade.json": "f074a721387d1151cec0a5167b725d35680309119220449dbb965a1a200b8d3f",
+    "results/sentry192-verify.json": "926f03f0992673a79e170d12106e1455a1ff7f1ee5f1cb6b7885f843ab5e1c8a",
+    "results/parity.json": "c855bcbdff28e8d437cce448ee06a132af3c8e110d54ff44294493ade8eac592",
+    "sentry192.json": "a58e51636364427807febd97eb2227faab1aebfa9c9e0f2de5d8cc0a42b83ccc",
+    "protocol.md": "dddb80984cfe4ab95483df77307e5f5a94da3487c884a4896287c8e29bcfb00e",
+    "selection.json": "3ba91480403fb3ec78a6155ce0ca3ad2cfa13fff08931dc1289019fc5b02d7ab",
+    "../focus188/focus188.json": "afea03ff537cbf91d8c7c196cf1f09f2a6a30b3968e455e8f1938bc68f148b44",
+    "../exact185/exact185.json": "1b00f18ba9b8902c3094f9a2c90899c92fe8922a97694d3de739791de39da50e",
+    "../pool185/pool185.json": "26bf5c32273c3be43ef6829612f8297a28e4d0fcd9f1517ff2a7ad507117c98f",
+    "../fit176/fit176.json": "027072333e977d4c1f816334dc4476002264a430da8f5d411dc3cb2211e37125",
+    "../fresh174/settings.py": "ecb477d349a06942fb2e908dfacded9ed837c2c977c5ed4fefda252d85baf670",
+    "../fresh174/trial.py": "192d6d2f73219f881f19c131220295078b425b0301566b0baacce0e30c177554",
+    "../fresh174/report.py": "dcc72ba47b8a80481ac70cc1df1b9e674e35df36c71e0394760fb5884829a631",
+    "../fixed/dev.json": "6f0166a409f9be025d2190d154c4ecac42d9fae963f73172d28855e4bb5329f5",
+    "../fixed/validation.json": "4eba47b44071e869a2b25afb7f4d623b7059dadd97440de957f049a7156daf31",
+    "../rate174/experiment.py": "c4e7f1344e3df762877533ef80673a37710b2ee8bf69d6bfc34d13e15bb2904b",
+    "../distill/continuation.py": "0037474dec78af7d2b0b5f9fe7be0735a25ef7c3fd07479102cd401321d032ab",
+    "../response175/training.py": "5c53ed77e449fb391705b90f9f3260d7933706dd63f4ff108659e44f838d05df"
+  },
+  "baseline": "fit176",
+  "verification": "1025849",
+  "selection": {
+    "direct": "cascade",
+    "delayed": "equal",
+    "both": [],
+    "eligible": [
+      "equal",
+      "paired"
+    ],
+    "jobs": [
+      "1025808",
+      "1025829",
+      "1025800"
+    ],
+    "metrics": {
+      "equal": {
+        "correct": 952,
+        "agreement": 0.8775,
+        "out": 4,
+        "kl": 0.6607964963270371,
+        "perf": [
+          101.47809326986297,
+          97.59036144578313,
+          104.0
+        ],
+        "score": [
+          118.59984118905741,
+          81.0,
+          52.0
+        ],
+        "below95": [
+          0.15605,
+          0.3901,
+          0.0823452899094502
+        ],
+        "ratio": 185.56270038417088,
+        "risk": 0.25464882247736254,
+        "cost": 0.3373154891440292
+      },
+      "paired": {
+        "correct": 952,
+        "agreement": 0.8758333333333334,
+        "out": 4,
+        "kl": 0.6754620286291472,
+        "perf": [
+          99.4717186561223,
+          95.18072289156626,
+          104.0
+        ],
+        "score": [
+          116.25494385320977,
+          79.0,
+          52.0
+        ],
+        "below95": [
+          0.24575,
+          0.47705,
+          0.0823452899094502
+        ],
+        "ratio": 185.56270038417088,
+        "risk": 0.3205488224773625,
+        "cost": 0.40321548914402916
+      },
+      "student": {
+        "correct": 952,
+        "agreement": 0.8733333333333333,
+        "out": 4,
+        "kl": 0.6909519831859476,
+        "perf": [
+          98.27622188179193,
+          92.7710843373494,
+          100.0
+        ],
+        "score": [
+          114.8577385746226,
+          77.0,
+          50.0
+        ],
+        "below95": [
+          0.315,
+          0.57065,
+          0.23017659712842062
+        ],
+        "ratio": 185.56270038417088,
+        "risk": 0.42161914928210514,
+        "cost": 0.5042858159487718
+      },
+      "damped": {
+        "correct": 955,
+        "agreement": 0.8791666666666667,
+        "out": 6,
+        "kl": 0.6765170569215383,
+        "perf": [
+          96.0721117837351,
+          91.56626506024097,
+          98.0
+        ],
+        "score": [
+          112.2817431142273,
+          76.0,
+          49.0
+        ],
+        "below95": [
+          0.43125,
+          0.61675,
+          0.29841412777027365
+        ],
+        "ratio": 185.56270038417088,
+        "risk": 0.49079103194256846,
+        "cost": 0.5724576986092351
+      },
+      "wide": {
+        "correct": 953,
+        "agreement": 0.8741666666666666,
+        "out": 4,
+        "kl": 0.6544163770709054,
+        "perf": [
+          99.177243469844,
+          95.18072289156626,
+          102.0
+        ],
+        "score": [
+          115.91078375715979,
+          79.0,
+          51.0
+        ],
+        "below95": [
+          0.2507,
+          0.4797,
+          0.15738656260943518
+        ],
+        "ratio": 185.56270038417088,
+        "risk": 0.34187164065235875,
+        "cost": 0.42420497398569207
+      }
+    }
+  }
+}

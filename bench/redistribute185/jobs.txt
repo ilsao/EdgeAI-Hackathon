@@ -1,0 +1,19 @@
+1024826 0-15 screen logs/slurm/slurm-1024826_%a.out
+1024827 0 screen 1024826 logs/slurm/slurm-1024827_%a.out
+Cancelled waiting 1024826 and dependent 1024827. Replace queue restricted to h200_256gpu with two native multi-partition arrays.
+1024864 0-7 screen logs/slurm/slurm-1024864_%a.out
+1024865 8-15 screen logs/slurm/slurm-1024865_%a.out
+1024866 0 screen 1024864,1024865 logs/slurm/slurm-1024866_%a.out
+1024885 0-7 paired logs/slurm/slurm-1024885_%a.out
+1024886 8-15 paired logs/slurm/slurm-1024886_%a.out
+1024887 0 paired 1024885,1024886 logs/slurm/slurm-1024887_%a.out
+1024907 0-7 rotate logs/slurm/slurm-1024907_%a.out
+1024908 8-15 rotate logs/slurm/slurm-1024908_%a.out
+rotate.sbatch report submission to all three partitions failed QOSMaxSubmitJobPerUserLimit on 25a-lgn02. Retrying report only on h200_256gpu.
+1024909 0 rotate 1024907,1024908 logs/slurm/slurm-1024909_%a.out
+1024954 0-7 directfull logs/slurm/slurm-1024954_%a.out
+1024955 8-15 directfull logs/slurm/slurm-1024955_%a.out
+1024956 0 directfull 1024954,1024955 logs/slurm/slurm-1024956_%a.out
+1024984 0-7 real logs/slurm/slurm-1024984_%a.out
+1024985 8-15 real logs/slurm/slurm-1024985_%a.out
+1024986 0 real 1024984,1024985 logs/slurm/slurm-1024986_%a.out

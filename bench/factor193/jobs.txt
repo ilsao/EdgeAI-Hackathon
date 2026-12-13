@@ -1,0 +1,11 @@
+1025893 rank_dev logs/slurm/slurm-1025893.out logs/slurm/slurm-1025893-rank%t.{out,err}
+1025894 0 rank_dev 1025893 logs/slurm/slurm-1025894_%a.out
+1025896 direct193 rescue 15 logs/slurm/slurm-1025896.out logs/slurm/slurm-1025896-rank%t.{out,err}
+1025897 0 direct193 rescue 1025896 logs/slurm/slurm-1025897_%a.out
+1025905 gain_dev logs/slurm/slurm-1025905.out logs/slurm/slurm-1025905-rank%t.{out,err}
+1025906 0 gain_dev 1025905 logs/slurm/slurm-1025906_%a.out
+1025915 thermal_dev logs/slurm/slurm-1025915.out logs/slurm/slurm-1025915-rank%t.{out,err}
+1025916 0 thermal_dev 1025915 logs/slurm/slurm-1025916_%a.out
+1025925 0 pass_transitions logs/slurm/slurm-1025925_%a.out
+1025934 preview logs/slurm/slurm-1025934.out logs/slurm/slurm-1025934-rank%t.{out,err}
+1025935 0 preview 1025934 logs/slurm/slurm-1025935_%a.out

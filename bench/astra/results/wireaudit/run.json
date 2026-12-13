@@ -1,0 +1,14 @@
+{
+  "tag": "wireaudit",
+  "kind": "stats",
+  "parts": 1,
+  "ranks": [
+    5
+  ],
+  "priority": 1,
+  "op": "wire_audit",
+  "runs": [
+    "wirechk",
+    "wire128"
+  ]
+}

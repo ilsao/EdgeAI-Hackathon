@@ -1,0 +1,68 @@
+{
+  "tag": "dyn1",
+  "kind": "train",
+  "parts": 16,
+  "ranks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "priority": 119,
+  "dynamic": true,
+  "name": "asp_bridge",
+  "epochs": 4,
+  "coeff": [
+    {
+      "spread": 1.1,
+      "tail": 0.55,
+      "field_floor": 0,
+      "field_gain": 1,
+      "knee": 0.6,
+      "edge_q": 15,
+      "overhead": 420000,
+      "residual_budget": 289,
+      "plain": 16
+    },
+    {
+      "spread": 1.1,
+      "tail": 0.55,
+      "field_floor": 1,
+      "field_gain": 1,
+      "knee": 0.6,
+      "edge_q": 15,
+      "overhead": 420000,
+      "head_bias": 1.5,
+      "priority_mix": 0.3,
+      "residual_budget": 295,
+      "plain": 8
+    },
+    {
+      "spread": 1.1,
+      "tail": 0.55,
+      "field_floor": 1,
+      "field_gain": 1,
+      "knee": 0.6,
+      "edge_q": 15,
+      "overhead": 420000,
+      "head_bias": 1.5,
+      "priority_mix": 0.3,
+      "residual_budget": 397,
+      "plain": 16
+    }
+  ],
+  "synthetic": 3,
+  "prose": 6
+}

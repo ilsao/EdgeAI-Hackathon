@@ -1,0 +1,26 @@
+{
+  "tag": "accept",
+  "kind": "stats",
+  "parts": 1,
+  "ranks": [
+    4
+  ],
+  "priority": 1,
+  "op": "pooled",
+  "lb": [
+    "classic6",
+    "classic7",
+    "classic8"
+  ],
+  "reg": [
+    "guard9",
+    "guard10",
+    "guard11"
+  ],
+  "names": [
+    "v13_r180",
+    "asp_zephyr",
+    "asp_sound",
+    "asp_keel"
+  ]
+}

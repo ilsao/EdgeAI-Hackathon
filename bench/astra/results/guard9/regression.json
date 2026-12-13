@@ -1,0 +1,590 @@
+{
+  "tag": "guard9",
+  "files": {
+    "v13_r180": {
+      "compress.py": "fd57ddd76e689ad2fda6238c79c529c29a5c906d03afff80f0bce02ea03415a6",
+      "assets.pt": "ae070b99e1df22648ecc7b55dc50eff9c12fe6e9071aec583c7d885007496a19"
+    },
+    "asp_voyage": {
+      "compress.py": "9685b6819e349b1e416072cb5357f7d8856ac9fcb350354fcf8b770af9e1e730",
+      "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+    },
+    "asp_horizon": {
+      "compress.py": "168747b7eb3ca67f84d80635dc30c15e44f35018c2d18453c63f82cc28001a36",
+      "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+    },
+    "asp_pelagic": {
+      "compress.py": "f062fe0673c57ecdb3cff767e5e998c36d4df31be89eaf300f2505f190509ac0",
+      "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+    },
+    "asp_sound": {
+      "compress.py": "f514c2c4a0e613d9aca4c8e4796398ce74103c60590cb2ab5a7745fc924f41af",
+      "assets.pt": "f61f8d11032209da7e19fb156e1b2b039225e260ab5e01b12a13acc3149b2867"
+    }
+  },
+  "helpers": {
+    "common.py": "0adc388a70a4d710d3ebfc5a7a34a4dbdaf5e83326303b2498ea8d0f433ba0b0",
+    "distill/continuation.py": "0037474dec78af7d2b0b5f9fe7be0735a25ef7c3fd07479102cd401321d032ab",
+    "ruler/evaluate_ruler.py": "303efbda63d622deebce415a08a5020f61b3d557e61129590ac2072a3823acaf"
+  },
+  "source": "efa32ca25ee0135a36233ae9da59fa8c7be3bd103ed813ed687fdee03b12c04f",
+  "plan": "a3c50bc53d168fe2eca7d28ee947e38bb9746cec2fb9ac53b2c80b5ac37691af",
+  "shards": [
+    {
+      "part": 0,
+      "sha256": "b952a1be8dc1f5942e9b862b27efdd2bebb41f75b3e68e8586fa2cdfdb80b432",
+      "job": "1030022",
+      "host": "25a-hgpn075"
+    },
+    {
+      "part": 1,
+      "sha256": "0fb1ec9933ba996b12c21eb9653f73c7bff65d9576c7132b86057f0959664fb6",
+      "job": "1030023",
+      "host": "25a-hgpn013"
+    },
+    {
+      "part": 2,
+      "sha256": "142a8bd1cf0f2032951e7625b1bc5b981d7cb05288352e53d012d4acddf0d8be",
+      "job": "1030041",
+      "host": "25a-hgpn161"
+    },
+    {
+      "part": 3,
+      "sha256": "f24b838556df6e2d791748f23dba6ce81b132a4c3d34647d2d6de1c9735b3f8c",
+      "job": "1030025",
+      "host": "25a-hgpn161"
+    },
+    {
+      "part": 4,
+      "sha256": "d00062229c7d9683d5579aea98ecbda95f35bd7723373283cd981c7dfb4a5acc",
+      "job": "1030026",
+      "host": "25a-hgpn161"
+    },
+    {
+      "part": 5,
+      "sha256": "f5089f58576f3820bcd6de67dc5a4a6c8a51c156278a84300b9e44d15a9117e3",
+      "job": "1030027",
+      "host": "25a-hgpn016"
+    },
+    {
+      "part": 6,
+      "sha256": "e5ca4f93a137a23be9fd25ae0cc98a417b570ec6a04c68f0be8118e3df954dce",
+      "job": "1030028",
+      "host": "25a-hgpn016"
+    },
+    {
+      "part": 7,
+      "sha256": "f6ec7c61dc4175dca77ee098e16c717e2fcd14c8f45744f3a15f77303d5d80f1",
+      "job": "1030029",
+      "host": "25a-hgpn029"
+    },
+    {
+      "part": 8,
+      "sha256": "1da6371acd68687336726e107c97697d2c0d81c5abb1b5d8cc4afde5fbef7a2f",
+      "job": "1030030",
+      "host": "25a-hgpn029"
+    },
+    {
+      "part": 9,
+      "sha256": "c820ca246f90598cb4e6af9879ccab61d5916ce41e6fcef8b32f7599da063f31",
+      "job": "1030031",
+      "host": "25a-hgpn056"
+    },
+    {
+      "part": 10,
+      "sha256": "9ee4de4306e8be95f72c68cdd0016edf7837d972bc527a728a0a0f9ebc62435b",
+      "job": "1030032",
+      "host": "25a-hgpn056"
+    },
+    {
+      "part": 11,
+      "sha256": "0cabb160c7a85cf3d90b0c11b2a909b4297b9ad19d1aedbdfedddd146b76779b",
+      "job": "1030033",
+      "host": "25a-hgpn018"
+    },
+    {
+      "part": 12,
+      "sha256": "2f808a39af84a76f64d088241110a4b153e2235e4995a76b379e7bdf22858778",
+      "job": "1030034",
+      "host": "25a-hgpn018"
+    },
+    {
+      "part": 13,
+      "sha256": "1ac00c78b89fbaaf9cf01c723b7892b26385750a25e4c8c4cc23de8abde99c0c",
+      "job": "1030035",
+      "host": "25a-hgpn018"
+    },
+    {
+      "part": 14,
+      "sha256": "c3869761fb05f8e3d9fd22ff2ebbf48aaba0225f684a2be265ec8224a5c01534",
+      "job": "1030040",
+      "host": "25a-hgpn080"
+    },
+    {
+      "part": 15,
+      "sha256": "6dd00007e2326928d87d48d5081ff9013474a776a2ae4351fd0806215fb54248",
+      "job": "1030021",
+      "host": "25a-hgpn080"
+    }
+  ],
+  "all": {
+    "questions": 468,
+    "packets": 213,
+    "bf16": 354.1333333333333,
+    "candidates": {
+      "v13_r180": {
+        "score": 344.0833333333333,
+        "performance": 97.16208584337348,
+        "correct": 337,
+        "retained": 304,
+        "wins": 23,
+        "losses": 40,
+        "agreement": 0.7478632478632479,
+        "invalid": 13,
+        "raw": 276600176640,
+        "size": 1531612908,
+        "ratio": 180.5940490545931,
+        "peak_gib": 26.494300365447998,
+        "time_mean": 4.4796963713206965,
+        "time_p95": 8.847143370076083,
+        "time_max": 13.768999269057531
+      },
+      "asp_voyage": {
+        "score": 343.8333333333333,
+        "performance": 97.0914909638554,
+        "correct": 337,
+        "retained": 300,
+        "wins": 28,
+        "losses": 45,
+        "agreement": 0.7393162393162394,
+        "invalid": 15,
+        "raw": 276600176640,
+        "size": 1019547121,
+        "ratio": 271.29709941086674,
+        "peak_gib": 23.119136333465576,
+        "time_mean": 3.014685348979233,
+        "time_p95": 7.258044186979532,
+        "time_max": 10.820411288063042
+      },
+      "asp_horizon": {
+        "score": 326.6,
+        "performance": 92.22515060240966,
+        "correct": 337,
+        "retained": 286,
+        "wins": 22,
+        "losses": 64,
+        "agreement": 0.7158119658119658,
+        "invalid": 14,
+        "raw": 276600176640,
+        "size": 720099505,
+        "ratio": 384.1138269356261,
+        "peak_gib": 23.119136333465576,
+        "time_mean": 2.9602795409219755,
+        "time_p95": 7.0277023880044,
+        "time_max": 10.378305518010166
+      },
+      "asp_pelagic": {
+        "score": 335.0833333333333,
+        "performance": 94.62067018072288,
+        "correct": 337,
+        "retained": 292,
+        "wins": 23,
+        "losses": 57,
+        "agreement": 0.7222222222222222,
+        "invalid": 14,
+        "raw": 276600176640,
+        "size": 800744049,
+        "ratio": 345.4289507183087,
+        "peak_gib": 23.119136333465576,
+        "time_mean": 2.972550117001276,
+        "time_p95": 7.036836296028923,
+        "time_max": 10.45754097198369
+      },
+      "asp_sound": {
+        "score": 339.7,
+        "performance": 95.92432228915663,
+        "correct": 337,
+        "retained": 297,
+        "wins": 26,
+        "losses": 51,
+        "agreement": 0.7243589743589743,
+        "invalid": 14,
+        "raw": 276600176640,
+        "size": 872353777,
+        "ratio": 317.07339835361313,
+        "peak_gib": 23.119136333465576,
+        "time_mean": 2.9822238856512637,
+        "time_p95": 7.051934082992375,
+        "time_max": 10.823069762031082
+      }
+    }
+  },
+  "quality": {
+    "questions": 340,
+    "packets": 85,
+    "bf16": 239.0,
+    "candidates": {
+      "v13_r180": {
+        "score": 232.0,
+        "performance": 97.07112970711297,
+        "correct": 239,
+        "retained": 215,
+        "wins": 17,
+        "losses": 24,
+        "agreement": 0.8470588235294118,
+        "invalid": 13,
+        "raw": 83754860544,
+        "size": 462773100,
+        "ratio": 180.98472133319763,
+        "peak_gib": 21.841176986694336,
+        "time_mean": 3.7369866236633458,
+        "time_p95": 4.331292372895405,
+        "time_max": 4.91419122897787
+      },
+      "asp_voyage": {
+        "score": 230.0,
+        "performance": 96.23430962343096,
+        "correct": 239,
+        "retained": 211,
+        "wins": 19,
+        "losses": 28,
+        "agreement": 0.8382352941176471,
+        "invalid": 15,
+        "raw": 83754860544,
+        "size": 331188785,
+        "ratio": 252.8915963866349,
+        "peak_gib": 19.83772897720337,
+        "time_mean": 2.330426081723828,
+        "time_p95": 2.8776913789915852,
+        "time_max": 3.60761511803139
+      },
+      "asp_horizon": {
+        "score": 230.0,
+        "performance": 96.23430962343096,
+        "correct": 239,
+        "retained": 211,
+        "wins": 19,
+        "losses": 28,
+        "agreement": 0.8323529411764706,
+        "invalid": 14,
+        "raw": 83754860544,
+        "size": 327959473,
+        "ratio": 255.38173902358966,
+        "peak_gib": 19.83772897720337,
+        "time_mean": 2.3159582512812715,
+        "time_p95": 2.8414063340169378,
+        "time_max": 3.213102132023778
+      },
+      "asp_pelagic": {
+        "score": 230.0,
+        "performance": 96.23430962343096,
+        "correct": 239,
+        "retained": 211,
+        "wins": 19,
+        "losses": 28,
+        "agreement": 0.8352941176470589,
+        "invalid": 14,
+        "raw": 83754860544,
+        "size": 330586801,
+        "ratio": 253.35210084204178,
+        "peak_gib": 19.83772897720337,
+        "time_mean": 2.3177226191682756,
+        "time_p95": 2.8409253200516105,
+        "time_max": 3.4961679840344004
+      },
+      "asp_sound": {
+        "score": 230.0,
+        "performance": 96.23430962343096,
+        "correct": 239,
+        "retained": 211,
+        "wins": 19,
+        "losses": 28,
+        "agreement": 0.8352941176470589,
+        "invalid": 14,
+        "raw": 83754860544,
+        "size": 330664753,
+        "ratio": 253.29237478177785,
+        "peak_gib": 19.83772897720337,
+        "time_mean": 2.320574792501044,
+        "time_p95": 2.840576382994186,
+        "time_max": 3.536215510976035
+      }
+    }
+  },
+  "ruler": {
+    "questions": 128,
+    "packets": 128,
+    "bf16": 115.13333333333334,
+    "candidates": {
+      "v13_r180": {
+        "score": 112.08333333333333,
+        "performance": 97.35089751013317,
+        "correct": 98,
+        "retained": 89,
+        "wins": 6,
+        "losses": 16,
+        "agreement": 0.484375,
+        "invalid": 0,
+        "raw": 192845316096,
+        "size": 1068839808,
+        "ratio": 180.4249005815472,
+        "peak_gib": 26.494300365447998,
+        "time_mean": 6.452519138535536,
+        "time_p95": 9.569633254955988,
+        "time_max": 13.768999269057531
+      },
+      "asp_voyage": {
+        "score": 113.83333333333333,
+        "performance": 98.87087434858134,
+        "correct": 98,
+        "retained": 89,
+        "wins": 9,
+        "losses": 17,
+        "agreement": 0.4765625,
+        "invalid": 0,
+        "raw": 192845316096,
+        "size": 688358336,
+        "ratio": 280.15251070628426,
+        "peak_gib": 23.119136333465576,
+        "time_mean": 4.832249027626403,
+        "time_p95": 7.660284427925944,
+        "time_max": 10.820411288063042
+      },
+      "asp_horizon": {
+        "score": 96.6,
+        "performance": 83.90272148233932,
+        "correct": 98,
+        "retained": 75,
+        "wins": 3,
+        "losses": 36,
+        "agreement": 0.40625,
+        "invalid": 0,
+        "raw": 192845316096,
+        "size": 392140032,
+        "ratio": 491.77666231230376,
+        "peak_gib": 23.119136333465576,
+        "time_mean": 4.671757966530095,
+        "time_p95": 7.4870888710720465,
+        "time_max": 10.378305518010166
+      },
+      "asp_pelagic": {
+        "score": 105.08333333333333,
+        "performance": 91.27099015634046,
+        "correct": 98,
+        "retained": 81,
+        "wins": 4,
+        "losses": 29,
+        "agreement": 0.421875,
+        "invalid": 0,
+        "raw": 192845316096,
+        "size": 470157248,
+        "ratio": 410.17195186577237,
+        "peak_gib": 23.119136333465576,
+        "time_mean": 4.711935658120183,
+        "time_p95": 7.524096929002553,
+        "time_max": 10.45754097198369
+      },
+      "asp_sound": {
+        "score": 109.7,
+        "performance": 95.28083381586566,
+        "correct": 98,
+        "retained": 86,
+        "wins": 7,
+        "losses": 23,
+        "agreement": 0.4296875,
+        "invalid": 0,
+        "raw": 192845316096,
+        "size": 541689024,
+        "ratio": 356.0074277894174,
+        "peak_gib": 23.119136333465576,
+        "time_mean": 4.739729289331535,
+        "time_p95": 7.656321558984928,
+        "time_max": 10.823069762031082
+      }
+    }
+  },
+  "quality_hard": {
+    "questions": 188,
+    "packets": 78,
+    "bf16": 128.0,
+    "candidates": {
+      "v13_r180": {
+        "score": 119.0,
+        "performance": 92.96875,
+        "correct": 128,
+        "retained": 112,
+        "wins": 7,
+        "losses": 16,
+        "agreement": 0.8404255319148937,
+        "invalid": 7,
+        "raw": 76852740096,
+        "size": 424638280,
+        "ratio": 180.98401325476357,
+        "peak_gib": 21.841176986694336,
+        "time_mean": 3.7496691492353342,
+        "time_p95": 4.332016770960763,
+        "time_max": 4.91419122897787
+      },
+      "asp_voyage": {
+        "score": 120.0,
+        "performance": 93.75,
+        "correct": 128,
+        "retained": 110,
+        "wins": 10,
+        "losses": 18,
+        "agreement": 0.8297872340425532,
+        "invalid": 6,
+        "raw": 76852740096,
+        "size": 303960630,
+        "ratio": 252.83781026509914,
+        "peak_gib": 19.83772897720337,
+        "time_mean": 2.353228001574183,
+        "time_p95": 2.9531036239350215,
+        "time_max": 3.5691136269597337
+      },
+      "asp_horizon": {
+        "score": 120.0,
+        "performance": 93.75,
+        "correct": 128,
+        "retained": 110,
+        "wins": 10,
+        "losses": 18,
+        "agreement": 0.8297872340425532,
+        "invalid": 6,
+        "raw": 76852740096,
+        "size": 302474742,
+        "ratio": 254.07985998381312,
+        "peak_gib": 19.83772897720337,
+        "time_mean": 2.3379832906821902,
+        "time_p95": 2.777853660925757,
+        "time_max": 3.2130171280005015
+      },
+      "asp_pelagic": {
+        "score": 120.0,
+        "performance": 93.75,
+        "correct": 128,
+        "retained": 110,
+        "wins": 10,
+        "losses": 18,
+        "agreement": 0.8297872340425532,
+        "invalid": 6,
+        "raw": 76852740096,
+        "size": 303931830,
+        "ratio": 252.86176869332837,
+        "peak_gib": 19.83772897720337,
+        "time_mean": 2.319950968274807,
+        "time_p95": 2.7747628599754535,
+        "time_max": 3.1644601109437644
+      },
+      "asp_sound": {
+        "score": 120.0,
+        "performance": 93.75,
+        "correct": 128,
+        "retained": 110,
+        "wins": 10,
+        "losses": 18,
+        "agreement": 0.8297872340425532,
+        "invalid": 6,
+        "raw": 76852740096,
+        "size": 303960630,
+        "ratio": 252.83781026509914,
+        "peak_gib": 19.83772897720337,
+        "time_mean": 2.3443397497770655,
+        "time_p95": 2.8403720999485813,
+        "time_max": 3.4964550269651227
+      }
+    }
+  },
+  "ruler_non_niah": {
+    "questions": 80,
+    "packets": 80,
+    "bf16": 67.13333333333334,
+    "candidates": {
+      "v13_r180": {
+        "score": 65.33333333333333,
+        "performance": 97.31876861966235,
+        "correct": 50,
+        "retained": 43,
+        "wins": 6,
+        "losses": 14,
+        "agreement": 0.4375,
+        "invalid": 0,
+        "raw": 115712262144,
+        "size": 640966080,
+        "ratio": 180.5279027308278,
+        "peak_gib": 26.494300365447998,
+        "time_mean": 6.223027889053628,
+        "time_p95": 9.173560215975158,
+        "time_max": 9.300067110918462
+      },
+      "asp_voyage": {
+        "score": 66.33333333333333,
+        "performance": 98.80834160873881,
+        "correct": 50,
+        "retained": 43,
+        "wins": 9,
+        "losses": 15,
+        "agreement": 0.425,
+        "invalid": 0,
+        "raw": 115712262144,
+        "size": 402134864,
+        "ratio": 287.74491471100106,
+        "peak_gib": 23.119136333465576,
+        "time_mean": 4.656490137553919,
+        "time_p95": 7.343194136978127,
+        "time_max": 7.400347668968607
+      },
+      "asp_horizon": {
+        "score": 54.6,
+        "performance": 81.33068520357497,
+        "correct": 50,
+        "retained": 36,
+        "wins": 3,
+        "losses": 27,
+        "agreement": 0.35,
+        "invalid": 0,
+        "raw": 115712262144,
+        "size": 211080336,
+        "ratio": 548.1906289177027,
+        "peak_gib": 23.119136333465576,
+        "time_mean": 4.5001244336250235,
+        "time_p95": 7.081064186000731,
+        "time_max": 7.325323624943849
+      },
+      "asp_pelagic": {
+        "score": 60.833333333333336,
+        "performance": 90.61569016881828,
+        "correct": 50,
+        "retained": 39,
+        "wins": 4,
+        "losses": 23,
+        "agreement": 0.35,
+        "invalid": 0,
+        "raw": 115712262144,
+        "size": 263191376,
+        "ratio": 439.650659921319,
+        "peak_gib": 23.119136333465576,
+        "time_mean": 4.533498568375944,
+        "time_p95": 7.073923630057834,
+        "time_max": 7.227438897942193
+      },
+      "asp_sound": {
+        "score": 64.2,
+        "performance": 95.63058589870903,
+        "correct": 50,
+        "retained": 42,
+        "wins": 7,
+        "losses": 19,
+        "agreement": 0.3625,
+        "invalid": 0,
+        "raw": 115712262144,
+        "size": 281506000,
+        "ratio": 411.0472321868806,
+        "peak_gib": 23.119136333465576,
+        "time_mean": 4.532749999856605,
+        "time_p95": 7.109529266948812,
+        "time_max": 7.118583293980919
+      }
+    }
+  }
+}

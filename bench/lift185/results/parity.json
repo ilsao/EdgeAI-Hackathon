@@ -1,0 +1,45 @@
+{
+  "lock": {
+    "assets.pt": "8cb0e9169f84a24c9b8aa46e309750690403b3eea53d17c0b2e291c0abf88929",
+    "compress.py": "6947c3bf242aaa208ae1553530fa26e812072c46a378f1c2a6089bdc4c52c72d"
+  },
+  "job": "1024704",
+  "checks": [
+    {
+      "mode": "race",
+      "ix": 0,
+      "n": 4501,
+      "direct": false,
+      "ratio": 185.87491115132755,
+      "wire": true,
+      "equal": true
+    },
+    {
+      "mode": "delayed",
+      "ix": 0,
+      "n": 5177,
+      "direct": false,
+      "ratio": 186.1804559469335,
+      "wire": true,
+      "equal": true
+    },
+    {
+      "mode": "prompt",
+      "ix": 0,
+      "n": 5286,
+      "direct": true,
+      "ratio": 217.07418931974348,
+      "wire": true,
+      "equal": true
+    },
+    {
+      "mode": "prompt",
+      "ix": 1,
+      "n": 15397,
+      "direct": true,
+      "ratio": 192.8476892474746,
+      "wire": true,
+      "equal": true
+    }
+  ]
+}

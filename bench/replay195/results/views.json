@@ -1,0 +1,46 @@
+{
+  "job": "1026049",
+  "n": 1200,
+  "low": 64,
+  "possible": 27,
+  "bf16": 995,
+  "valid": 1200,
+  "policies": {
+    "context": {
+      "changed": 6,
+      "improved": 3,
+      "worse": 1,
+      "first": 997
+    },
+    "multi": {
+      "changed": 7,
+      "improved": 4,
+      "worse": 1,
+      "first": 998
+    },
+    "local": {
+      "changed": 6,
+      "improved": 3,
+      "worse": 1,
+      "first": 997
+    },
+    "stable": {
+      "changed": 5,
+      "improved": 2,
+      "worse": 1,
+      "first": 996
+    },
+    "trim": {
+      "changed": 8,
+      "improved": 4,
+      "worse": 2,
+      "first": 997
+    },
+    "relative": {
+      "changed": 8,
+      "improved": 4,
+      "worse": 3,
+      "first": 996
+    }
+  }
+}
